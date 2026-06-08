@@ -1,0 +1,546 @@
+{
+  "club": "PSG",
+  "season": 2013,
+  "name": "Paris SG",
+  "squad": [
+    {
+      "playerId": "salvatore-sirigu-25508",
+      "name": "Salvatore Sirigu",
+      "club": "PSG",
+      "season": 2013,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolas-douchez-18036",
+      "name": "Nicolas Douchez",
+      "club": "PSG",
+      "season": 2013,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alphonse-areola-120629",
+      "name": "Alphonse Areola",
+      "club": "PSG",
+      "season": 2013,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ronan-le-crom-5444",
+      "name": "Ronan Le Crom",
+      "club": "PSG",
+      "season": 2013,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thiago-silva-29241",
+      "name": "Thiago Silva",
+      "club": "PSG",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€40.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mamadou-sakho-47713",
+      "name": "Mamadou Sakho",
+      "club": "PSG",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-15420",
+      "name": "Alex",
+      "club": "PSG",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-lugano-13829",
+      "name": "Diego Lugano",
+      "club": "PSG",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "zoumana-camara-5474",
+      "name": "Zoumana Camara",
+      "club": "PSG",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antoine-conte-181373",
+      "name": "Antoine Conte",
+      "club": "PSG",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 64,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maxwell-4317",
+      "name": "Maxwell",
+      "club": "PSG",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sylvain-armand-3525",
+      "name": "Sylvain Armand",
+      "club": "PSG",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "siaka-tiene-34026",
+      "name": "Siaka Tiéné",
+      "club": "PSG",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gregory-van-der-wiel-45548",
+      "name": "Gregory van der Wiel",
+      "club": "PSG",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christophe-jallet-28335",
+      "name": "Christophe Jallet",
+      "club": "PSG",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvin-arrondel-127184",
+      "name": "Alvin Arrondel",
+      "club": "PSG",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 64,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jordan-ikoko-157491",
+      "name": "Jordan Ikoko",
+      "club": "PSG",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thiago-motta-7602",
+      "name": "Thiago Motta",
+      "club": "PSG",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "clement-chantome-43458",
+      "name": "Clément Chantôme",
+      "club": "PSG",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mohamed-sissoko-6119",
+      "name": "Mohamed Sissoko",
+      "club": "PSG",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€3.60m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mathieu-bodmer-27305",
+      "name": "Mathieu Bodmer",
+      "club": "PSG",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "blaise-matuidi-33923",
+      "name": "Blaise Matuidi",
+      "club": "PSG",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrien-rabiot-182913",
+      "name": "Adrien Rabiot",
+      "club": "PSG",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-beckham-3139",
+      "name": "David Beckham",
+      "club": "PSG",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 32,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javier-pastore-55215",
+      "name": "Javier Pastore",
+      "club": "PSG",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€27.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nene-29091",
+      "name": "Nenê",
+      "club": "PSG",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hervin-ongenda-182910",
+      "name": "Hervin Ongenda",
+      "club": "PSG",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 64,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kingsley-coman-243714",
+      "name": "Kingsley Coman",
+      "club": "PSG",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 28,
+      "force": 64,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ezequiel-lavezzi-50570",
+      "name": "Ezequiel Lavezzi",
+      "club": "PSG",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€26.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "zlatan-ibrahimovic-3455",
+      "name": "Zlatan Ibrahimović",
+      "club": "PSG",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€30.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jeremy-menez-16993",
+      "name": "Jérémy Ménez",
+      "club": "PSG",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€19.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kevin-gameiro-27389",
+      "name": "Kévin Gameiro",
+      "club": "PSG",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "guillaume-hoarau-23934",
+      "name": "Guillaume Hoarau",
+      "club": "PSG",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "peguy-luyindula-3916",
+      "name": "Péguy Luyindula",
+      "club": "PSG",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    }
+  ]
+}

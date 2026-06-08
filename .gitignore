@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# large dev-only datasets (FIFA CSVs + derived season index, scrape caches) —
+# regenerated locally, NOT needed by the deployed app
+/scripts/data/*.csv
+/scripts/data/fifa-by-season.json
+/scripts/data/fotmob-rating-cache.json
+/scripts/data/*-report.json
+/scripts/data/*-cache.json
+/scripts/shots/
+
+# the built squad JSON in public/squads IS needed at runtime — keep it committed

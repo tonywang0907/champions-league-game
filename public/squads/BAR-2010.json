@@ -1,0 +1,482 @@
+{
+  "club": "BAR",
+  "season": 2010,
+  "name": "Barcelona",
+  "squad": [
+    {
+      "playerId": "victor-valdes-7589",
+      "name": "Víctor Valdés",
+      "club": "BAR",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jose-manuel-pinto-7537",
+      "name": "José Manuel Pinto",
+      "club": "BAR",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruben-mino-65266",
+      "name": "Rubén Miño",
+      "club": "BAR",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 65,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carles-puyol-7594",
+      "name": "Carles Puyol",
+      "club": "BAR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€28.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gerard-pique-18944",
+      "name": "Gerard Piqué",
+      "club": "BAR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gabriel-milito-7968",
+      "name": "Gabriel Milito",
+      "club": "BAR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rafa-marquez-2904",
+      "name": "Rafa Márquez",
+      "club": "BAR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dmytro-chygrynskyi-25732",
+      "name": "Dmytro Chygrynskyi",
+      "club": "BAR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andreu-fontas-65237",
+      "name": "Andreu Fontàs",
+      "club": "BAR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 64,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marc-muniesa-74228",
+      "name": "Marc Muniesa",
+      "club": "BAR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 65,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marc-bartra-99922",
+      "name": "Marc Bartra",
+      "club": "BAR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 40,
+      "force": 64,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eric-abidal-5283",
+      "name": "Éric Abidal",
+      "club": "BAR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maxwell-4317",
+      "name": "Maxwell",
+      "club": "BAR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dani-alves-15951",
+      "name": "Dani Alves",
+      "club": "BAR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-busquets-65230",
+      "name": "Sergio Busquets",
+      "club": "BAR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jonathan-dos-santos-60445",
+      "name": "Jonathan dos Santos",
+      "club": "BAR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "xavi-7607",
+      "name": "Xavi",
+      "club": "BAR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€65.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andres-iniesta-7600",
+      "name": "Andrés Iniesta",
+      "club": "BAR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yaya-toure-13091",
+      "name": "Yaya Touré",
+      "club": "BAR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "seydou-keita-5486",
+      "name": "Seydou Keita",
+      "club": "BAR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "victor-sanchez-63290",
+      "name": "Víctor Sánchez",
+      "club": "BAR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thiago-alcantara-60444",
+      "name": "Thiago Alcántara",
+      "club": "BAR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gai-assulin-38412",
+      "name": "Gai Assulin",
+      "club": "BAR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 31,
+      "force": 67,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pedro-65278",
+      "name": "Pedro",
+      "club": "BAR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jeffren-53309",
+      "name": "Jeffrén",
+      "club": "BAR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 20,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bojan-krkic-44675",
+      "name": "Bojan Krkic",
+      "club": "BAR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "zlatan-ibrahimovic-3455",
+      "name": "Zlatan Ibrahimović",
+      "club": "BAR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€46.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thierry-henry-3207",
+      "name": "Thierry Henry",
+      "club": "BAR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eidur-gudjohnsen-3176",
+      "name": "Eidur Gudjohnsen",
+      "club": "BAR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jonathan-soriano-7893",
+      "name": "Jonathan Soriano",
+      "club": "BAR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    }
+  ]
+}

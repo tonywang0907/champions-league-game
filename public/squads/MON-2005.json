@@ -1,0 +1,529 @@
+{
+  "club": "MON",
+  "season": 2005,
+  "name": "Monaco",
+  "squad": [
+    {
+      "playerId": "flavio-roma-5281",
+      "name": "Flavio Roma",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabien-audard-5576",
+      "name": "Fabien Audard",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 28,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€350k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andre-biancarelli-9092",
+      "name": "André Biancarelli",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stephane-ruffier-39910",
+      "name": "Stéphane Ruffier",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sebastien-squillaci-5293",
+      "name": "Sébastien Squillaci",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gael-givet-5286",
+      "name": "Gaël Givet",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "julien-rodriguez-5292",
+      "name": "Julien Rodriguez",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "francois-modesto-18542",
+      "name": "François Modesto",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joseph-dayo-oshadogan-16476",
+      "name": "Joseph Dayo Oshadogan",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€350k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "arnaud-lescure-16590",
+      "name": "Arnaud Lescure",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "massamba-sambou-39911",
+      "name": "Massamba Sambou",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrice-evra-5285",
+      "name": "Patrice Evra",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hassan-el-fakiri-8884",
+      "name": "Hassan El Fakiri",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 35,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-ramos-16477",
+      "name": "Marco Ramos",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "olivier-veigneau-31773",
+      "name": "Olivier Veigneau",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "maicon-18301",
+      "name": "Maicon",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "akis-zikos-5302",
+      "name": "Akis Zikos",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-perez-20378",
+      "name": "Diego Pérez",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marko-muslin-19717",
+      "name": "Marko Muslin",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lucas-bernardi-5294",
+      "name": "Lucas Bernardi",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jaroslav-plasil-8885",
+      "name": "Jaroslav Plasil",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pontus-farnerud-3439",
+      "name": "Pontus Farnerud",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jimmy-juan-14849",
+      "name": "Jimmy Juan",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicolas-maurice-belay-16591",
+      "name": "Nicolas Maurice-Belay",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "ME"
+      ],
+      "number": 24,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antoine-grauss-45260",
+      "name": "Antoine Grauss",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "ME"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "souleymane-camara-5303",
+      "name": "Souleymane Camara",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "PD"
+      ],
+      "number": 25,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gregory-lacombe-5730",
+      "name": "Grégory Lacombe",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€850k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javier-saviola-7611",
+      "name": "Javier Saviola",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€11.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javier-chevanton-6420",
+      "name": "Javier Chevantón",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mohamed-kallon-3509",
+      "name": "Mohamed Kallon",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emmanuel-adebayor-8883",
+      "name": "Emmanuel Adebayor",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "shabani-nonda-3499",
+      "name": "Shabani Nonda",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-gigliotti-28511",
+      "name": "David Gigliotti",
+      "club": "MON",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

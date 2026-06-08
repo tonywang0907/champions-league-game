@@ -1,0 +1,397 @@
+{
+  "club": "RP2",
+  "season": 2011,
+  "name": "Rudar Pljevlja",
+  "squad": [
+    {
+      "playerId": "milos-radanovic-36055",
+      "name": "Milos Radanovic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "milan-mijatovic-61297",
+      "name": "Milan Mijatovic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 80,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "fadil-basic-61262",
+      "name": "Fadil Basic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 2,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mihailo-aleksic-138813",
+      "name": "Mihailo Aleksic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mijusko-bojovic-61267",
+      "name": "Mijusko Bojovic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "veselin-bojic-61266",
+      "name": "Veselin Bojic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vladan-adzic-61162",
+      "name": "Vladan Adzic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "blazo-igumanovic-36106",
+      "name": "Blazo Igumanovic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stefan-lutovac-155082",
+      "name": "Stefan Lutovac",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "miroje-jovanovic-61061",
+      "name": "Miroje Jovanovic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nedeljko-vlahovic-56213",
+      "name": "Nedeljko Vlahovic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "bojan-ivanovic-37101",
+      "name": "Bojan Ivanovic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ferid-idrizovic-28407",
+      "name": "Ferid Idrizovic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "damir-haveric-61198",
+      "name": "Damir Haveric",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "lorenzo-valaga-138830",
+      "name": "Lorenzo Valaga",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "armin-mahmutovic-138822",
+      "name": "Armin Mahmutovic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 2,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dusan-micic-128324",
+      "name": "Dusan Micic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "nikola-sekulic-61316",
+      "name": "Nikola Sekulic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "predrag-brnovic-61055",
+      "name": "Predrag Brnovic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nermin-useni-49989",
+      "name": "Nermin Useni",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "danilo-tomic-61081",
+      "name": "Danilo Tomic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "miodrag-zec-27030",
+      "name": "Miodrag Zec",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "predrag-randjelovic-44119",
+      "name": "Predrag Randjelovic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ivica-jovanovic-47072",
+      "name": "Ivica Jovanovic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 6,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "aleksandar-minic-28622",
+      "name": "Aleksandar Minic",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "milivoje-mrdak-166210",
+      "name": "Milivoje Mrdak",
+      "club": "RP2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

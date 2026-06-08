@@ -1,0 +1,592 @@
+{
+  "club": "LS3",
+  "season": 2011,
+  "name": "Levski Sofia",
+  "squad": [
+    {
+      "playerId": "bozhidar-mitrev-44756",
+      "name": "Bozhidar Mitrev",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "georgi-petkov-15262",
+      "name": "Georgi Petkov",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "plamen-iliev-156566",
+      "name": "Plamen Iliev",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "kiril-akalski-87018",
+      "name": "Kiril Akalski",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 85,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "hristo-stamboliyski-218444",
+      "name": "Hristo Stamboliyski",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "yordan-miliev-87024",
+      "name": "Yordan Miliev",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 55,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ivo-ivanov-134223",
+      "name": "Ivo Ivanov",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "chakib-benzoukane-45750",
+      "name": "Chakib Benzoukane",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stefan-stanchev-73785",
+      "name": "Stefan Stanchev",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "elin-topuzakov-15267",
+      "name": "Elin Topuzakov",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "asen-georgiev-163612",
+      "name": "Asen Georgiev",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "veselin-minev-44398",
+      "name": "Veselin Minev",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marko-vidovic-60442",
+      "name": "Marko Vidovic",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "kalin-shtarkov-159975",
+      "name": "Kalin Shtarkov",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 26,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ivan-goranov-183538",
+      "name": "Ivan Goranov",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dustley-mulder-37930",
+      "name": "Dustley Mulder",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 79,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tsvetelin-tonev-136211",
+      "name": "Tsvetelin Tonev",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "serginho-greene-4491",
+      "name": "Serginho Greene",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "michael-tawiah-134187",
+      "name": "Michael Tawiah",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "daniel-dimov-54938",
+      "name": "Daniel Dimov",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "vladimir-gadzhev-33736",
+      "name": "Vladimir Gadzhev",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 45,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "lachezar-baltanov-24457",
+      "name": "Lachezar Baltanov",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "radoslav-tsonev-188478",
+      "name": "Radoslav Tsonev",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "darko-tasevski-26984",
+      "name": "Darko Tasevski",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mariyan-ognyanov-38957",
+      "name": "Mariyan Ognyanov",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "hristo-yovov-6459",
+      "name": "Hristo Yovov",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandar-aleksandrov-14958",
+      "name": "Aleksandar Aleksandrov",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "borislav-tsonev-188477",
+      "name": "Borislav Tsonev",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "borislav-baldzhiyski-135976",
+      "name": "Borislav Baldzhiyski",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "joaozinho-73783",
+      "name": "Joãozinho",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "aleksandar-kirov-73776",
+      "name": "Aleksandar Kirov",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 28,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "andwele-slory-19325",
+      "name": "Andwelé Slory",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 23,
+      "force": 77,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "daniel-mladenov-87419",
+      "name": "Daniel Mladenov",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dimitar-telkiyski-15265",
+      "name": "Dimitar Telkiyski",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "garra-dembele-61375",
+      "name": "Garra Dembélé",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jeanvion-yulu-matondo-29545",
+      "name": "Jeanvion Yulu-Matondo",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ismail-isa-73774",
+      "name": "Ismail Isa",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "georgi-hristov-87053",
+      "name": "Georgi Hristov",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "todor-chavorski-162967",
+      "name": "Todor Chavorski",
+      "club": "LS3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 57,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

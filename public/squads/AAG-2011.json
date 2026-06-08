@@ -1,0 +1,562 @@
+{
+  "club": "AAG",
+  "season": 2011,
+  "name": "AA Gent",
+  "squad": [
+    {
+      "playerId": "bojan-jorgacevic-36877",
+      "name": "Bojan Jorgacevic",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 29,
+      "force": 80,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "frank-boeckx-13271",
+      "name": "Frank Boeckx",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "sebastien-bruzzese-50818",
+      "name": "Sébastien Bruzzese",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 20,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "cesar-arzo-15798",
+      "name": "César Arzo",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marko-suler-26128",
+      "name": "Marko Suler",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stef-wils-13111",
+      "name": "Stef Wils",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 78,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "roy-myrie-32572",
+      "name": "Roy Myrie",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "adriano-duarte-32819",
+      "name": "Adriano Duarte",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 64,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alpha-ba-150802",
+      "name": "Alpha Ba",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gregory-mertens-132407",
+      "name": "Grégory Mertens",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "kenny-thompson-13090",
+      "name": "Kenny Thompson",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "wallace-45353",
+      "name": "Wallace",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 25,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "erlend-hanstveit-15471",
+      "name": "Erlend Hanstveit",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "matija-skarabot-78530",
+      "name": "Matija Skarabot",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "roberto-rosales-49500",
+      "name": "Roberto Rosales",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mario-baric-49772",
+      "name": "Mario Baric",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "randall-azofeifa-39564",
+      "name": "Randall Azofeifa",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "bernd-thijs-13368",
+      "name": "Bernd Thijs",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 74,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "christophe-grondin-29355",
+      "name": "Christophe Grondin",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 69,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "hannes-van-der-bruggen-110822",
+      "name": "Hannes Van Der Bruggen",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 62,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "tim-smolders-9665",
+      "name": "Tim Smolders",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 68,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "christophe-lepoint-4742",
+      "name": "Christophe Lepoint",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 68,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jesper-j-rgensen-20852",
+      "name": "Jesper Jørgensen",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "zakaria-m-sila-160172",
+      "name": "Zakaria M'Sila",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 2,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "stijn-de-smet-22067",
+      "name": "Stijn De Smet",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ibrahima-conte-138812",
+      "name": "Ibrahima Conté",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "yassine-el-ghanassy-90368",
+      "name": "Yassine El Ghanassy",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 67,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "yaya-soumahoro-130119",
+      "name": "Yaya Soumahoro",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 24,
+      "force": 73,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "adnan-custovic-33114",
+      "name": "Adnan Custovic",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "zlatan-ljubijankic-34639",
+      "name": "Zlatan Ljubijankic",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mbaye-leye-45161",
+      "name": "Mbaye Leye",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 71,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "shlomi-arbeitman-43982",
+      "name": "Shlomi Arbeitman",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "elimane-coulibaly-34991",
+      "name": "Elimane Coulibaly",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 16,
+      "force": 66,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ilombe-mboyo-96227",
+      "name": "Ilombe Mboyo",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 64,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "edson-montano-160720",
+      "name": "Édson Montaño",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 62,
+      "legend": false,
+      "rawRating": 53,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "benito-raman-112930",
+      "name": "Benito Raman",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "igor-vetokele-101201",
+      "name": "Igor Vetokele",
+      "club": "AAG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

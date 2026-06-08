@@ -1,0 +1,627 @@
+{
+  "club": "BVB",
+  "season": 2025,
+  "name": "Borussia Dortmund",
+  "squad": [
+    {
+      "playerId": "gregor-kobel-257814",
+      "name": "Gregor Kobel",
+      "club": "BVB",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexander-meyer-76158",
+      "name": "Alexander Meyer",
+      "club": "BVB",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcel-lotka-453737",
+      "name": "Marcel Lotka",
+      "club": "BVB",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "silas-ostrzinski-684116",
+      "name": "Silas Ostrzinski",
+      "club": "BVB",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robin-lisewski-884818",
+      "name": "Robin Lisewski",
+      "club": "BVB",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nico-schlotterbeck-388198",
+      "name": "Nico Schlotterbeck",
+      "club": "BVB",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "waldemar-anton-193004",
+      "name": "Waldemar Anton",
+      "club": "BVB",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "niklas-sule-166601",
+      "name": "Niklas Süle",
+      "club": "BVB",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ramy-bensebaini-284732",
+      "name": "Ramy Bensebaini",
+      "club": "BVB",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yannik-luhrs-627356",
+      "name": "Yannik Lührs",
+      "club": "BVB",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "filippo-mane-883007",
+      "name": "Filippo Mane",
+      "club": "BVB",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 39,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-lelle-574199",
+      "name": "David Lelle",
+      "club": "BVB",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "elias-benkara-931668",
+      "name": "Elias Benkara",
+      "club": "BVB",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-svensson-579287",
+      "name": "Daniel Svensson",
+      "club": "BVB",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "almugera-kabar-884820",
+      "name": "Almugera Kabar",
+      "club": "BVB",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 42,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "julian-ryerson-370789",
+      "name": "Julian Ryerson",
+      "club": "BVB",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "niklas-jessen-574197",
+      "name": "Niklas Jessen",
+      "club": "BVB",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€225k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "salih-ozcan-244940",
+      "name": "Salih Özcan",
+      "club": "BVB",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ayman-azhil-452068",
+      "name": "Ayman Azhil",
+      "club": "BVB",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "felix-nmecha-406640",
+      "name": "Felix Nmecha",
+      "club": "BVB",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jobe-bellingham-796297",
+      "name": "Jobe Bellingham",
+      "club": "BVB",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 77,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carney-chukwuemeka-659459",
+      "name": "Carney Chukwuemeka",
+      "club": "BVB",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcel-sabitzer-106987",
+      "name": "Marcel Sabitzer",
+      "club": "BVB",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pascal-gro-82873",
+      "name": "Pascal Groß",
+      "club": "BVB",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kjell-watjen-884810",
+      "name": "Kjell Wätjen",
+      "club": "BVB",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yan-couto-627228",
+      "name": "Yan Couto",
+      "club": "BVB",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 2,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "julian-brandt-187492",
+      "name": "Julian Brandt",
+      "club": "BVB",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giovanni-reyna-504215",
+      "name": "Giovanni Reyna",
+      "club": "BVB",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "julien-duranville-819215",
+      "name": "Julien Duranville",
+      "club": "BVB",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 16,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rodney-elongo-yombo-662808",
+      "name": "Rodney Elongo-Yombo",
+      "club": "BVB",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 30,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mathis-albert-1193849",
+      "name": "Mathis Albert",
+      "club": "BVB",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 41,
+      "force": 82,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "karim-adeyemi-496094",
+      "name": "Karim Adeyemi",
+      "club": "BVB",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 27,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cole-campbell-866579",
+      "name": "Cole Campbell",
+      "club": "BVB",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 37,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "samuele-inacio-1058359",
+      "name": "Samuele Inácio",
+      "club": "BVB",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 82,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "serhou-guirassy-270541",
+      "name": "Serhou Guirassy",
+      "club": "BVB",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "donyell-malen-326029",
+      "name": "Donyell Malen",
+      "club": "BVB",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "maximilian-beier-578392",
+      "name": "Maximilian Beier",
+      "club": "BVB",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sebastien-haller-181375",
+      "name": "Sébastien Haller",
+      "club": "BVB",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jordi-paulina-1045762",
+      "name": "Jordi Paulina",
+      "club": "BVB",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

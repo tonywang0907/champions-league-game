@@ -1,0 +1,547 @@
+{
+  "club": "FT",
+  "season": 2011,
+  "name": "Flora Tallinn",
+  "squad": [
+    {
+      "playerId": "stanislav-prins-95621",
+      "name": "Stanislav Prins",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "aiko-orgla-111553",
+      "name": "Aiko Orgla",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "vadim-gurnik-133603",
+      "name": "Vadim Gurnik",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "siim-sten-palm-139377",
+      "name": "Siim-Sten Palm",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "marko-meerits-133835",
+      "name": "Marko Meerits",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "erik-midtgarden-37040",
+      "name": "Erik Midtgarden",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "joonas-tamm-111556",
+      "name": "Joonas Tamm",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sander-post-48939",
+      "name": "Sander Post",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksei-jahhimovits-111548",
+      "name": "Aleksei Jahhimovits",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "karl-palatu-61890",
+      "name": "Karl Palatu",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "karol-mets-139304",
+      "name": "Karol Mets",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nikita-baranov-133770",
+      "name": "Nikita Baranov",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "meelis-peitre-129645",
+      "name": "Meelis Peitre",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nikolay-mashichev-119769",
+      "name": "Nikolay Mashichev",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "elvis-brauer-133777",
+      "name": "Elvis Brauer",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 31,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "teet-allas-44144",
+      "name": "Teet Allas",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andrei-veis-111601",
+      "name": "Andrei Veis",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gert-kams-48938",
+      "name": "Gert Kams",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "markus-jurgenson-88481",
+      "name": "Markus Jürgenson",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "johannes-kukebal-112731",
+      "name": "Johannes Kukebal",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jurgen-henn-111563",
+      "name": "Jürgen Henn",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "siksten-kasimir-95645",
+      "name": "Siksten Kasimir",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sergei-mosnikov-111552",
+      "name": "Sergei Mosnikov",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "valeri-minkenen-47927",
+      "name": "Valeri Minkenen",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "andre-frolov-111561",
+      "name": "Andre Frolov",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "karl-eerik-luigend-132265",
+      "name": "Karl-Eerik Luigend",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "oliver-konsa-22426",
+      "name": "Oliver Konsa",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "albert-taar-111593",
+      "name": "Albert Taar",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "eron-krillo-133833",
+      "name": "Eron Krillo",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "zakaria-beglarishvili-139040",
+      "name": "Zakaria Beglarishvili",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 49,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "siim-luts-95648",
+      "name": "Siim Luts",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "sander-laht-125591",
+      "name": "Sander Laht",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 33,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "henri-anier-95639",
+      "name": "Henri Anier",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "alo-dupikov-111547",
+      "name": "Alo Dupikov",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "geir-andre-herrem-61917",
+      "name": "Geir André Herrem",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "hannes-anier-130614",
+      "name": "Hannes Anier",
+      "club": "FT",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

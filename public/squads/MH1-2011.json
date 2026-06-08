@@ -1,0 +1,427 @@
+{
+  "club": "MH1",
+  "season": 2011,
+  "name": "Maccabi Haifa",
+  "squad": [
+    {
+      "playerId": "amir-edri-111784",
+      "name": "Amir Edri",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "nir-davidovich-24464",
+      "name": "Nir Davidovich",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "tom-almadon-24454",
+      "name": "Tom Almadon",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "ignacio-canuto-68199",
+      "name": "Ignacio Canuto",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andriy-pylyavskyi-156128",
+      "name": "Andriy Pylyavskyi",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "shai-maimon-112010",
+      "name": "Shai Maimon",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "arik-benado-24460",
+      "name": "Arik Benado",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sari-falah-188681",
+      "name": "Sari Falah",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tsepo-masilela-63287",
+      "name": "Tsepo Masilela",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "taleb-tawatha-60761",
+      "name": "Taleb Tawatha",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "eyal-meshumar-44626",
+      "name": "Eyal Meshumar",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ali-ottman-79997",
+      "name": "Ali Ottman",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jhon-culma-96327",
+      "name": "Jhon Culma",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "seidu-yahaya-68288",
+      "name": "Seidu Yahaya",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "eran-rosenbaum-200335",
+      "name": "Eran Rosenbaum",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "adrien-silva-56810",
+      "name": "Adrien Silva",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "eyal-golasa-111965",
+      "name": "Eyal Golasa",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "gustavo-boccoli-24462",
+      "name": "Gustavo Boccoli",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "shadi-shaaban-175595",
+      "name": "Shadi Shaaban",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "lior-refaelov-24484",
+      "name": "Lior Refaelov",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "yaniv-katan-24475",
+      "name": "Yaniv Katan",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "idan-vered-96398",
+      "name": "Idan Vered",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "sintayehu-sallalich-151291",
+      "name": "Sintayehu Sallalich",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 28,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "alex-zahavi-60805",
+      "name": "Alex Zahavi",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 24,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vladimer-dvalishvili-25750",
+      "name": "Vladimer Dvalishvili",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mohammad-ghadir-111964",
+      "name": "Mohammad Ghadir",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 16,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "tomer-hemed-112668",
+      "name": "Tomer Hemed",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "shlomi-azulay-136997",
+      "name": "Shlomi Azulay",
+      "club": "MH1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

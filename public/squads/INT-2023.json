@@ -1,0 +1,470 @@
+{
+  "club": "INT",
+  "season": 2023,
+  "name": "Inter",
+  "squad": [
+    {
+      "playerId": "andre-onana-234509",
+      "name": "André Onana",
+      "club": "INT",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "samir-handanovic-28021",
+      "name": "Samir Handanovič",
+      "club": "INT",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gabriel-brazao-371247",
+      "name": "Gabriel Brazão",
+      "club": "INT",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alex-cordaz-16633",
+      "name": "Alex Cordaz",
+      "club": "INT",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 21,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nikolaos-botis-735364",
+      "name": "Nikolaos Botis",
+      "club": "INT",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-bastoni-315853",
+      "name": "Alessandro Bastoni",
+      "club": "INT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 95,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francesco-acerbi-131075",
+      "name": "Francesco Acerbi",
+      "club": "INT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessandro-fontanarosa-616162",
+      "name": "Alessandro Fontanarosa",
+      "club": "INT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 47,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "federico-dimarco-198116",
+      "name": "Federico Dimarco",
+      "club": "INT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 32,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robin-gosens-273132",
+      "name": "Robin Gosens",
+      "club": "INT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 8,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dalbert-312862",
+      "name": "Dalbert",
+      "club": "INT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 29,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "denzel-dumfries-321528",
+      "name": "Denzel Dumfries",
+      "club": "INT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matteo-darmian-54906",
+      "name": "Matteo Darmian",
+      "club": "INT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 36,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mattia-zanotti-582353",
+      "name": "Mattia Zanotti",
+      "club": "INT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 46,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hakan-calhanoglu-126414",
+      "name": "Hakan Çalhanoğlu",
+      "club": "INT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kristjan-asllani-543771",
+      "name": "Kristjan Asllani",
+      "club": "INT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucien-agoume-569384",
+      "name": "Lucien Agoumé",
+      "club": "INT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandar-stankovic-780136",
+      "name": "Aleksandar Stanković",
+      "club": "INT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicolo-barella-255942",
+      "name": "Nicolò Barella",
+      "club": "INT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€75.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "henrikh-mkhitaryan-55735",
+      "name": "Henrikh Mkhitaryan",
+      "club": "INT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roberto-gagliardini-197471",
+      "name": "Roberto Gagliardini",
+      "club": "INT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ebenezer-akinsanmiro-969192",
+      "name": "Ebenezer Akinsanmiro",
+      "club": "INT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "issiaka-kamate-885623",
+      "name": "Issiaka Kamate",
+      "club": "INT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raoul-bellanova-357992",
+      "name": "Raoul Bellanova",
+      "club": "INT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joaquin-correa-227081",
+      "name": "Joaquín Correa",
+      "club": "INT",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "romelu-lukaku-96341",
+      "name": "Romelu Lukaku",
+      "club": "INT",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 90,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€40.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "edin-dzeko-28396",
+      "name": "Edin Dzeko",
+      "club": "INT",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eddie-salcedo-459661",
+      "name": "Eddie Salcedo",
+      "club": "INT",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dennis-curatolo-819036",
+      "name": "Dennis Curatolo",
+      "club": "INT",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

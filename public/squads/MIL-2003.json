@@ -1,0 +1,727 @@
+{
+  "club": "MIL",
+  "season": 2003,
+  "name": "AC Milan",
+  "squad": [
+    {
+      "playerId": "valerio-fiori-5799",
+      "name": "Valerio Fiori",
+      "club": "MIL",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dida-5800",
+      "name": "Dida",
+      "club": "MIL",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-abbiati-3507",
+      "name": "Christian Abbiati",
+      "club": "MIL",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-parravicini-550086",
+      "name": "Alessandro Parravicini",
+      "club": "MIL",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "simone-giovanni-brunelli-404479",
+      "name": "Simone Giovanni Brunelli",
+      "club": "MIL",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-venditti-22605",
+      "name": "Alessandro Venditti",
+      "club": "MIL",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 43,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-chamot-5805",
+      "name": "José Chamot",
+      "club": "MIL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kakhaber-kaladze-3430",
+      "name": "Kakhaber Kaladze",
+      "club": "MIL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-nesta-4171",
+      "name": "Alessandro Nesta",
+      "club": "MIL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dario-simic-2540",
+      "name": "Dario Simic",
+      "club": "MIL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claiton-139169",
+      "name": "Claiton",
+      "club": "MIL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-costacurta-10055",
+      "name": "Alessandro Costacurta",
+      "club": "MIL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martin-laursen-3503",
+      "name": "Martin Laursen",
+      "club": "MIL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roque-junior-5807",
+      "name": "Roque Júnior",
+      "club": "MIL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mirko-stefani-16905",
+      "name": "Mirko Stefani",
+      "club": "MIL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 42,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "matteo-giordano-33330",
+      "name": "Matteo Giordano",
+      "club": "MIL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 45,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paolo-maldini-5803",
+      "name": "Paolo Maldini",
+      "club": "MIL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "serginho-5819",
+      "name": "Serginho",
+      "club": "MIL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 27,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giuseppe-pancaro-5833",
+      "name": "Giuseppe Pancaro",
+      "club": "MIL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cafu-5937",
+      "name": "Cafu",
+      "club": "MIL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-helveg-5802",
+      "name": "Thomas Helveg",
+      "club": "MIL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cosmin-contra-5808",
+      "name": "Cosmin Contra",
+      "club": "MIL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-redondo-5811",
+      "name": "Fernando Redondo",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrea-pirlo-5817",
+      "name": "Andrea Pirlo",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mauro-calvi-138582",
+      "name": "Mauro Calvi",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 40,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mattia-dal-bello-148589",
+      "name": "Mattia Dal Bello",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "william-nava-404480",
+      "name": "William Nava",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 46,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gennaro-gattuso-5813",
+      "name": "Gennaro Gattuso",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "clarence-seedorf-4168",
+      "name": "Clarence Seedorf",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "massimo-ambrosini-5818",
+      "name": "Massimo Ambrosini",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "samuele-dalla-bona-4291",
+      "name": "Samuele Dalla Bona",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cristian-brocchi-5812",
+      "name": "Cristian Brocchi",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ibrahim-ba-5815",
+      "name": "Ibrahim Bá",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 31,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefano-pastrello-148598",
+      "name": "Stefano Pastrello",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 36,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrick-kalambay-45113",
+      "name": "Patrick Kalambay",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 44,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "catilina-aubameyang-33324",
+      "name": "Catilina Aubameyang",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 83,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kaka-3366",
+      "name": "Kaká",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rui-costa-3624",
+      "name": "Rui Costa",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rivaldo-3372",
+      "name": "Rivaldo",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "leonardo-102586",
+      "name": "Leonardo",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michele-piccolo-151314",
+      "name": "Michele Piccolo",
+      "club": "MIL",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andriy-shevchenko-3522",
+      "name": "Andriy Shevchenko",
+      "club": "MIL",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "filippo-inzaghi-5821",
+      "name": "Filippo Inzaghi",
+      "club": "MIL",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jon-dahl-tomasson-4169",
+      "name": "Jon Dahl Tomasson",
+      "club": "MIL",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-borriello-5825",
+      "name": "Marco Borriello",
+      "club": "MIL",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-matri-40660",
+      "name": "Alessandro Matri",
+      "club": "MIL",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-bortolotto-110826",
+      "name": "Roberto Bortolotto",
+      "club": "MIL",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "davide-favaro-437877",
+      "name": "Davide Favaro",
+      "club": "MIL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "club": "SEV",
+  "season": 2021,
+  "name": "Sevilla",
+  "squad": [
+    {
+      "playerId": "yassine-bounou-207834",
+      "name": "Yassine Bounou",
+      "club": "SEV",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tomas-vaclik-64000",
+      "name": "Tomáš Vaclík",
+      "club": "SEV",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javi-diaz-396107",
+      "name": "Javi Díaz",
+      "club": "SEV",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alfonso-pastor-537367",
+      "name": "Alfonso Pastor",
+      "club": "SEV",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrian-gonzalez-537369",
+      "name": "Adrián González",
+      "club": "SEV",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 29,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-carlos-329145",
+      "name": "Diego Carlos",
+      "club": "SEV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergi-gomez-92947",
+      "name": "Sergi Gómez",
+      "club": "SEV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "karim-rekik-182579",
+      "name": "Karim Rekik",
+      "club": "SEV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joris-gnagnon-378954",
+      "name": "Joris Gnagnon",
+      "club": "SEV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kike-rios-398435",
+      "name": "Kike Ríos",
+      "club": "SEV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 37,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcos-acuna-60410",
+      "name": "Marcos Acuña",
+      "club": "SEV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-escudero-93935",
+      "name": "Sergio Escudero",
+      "club": "SEV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javi-vazquez-461866",
+      "name": "Javi Vázquez",
+      "club": "SEV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 35,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pablo-perez-711628",
+      "name": "Pablo Pérez",
+      "club": "SEV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 26,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jules-kounde-411975",
+      "name": "Jules Koundé",
+      "club": "SEV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juanlu-sanchez-676042",
+      "name": "Juanlu Sánchez",
+      "club": "SEV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 32,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-51174",
+      "name": "Fernando",
+      "club": "SEV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joan-jordan-263727",
+      "name": "Joan Jordán",
+      "club": "SEV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oliver-torres-214775",
+      "name": "Óliver Torres",
+      "club": "SEV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivan-rakitic-32467",
+      "name": "Ivan Rakitic",
+      "club": "SEV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jesus-navas-15956",
+      "name": "Jesús Navas",
+      "club": "SEV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 16,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "munir-el-haddadi-223725",
+      "name": "Munir El Haddadi",
+      "club": "SEV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "franco-vazquez-76163",
+      "name": "Franco Vázquez",
+      "club": "SEV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carlos-alvarez-668179",
+      "name": "Carlos Álvarez",
+      "club": "SEV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lucas-ocampos-189441",
+      "name": "Lucas Ocampos",
+      "club": "SEV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 5,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bryan-gil-537382",
+      "name": "Bryan Gil",
+      "club": "SEV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oussama-idrissi-241391",
+      "name": "Oussama Idrissi",
+      "club": "SEV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "suso-111961",
+      "name": "Suso",
+      "club": "SEV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-pozo-341272",
+      "name": "Álex Pozo",
+      "club": "SEV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleix-vidal-88490",
+      "name": "Aleix Vidal",
+      "club": "SEV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-zarzana-587562",
+      "name": "Antonio Zarzana",
+      "club": "SEV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 30,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "youssef-en-nesyri-433049",
+      "name": "Youssef En-Nesyri",
+      "club": "SEV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carlos-fernandez-216464",
+      "name": "Carlos Fernández",
+      "club": "SEV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivan-romero-628886",
+      "name": "Iván Romero",
+      "club": "SEV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

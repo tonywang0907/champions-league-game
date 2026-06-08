@@ -1,0 +1,548 @@
+{
+  "club": "BAR",
+  "season": 2005,
+  "name": "Barcelona",
+  "squad": [
+    {
+      "playerId": "victor-valdes-7589",
+      "name": "Víctor Valdés",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "albert-jorquera-7915",
+      "name": "Albert Jorquera",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "urko-pardo-9941",
+      "name": "Urko Pardo",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 38,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ruben-martinez-8184",
+      "name": "Rubén Martínez",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 28,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carles-puyol-7594",
+      "name": "Carles Puyol",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€22.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rafa-marquez-2904",
+      "name": "Rafa Márquez",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oleguer-7916",
+      "name": "Oleguer",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rodri-8163",
+      "name": "Rodri",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€475k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pepe-mora-51404",
+      "name": "Pepe Mora",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giovanni-van-bronckhorst-3191",
+      "name": "Giovanni van Bronckhorst",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sylvinho-3359",
+      "name": "Sylvinho",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.75m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-navarro-7593",
+      "name": "Fernando Navarro",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlos-pena-8746",
+      "name": "Carlos Peña",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juliano-belletti-7829",
+      "name": "Juliano Belletti",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "damia-abella-28002",
+      "name": "Damià Abella",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 32,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edmilson-5343",
+      "name": "Edmílson",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thiago-motta-7602",
+      "name": "Thiago Motta",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gabri-7598",
+      "name": "Gabri",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "demetrio-albertini-3390",
+      "name": "Demetrio Albertini",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lolo-gonzalez-72060",
+      "name": "Lolo González",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "xavi-7607",
+      "name": "Xavi",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€21.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andres-iniesta-7600",
+      "name": "Andrés Iniesta",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gerard-lopez-7599",
+      "name": "Gerard López",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "deco-8564",
+      "name": "Deco",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€21.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joan-verdu-28005",
+      "name": "Joan Verdú",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ronaldinho-3373",
+      "name": "Ronaldinho",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "arnau-riera-7919",
+      "name": "Arnau Riera",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "PE"
+      ],
+      "number": 35,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cristian-hidalgo-8155",
+      "name": "Cristian Hidalgo",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "PE"
+      ],
+      "number": 33,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ludovic-giuly-5299",
+      "name": "Ludovic Giuly",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "PD"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.75m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javito-28004",
+      "name": "Javito",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "PD"
+      ],
+      "number": 36,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "samuel-eto-o-4257",
+      "name": "Samuel Eto'o",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€31.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "maxi-lopez-26263",
+      "name": "Maxi López",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "henrik-larsson-3514",
+      "name": "Henrik Larsson",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oriol-riera-71671",
+      "name": "Oriol Riera",
+      "club": "BAR",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 74,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

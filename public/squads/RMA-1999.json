@@ -1,0 +1,502 @@
+{
+  "club": "RMA",
+  "season": 1999,
+  "name": "Real Madrid",
+  "squad": [
+    {
+      "playerId": "bodo-illgner-24474",
+      "name": "Bodo Illgner",
+      "club": "RMA",
+      "season": 1999,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pedro-contreras-7771",
+      "name": "Pedro Contreras",
+      "club": "RMA",
+      "season": 1999,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "albano-bizzarri-7797",
+      "name": "Albano Bizzarri",
+      "club": "RMA",
+      "season": 1999,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eduardo-almansa-1038795",
+      "name": "Eduardo Almansa",
+      "club": "RMA",
+      "season": 1999,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "iker-casillas-3979",
+      "name": "Iker Casillas",
+      "club": "RMA",
+      "season": 1999,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 27,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-hierro-7513",
+      "name": "Fernando Hierro",
+      "club": "RMA",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "manolo-sanchis-120627",
+      "name": "Manolo Sanchís",
+      "club": "RMA",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aitor-karanka-7619",
+      "name": "Aitor Karanka",
+      "club": "RMA",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-sanz-7774",
+      "name": "Fernando Sanz",
+      "club": "RMA",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "manuel-tena-7808",
+      "name": "Manuel Tena",
+      "club": "RMA",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rubio-13359",
+      "name": "Rubio",
+      "club": "RMA",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-jarni-29556",
+      "name": "Robert Jarni",
+      "club": "RMA",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-carlos-7518",
+      "name": "Roberto Carlos",
+      "club": "RMA",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javier-dorado-23648",
+      "name": "Javier Dorado",
+      "club": "RMA",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 27,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-panucci-5940",
+      "name": "Christian Panucci",
+      "club": "RMA",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-rojas-7778",
+      "name": "Roberto Rojas",
+      "club": "RMA",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-redondo-5811",
+      "name": "Fernando Redondo",
+      "club": "RMA",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivan-campo-3274",
+      "name": "Iván Campo",
+      "club": "RMA",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jaime-2758",
+      "name": "Jaime",
+      "club": "RMA",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-karembeu-9209",
+      "name": "Christian Karembeu",
+      "club": "RMA",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "clarence-seedorf-4168",
+      "name": "Clarence Seedorf",
+      "club": "RMA",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "guti-7530",
+      "name": "Guti",
+      "club": "RMA",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alberto-rivera-23306",
+      "name": "Alberto Rivera",
+      "club": "RMA",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alvaro-benito-187796",
+      "name": "Álvaro Benito",
+      "club": "RMA",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tote-7535",
+      "name": "Tote",
+      "club": "RMA",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "savio-7976",
+      "name": "Sávio",
+      "club": "RMA",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "perica-ognjenovic-1470",
+      "name": "Perica Ognjenovic",
+      "club": "RMA",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raul-7349",
+      "name": "Raúl",
+      "club": "RMA",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "predrag-mijatovic-24481",
+      "name": "Predrag Mijatović",
+      "club": "RMA",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "davor-suker-1407",
+      "name": "Davor Suker",
+      "club": "RMA",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-morientes-7531",
+      "name": "Fernando Morientes",
+      "club": "RMA",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "samuel-eto-o-4257",
+      "name": "Samuel Eto'o",
+      "club": "RMA",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pablo-villanueva-72260",
+      "name": "Pablo Villanueva",
+      "club": "RMA",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

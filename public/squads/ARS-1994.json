@@ -1,0 +1,397 @@
+{
+  "club": "ARS",
+  "season": 1994,
+  "name": "Arsenal",
+  "squad": [
+    {
+      "playerId": "alan-miller-3820",
+      "name": "Alan Miller",
+      "club": "ARS",
+      "season": 1994,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-seaman-3141",
+      "name": "David Seaman",
+      "club": "ARS",
+      "season": 1994,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jim-will-63710",
+      "name": "Jim Will",
+      "club": "ARS",
+      "season": 1994,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tony-adams-28238",
+      "name": "Tony Adams",
+      "club": "ARS",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andy-linighan-176749",
+      "name": "Andy Linighan",
+      "club": "ARS",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steve-bould-106893",
+      "name": "Steve Bould",
+      "club": "ARS",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martin-keown-3184",
+      "name": "Martin Keown",
+      "club": "ARS",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nigel-winterburn-3648",
+      "name": "Nigel Winterburn",
+      "club": "ARS",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pal-lydersen-142511",
+      "name": "Pål Lydersen",
+      "club": "ARS",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lee-dixon-28240",
+      "name": "Lee Dixon",
+      "club": "ARS",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steve-morrow-176752",
+      "name": "Steve Morrow",
+      "club": "ARS",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-davis-176686",
+      "name": "Paul Davis",
+      "club": "ARS",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eddie-mcgoldrick-102491",
+      "name": "Eddie McGoldrick",
+      "club": "ARS",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "anders-limpar-101098",
+      "name": "Anders Limpar",
+      "club": "ARS",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-jensen-92130",
+      "name": "John Jensen",
+      "club": "ARS",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-hillier-176745",
+      "name": "David Hillier",
+      "club": "ARS",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ian-selley-175991",
+      "name": "Ian Selley",
+      "club": "ARS",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ray-parlour-3208",
+      "name": "Ray Parlour",
+      "club": "ARS",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-merson-3250",
+      "name": "Paul Merson",
+      "club": "ARS",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "neil-heaney-21265",
+      "name": "Neil Heaney",
+      "club": "ARS",
+      "season": 1994,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jimmy-carter-145782",
+      "name": "Jimmy Carter",
+      "club": "ARS",
+      "season": 1994,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mark-flatts-222105",
+      "name": "Mark Flatts",
+      "club": "ARS",
+      "season": 1994,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kevin-campbell-3468",
+      "name": "Kevin Campbell",
+      "club": "ARS",
+      "season": 1994,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ian-wright-104637",
+      "name": "Ian Wright",
+      "club": "ARS",
+      "season": 1994,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alan-smith-101327",
+      "name": "Alan Smith",
+      "club": "ARS",
+      "season": 1994,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-dickov-9221",
+      "name": "Paul Dickov",
+      "club": "ARS",
+      "season": 1994,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

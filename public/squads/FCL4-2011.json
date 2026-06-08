@@ -1,0 +1,502 @@
+{
+  "club": "FCL4",
+  "season": 2011,
+  "name": "FC Luzern",
+  "squad": [
+    {
+      "playerId": "david-zibung-4914",
+      "name": "David Zibung",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "gabriel-wuthrich-4788",
+      "name": "Gabriel Wüthrich",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 64,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "joel-kiassumbua-111423",
+      "name": "Joël Kiassumbua",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 18,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "oliver-strohhammer-166304",
+      "name": "Oliver Strohhammer",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 18,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "michael-raber-166416",
+      "name": "Michael Räber",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "dusan-veskovac-28705",
+      "name": "Dusan Veskovac",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 67,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tomislav-puljic-45829",
+      "name": "Tomislav Puljic",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "benjamin-kibebe-18097",
+      "name": "Benjamin Kibebe",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 66,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "daniel-fanger-42320",
+      "name": "Daniel Fanger",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 63,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "luqmon-54513",
+      "name": "Luqmon",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "silvan-buchli-52719",
+      "name": "Silvan Büchli",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 63,
+      "legend": false,
+      "rawRating": 52,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mario-buhler-166375",
+      "name": "Mario Bühler",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "claudio-lustenberger-20093",
+      "name": "Claudio Lustenberger",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 7,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "elsad-zverotic-25542",
+      "name": "Elsad Zverotic",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 62,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marijan-urtic-127468",
+      "name": "Marijan Urtic",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "burim-kukeli-65418",
+      "name": "Burim Kukeli",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "alain-wiss-58165",
+      "name": "Alain Wiss",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "benedikt-koller-127464",
+      "name": "Benedikt Koller",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "hekuran-kryeziu-168979",
+      "name": "Hekuran Kryeziu",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "marco-wiget-127470",
+      "name": "Marco Wiget",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "michel-renggli-6656",
+      "name": "Michel Renggli",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 65,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "thomas-prager-21463",
+      "name": "Thomas Prager",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 71,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "sava-bento-127465",
+      "name": "Sava Bento",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nelson-ferreira-4876",
+      "name": "Nelson Ferreira",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "adrian-winter-59681",
+      "name": "Adrian Winter",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 19,
+      "force": 62,
+      "legend": false,
+      "rawRating": 53,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "hakan-yakin-1054",
+      "name": "Hakan Yakin",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 82,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "daniel-gygax-4951",
+      "name": "Daniel Gygax",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "christophe-lambert-32748",
+      "name": "Christophe Lambert",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "nico-siegrist-110358",
+      "name": "Nico Siegrist",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 25,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "joao-paiva-24832",
+      "name": "João Paiva",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "cristian-ianu-19908",
+      "name": "Cristian Ianu",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 16,
+      "force": 73,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "janko-pacar-65430",
+      "name": "Janko Pacar",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 62,
+      "legend": false,
+      "rawRating": 52,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "calderon-mavembo-87570",
+      "name": "Calderon Mavembo",
+      "club": "FCL4",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "club": "S04",
+  "season": 2011,
+  "name": "Schalke 04",
+  "squad": [
+    {
+      "playerId": "manuel-neuer-17259",
+      "name": "Manuel Neuer",
+      "club": "S04",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mathias-schober-322",
+      "name": "Mathias Schober",
+      "club": "S04",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "benedikt-howedes-39020",
+      "name": "Benedikt Höwedes",
+      "club": "S04",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kyriakos-papadopoulos-58489",
+      "name": "Kyriakos Papadopoulos",
+      "club": "S04",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christoph-metzelder-123",
+      "name": "Christoph Metzelder",
+      "club": "S04",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joel-matip-82105",
+      "name": "Joël Matip",
+      "club": "S04",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vasilios-pliatsikas-34186",
+      "name": "Vasilios Pliatsikas",
+      "club": "S04",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolas-plestan-15276",
+      "name": "Nicolas Plestan",
+      "club": "S04",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lukas-schmitz-49867",
+      "name": "Lukas Schmitz",
+      "club": "S04",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-pander-2805",
+      "name": "Christian Pander",
+      "club": "S04",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 24,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-escudero-93935",
+      "name": "Sergio Escudero",
+      "club": "S04",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "danilo-avelar-140748",
+      "name": "Danilo Avelar",
+      "club": "S04",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hans-sarpei-707",
+      "name": "Hans Sarpei",
+      "club": "S04",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 2,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "atsuto-uchida-27800",
+      "name": "Atsuto Uchida",
+      "club": "S04",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tim-hoogland-18833",
+      "name": "Tim Hoogland",
+      "club": "S04",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jermaine-jones-1321",
+      "name": "Jermaine Jones",
+      "club": "S04",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "peer-kluge-1095",
+      "name": "Peer Kluge",
+      "club": "S04",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "anthony-annan-29122",
+      "name": "Anthony Annan",
+      "club": "S04",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 40,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivan-rakitic-32467",
+      "name": "Ivan Rakitic",
+      "club": "S04",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christoph-moritz-55519",
+      "name": "Christoph Moritz",
+      "club": "S04",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "junmin-hao-63549",
+      "name": "Junmin Hao",
+      "club": "S04",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jose-manuel-jurado-28261",
+      "name": "José Manuel Jurado",
+      "club": "S04",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€9.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alexander-baumjohann-16474",
+      "name": "Alexander Baumjohann",
+      "club": "S04",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "levan-kenia-30732",
+      "name": "Levan Kenia",
+      "club": "S04",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ali-karimi-15412",
+      "name": "Ali Karimi",
+      "club": "S04",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-draxler-85148",
+      "name": "Julian Draxler",
+      "club": "S04",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 31,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jefferson-farfan-16649",
+      "name": "Jefferson Farfán",
+      "club": "S04",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ciprian-deac-43300",
+      "name": "Ciprian Deac",
+      "club": "S04",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raul-7349",
+      "name": "Raúl",
+      "club": "S04",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "klaas-jan-huntelaar-4357",
+      "name": "Klaas-Jan Huntelaar",
+      "club": "S04",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "edu-9543",
+      "name": "Edú",
+      "club": "S04",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-gavranovic-61380",
+      "name": "Mario Gavranovic",
+      "club": "S04",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "erik-jendrisek-41369",
+      "name": "Erik Jendrisek",
+      "club": "S04",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "angelos-charisteas-1519",
+      "name": "Angelos Charisteas",
+      "club": "S04",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-quotschalla-26142",
+      "name": "Marco Quotschalla",
+      "club": "S04",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€125k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

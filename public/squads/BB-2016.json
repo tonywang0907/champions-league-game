@@ -1,0 +1,787 @@
+{
+  "club": "BB",
+  "season": 2016,
+  "name": "BATE Borisov",
+  "squad": [
+    {
+      "playerId": "sergey-veremko-75213",
+      "name": "Sergey Veremko",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "sergey-chernik-129561",
+      "name": "Sergey Chernik",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "artem-soroko-214131",
+      "name": "Artem Soroko",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "evgeniy-dergay-339973",
+      "name": "Evgeniy Dergay",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "denis-shcherbitskiy-249761",
+      "name": "Denis Shcherbitskiy",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 79,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "anton-chichkan-345408",
+      "name": "Anton Chichkan",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "ilya-buyak-339976",
+      "name": "Ilya Buyak",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nikita-filippovich-339985",
+      "name": "Nikita Filippovich",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "denis-polyakov-117551",
+      "name": "Denis Polyakov",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "kaspars-dubra-85506",
+      "name": "Kaspars Dubra",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vitaliy-gayduchik-124662",
+      "name": "Vitaliy Gayduchik",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "yuriy-kendysh-120773",
+      "name": "Yuriy Kendysh",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nemanja-milunovic-70412",
+      "name": "Nemanja Milunovic",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "maksim-rovbut-339983",
+      "name": "Maksim Rovbut",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ivan-kisel-344554",
+      "name": "Ivan Kisel",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "filip-mladenovic-168063",
+      "name": "Filip Mladenovic",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 67,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "maksim-volodko-140576",
+      "name": "Maksim Volodko",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "artur-pikk-133593",
+      "name": "Artur Pikk",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 82,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandr-buryi-339975",
+      "name": "Aleksandr Buryi",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vladislav-malkevich-395919",
+      "name": "Vladislav Malkevich",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "maksim-zhavnerchik-53331",
+      "name": "Maksim Zhavnerchik",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksey-rios-78356",
+      "name": "Aleksey Rios",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "evgeniy-morozov-255364",
+      "name": "Evgeniy Morozov",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandr-volodko-87068",
+      "name": "Aleksandr Volodko",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandr-karnitskiy-253371",
+      "name": "Aleksandr Karnitskiy",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ilya-aleksievich-120518",
+      "name": "Ilya Aleksievich",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nemanja-nikolic-47522",
+      "name": "Nemanja Nikolic",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "edgar-olekhnovich-130258",
+      "name": "Edgar Olekhnovich",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "evgeniy-yablonskiy-293771",
+      "name": "Evgeniy Yablonskiy",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmitriy-likhtarovich-53284",
+      "name": "Dmitriy Likhtarovich",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "artem-bikulov-339986",
+      "name": "Artem Bikulov",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksey-khanevich-339991",
+      "name": "Aleksey Khanevich",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "artem-potemkin-344516",
+      "name": "Artem Potemkin",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "anton-yarovikov-395923",
+      "name": "Anton Yarovikov",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmitriy-baga-87211",
+      "name": "Dmitriy Baga",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "vladislav-klimovich-280658",
+      "name": "Vladislav Klimovich",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "valeriane-gvilia-335191",
+      "name": "Valeriane Gvilia",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmitriy-baiduk-280755",
+      "name": "Dmitriy Baiduk",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MD"
+      ],
+      "number": 38,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandr-dzhigero-280647",
+      "name": "Aleksandr Dzhigero",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "ME"
+      ],
+      "number": 39,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "pavel-lyakhnovich-339987",
+      "name": "Pavel Lyakhnovich",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "ME"
+      ],
+      "number": 40,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandr-hleb-597",
+      "name": "Aleksandr Hleb",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 75,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mirko-ivanic-233129",
+      "name": "Mirko Ivanic",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 42,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandr-anufriev-409662",
+      "name": "Aleksandr Anufriev",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 43,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "igor-stasevich-55461",
+      "name": "Igor Stasevich",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "PE"
+      ],
+      "number": 44,
+      "force": 66,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mikhail-gordeychuk-59445",
+      "name": "Mikhail Gordeychuk",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "PD"
+      ],
+      "number": 45,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vladislav-mukhamedov-395922",
+      "name": "Vladislav Mukhamedov",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "PD"
+      ],
+      "number": 46,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vitaliy-rodionov-53354",
+      "name": "Vitaliy Rodionov",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "CA"
+      ],
+      "number": 47,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nikolay-signevich-183510",
+      "name": "Nikolay Signevich",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "CA"
+      ],
+      "number": 48,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "aleksandar-jevtic-47645",
+      "name": "Aleksandar Jevtic",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "CA"
+      ],
+      "number": 49,
+      "force": 72,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dmitriy-mozolevskiy-104036",
+      "name": "Dmitriy Mozolevskiy",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "CA"
+      ],
+      "number": 50,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "pavel-bogush-249676",
+      "name": "Pavel Bogush",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "CA"
+      ],
+      "number": 51,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dmitriy-antilevskiy-295685",
+      "name": "Dmitriy Antilevskiy",
+      "club": "BB",
+      "season": 2016,
+      "positions": [
+        "CA"
+      ],
+      "number": 52,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

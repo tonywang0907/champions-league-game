@@ -1,0 +1,583 @@
+{
+  "club": "VIL",
+  "season": 2022,
+  "name": "Villarreal",
+  "squad": [
+    {
+      "playerId": "geronimo-rulli-229604",
+      "name": "Gerónimo Rulli",
+      "club": "VIL",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-asenjo-51710",
+      "name": "Sergio Asenjo",
+      "club": "VIL",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "iker-alvarez-547248",
+      "name": "Iker Álvarez",
+      "club": "VIL",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "filip-j-rgensen-585323",
+      "name": "Filip Jørgensen",
+      "club": "VIL",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pau-torres-399776",
+      "name": "Pau Torres",
+      "club": "VIL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jorge-cuenca-494880",
+      "name": "Jorge Cuenca",
+      "club": "VIL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aissa-mandi-80293",
+      "name": "Aïssa Mandi",
+      "club": "VIL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-gaspar-73250",
+      "name": "Mario Gaspar",
+      "club": "VIL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raul-albiol-15452",
+      "name": "Raúl Albiol",
+      "club": "VIL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrian-dela-341263",
+      "name": "Adrián Dela",
+      "club": "VIL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pervis-estupinan-349599",
+      "name": "Pervis Estupiñán",
+      "club": "VIL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alfonso-pedraza-356197",
+      "name": "Alfonso Pedraza",
+      "club": "VIL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alberto-moreno-207917",
+      "name": "Alberto Moreno",
+      "club": "VIL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dani-tasende-627282",
+      "name": "Dani Tasende",
+      "club": "VIL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 37,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ruben-pena-238868",
+      "name": "Rubén Peña",
+      "club": "VIL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lanchi-631098",
+      "name": "Lanchi",
+      "club": "VIL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 32,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francis-coquelin-74869",
+      "name": "Francis Coquelin",
+      "club": "VIL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "etienne-capoue-63494",
+      "name": "Étienne Capoue",
+      "club": "VIL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vicente-iborra-65467",
+      "name": "Vicente Iborra",
+      "club": "VIL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manu-trigueros-188854",
+      "name": "Manu Trigueros",
+      "club": "VIL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dani-parejo-59561",
+      "name": "Dani Parejo",
+      "club": "VIL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manu-morlanes-335225",
+      "name": "Manu Morlanes",
+      "club": "VIL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carlo-garcia-627287",
+      "name": "Carlo García",
+      "club": "VIL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-pacheco-568156",
+      "name": "Antonio Pacheco",
+      "club": "VIL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giovani-lo-celso-348795",
+      "name": "Giovani Lo Celso",
+      "club": "VIL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "moi-gomez-175449",
+      "name": "Moi Gómez",
+      "club": "VIL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arnaut-danjuma-355861",
+      "name": "Arnaut Danjuma",
+      "club": "VIL",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 15,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nikita-iosifov-614464",
+      "name": "Nikita Iosifov",
+      "club": "VIL",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 28,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yeremy-pino-568157",
+      "name": "Yéremy Pino",
+      "club": "VIL",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "samuel-chukwueze-401922",
+      "name": "Samuel Chukwueze",
+      "club": "VIL",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dani-raba-413262",
+      "name": "Dani Raba",
+      "club": "VIL",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "boulaye-dia-626913",
+      "name": "Boulaye Dia",
+      "club": "VIL",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 16,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paco-alcacer-126716",
+      "name": "Paco Alcácer",
+      "club": "VIL",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fer-nino-627294",
+      "name": "Fer Niño",
+      "club": "VIL",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolas-jackson-776890",
+      "name": "Nicolas Jackson",
+      "club": "VIL",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-carlos-arana-461631",
+      "name": "Juan Carlos Arana",
+      "club": "VIL",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

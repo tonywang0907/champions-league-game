@@ -1,0 +1,551 @@
+{
+  "club": "MIL",
+  "season": 2023,
+  "name": "AC Milan",
+  "squad": [
+    {
+      "playerId": "ciprian-tatarusanu-55282",
+      "name": "Ciprian Tătărușanu",
+      "club": "MIL",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "devis-vasquez-495722",
+      "name": "Devis Vásquez",
+      "club": "MIL",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 77,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andreas-jungdal-592924",
+      "name": "Andreas Jungdal",
+      "club": "MIL",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lapo-nava-815563",
+      "name": "Lapo Nava",
+      "club": "MIL",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-mirante-22141",
+      "name": "Antonio Mirante",
+      "club": "MIL",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 83,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fikayo-tomori-303254",
+      "name": "Fikayo Tomori",
+      "club": "MIL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€40.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pierre-kalulu-585949",
+      "name": "Pierre Kalulu",
+      "club": "MIL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "malick-thiaw-521964",
+      "name": "Malick Thiaw",
+      "club": "MIL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matteo-gabbia-323167",
+      "name": "Matteo Gabbia",
+      "club": "MIL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 46,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simon-kjaer-48859",
+      "name": "Simon Kjaer",
+      "club": "MIL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrei-coubis-692349",
+      "name": "Andrei Coubiș",
+      "club": "MIL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "theo-hernandez-339808",
+      "name": "Theo Hernández",
+      "club": "MIL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 93,
+      "legend": true,
+      "marketValue": "€60.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fode-ballo-toure-296422",
+      "name": "Fodé Ballo-Touré",
+      "club": "MIL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrea-bozzolan-669793",
+      "name": "Andrea Bozzolan",
+      "club": "MIL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€125k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "davide-calabria-262523",
+      "name": "Davide Calabria",
+      "club": "MIL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergino-dest-361104",
+      "name": "Sergiño Dest",
+      "club": "MIL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessandro-florenzi-130365",
+      "name": "Alessandro Florenzi",
+      "club": "MIL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 25,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sandro-tonali-397033",
+      "name": "Sandro Tonali",
+      "club": "MIL",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ismael-bennacer-351816",
+      "name": "Ismaël Bennacer",
+      "club": "MIL",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rade-krunic-259953",
+      "name": "Rade Krunic",
+      "club": "MIL",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yacine-adli-395236",
+      "name": "Yacine Adli",
+      "club": "MIL",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tiemoue-bakayoko-182618",
+      "name": "Tiemoué Bakayoko",
+      "club": "MIL",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tommaso-pobega-392538",
+      "name": "Tommaso Pobega",
+      "club": "MIL",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-gala-815556",
+      "name": "Antonio Gala",
+      "club": "MIL",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexis-saelemaekers-381950",
+      "name": "Alexis Saelemaekers",
+      "club": "MIL",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 56,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "charles-de-ketelaere-435772",
+      "name": "Charles De Ketelaere",
+      "club": "MIL",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 90,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rafael-leao-357164",
+      "name": "Rafael Leão",
+      "club": "MIL",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 17,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€90.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ante-rebic-187587",
+      "name": "Ante Rebić",
+      "club": "MIL",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 12,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "brahim-diaz-314678",
+      "name": "Brahim Díaz",
+      "club": "MIL",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "junior-messias-449151",
+      "name": "Junior Messias",
+      "club": "MIL",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 30,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "divock-origi-148368",
+      "name": "Divock Origi",
+      "club": "MIL",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "olivier-giroud-82442",
+      "name": "Olivier Giroud",
+      "club": "MIL",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marko-lazetic-698548",
+      "name": "Marko Lazetić",
+      "club": "MIL",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "zlatan-ibrahimovic-3455",
+      "name": "Zlatan Ibrahimović",
+      "club": "MIL",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    }
+  ]
+}

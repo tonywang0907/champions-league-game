@@ -1,0 +1,501 @@
+{
+  "club": "LIV",
+  "season": 2018,
+  "name": "Liverpool",
+  "squad": [
+    {
+      "playerId": "loris-karius-85864",
+      "name": "Loris Karius",
+      "club": "LIV",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simon-mignolet-50219",
+      "name": "Simon Mignolet",
+      "club": "LIV",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "danny-ward-203026",
+      "name": "Danny Ward",
+      "club": "LIV",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 52,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adam-bogdan-55247",
+      "name": "Ádám Bogdán",
+      "club": "LIV",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 34,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joel-matip-82105",
+      "name": "Joël Matip",
+      "club": "LIV",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joe-gomez-256178",
+      "name": "Joe Gomez",
+      "club": "LIV",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dejan-lovren-37838",
+      "name": "Dejan Lovren",
+      "club": "LIV",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ragnar-klavan-26669",
+      "name": "Ragnar Klavan",
+      "club": "LIV",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "conor-masterson-293784",
+      "name": "Conor Masterson",
+      "club": "LIV",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 64,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrew-robertson-234803",
+      "name": "Andrew Robertson",
+      "club": "LIV",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alberto-moreno-207917",
+      "name": "Alberto Moreno",
+      "club": "LIV",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "trent-alexander-arnold-314353",
+      "name": "Trent Alexander-Arnold",
+      "club": "LIV",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 66,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nathaniel-clyne-85177",
+      "name": "Nathaniel Clyne",
+      "club": "LIV",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jon-flanagan-145922",
+      "name": "Jon Flanagan",
+      "club": "LIV",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "connor-randall-262545",
+      "name": "Connor Randall",
+      "club": "LIV",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 56,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jordan-henderson-61651",
+      "name": "Jordan Henderson",
+      "club": "LIV",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "georginio-wijnaldum-49499",
+      "name": "Georginio Wijnaldum",
+      "club": "LIV",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "james-milner-3333",
+      "name": "James Milner",
+      "club": "LIV",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "curtis-jones-433188",
+      "name": "Curtis Jones",
+      "club": "LIV",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 64,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "philippe-coutinho-80444",
+      "name": "Philippe Coutinho",
+      "club": "LIV",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€100.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adam-lallana-43530",
+      "name": "Adam Lallana",
+      "club": "LIV",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ben-woodburn-344015",
+      "name": "Ben Woodburn",
+      "club": "LIV",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 58,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sadio-mane-200512",
+      "name": "Sadio Mané",
+      "club": "LIV",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 19,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€70.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mohamed-salah-148455",
+      "name": "Mohamed Salah",
+      "club": "LIV",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€150.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lazar-markovic-144303",
+      "name": "Lazar Markovic",
+      "club": "LIV",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sheyi-ojo-236510",
+      "name": "Sheyi Ojo",
+      "club": "LIV",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 54,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roberto-firmino-131789",
+      "name": "Roberto Firmino",
+      "club": "LIV",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniel-sturridge-47082",
+      "name": "Daniel Sturridge",
+      "club": "LIV",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "divock-origi-148368",
+      "name": "Divock Origi",
+      "club": "LIV",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dominic-solanke-258889",
+      "name": "Dominic Solanke",
+      "club": "LIV",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "danny-ings-134294",
+      "name": "Danny Ings",
+      "club": "LIV",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    }
+  ]
+}

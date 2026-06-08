@@ -1,0 +1,663 @@
+{
+  "club": "MIL",
+  "season": 2010,
+  "name": "AC Milan",
+  "squad": [
+    {
+      "playerId": "christian-abbiati-3507",
+      "name": "Christian Abbiati",
+      "club": "MIL",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-storari-19136",
+      "name": "Marco Storari",
+      "club": "MIL",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dida-5800",
+      "name": "Dida",
+      "club": "MIL",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "flavio-roma-5281",
+      "name": "Flavio Roma",
+      "club": "MIL",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "filippo-perucchini-88701",
+      "name": "Filippo Perucchini",
+      "club": "MIL",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 50,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-donnarumma-88685",
+      "name": "Antonio Donnarumma",
+      "club": "MIL",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 60,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thiago-silva-29241",
+      "name": "Thiago Silva",
+      "club": "MIL",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€15.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessandro-nesta-4171",
+      "name": "Alessandro Nesta",
+      "club": "MIL",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€13.50m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniele-bonera-5856",
+      "name": "Daniele Bonera",
+      "club": "MIL",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oguchi-onyewu-12517",
+      "name": "Oguchi Onyewu",
+      "club": "MIL",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kakhaber-kaladze-3430",
+      "name": "Kakhaber Kaladze",
+      "club": "MIL",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicola-pasini-63254",
+      "name": "Nicola Pasini",
+      "club": "MIL",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 57,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "simone-romagnoli-88706",
+      "name": "Simone Romagnoli",
+      "club": "MIL",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 53,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrea-de-vito-130349",
+      "name": "Andrea De Vito",
+      "club": "MIL",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 56,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marek-jankulovski-3532",
+      "name": "Marek Jankulovski",
+      "club": "MIL",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luca-antonini-6792",
+      "name": "Luca Antonini",
+      "club": "MIL",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 77,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giuseppe-favalli-5832",
+      "name": "Giuseppe Favalli",
+      "club": "MIL",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michelangelo-albertazzi-56841",
+      "name": "Michelangelo Albertazzi",
+      "club": "MIL",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 59,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ignazio-abate-16631",
+      "name": "Ignazio Abate",
+      "club": "MIL",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gianluca-zambrotta-5757",
+      "name": "Gianluca Zambrotta",
+      "club": "MIL",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "massimo-oddo-5837",
+      "name": "Massimo Oddo",
+      "club": "MIL",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 44,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrea-pirlo-5817",
+      "name": "Andrea Pirlo",
+      "club": "MIL",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 93,
+      "legend": true,
+      "marketValue": "€22.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mathieu-flamini-17396",
+      "name": "Mathieu Flamini",
+      "club": "MIL",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rodney-strasser-88712",
+      "name": "Rodney Strasser",
+      "club": "MIL",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 51,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jordan-pedrocchi-88700",
+      "name": "Jordan Pedrocchi",
+      "club": "MIL",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 54,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gennaro-gattuso-5813",
+      "name": "Gennaro Gattuso",
+      "club": "MIL",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "massimo-ambrosini-5818",
+      "name": "Massimo Ambrosini",
+      "club": "MIL",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "clarence-seedorf-4168",
+      "name": "Clarence Seedorf",
+      "club": "MIL",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€9.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alexander-merkel-86926",
+      "name": "Alexander Merkel",
+      "club": "MIL",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 52,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mitja-novinic-52150",
+      "name": "Mitja Novinic",
+      "club": "MIL",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 55,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-beckham-3139",
+      "name": "David Beckham",
+      "club": "MIL",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 32,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "davide-di-gennaro-52136",
+      "name": "Davide Di Gennaro",
+      "club": "MIL",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 49,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.20m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simone-verdi-130360",
+      "name": "Simone Verdi",
+      "club": "MIL",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 58,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 52,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ronaldinho-3373",
+      "name": "Ronaldinho",
+      "club": "MIL",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 80,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€27.50m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mancini-15291",
+      "name": "Mancini",
+      "club": "MIL",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 30,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dominic-adiyiah-85563",
+      "name": "Dominic Adiyiah",
+      "club": "MIL",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 40,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 55,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alexandre-pato-37579",
+      "name": "Alexandre Pato",
+      "club": "MIL",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-borriello-5825",
+      "name": "Marco Borriello",
+      "club": "MIL",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "klaas-jan-huntelaar-4357",
+      "name": "Klaas-Jan Huntelaar",
+      "club": "MIL",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "filippo-inzaghi-5821",
+      "name": "Filippo Inzaghi",
+      "club": "MIL",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gianmarco-zigoni-100176",
+      "name": "Gianmarco Zigoni",
+      "club": "MIL",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    }
+  ]
+}

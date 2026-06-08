@@ -1,0 +1,455 @@
+{
+  "club": "BAR",
+  "season": 2013,
+  "name": "Barcelona",
+  "squad": [
+    {
+      "playerId": "victor-valdes-7589",
+      "name": "Víctor Valdés",
+      "club": "BAR",
+      "season": 2013,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oier-olazabal-8176",
+      "name": "Oier Olazábal",
+      "club": "BAR",
+      "season": 2013,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jordi-masip-65263",
+      "name": "Jordi Masip",
+      "club": "BAR",
+      "season": 2013,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-manuel-pinto-7537",
+      "name": "José Manuel Pinto",
+      "club": "BAR",
+      "season": 2013,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gerard-pique-18944",
+      "name": "Gerard Piqué",
+      "club": "BAR",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€36.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marc-bartra-99922",
+      "name": "Marc Bartra",
+      "club": "BAR",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carles-puyol-7594",
+      "name": "Carles Puyol",
+      "club": "BAR",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergi-gomez-92947",
+      "name": "Sergi Gómez",
+      "club": "BAR",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jordi-alba-69751",
+      "name": "Jordi Alba",
+      "club": "BAR",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adriano-34495",
+      "name": "Adriano",
+      "club": "BAR",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carles-planas-66099",
+      "name": "Carles Planas",
+      "club": "BAR",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 29,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eric-abidal-5283",
+      "name": "Éric Abidal",
+      "club": "BAR",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dani-alves-15951",
+      "name": "Dani Alves",
+      "club": "BAR",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "martin-montoya-68645",
+      "name": "Martín Montoya",
+      "club": "BAR",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-busquets-65230",
+      "name": "Sergio Busquets",
+      "club": "BAR",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javier-mascherano-19981",
+      "name": "Javier Mascherano",
+      "club": "BAR",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-song-27394",
+      "name": "Alex Song",
+      "club": "BAR",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jonathan-dos-santos-60445",
+      "name": "Jonathan dos Santos",
+      "club": "BAR",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andres-iniesta-7600",
+      "name": "Andrés Iniesta",
+      "club": "BAR",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€65.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cesc-fabregas-8806",
+      "name": "Cesc Fàbregas",
+      "club": "BAR",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€45.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thiago-alcantara-60444",
+      "name": "Thiago Alcántara",
+      "club": "BAR",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "xavi-7607",
+      "name": "Xavi",
+      "club": "BAR",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergi-roberto-85370",
+      "name": "Sergi Roberto",
+      "club": "BAR",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rafinha-129473",
+      "name": "Rafinha",
+      "club": "BAR",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cristian-tello-141834",
+      "name": "Cristian Tello",
+      "club": "BAR",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 37,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pedro-65278",
+      "name": "Pedro",
+      "club": "BAR",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alexis-sanchez-40433",
+      "name": "Alexis Sánchez",
+      "club": "BAR",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€26.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-villa-7980",
+      "name": "David Villa",
+      "club": "BAR",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    }
+  ]
+}

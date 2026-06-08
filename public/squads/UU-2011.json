@@ -1,0 +1,907 @@
+{
+  "club": "UU",
+  "season": 2011,
+  "name": "Unirea Urziceni",
+  "squad": [
+    {
+      "playerId": "giedrius-arlauskis-69001",
+      "name": "Giedrius Arlauskis",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 81,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "george-curca-46529",
+      "name": "George Curcă",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "catalin-grigore-33743",
+      "name": "Cătălin Grigore",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "cristian-balgradean-158839",
+      "name": "Cristian Bălgrădean",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "cornel-cernea-34934",
+      "name": "Cornel Cernea",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 76,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "daniel-tudor-48913",
+      "name": "Daniel Tudor",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "felix-manciu-394482",
+      "name": "Felix Manciu",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "gheorghe-alexe-162633",
+      "name": "Gheorghe Alexe",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "vasile-maftei-34505",
+      "name": "Vasile Maftei",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "george-galamaz-26035",
+      "name": "George Galamaz",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "bruno-fernandes-25158",
+      "name": "Bruno Fernandes",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ioan-mera-103523",
+      "name": "Ioan Mera",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "epaminonda-nicu-48884",
+      "name": "Epaminonda Nicu",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 78,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ersin-mehmedovic-15539",
+      "name": "Ersin Mehmedovic",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dan-matei-46589",
+      "name": "Dan Matei",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alin-tosca-148004",
+      "name": "Alin Toșca",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "fabian-teusan-48910",
+      "name": "Fabian Teusan",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marius-ionita-177633",
+      "name": "Marius Ioniță",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "valeriu-bordeanu-25848",
+      "name": "Valeriu Bordeanu",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "rawRating": 47,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "petre-marin-26498",
+      "name": "Petre Marin",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "adrian-senin-46647",
+      "name": "Adrian Senin",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nicolae-musat-53196",
+      "name": "Nicolae Musat",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "petre-goge-164737",
+      "name": "Petre Goge",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "zlatko-boskovski-26975",
+      "name": "Zlatko Boskovski",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 24,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "valeriu-lupu-147996",
+      "name": "Valeriu Lupu",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "cristian-pazon-287439",
+      "name": "Cristian Pazon",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 26,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sergiu-homei-48140",
+      "name": "Sergiu Homei",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "george-blay-12499",
+      "name": "George Blay",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "bogdan-mustata-147999",
+      "name": "Bogdan Mustata",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "georgian-busca-176258",
+      "name": "Georgian Busca",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mihai-onicas-115242",
+      "name": "Mihai Onicaș",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sorin-paraschiv-26503",
+      "name": "Sorin Paraschiv",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "lucian-filip-60880",
+      "name": "Lucian Filip",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "pablo-brandan-51711",
+      "name": "Pablo Brandán",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "iulian-apostol-46489",
+      "name": "Iulian Apostol",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "artur-patras-104065",
+      "name": "Artur Patras",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "robert-varlan-162668",
+      "name": "Robert Varlan",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "alexandru-paduretu-185149",
+      "name": "Alexandru Paduretu",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "georgian-marcu-179655",
+      "name": "Georgian Marcu",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sergiu-scarlatescu-177652",
+      "name": "Sergiu Scărlătescu",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "artavazd-karamyan-34504",
+      "name": "Artavazd Karamyan",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 41,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sorin-frunza-26648",
+      "name": "Sorin Frunză",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 42,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "paul-tene-179660",
+      "name": "Paul Tene",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "razvan-paduretu-46615",
+      "name": "Răzvan Pădurețu",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "laurentiu-marinescu-123854",
+      "name": "Laurențiu Marinescu",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 45,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dinu-todoran-46666",
+      "name": "Dinu Todoran",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 46,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "florentin-matei-147998",
+      "name": "Florentin Matei",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 47,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "robert-bara-207121",
+      "name": "Robert Bâră",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 48,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "arman-karamyan-44091",
+      "name": "Arman Karamyan",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 49,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marius-onofras-47500",
+      "name": "Marius Onofraș",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 50,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "antonio-semedo-13207",
+      "name": "António Semedo",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 51,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "georgian-toba-156901",
+      "name": "Georgian Tobă",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marius-bilasco-46505",
+      "name": "Marius Bilașco",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 53,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "raul-rusescu-81433",
+      "name": "Raul Rusescu",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "maurice-dale-75645",
+      "name": "Maurice Dalé",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 55,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "adrian-neaga-26499",
+      "name": "Adrian Neaga",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 56,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "adrian-mihalcea-21869",
+      "name": "Adrian Mihalcea",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 90,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "robert-vaduva-148005",
+      "name": "Robert Vaduva",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 58,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "apostol-muzac-48655",
+      "name": "Apostol Muzac",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 6,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marius-batfoi-96838",
+      "name": "Marius Batfoi",
+      "club": "UU",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 60,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

@@ -1,0 +1,592 @@
+{
+  "club": "DV",
+  "season": 2011,
+  "name": "Debreceni VSC",
+  "squad": [
+    {
+      "playerId": "vukasin-poleksic-6441",
+      "name": "Vukasin Poleksic",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "nenad-novakovic-41906",
+      "name": "Nenad Novakovic",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 45,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "mindaugas-malinauskas-42653",
+      "name": "Mindaugas Malinauskas",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "istvan-verpecz-57130",
+      "name": "István Verpecz",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 87,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "djordje-pantic-10285",
+      "name": "Djordje Pantic",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "mirsad-mijadinoski-19741",
+      "name": "Mirsad Mijadinoski",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dajan-simac-2539",
+      "name": "Dajan Simac",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "adam-komlosi-29483",
+      "name": "Ádám Komlósi",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stefan-mardare-46586",
+      "name": "Ștefan Mardare",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 50,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "peter-mate-35008",
+      "name": "Péter Máté",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "norbert-meszaros-18255",
+      "name": "Norbert Mészáros",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "istvan-szucs-56462",
+      "name": "István Szűcs",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "zsolt-laczko-43333",
+      "name": "Zsolt Laczkó",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 77,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marcell-fodor-57165",
+      "name": "Marcell Fodor",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "rawRating": 49,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "balazs-nikolov-29486",
+      "name": "Balázs Nikolov",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 8,
+      "force": 81,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mihaly-korhut-105776",
+      "name": "Mihály Korhut",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "zoltan-nagy-57112",
+      "name": "Zoltán Nagy",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 28,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "csaba-bernath-13895",
+      "name": "Csaba Bernáth",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jozsef-varga-74602",
+      "name": "József Varga",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "predrag-pavlovic-34411",
+      "name": "Predrag Pavlovic",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "luis-ramos-74336",
+      "name": "Luis Ramos",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "istvan-spitzmuller-57123",
+      "name": "István Spitzmüller",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "peter-szakaly-74599",
+      "name": "Péter Szakály",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 55,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "zoltan-kiss-29482",
+      "name": "Zoltán Kiss",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "adam-bodi-75154",
+      "name": "Ádám Bódi",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "tibor-dombi-681",
+      "name": "Tibor Dombi",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "yannick-86133",
+      "name": "Yannick",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "gyula-illes-103359",
+      "name": "Gyula Illés",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "laszlo-rezes-49770",
+      "name": "László Rezes",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 29,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "peter-czvitkovics-43742",
+      "name": "Péter Czvitkovics",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 77,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "vinicius-105783",
+      "name": "Vinicius",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 31,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "balazs-farkas-22661",
+      "name": "Balázs Farkas",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 70,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "tamas-kulcsar-69061",
+      "name": "Tamás Kulcsár",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 70,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "adamo-coulibaly-53399",
+      "name": "Adamo Coulibaly",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "peter-kabat-7068",
+      "name": "Péter Kabát",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "adam-balajti-76654",
+      "name": "Ádám Balajti",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "peter-szilagyi-57125",
+      "name": "Péter Szilágyi",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "eugene-salami-174632",
+      "name": "Eugène Salami",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "etogo-essama-139137",
+      "name": "Etogo Essama",
+      "club": "DV",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

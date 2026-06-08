@@ -1,0 +1,471 @@
+{
+  "club": "LYO",
+  "season": 2011,
+  "name": "Lyon",
+  "squad": [
+    {
+      "playerId": "hugo-lloris-17965",
+      "name": "Hugo Lloris",
+      "club": "LYO",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "remy-vercoutre-5338",
+      "name": "Rémy Vercoutre",
+      "club": "LYO",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€850k",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mathieu-gorgelin-60543",
+      "name": "Mathieu Gorgelin",
+      "club": "LYO",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 45,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aly-cissokho-57515",
+      "name": "Aly Cissokho",
+      "club": "LYO",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€11.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dejan-lovren-37838",
+      "name": "Dejan Lovren",
+      "club": "LYO",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€7.25m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pape-diakhate-28318",
+      "name": "Pape Diakhaté",
+      "club": "LYO",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.75m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cris-3165",
+      "name": "Cris",
+      "club": "LYO",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "timothee-kolodziejczak-84085",
+      "name": "Timothée Kolodziejczak",
+      "club": "LYO",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "anthony-reveillere-5668",
+      "name": "Anthony Réveillère",
+      "club": "LYO",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jeremy-pied-60583",
+      "name": "Jérémy Pied",
+      "club": "LYO",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.30m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lamine-gassama-60539",
+      "name": "Lamine Gassama",
+      "club": "LYO",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastien-faure-80035",
+      "name": "Sébastien Faure",
+      "club": "LYO",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 36,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jeremy-toulalan-5513",
+      "name": "Jérémy Toulalan",
+      "club": "LYO",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jean-makoun-5648",
+      "name": "Jean Makoun",
+      "club": "LYO",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maxime-gonalons-60542",
+      "name": "Maxime Gonalons",
+      "club": "LYO",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kim-kallstrom-3730",
+      "name": "Kim Källström",
+      "club": "LYO",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "miralem-pjanic-44162",
+      "name": "Miralem Pjanić",
+      "club": "LYO",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "clement-grenier-72479",
+      "name": "Clément Grenier",
+      "club": "LYO",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "enzo-reale-126530",
+      "name": "Enzo Reale",
+      "club": "LYO",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 42,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michel-bastos-12142",
+      "name": "Michel Bastos",
+      "club": "LYO",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yoann-gourcuff-18912",
+      "name": "Yoann Gourcuff",
+      "club": "LYO",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ederson-29035",
+      "name": "Ederson",
+      "club": "LYO",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "harry-novillo-118294",
+      "name": "Harry Novillo",
+      "club": "LYO",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 15,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cesar-delgado-31427",
+      "name": "César Delgado",
+      "club": "LYO",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lisandro-lopez-27661",
+      "name": "Lisandro López",
+      "club": "LYO",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bafetimbi-gomis-22388",
+      "name": "Bafétimbi Gomis",
+      "club": "LYO",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jimmy-briand-18909",
+      "name": "Jimmy Briand",
+      "club": "LYO",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alexandre-lacazette-93720",
+      "name": "Alexandre Lacazette",
+      "club": "LYO",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ishak-belfodil-111039",
+      "name": "Ishak Belfodil",
+      "club": "LYO",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    }
+  ]
+}

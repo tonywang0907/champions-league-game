@@ -1,0 +1,502 @@
+{
+  "club": "CLI",
+  "season": 2011,
+  "name": "Cliftonville",
+  "squad": [
+    {
+      "playerId": "paul-mckane-99393",
+      "name": "Paul McKane",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "john-connolly-97570",
+      "name": "John Connolly",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "jack-duffin-158585",
+      "name": "Jack Duffin",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "liam-fleming-97572",
+      "name": "Liam Fleming",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "rawRating": 51,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ciaran-donaghy-97571",
+      "name": "Ciaran Donaghy",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jason-bannon-126157",
+      "name": "Jason Bannon",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "peter-hutton-43919",
+      "name": "Peter Hutton",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "decky-o-hara-97581",
+      "name": "Decky O'Hara",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 82,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "kevin-bradley-253276",
+      "name": "Kevin Bradley",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ronan-scannell-97585",
+      "name": "Ronan Scannell",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "eamon-seydak-117562",
+      "name": "Eamon Seydak",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tony-kane-46762",
+      "name": "Tony Kane",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "barry-holland-97574",
+      "name": "Barry Holland",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aaron-smyth-97586",
+      "name": "Aaron Smyth",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "barry-johnston-99392",
+      "name": "Barry Johnston",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dermot-mcveigh-103929",
+      "name": "Dermot McVeigh",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "kevin-o-neill-186151",
+      "name": "Kevin O'Neill",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 68,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "george-mcmullan-97578",
+      "name": "George McMullan",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "kieran-o-connor-97580",
+      "name": "Kieran O'Connor",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 67,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mark-patterson-97583",
+      "name": "Mark Patterson",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 66,
+      "legend": false,
+      "rawRating": 51,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mark-burns-126163",
+      "name": "Mark Burns",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "emmett-templeton-186235",
+      "name": "Emmett Templeton",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ciaran-caldwell-123423",
+      "name": "Ciaran Caldwell",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ryan-catney-97569",
+      "name": "Ryan Catney",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "martin-jones-124356",
+      "name": "Martin Jones",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jody-lynch-164390",
+      "name": "Jody Lynch",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 26,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "stephen-garrett-103907",
+      "name": "Stephen Garrett",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "conal-burns-158596",
+      "name": "Conal Burns",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "liam-boyce-117793",
+      "name": "Liam Boyce",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 78,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "darren-stuart-162518",
+      "name": "Darren Stuart",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "rory-donnelly-164389",
+      "name": "Rory Donnelly",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mark-holland-97575",
+      "name": "Mark Holland",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "chris-scannell-97584",
+      "name": "Chris Scannell",
+      "club": "CLI",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 9,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    }
+  ]
+}

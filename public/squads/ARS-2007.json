@@ -1,0 +1,614 @@
+{
+  "club": "ARS",
+  "season": 2007,
+  "name": "Arsenal",
+  "squad": [
+    {
+      "playerId": "jens-lehmann-122",
+      "name": "Jens Lehmann",
+      "club": "ARS",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€5.70m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manuel-almunia-16621",
+      "name": "Manuel Almunia",
+      "club": "ARS",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mart-poom-3715",
+      "name": "Mart Poom",
+      "club": "ARS",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 21,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vito-mannone-33781",
+      "name": "Vito Mannone",
+      "club": "ARS",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kolo-toure-3202",
+      "name": "Kolo Touré",
+      "club": "ARS",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€19.50m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "william-gallas-3156",
+      "name": "William Gallas",
+      "club": "ARS",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€17.50m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "philippe-senderos-4277",
+      "name": "Philippe Senderos",
+      "club": "ARS",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€9.70m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "johan-djourou-34561",
+      "name": "Johan Djourou",
+      "club": "ARS",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€3.60m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pascal-cygan-3193",
+      "name": "Pascal Cygan",
+      "club": "ARS",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.40m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joe-o-cearuill-44797",
+      "name": "Joe O'Cearuill",
+      "club": "ARS",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 41,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "matthew-connolly-34559",
+      "name": "Matthew Connolly",
+      "club": "ARS",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 46,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gael-clichy-7449",
+      "name": "Gaël Clichy",
+      "club": "ARS",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€5.80m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "armand-traore-33783",
+      "name": "Armand Traoré",
+      "club": "ARS",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 30,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€650k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kieran-gibbs-44792",
+      "name": "Kieran Gibbs",
+      "club": "ARS",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 40,
+      "force": 69,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emmanuel-eboue-13058",
+      "name": "Emmanuel Eboué",
+      "club": "ARS",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€7.75m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lauren-3189",
+      "name": "Laurén",
+      "club": "ARS",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "justin-hoyte-7335",
+      "name": "Justin Hoyte",
+      "club": "ARS",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 31,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.30m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kerrea-gilbert-34562",
+      "name": "Kerrea Gilbert",
+      "club": "ARS",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 49,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gavin-hoyte-44793",
+      "name": "Gavin Hoyte",
+      "club": "ARS",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gilberto-silva-3194",
+      "name": "Gilberto Silva",
+      "club": "ARS",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€10.25m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "denilson-42352",
+      "name": "Denílson",
+      "club": "ARS",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€7.20m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mathieu-flamini-17396",
+      "name": "Mathieu Flamini",
+      "club": "ARS",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.35m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-song-27394",
+      "name": "Alex Song",
+      "club": "ARS",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.90m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cesc-fabregas-8806",
+      "name": "Cesc Fàbregas",
+      "club": "ARS",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€21.90m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "abou-diaby-26763",
+      "name": "Abou Diaby",
+      "club": "ARS",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€4.60m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mark-randall-44799",
+      "name": "Mark Randall",
+      "club": "ARS",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 47,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€125k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "henri-lansbury-44794",
+      "name": "Henri Lansbury",
+      "club": "ARS",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "freddie-ljungberg-3134",
+      "name": "Freddie Ljungberg",
+      "club": "ARS",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 8,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€8.30m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tomas-rosicky-132",
+      "name": "Tomas Rosicky",
+      "club": "ARS",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€14.40m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandr-hleb-597",
+      "name": "Aleksandr Hleb",
+      "club": "ARS",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€11.70m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julio-baptista-15952",
+      "name": "Júlio Baptista",
+      "club": "ARS",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 9,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€11.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "georgios-efrem-44790",
+      "name": "Georgios Efrem",
+      "club": "ARS",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 32,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-antonio-reyes-7717",
+      "name": "José Antonio Reyes",
+      "club": "ARS",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 33,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€16.70m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "theo-walcott-33713",
+      "name": "Theo Walcott",
+      "club": "ARS",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 32,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.70m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thierry-henry-3207",
+      "name": "Thierry Henry",
+      "club": "ARS",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€45.00m",
+      "rawRating": 91,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robin-van-persie-4380",
+      "name": "Robin van Persie",
+      "club": "ARS",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€14.80m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emmanuel-adebayor-8883",
+      "name": "Emmanuel Adebayor",
+      "club": "ARS",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€11.80m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jeremie-aliadiere-3266",
+      "name": "Jérémie Aliadière",
+      "club": "ARS",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.30m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    }
+  ]
+}

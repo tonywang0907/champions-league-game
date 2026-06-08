@@ -1,0 +1,457 @@
+{
+  "club": "AUX",
+  "season": 1997,
+  "name": "Auxerre",
+  "squad": [
+    {
+      "playerId": "lionel-charbonnier-102754",
+      "name": "Lionel Charbonnier",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabien-cool-5415",
+      "name": "Fabien Cool",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ned-zelic-573",
+      "name": "Ned Zelic",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "taribo-west-1403",
+      "name": "Taribo West",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alain-goma-4011",
+      "name": "Alain Goma",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-recorbet-5425",
+      "name": "David Recorbet",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "franck-silvestre-7446",
+      "name": "Franck Silvestre",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frederic-danjou-13768",
+      "name": "Frédéric Danjou",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "franck-rabarivony-173062",
+      "name": "Franck Rabarivony",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "LE"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jean-sebastien-jaures-3903",
+      "name": "Jean-Sébastien Jaurès",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eric-assati-5417",
+      "name": "Éric Assati",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "LE"
+      ],
+      "number": 29,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "johan-radet-5424",
+      "name": "Johan Radet",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frederic-jay-5421",
+      "name": "Frédéric Jay",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "philippe-violeau-5355",
+      "name": "Philippe Violeau",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jacques-desire-periatambee-6256",
+      "name": "Jacques-Désiré Périatambée",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joel-andre-151335",
+      "name": "Joël André",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-henna-173063",
+      "name": "Christian Henna",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sabri-lamouchi-5872",
+      "name": "Sabri Lamouchi",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "moussa-saib-109496",
+      "name": "Moussa Saïb",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "ME"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yann-lachuer-5429",
+      "name": "Yann Lachuer",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antoine-sibierski-5489",
+      "name": "Antoine Sibierski",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "abdelhafid-tasfaout-155601",
+      "name": "Abdelhafid Tasfaout",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bernard-diomede-3920",
+      "name": "Bernard Diomède",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabrice-lepaul-158100",
+      "name": "Fabrice Lepaul",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "PE"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jean-louis-valois-12608",
+      "name": "Jean-Louis Valois",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "PD"
+      ],
+      "number": 25,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lilian-laslandes-1450",
+      "name": "Lilian Laslandes",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steve-marlet-3240",
+      "name": "Steve Marlet",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "arnaud-gonzalez-5437",
+      "name": "Arnaud Gonzalez",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sebastien-heitzmann-31076",
+      "name": "Sébastien Heitzmann",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-deniaud-149270",
+      "name": "Thomas Deniaud",
+      "club": "AUX",
+      "season": 1997,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

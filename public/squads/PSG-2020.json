@@ -1,0 +1,469 @@
+{
+  "club": "PSG",
+  "season": 2020,
+  "name": "Paris SG",
+  "squad": [
+    {
+      "playerId": "alphonse-areola-120629",
+      "name": "Alphonse Areola",
+      "club": "PSG",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kevin-trapp-45672",
+      "name": "Kevin Trapp",
+      "club": "PSG",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "keylor-navas-79422",
+      "name": "Keylor Navas",
+      "club": "PSG",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 6.67,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "marcin-bulka-465955",
+      "name": "Marcin Bulka",
+      "club": "PSG",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "garissone-innocent-460626",
+      "name": "Garissone Innocent",
+      "club": "PSG",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "presnel-kimpembe-282041",
+      "name": "Presnel Kimpembe",
+      "club": "PSG",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thilo-kehrer-228948",
+      "name": "Thilo Kehrer",
+      "club": "PSG",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "abdou-diallo-229005",
+      "name": "Abdou Diallo",
+      "club": "PSG",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tanguy-nianzou-538996",
+      "name": "Tanguy Nianzou",
+      "club": "PSG",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 35,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thiago-silva-29241",
+      "name": "Thiago Silva",
+      "club": "PSG",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€4.80m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "loic-mbe-soh-463610",
+      "name": "Loïc Mbe Soh",
+      "club": "PSG",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 36,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juan-bernat-126719",
+      "name": "Juan Bernat",
+      "club": "PSG",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "layvin-kurzawa-126710",
+      "name": "Layvin Kurzawa",
+      "club": "PSG",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arthur-zagre-536477",
+      "name": "Arthur Zagré",
+      "club": "PSG",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€6.30m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-meunier-100986",
+      "name": "Thomas Meunier",
+      "club": "PSG",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€24.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "colin-dagba-460629",
+      "name": "Colin Dagba",
+      "club": "PSG",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 31,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "idrissa-gueye-126665",
+      "name": "Idrissa Gueye",
+      "club": "PSG",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€24.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leandro-paredes-166237",
+      "name": "Leandro Paredes",
+      "club": "PSG",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ander-herrera-99343",
+      "name": "Ander Herrera",
+      "club": "PSG",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kays-ruiz-atil-538045",
+      "name": "Kays Ruiz-Atil",
+      "club": "PSG",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mitchel-bakker-361065",
+      "name": "Mitchel Bakker",
+      "club": "PSG",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 25,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pablo-sarabia-74230",
+      "name": "Pablo Sarabia",
+      "club": "PSG",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adil-aouchiche-569385",
+      "name": "Adil Aouchiche",
+      "club": "PSG",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.40m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "julian-draxler-85148",
+      "name": "Julian Draxler",
+      "club": "PSG",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€24.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jese-134936",
+      "name": "Jesé",
+      "club": "PSG",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.20m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "angel-di-maria-45320",
+      "name": "Ángel Di María",
+      "club": "PSG",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kylian-mbappe-342229",
+      "name": "Kylian Mbappé",
+      "club": "PSG",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€180.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mauro-icardi-68863",
+      "name": "Mauro Icardi",
+      "club": "PSG",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 7.2,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "arnaud-kalimuendo-585959",
+      "name": "Arnaud Kalimuendo",
+      "club": "PSG",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

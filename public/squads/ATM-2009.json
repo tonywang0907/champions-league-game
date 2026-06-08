@@ -1,0 +1,467 @@
+{
+  "club": "ATM",
+  "season": 2009,
+  "name": "Atlético Madrid",
+  "squad": [
+    {
+      "playerId": "leo-franco-7669",
+      "name": "Leo Franco",
+      "club": "ATM",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gregory-coupet-3910",
+      "name": "Grégory Coupet",
+      "club": "ATM",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "angel-bernabe-60368",
+      "name": "Ángel Bernabé",
+      "club": "ATM",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 27,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "john-heitinga-4315",
+      "name": "John Heitinga",
+      "club": "ATM",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tomas-ujfalusi-325",
+      "name": "Tomas Ujfalusi",
+      "club": "ATM",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luis-amaranto-perea-27489",
+      "name": "Luis Amaranto Perea",
+      "club": "ATM",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pablo-ibanez-8116",
+      "name": "Pablo Ibáñez",
+      "club": "ATM",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-dominguez-62915",
+      "name": "Álvaro Domínguez",
+      "club": "ATM",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cesar-ortiz-68896",
+      "name": "César Ortiz",
+      "club": "ATM",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-lopez-7723",
+      "name": "Antonio López",
+      "club": "ATM",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mariano-pernia-22973",
+      "name": "Mariano Pernía",
+      "club": "ATM",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 4,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "georgios-seitaridis-9841",
+      "name": "Georgios Seitaridis",
+      "club": "ATM",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paulo-assuncao-14244",
+      "name": "Paulo Assunção",
+      "club": "ATM",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ignacio-camacho-58874",
+      "name": "Ignacio Camacho",
+      "club": "ATM",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruben-perez-113045",
+      "name": "Rubén Pérez",
+      "club": "ATM",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 64,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maniche-9822",
+      "name": "Maniche",
+      "club": "ATM",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ever-banega-12249",
+      "name": "Éver Banega",
+      "club": "ATM",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cleber-santana-50145",
+      "name": "Cléber Santana",
+      "club": "ATM",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.80m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-quillo-63724",
+      "name": "Álex Quillo",
+      "club": "ATM",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 66,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joshua-zapata-72002",
+      "name": "Joshua Zapata",
+      "club": "ATM",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 66,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raul-garcia-34601",
+      "name": "Raúl García",
+      "club": "ATM",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maxi-rodriguez-7895",
+      "name": "Maxi Rodríguez",
+      "club": "ATM",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simao-8019",
+      "name": "Simão",
+      "club": "ATM",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luis-garcia-7920",
+      "name": "Luis García",
+      "club": "ATM",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 9,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "miguel-de-las-cuevas-54774",
+      "name": "Miguel de las Cuevas",
+      "club": "ATM",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 19,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "keko-gontan-66112",
+      "name": "Keko Gontán",
+      "club": "ATM",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 26,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "florent-sinama-pongolle-4216",
+      "name": "Florent Sinama-Pongolle",
+      "club": "ATM",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-aguero-26399",
+      "name": "Sergio Agüero",
+      "club": "ATM",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 93,
+      "legend": true,
+      "marketValue": "€30.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-forlan-3408",
+      "name": "Diego Forlán",
+      "club": "ATM",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€24.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    }
+  ]
+}

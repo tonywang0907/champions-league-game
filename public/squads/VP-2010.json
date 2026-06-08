@@ -1,0 +1,412 @@
+{
+  "club": "VP",
+  "season": 2010,
+  "name": "Vorskla Poltava",
+  "squad": [
+    {
+      "playerId": "sergiy-dolganskyi-24004",
+      "name": "Sergiy Dolganskyi",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "oleg-chuvaev-43290",
+      "name": "Oleg Chuvaev",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "sergey-velichko-57909",
+      "name": "Sergey Velichko",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "armend-dallku-35607",
+      "name": "Armend Dallku",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "debatik-curri-43297",
+      "name": "Debatik Curri",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "volodymyr-chesnakov-58930",
+      "name": "Volodymyr Chesnakov",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 48,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "denis-glavina-27826",
+      "name": "Denis Glavina",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "oleksandr-matveyev-58958",
+      "name": "Oleksandr Matveyev",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gennadiy-medvedev-43337",
+      "name": "Gennadiy Medvedev",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andriy-boyko-59253",
+      "name": "Andriy Boyko",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "yevgen-peskov-58954",
+      "name": "Yevgen Peskov",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "grygoriy-yarmash-43393",
+      "name": "Grygoriy Yarmash",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "LD"
+      ],
+      "number": 37,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "denys-kulakov-25734",
+      "name": "Denys Kulakov",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "LD"
+      ],
+      "number": 8,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sergiy-vovkodav-58977",
+      "name": "Sergiy Vovkodav",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "LD"
+      ],
+      "number": 44,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "oleg-krasnopyorov-68915",
+      "name": "Oleg Krasnopyorov",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "filip-despotovski-17191",
+      "name": "Filip Despotovski",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "alexandru-onica-54396",
+      "name": "Alexandru Onica",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "roman-kunev-97576",
+      "name": "Roman Kunev",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "MD"
+      ],
+      "number": 18,
+      "force": 80,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmytro-yesin-68909",
+      "name": "Dmytro Yesin",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "ME"
+      ],
+      "number": 70,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jovan-markoski-36149",
+      "name": "Jovan Markoski",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "roman-bezus-97567",
+      "name": "Roman Bezus",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 78,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "artem-gromov-122088",
+      "name": "Artem Gromov",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "PE"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "oleksiy-chychykov-43404",
+      "name": "Oleksiy Chychykov",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "PD"
+      ],
+      "number": 31,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ahmed-januzi-59150",
+      "name": "Ahmed Januzi",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vasyl-sachko-59127",
+      "name": "Vasyl Sachko",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "igor-tymchenko-63206",
+      "name": "Igor Tymchenko",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "roman-loktionov-77853",
+      "name": "Roman Loktionov",
+      "club": "VP",
+      "season": 2010,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

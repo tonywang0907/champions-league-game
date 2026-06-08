@@ -1,0 +1,653 @@
+{
+  "club": "CEL",
+  "season": 2013,
+  "name": "Celtic",
+  "squad": [
+    {
+      "playerId": "fraser-forster-52570",
+      "name": "Fraser Forster",
+      "club": "CEL",
+      "season": 2013,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "viktor-noring-74091",
+      "name": "Viktor Noring",
+      "club": "CEL",
+      "season": 2013,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lukasz-zaluska-32273",
+      "name": "Lukasz Zaluska",
+      "club": "CEL",
+      "season": 2013,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€450k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robbie-thomson-120985",
+      "name": "Robbie Thomson",
+      "club": "CEL",
+      "season": 2013,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "leonardo-fasan-215589",
+      "name": "Leonardo Fasan",
+      "club": "CEL",
+      "season": 2013,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "charlie-mulgrew-37428",
+      "name": "Charlie Mulgrew",
+      "club": "CEL",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kelvin-wilson-39033",
+      "name": "Kelvin Wilson",
+      "club": "CEL",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.25m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "efe-ambrose-81831",
+      "name": "Efe Ambrose",
+      "club": "CEL",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rami-gershon-125745",
+      "name": "Rami Gershon",
+      "club": "CEL",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.30m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-rogne-62086",
+      "name": "Thomas Rogne",
+      "club": "CEL",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lewis-toshney-107550",
+      "name": "Lewis Toshney",
+      "club": "CEL",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 45,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€175k",
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "filip-twardzik-93873",
+      "name": "Filip Twardzik",
+      "club": "CEL",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 56,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 55,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emilio-izaguirre-62246",
+      "name": "Emilio Izaguirre",
+      "club": "CEL",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mikael-lustig-36025",
+      "name": "Mikael Lustig",
+      "club": "CEL",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adam-matthews-108878",
+      "name": "Adam Matthews",
+      "club": "CEL",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€2.25m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "darnell-fisher-223263",
+      "name": "Darnell Fisher",
+      "club": "CEL",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 41,
+      "force": 62,
+      "legend": false,
+      "rawRating": 49,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcus-fraser-132203",
+      "name": "Marcus Fraser",
+      "club": "CEL",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 44,
+      "force": 62,
+      "legend": false,
+      "rawRating": 53,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lewis-kidd-165339",
+      "name": "Lewis Kidd",
+      "club": "CEL",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 65,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "victor-wanyama-77760",
+      "name": "Victor Wanyama",
+      "club": "CEL",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 67,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "scott-brown-12688",
+      "name": "Scott Brown",
+      "club": "CEL",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joe-ledley-34409",
+      "name": "Joe Ledley",
+      "club": "CEL",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dylan-mcgeouch-120976",
+      "name": "Dylan McGeouch",
+      "club": "CEL",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 46,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "john-herron-132206",
+      "name": "John Herron",
+      "club": "CEL",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 62,
+      "legend": false,
+      "rawRating": 53,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jackson-irvine-192557",
+      "name": "Jackson Irvine",
+      "club": "CEL",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joe-chalmers-132202",
+      "name": "Joe Chalmers",
+      "club": "CEL",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 43,
+      "force": 62,
+      "legend": false,
+      "rawRating": 50,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "patrik-twardzik-93832",
+      "name": "Patrik Twardzik",
+      "club": "CEL",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 58,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kris-commons-13561",
+      "name": "Kris Commons",
+      "club": "CEL",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tom-rogic-213672",
+      "name": "Tom Rogic",
+      "club": "CEL",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bahrudin-atajic-173821",
+      "name": "Bahrudin Atajic",
+      "club": "CEL",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "georgios-samaras-6855",
+      "name": "Georgios Samaras",
+      "club": "CEL",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€4.25m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mohamed-bangura-156140",
+      "name": "Mohamed Bangura",
+      "club": "CEL",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 31,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paddy-mccourt-43925",
+      "name": "Paddy McCourt",
+      "club": "CEL",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "james-forrest-84992",
+      "name": "James Forrest",
+      "club": "CEL",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 49,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paul-slane-74982",
+      "name": "Paul Slane",
+      "club": "CEL",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 30,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paul-george-147886",
+      "name": "Paul George",
+      "club": "CEL",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 50,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gary-hooper-42513",
+      "name": "Gary Hooper",
+      "club": "CEL",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 88,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "miku-58001",
+      "name": "Miku",
+      "club": "CEL",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "anthony-stokes-35587",
+      "name": "Anthony Stokes",
+      "club": "CEL",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tony-watt-132764",
+      "name": "Tony Watt",
+      "club": "CEL",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daryl-murphy-31312",
+      "name": "Daryl Murphy",
+      "club": "CEL",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "james-keatings-60933",
+      "name": "James Keatings",
+      "club": "CEL",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    }
+  ]
+}

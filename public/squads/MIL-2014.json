@@ -1,0 +1,742 @@
+{
+  "club": "MIL",
+  "season": 2014,
+  "name": "AC Milan",
+  "squad": [
+    {
+      "playerId": "gabriel-79242",
+      "name": "Gabriel",
+      "club": "MIL",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 59,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-amelia-16810",
+      "name": "Marco Amelia",
+      "club": "MIL",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-abbiati-3507",
+      "name": "Christian Abbiati",
+      "club": "MIL",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ferdinando-coppola-5986",
+      "name": "Ferdinando Coppola",
+      "club": "MIL",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lorenzo-ferrari-238953",
+      "name": "Lorenzo Ferrari",
+      "club": "MIL",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 61,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lorenzo-andrenacci-234880",
+      "name": "Lorenzo Andrenacci",
+      "club": "MIL",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 60,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "adil-rami-51118",
+      "name": "Adil Rami",
+      "club": "MIL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristian-zapata-34344",
+      "name": "Cristian Zapata",
+      "club": "MIL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matias-silvestre-20003",
+      "name": "Matías Silvestre",
+      "club": "MIL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "philippe-mexes-5422",
+      "name": "Philippe Mexès",
+      "club": "MIL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniele-bonera-5856",
+      "name": "Daniele Bonera",
+      "club": "MIL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristian-zaccardo-5993",
+      "name": "Cristian Zaccardo",
+      "club": "MIL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 81,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jherson-vergara-262972",
+      "name": "Jherson Vergara",
+      "club": "MIL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luca-iotti-202977",
+      "name": "Luca Iotti",
+      "club": "MIL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 36,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€125k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kevin-constant-43760",
+      "name": "Kévin Constant",
+      "club": "MIL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luca-antonini-6792",
+      "name": "Luca Antonini",
+      "club": "MIL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 77,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mattia-de-sciglio-88682",
+      "name": "Mattia De Sciglio",
+      "club": "MIL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ignazio-abate-16631",
+      "name": "Ignazio Abate",
+      "club": "MIL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "riccardo-montolivo-19446",
+      "name": "Riccardo Montolivo",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€16.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nigel-de-jong-4672",
+      "name": "Nigel de Jong",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michael-essien-5588",
+      "name": "Michael Essien",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bryan-cristante-199248",
+      "name": "Bryan Cristante",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-piccinocchi-206701",
+      "name": "Mario Piccinocchi",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 40,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zan-benedicic-149809",
+      "name": "Zan Benedicic",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrea-poli-44834",
+      "name": "Andrea Poli",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adel-taarabt-45287",
+      "name": "Adel Taarabt",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "urby-emanuelson-20586",
+      "name": "Urby Emanuelson",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-nocerino-22203",
+      "name": "Antonio Nocerino",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sulley-muntari-17129",
+      "name": "Sulley Muntari",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.40m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bakaye-traore-45168",
+      "name": "Bakaye Traoré",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessandro-mastalli-287307",
+      "name": "Alessandro Mastalli",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrej-modic-287313",
+      "name": "Andrej Modic",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 42,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "keisuke-honda-66521",
+      "name": "Keisuke Honda",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kevin-prince-boateng-16922",
+      "name": "Kevin-Prince Boateng",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kaka-3366",
+      "name": "Kaká",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "riccardo-saponara-88909",
+      "name": "Riccardo Saponara",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "valter-birsa-26105",
+      "name": "Valter Birsa",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.80m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "davide-di-molfetta-238951",
+      "name": "Davide Di Molfetta",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hachim-mastour-253267",
+      "name": "Hachim Mastour",
+      "club": "MIL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 98,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stephan-el-shaarawy-94529",
+      "name": "Stephan El Shaarawy",
+      "club": "MIL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 92,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robinho-15511",
+      "name": "Robinho",
+      "club": "MIL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mario-balotelli-45146",
+      "name": "Mario Balotelli",
+      "club": "MIL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 45,
+      "force": 93,
+      "legend": true,
+      "marketValue": "€30.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giampaolo-pazzini-19447",
+      "name": "Giampaolo Pazzini",
+      "club": "MIL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessandro-matri-40660",
+      "name": "Alessandro Matri",
+      "club": "MIL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "m-baye-niang-157501",
+      "name": "M'Baye Niang",
+      "club": "MIL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 78,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrea-petagna-199258",
+      "name": "Andrea Petagna",
+      "club": "MIL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    }
+  ]
+}

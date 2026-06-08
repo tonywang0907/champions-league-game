@@ -1,0 +1,607 @@
+{
+  "club": "MA",
+  "season": 2011,
+  "name": "MIKA Ashtarak",
+  "squad": [
+    {
+      "playerId": "saulius-klevinskas-57417",
+      "name": "Saulius Klevinskas",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "artur-harutyunyan-118406",
+      "name": "Artur Harutyunyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "feliks-hakobyan-44088",
+      "name": "Feliks Hakobyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 81,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "soso-grishikashvili-116826",
+      "name": "Soso Grishikashvili",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "gevorg-kasparov-44092",
+      "name": "Gevorg Kasparov",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "levon-minasyan-252583",
+      "name": "Levon Minasyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "avag-margaryan-832654",
+      "name": "Avag Margaryan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "vahagn-minasyan-51202",
+      "name": "Vahagn Minasyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "hrayr-mkoyan-80320",
+      "name": "Hrayr Mkoyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alexander-tadevosyan-44102",
+      "name": "Alexander Tadevosyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alex-59230",
+      "name": "Alex",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "hrachya-mikaelyan-59215",
+      "name": "Hrachya Mikaelyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andranik-voskanyan-189712",
+      "name": "Andranik Voskanyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "hayk-ishkhanyan-192960",
+      "name": "Hayk Ishkhanyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stepan-hakobyan-78723",
+      "name": "Stepan Hakobyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gevorg-poghosyan-59219",
+      "name": "Gevorg Poghosyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "thiago-59208",
+      "name": "Thiago",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "grigor-mkrtchyan-252584",
+      "name": "Grigor Mkrtchyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ednei-116829",
+      "name": "Ednei",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vardan-movsisyan-231704",
+      "name": "Vardan Movsisyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 79,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "pedro-lopez-118407",
+      "name": "Pedro López",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aghvan-mkrtchyan-44097",
+      "name": "Aghvan Mkrtchyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "armen-petrosyan-78729",
+      "name": "Armen Petrosyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 2,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "vigen-hambardzumyan-116827",
+      "name": "Vigen Hambardzumyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "artur-grigoryan-832974",
+      "name": "Artur Grigoryan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "constantin-mandricenco-98991",
+      "name": "Constantin Mandricenco",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "maksim-morozov-62529",
+      "name": "Maksim Morozov",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "edilson-junior-155974",
+      "name": "Edilson Júnior",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 28,
+      "force": 74,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "rafael-ghazaryan-231679",
+      "name": "Rafael Ghazaryan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 29,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ulises-cano-118405",
+      "name": "Ulises Cano",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 68,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mindaugas-grigaravicius-150403",
+      "name": "Mindaugas Grigaravicius",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 31,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "sargis-movsisyan-80323",
+      "name": "Sargis Movsisyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 32,
+      "force": 77,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "armen-avagyan-260873",
+      "name": "Armen Avagyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "fangzhuo-dong-15832",
+      "name": "Fangzhuo Dong",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 71,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "boti-goa-demel-116895",
+      "name": "Boti Goa Demel",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ara-hakobyan-23986",
+      "name": "Ara Hakobyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "narek-beglaryan-59203",
+      "name": "Narek Beglaryan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "aram-voskanyan-119155",
+      "name": "Aram Voskanyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "andranik-shahgeldyan-231735",
+      "name": "Andranik Shahgeldyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "stepan-gevorgyan-833078",
+      "name": "Stepan Gevorgyan",
+      "club": "MA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 40,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    }
+  ]
+}

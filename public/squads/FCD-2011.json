@@ -1,0 +1,367 @@
+{
+  "club": "FCD",
+  "season": 2011,
+  "name": "FC Differdange 03",
+  "squad": [
+    {
+      "playerId": "julien-weber-118452",
+      "name": "Julien Weber",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "thomas-hym-90858",
+      "name": "Thomas Hym",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "florian-winckel-158969",
+      "name": "Florian Winckel",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "dario-maric-82333",
+      "name": "Dario Maric",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 81,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ante-bukvic-90866",
+      "name": "Ante Bukvic",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tom-siebenaler-82339",
+      "name": "Tom Siebenaler",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jerome-marcolino-79892",
+      "name": "Jerome Marcolino",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mathias-janisch-82331",
+      "name": "Mathias Jänisch",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andre-rodrigues-90857",
+      "name": "André Rodrigues",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 74,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stephane-leoni-16208",
+      "name": "Stéphane Léoni",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 31,
+      "force": 79,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "kim-kintziger-44158",
+      "name": "Kim Kintziger",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "philippe-lebresne-90884",
+      "name": "Philippe Lebresne",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dario-soraire-90897",
+      "name": "Darío Soraire",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 9,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "michel-kettenmeyer-90882",
+      "name": "Michel Kettenmeyer",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "andy-may-90886",
+      "name": "Andy May",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ibrahim-diop-90881",
+      "name": "Ibrahim Diop",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "gilles-bettmer-43488",
+      "name": "Gilles Bettmer",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "alessandro-alunni-98958",
+      "name": "Alessandro Alunni",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "pedro-ribeiro-90894",
+      "name": "Pedro Ribeiro",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "alain-mendes-91180",
+      "name": "Alain Mendes",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mirko-albanese-90862",
+      "name": "Mirko Albanese",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "pierre-piskor-90891",
+      "name": "Pierre Piskor",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "aurelien-joachim-38004",
+      "name": "Aurélien Joachim",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "omar-er-rafik-120664",
+      "name": "Omar Er Rafik",
+      "club": "FCD",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

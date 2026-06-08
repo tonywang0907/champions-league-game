@@ -1,0 +1,614 @@
+{
+  "club": "RMA",
+  "season": 2007,
+  "name": "Real Madrid",
+  "squad": [
+    {
+      "playerId": "iker-casillas-3979",
+      "name": "Iker Casillas",
+      "club": "RMA",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€25.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-lopez-34370",
+      "name": "Diego López",
+      "club": "RMA",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.75m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kiko-casilla-27486",
+      "name": "Kiko Casilla",
+      "club": "RMA",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€450k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergio-ramos-25557",
+      "name": "Sergio Ramos",
+      "club": "RMA",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€17.50m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabio-cannavaro-5775",
+      "name": "Fabio Cannavaro",
+      "club": "RMA",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€14.00m",
+      "rawRating": 91,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jonathan-woodgate-3224",
+      "name": "Jonathan Woodgate",
+      "club": "RMA",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivan-helguera-7514",
+      "name": "Iván Helguera",
+      "club": "RMA",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€5.30m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raul-bravo-3771",
+      "name": "Raúl Bravo",
+      "club": "RMA",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.60m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francisco-pavon-7517",
+      "name": "Francisco Pavón",
+      "club": "RMA",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.20m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alvaro-mejia-16634",
+      "name": "Álvaro Mejía",
+      "club": "RMA",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-alejandro-35799",
+      "name": "Sergio Alejandro",
+      "club": "RMA",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 44,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roberto-carlos-7518",
+      "name": "Roberto Carlos",
+      "club": "RMA",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcelo-44501",
+      "name": "Marcelo",
+      "club": "RMA",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cicinho-26101",
+      "name": "Cicinho",
+      "club": "RMA",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€12.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "miguel-torres-45305",
+      "name": "Miguel Torres",
+      "club": "RMA",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 38,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michel-salgado-7515",
+      "name": "Míchel Salgado",
+      "club": "RMA",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oscar-minambres-7516",
+      "name": "Óscar Miñambres",
+      "club": "RMA",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mahamadou-diarra-5352",
+      "name": "Mahamadou Diarra",
+      "club": "RMA",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€26.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fernando-gago-38954",
+      "name": "Fernando Gago",
+      "club": "RMA",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€16.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emerson-70",
+      "name": "Emerson",
+      "club": "RMA",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javi-garcia-36350",
+      "name": "Javi García",
+      "club": "RMA",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcos-tebar-44072",
+      "name": "Marcos Tébar",
+      "club": "RMA",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "guti-7530",
+      "name": "Guti",
+      "club": "RMA",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€17.80m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruben-de-la-red-35522",
+      "name": "Rubén de la Red",
+      "club": "RMA",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "borja-valero-40372",
+      "name": "Borja Valero",
+      "club": "RMA",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrian-gonzalez-44073",
+      "name": "Adrián González",
+      "club": "RMA",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-beckham-3139",
+      "name": "David Beckham",
+      "club": "RMA",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 23,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€19.80m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julio-baptista-15952",
+      "name": "Júlio Baptista",
+      "club": "RMA",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€11.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juan-mata-44068",
+      "name": "Juan Mata",
+      "club": "RMA",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.10m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robinho-15511",
+      "name": "Robinho",
+      "club": "RMA",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "miguel-angel-nieto-45615",
+      "name": "Miguel Ángel Nieto",
+      "club": "RMA",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 36,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-antonio-reyes-7717",
+      "name": "José Antonio Reyes",
+      "club": "RMA",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€16.70m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raul-7349",
+      "name": "Raúl",
+      "club": "RMA",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-cassano-5962",
+      "name": "Antonio Cassano",
+      "club": "RMA",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruud-van-nistelrooy-3407",
+      "name": "Ruud van Nistelrooy",
+      "club": "RMA",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ronaldo-3140",
+      "name": "Ronaldo",
+      "club": "RMA",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€23.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gonzalo-higuain-39153",
+      "name": "Gonzalo Higuaín",
+      "club": "RMA",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€14.30m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-negredo-18644",
+      "name": "Álvaro Negredo",
+      "club": "RMA",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

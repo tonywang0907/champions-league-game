@@ -1,0 +1,565 @@
+{
+  "club": "BAY",
+  "season": 2018,
+  "name": "Bayern Munich",
+  "squad": [
+    {
+      "playerId": "sven-ulreich-40680",
+      "name": "Sven Ulreich",
+      "club": "BAY",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-fruchtl-336307",
+      "name": "Christian Früchtl",
+      "club": "BAY",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 36,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leo-weinkauf-196427",
+      "name": "Leo Weinkauf",
+      "club": "BAY",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tom-starke-80",
+      "name": "Tom Starke",
+      "club": "BAY",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ron-thorben-hoffmann-317444",
+      "name": "Ron-Thorben Hoffmann",
+      "club": "BAY",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 64,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mats-hummels-39728",
+      "name": "Mats Hummels",
+      "club": "BAY",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€60.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-alaba-59016",
+      "name": "David Alaba",
+      "club": "BAY",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jerome-boateng-26485",
+      "name": "Jérôme Boateng",
+      "club": "BAY",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javi-martinez-44017",
+      "name": "Javi Martínez",
+      "club": "BAY",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "niklas-sule-166601",
+      "name": "Niklas Süle",
+      "club": "BAY",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€38.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-friedl-156990",
+      "name": "Marco Friedl",
+      "club": "BAY",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lukas-mai-345780",
+      "name": "Lukas Mai",
+      "club": "BAY",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juan-bernat-126719",
+      "name": "Juan Bernat",
+      "club": "BAY",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rafinha-33947",
+      "name": "Rafinha",
+      "club": "BAY",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joshua-kimmich-161056",
+      "name": "Joshua Kimmich",
+      "club": "BAY",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€55.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastian-rudy-57051",
+      "name": "Sebastian Rudy",
+      "club": "BAY",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "niklas-dorsch-251302",
+      "name": "Niklas Dorsch",
+      "club": "BAY",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thiago-alcantara-60444",
+      "name": "Thiago Alcántara",
+      "club": "BAY",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "corentin-tolisso-190393",
+      "name": "Corentin Tolisso",
+      "club": "BAY",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arturo-vidal-37666",
+      "name": "Arturo Vidal",
+      "club": "BAY",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "renato-sanches-258027",
+      "name": "Renato Sanches",
+      "club": "BAY",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "timothy-tillman-310662",
+      "name": "Timothy Tillman",
+      "club": "BAY",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "james-rodriguez-88103",
+      "name": "James Rodríguez",
+      "club": "BAY",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "milos-pantovic-232144",
+      "name": "Milos Pantovic",
+      "club": "BAY",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "meritan-shabani-379980",
+      "name": "Meritan Shabani",
+      "club": "BAY",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 64,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kingsley-coman-243714",
+      "name": "Kingsley Coman",
+      "club": "BAY",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "franck-ribery-22068",
+      "name": "Franck Ribéry",
+      "club": "BAY",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabian-benko-337027",
+      "name": "Fabian Benko",
+      "club": "BAY",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 40,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arjen-robben-4360",
+      "name": "Arjen Robben",
+      "club": "BAY",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-muller-58358",
+      "name": "Thomas Müller",
+      "club": "BAY",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robert-lewandowski-38253",
+      "name": "Robert Lewandowski",
+      "club": "BAY",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€90.00m",
+      "rawRating": 91,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sandro-wagner-39743",
+      "name": "Sandro Wagner",
+      "club": "BAY",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kwasi-wriedt-154819",
+      "name": "Kwasi Wriedt",
+      "club": "BAY",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manuel-wintzheimer-296429",
+      "name": "Manuel Wintzheimer",
+      "club": "BAY",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "franck-evina-336331",
+      "name": "Franck Evina",
+      "club": "BAY",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    }
+  ]
+}

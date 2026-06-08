@@ -1,0 +1,667 @@
+{
+  "club": "TT4",
+  "season": 2011,
+  "name": "Tauras Taurage",
+  "squad": [
+    {
+      "playerId": "sarunas-kilijonas-140722",
+      "name": "Šarūnas Kilijonas",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "mantas-gintalas-114967",
+      "name": "Mantas Gintalas",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "oleksandr-borysenko-168110",
+      "name": "Oleksandr Borysenko",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "igor-daineko-159012",
+      "name": "Igor Daineko",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "jaunius-mockus-149848",
+      "name": "Jaunius Mockus",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "paulius-lukosevicius-212567",
+      "name": "Paulius Lukosevicius",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "simonas-pilypas-181801",
+      "name": "Simonas Pilypas",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 2,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "davydas-arlauskis-69000",
+      "name": "Davydas Arlauskis",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 79,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "kazimieras-gnedojus-83024",
+      "name": "Kazimieras Gnedojus",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tomas-sirevicius-114252",
+      "name": "Tomas Sirevicius",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "janis-vaitkus-149857",
+      "name": "Janis Vaitkus",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "rokas-janilionis-212294",
+      "name": "Rokas Janilionis",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dmitrijs-halvitovs-38543",
+      "name": "Dmitrijs Halvitovs",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 66,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "darius-regelskis-149852",
+      "name": "Darius Regelskis",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "linas-savastas-149854",
+      "name": "Linas Savastas",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "egidijus-auryla-149831",
+      "name": "Egidijus Auryla",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 32,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mantas-lekis-149843",
+      "name": "Mantas Lekis",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gedas-jucevicius-149840",
+      "name": "Gedas Jucevicius",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "karolis-jasaitis-57399",
+      "name": "Karolis Jasaitis",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sergey-irkha-149839",
+      "name": "Sergey Irkha",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jose-vide-149844",
+      "name": "Jose Vide",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "edgaras-buzas-180895",
+      "name": "Edgaras Buzas",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 9,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "vitalijs-recickis-138470",
+      "name": "Vitalijs Recickis",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "orestas-buitkus-154007",
+      "name": "Orestas Buitkus",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "marius-stanaitis-119773",
+      "name": "Marius Stanaitis",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "deivydas-malkevicius-151950",
+      "name": "Deivydas Malkevicius",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 91,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "vytautas-luksa-63286",
+      "name": "Vytautas Luksa",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "miguel-soares-25171",
+      "name": "Miguel Soares",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "andrius-gedgaudas-28962",
+      "name": "Andrius Gedgaudas",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nerijus-maciulis-149847",
+      "name": "Nerijus Mačiulis",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "lukas-martisauskis-149845",
+      "name": "Lukas Martisauskis",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "vladas-petkevicius-151629",
+      "name": "Vladas Petkevicius",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 32,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "lukas-bielskis-149834",
+      "name": "Lukas Bielskis",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mantvydas-eiza-190487",
+      "name": "Mantvydas Eiza",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 34,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "marius-kizys-28963",
+      "name": "Marius Kizys",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "vygantas-zubavicius-77646",
+      "name": "Vygantas Zubavicius",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmitrijs-borisovs-141589",
+      "name": "Dmitrijs Borisovs",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "artjoms-kuznecovs-42871",
+      "name": "Artjoms Kuznecovs",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "goran-jerkovic-76127",
+      "name": "Goran Jerkovic",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nikolaj-misiuk-103398",
+      "name": "Nikolaj Misiuk",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "regilio-seedorf-59643",
+      "name": "Regilio Seedorf",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 84,
+      "legend": false,
+      "rawRating": 80,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mindaugas-daunoravicius-149836",
+      "name": "Mindaugas Daunoravicius",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 42,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mindaugas-grigalevicius-77637",
+      "name": "Mindaugas Grigalevicius",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 13,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "simonas-babilius-149832",
+      "name": "Simonas Babilius",
+      "club": "TT4",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

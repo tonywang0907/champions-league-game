@@ -1,0 +1,502 @@
+{
+  "club": "FKK",
+  "season": 2021,
+  "name": "FK Krasnodar",
+  "squad": [
+    {
+      "playerId": "matvey-safonov-318470",
+      "name": "Matvey Safonov",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 39,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "egor-baburin-146918",
+      "name": "Egor Baburin",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "denis-adamov-334477",
+      "name": "Denis Adamov",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "stanislav-agkatsev-617520",
+      "name": "Stanislav Agkatsev",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 58,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "evgeniy-gorodov-38681",
+      "name": "Evgeniy Gorodov",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "andrey-sinitsyn-106196",
+      "name": "Andrey Sinitsyn",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "sergey-eshchenko-430482",
+      "name": "Sergey Eshchenko",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "egor-sorokin-288721",
+      "name": "Egor Sorokin",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandr-martynovich-59352",
+      "name": "Aleksandr Martynovich",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vyacheslav-litvinov-601852",
+      "name": "Vyacheslav Litvinov",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "cristian-ramirez-189485",
+      "name": "Cristian Ramírez",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 6,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "evgeniy-chernov-187024",
+      "name": "Evgeniy Chernov",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ambroise-oyongo-184922",
+      "name": "Ambroise Oyongo",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 78,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andrey-ivashin-318427",
+      "name": "Andrey Ivashin",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sergey-petrov-102581",
+      "name": "Sergey Petrov",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 98,
+      "force": 82,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "igor-smolnikov-46635",
+      "name": "Igor Smolnikov",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 28,
+      "force": 69,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dmitriy-stotskiy-124700",
+      "name": "Dmitriy Stotskiy",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 89,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "danil-pelikh-430483",
+      "name": "Danil Pelikh",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ruslan-kambolov-58568",
+      "name": "Ruslan Kambolov",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 77,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandr-chernikov-432112",
+      "name": "Aleksandr Chernikov",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "yuriy-gazinskiy-159957",
+      "name": "Yuriy Gazinskiy",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "kristoffer-olsson-193592",
+      "name": "Kristoffer Olsson",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "daniil-utkin-375667",
+      "name": "Daniil Utkin",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 47,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleks-matsukatov-312895",
+      "name": "Aleks Matsukatov",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "remy-cabella-113707",
+      "name": "Rémy Cabella",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "wanderson-236202",
+      "name": "Wanderson",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "shapi-suleymanov-335725",
+      "name": "Shapi Suleymanov",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "PD"
+      ],
+      "number": 93,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "aleksey-ionov-55356",
+      "name": "Aleksey Ionov",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "viktor-claesson-116598",
+      "name": "Viktor Claesson",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 16,
+      "force": 80,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marcus-berg-30418",
+      "name": "Marcus Berg",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "evgeniy-markov-166737",
+      "name": "Evgeniy Markov",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ari-38539",
+      "name": "Ari",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "maksim-kutovoy-430485",
+      "name": "Maksim Kutovoy",
+      "club": "FKK",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

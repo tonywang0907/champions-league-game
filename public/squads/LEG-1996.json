@@ -1,0 +1,397 @@
+{
+  "club": "LEG",
+  "season": 1996,
+  "name": "Legia Warsaw",
+  "squad": [
+    {
+      "playerId": "grzegorz-szamotulski-18392",
+      "name": "Grzegorz Szamotulski",
+      "club": "LEG",
+      "season": 1996,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "maciej-szczesny-135584",
+      "name": "Maciej Szczesny",
+      "club": "LEG",
+      "season": 1996,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tomasz-smolarczyk-173894",
+      "name": "Tomasz Smolarczyk",
+      "club": "LEG",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jacek-zielinski-15237",
+      "name": "Jacek Zieliński",
+      "club": "LEG",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "piotr-mosor-35122",
+      "name": "Piotr Mosor",
+      "club": "LEG",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "krzysztof-ratajczyk-2951",
+      "name": "Krzysztof Ratajczyk",
+      "club": "LEG",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marek-jozwiak-15226",
+      "name": "Marek Jozwiak",
+      "club": "LEG",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zbigniew-mandziejewicz-145012",
+      "name": "Zbigniew Mandziejewicz",
+      "club": "LEG",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcin-jalocha-173872",
+      "name": "Marcin Jalocha",
+      "club": "LEG",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "radoslaw-michalski-27267",
+      "name": "Radoslaw Michalski",
+      "club": "LEG",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "grzegorz-lewandowski-69240",
+      "name": "Grzegorz Lewandowski",
+      "club": "LEG",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jacek-bednarz-173862",
+      "name": "Jacek Bednarz",
+      "club": "LEG",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "adam-fedoruk-173865",
+      "name": "Adam Fedoruk",
+      "club": "LEG",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "leszek-pisz-173889",
+      "name": "Leszek Pisz",
+      "club": "LEG",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tomasz-unton-190613",
+      "name": "Tomasz Unton",
+      "club": "LEG",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "krzysztof-nowak-668",
+      "name": "Krzysztof Nowak",
+      "club": "LEG",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tomasz-wieszczycki-103244",
+      "name": "Tomasz Wieszczycki",
+      "club": "LEG",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tomasz-sokolowski-15232",
+      "name": "Tomasz Sokolowski",
+      "club": "LEG",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jacek-kacprzak-33584",
+      "name": "Jacek Kacprzak",
+      "club": "LEG",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ryszard-staniek-173895",
+      "name": "Ryszard Staniek",
+      "club": "LEG",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcin-mieciel-1255",
+      "name": "Marcin Mieciel",
+      "club": "LEG",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joseph-annor-aziz-1688",
+      "name": "Joseph Annor Aziz",
+      "club": "LEG",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cezary-kucharski-17226",
+      "name": "Cezary Kucharski",
+      "club": "LEG",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrzej-kubica-29807",
+      "name": "Andrzej Kubica",
+      "club": "LEG",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roman-oreshchuk-89405",
+      "name": "Roman Oreshchuk",
+      "club": "LEG",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jerzy-podbrozny-155615",
+      "name": "Jerzy Podbrozny",
+      "club": "LEG",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

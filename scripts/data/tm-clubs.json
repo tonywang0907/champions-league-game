@@ -1,0 +1,1870 @@
+{
+  "RMA": {
+    "id": 418,
+    "slug": "real-madrid"
+  },
+  "BAR": {
+    "id": 131,
+    "slug": "fc-barcelona"
+  },
+  "ATM": {
+    "id": 13,
+    "slug": "atletico-madrid"
+  },
+  "SEV": {
+    "id": 368,
+    "slug": "fc-sevilla"
+  },
+  "VAL": {
+    "id": 1049,
+    "slug": "fc-valencia"
+  },
+  "VIL": {
+    "id": 1050,
+    "slug": "fc-villarreal"
+  },
+  "LIV": {
+    "id": 31,
+    "slug": "fc-liverpool"
+  },
+  "MCI": {
+    "id": 281,
+    "slug": "manchester-city"
+  },
+  "MUN": {
+    "id": 985,
+    "slug": "manchester-united"
+  },
+  "CHE": {
+    "id": 631,
+    "slug": "fc-chelsea"
+  },
+  "ARS": {
+    "id": 11,
+    "slug": "fc-arsenal"
+  },
+  "TOT": {
+    "id": 148,
+    "slug": "tottenham-hotspur"
+  },
+  "NEW": {
+    "id": 762,
+    "slug": "newcastle-united"
+  },
+  "AVL": {
+    "id": 405,
+    "slug": "aston-villa"
+  },
+  "BAY": {
+    "id": 27,
+    "slug": "fc-bayern-munchen"
+  },
+  "BVB": {
+    "id": 16,
+    "slug": "borussia-dortmund"
+  },
+  "LEV": {
+    "id": 15,
+    "slug": "bayer-04-leverkusen"
+  },
+  "RBL": {
+    "id": 23826,
+    "slug": "rasenballsport-leipzig"
+  },
+  "STU": {
+    "id": 79,
+    "slug": "vfb-stuttgart"
+  },
+  "MIL": {
+    "id": 5,
+    "slug": "ac-mailand"
+  },
+  "INT": {
+    "id": 46,
+    "slug": "inter-mailand"
+  },
+  "JUV": {
+    "id": 506,
+    "slug": "juventus-turin"
+  },
+  "NAP": {
+    "id": 6195,
+    "slug": "ssc-napoli"
+  },
+  "ROM": {
+    "id": 12,
+    "slug": "as-roma"
+  },
+  "LAZ": {
+    "id": 398,
+    "slug": "lazio-rom"
+  },
+  "ATA": {
+    "id": 800,
+    "slug": "atalanta-bergamo"
+  },
+  "FIO": {
+    "id": 430,
+    "slug": "ac-florenz"
+  },
+  "PSG": {
+    "id": 583,
+    "slug": "fc-paris-saint-germain"
+  },
+  "MAR": {
+    "id": 244,
+    "slug": "olympique-marseille"
+  },
+  "LYO": {
+    "id": 1041,
+    "slug": "olympique-lyon"
+  },
+  "MON": {
+    "id": 162,
+    "slug": "as-monaco"
+  },
+  "LIL": {
+    "id": 1082,
+    "slug": "losc-lille"
+  },
+  "BEN": {
+    "id": 294,
+    "slug": "sl-benfica"
+  },
+  "POR": {
+    "id": 720,
+    "slug": "fc-porto"
+  },
+  "SCP": {
+    "id": 336,
+    "slug": "sporting-lissabon"
+  },
+  "AJA": {
+    "id": 610,
+    "slug": "afc-ajax"
+  },
+  "PSV": {
+    "id": 383,
+    "slug": "psv-eindhoven"
+  },
+  "FEY": {
+    "id": 234,
+    "slug": "feyenoord-rotterdam"
+  },
+  "CEL": {
+    "id": 371,
+    "slug": "celtic-glasgow"
+  },
+  "RAN": {
+    "id": 124,
+    "slug": "glasgow-rangers"
+  },
+  "AND": {
+    "id": 58,
+    "slug": "rsc-anderlecht"
+  },
+  "BRU": {
+    "id": 2282,
+    "slug": "fc-brugge"
+  },
+  "GAL": {
+    "id": 141,
+    "slug": "galatasaray-istanbul"
+  },
+  "FEN": {
+    "id": 36,
+    "slug": "fenerbahce-istanbul"
+  },
+  "BES": {
+    "id": 114,
+    "slug": "besiktas-istanbul"
+  },
+  "OLY": {
+    "id": 683,
+    "slug": "olympiacos-piraeus"
+  },
+  "PAO": {
+    "id": 265,
+    "slug": "panathinaikos-athen"
+  },
+  "DIN": {
+    "id": 419,
+    "slug": "gnk-dinamo-zagreb"
+  },
+  "SAL": {
+    "id": 409,
+    "slug": "fc-red-bull-salzburg"
+  },
+  "SHD": {
+    "id": 660,
+    "slug": "shakhtar-donetsk"
+  },
+  "ZVE": {
+    "id": 159,
+    "slug": "crvena-zvezda"
+  },
+  "RSB": {
+    "id": 159,
+    "slug": "crvena-zvezda"
+  },
+  "CSK": {
+    "id": 2410,
+    "slug": "zska-moskau"
+  },
+  "ZEN": {
+    "id": 964,
+    "slug": "zenit-st-petersburg"
+  },
+  "KOB": {
+    "id": 190,
+    "slug": "fc-kopenhagen"
+  },
+  "MAL": {
+    "id": 496,
+    "slug": "malmo-ff"
+  },
+  "NFO": {
+    "id": 703,
+    "slug": "nottingham-forest"
+  },
+  "HAM": {
+    "id": 41,
+    "slug": "hamburger-sv"
+  },
+  "STE": {
+    "id": 301,
+    "slug": "fcsb"
+  },
+  "YOB": {
+    "id": 452,
+    "slug": "bsc-young-boys"
+  },
+  "BAS": {
+    "id": 26,
+    "slug": "fc-basel-1893"
+  },
+  "TRA": {
+    "id": 449,
+    "slug": "trabzonspor"
+  },
+  "APO": {
+    "id": 2784,
+    "slug": "apoel-nikosia"
+  },
+  "RCL": {
+    "id": 826,
+    "slug": "rc-lens"
+  },
+  "BRE": {
+    "id": 851,
+    "slug": "stade-brest-29"
+  },
+  "GIR": {
+    "id": 12321,
+    "slug": "girona-fc"
+  },
+  "RSO": {
+    "id": 681,
+    "slug": "real-sociedad-san-sebastian"
+  },
+  "BOL": {
+    "id": 1025,
+    "slug": "fc-bologna"
+  },
+  "UDI": {
+    "id": 410,
+    "slug": "udinese-calcio"
+  },
+  "WOB": {
+    "id": 82,
+    "slug": "vfl-wolfsburg"
+  },
+  "S04": {
+    "id": 33,
+    "slug": "fc-schalke-04"
+  },
+  "WER": {
+    "id": 86,
+    "slug": "werder-bremen"
+  },
+  "UNB": {
+    "id": 89,
+    "slug": "1-fc-union-berlin"
+  },
+  "ANT": {
+    "id": 1096,
+    "slug": "royal-antwerpen"
+  },
+  "SPP": {
+    "id": 197,
+    "slug": "ac-sparta-praha"
+  },
+  "SLO_B": {
+    "slug": "sk-slavia-prag",
+    "id": 62
+  },
+  "PLZ": {
+    "id": 941,
+    "slug": "fc-viktoria-plzen"
+  },
+  "SLP": {
+    "id": 540,
+    "slug": "slovan-bratislava"
+  },
+  "LUD": {
+    "id": 31614,
+    "slug": "ludogorez-razgrad"
+  },
+  "QAR": {
+    "id": 28510,
+    "slug": "qarabag-fk"
+  },
+  "LEG": {
+    "id": 255,
+    "slug": "legia-warschau"
+  },
+  "CFR": {
+    "slug": "cfr-cluj",
+    "id": 7769
+  },
+  "PAR_S": {
+    "id": 404,
+    "slug": "partizan-belgrad"
+  },
+  "SHER": {
+    "id": 2481,
+    "slug": "fc-sheriff-tiraspol"
+  },
+  "AL": {
+    "slug": "apollon-limassol",
+    "id": 429
+  },
+  "FR": {
+    "slug": "fram-reykjavik",
+    "id": 3832
+  },
+  "FV": {
+    "slug": "flamurtari-fc",
+    "id": 12460
+  },
+  "HR": {
+    "slug": "fc-hansa-rostock",
+    "id": 30
+  },
+  "HS": {
+    "slug": "hamrun-spartans",
+    "id": 17149
+  },
+  "POR1": {
+    "slug": "portadown-fc",
+    "id": 5594
+  },
+  "UL": {
+    "slug": "racing-fc-union-luxemburg",
+    "id": 13467
+  },
+  "ZL": {
+    "slug": "zaglebie-lubin",
+    "id": 168
+  },
+  "AA1": {
+    "slug": "aek-athen",
+    "id": 2441
+  },
+  "AW1": {
+    "slug": "fk-austria-wien",
+    "id": 14
+  },
+  "FCK2": {
+    "slug": "fc-kuusysi",
+    "id": 10493
+  },
+  "FCS1": {
+    "slug": "fc-sion",
+    "id": 321
+  },
+  "FKA": {
+    "slug": "zalgiris-vilnius",
+    "id": 602
+  },
+  "FR1": {
+    "slug": "ferencvaros-budapest",
+    "id": 279
+  },
+  "GLE": {
+    "slug": "glentoran-fc",
+    "id": 9026
+  },
+  "IT2": {
+    "slug": "ifk-goteborg",
+    "id": 801
+  },
+  "KKT": {
+    "slug": "ki-klaksvik",
+    "id": 6170
+  },
+  "KLK": {
+    "slug": "vikingur-reykjavik",
+    "id": 5849
+  },
+  "LB1": {
+    "slug": "lyngby-bk",
+    "id": 369
+  },
+  "LP1": {
+    "slug": "lech-posen",
+    "id": 238
+  },
+  "LU1": {
+    "slug": "leeds-united",
+    "id": 399
+  },
+  "MTA": {
+    "slug": "maccabi-tel-aviv",
+    "id": 119
+  },
+  "NT": {
+    "slug": "fc-norma-tallinn",
+    "id": 34026
+  },
+  "PCS": {
+    "slug": "zska-sofia",
+    "id": 208
+  },
+  "TS": {
+    "slug": "sk-tavriya-simferopol",
+    "id": 2227
+  },
+  "UL1": {
+    "slug": "racing-fc-union-luxemburg",
+    "id": 13467
+  },
+  "VIK": {
+    "slug": "viking-stavanger",
+    "id": 239
+  },
+  "AB3": {
+    "slug": "fc-avenir-beggen",
+    "id": 1522
+  },
+  "BH": {
+    "slug": "budapest-honved-fc",
+    "id": 709
+  },
+  "BJ": {
+    "slug": "beitar-jerusalem",
+    "id": 3793
+  },
+  "BT": {
+    "slug": "b68-toftir",
+    "id": 10538
+  },
+  "CC": {
+    "slug": "cork-city-fc",
+    "id": 27774
+  },
+  "DM1": {
+    "slug": "ac-mailand",
+    "id": 5
+  },
+  "DYN": {
+    "slug": "dynamo-kiew",
+    "id": 338
+  },
+  "FCA": {
+    "slug": "fc-aarau",
+    "id": 116
+  },
+  "FLO1": {
+    "slug": "floriana-fc",
+    "id": 10603
+  },
+  "HJ": {
+    "slug": "hjk-helsinki",
+    "id": 1008
+  },
+  "LIN1": {
+    "slug": "linfield-fc",
+    "id": 3471
+  },
+  "RK": {
+    "slug": "sc-telstar",
+    "id": 1434
+  },
+  "ROS": {
+    "slug": "rosenborg-bk",
+    "id": 195
+  },
+  "VO1": {
+    "slug": "russland",
+    "id": 3448
+  },
+  "ZC": {
+    "slug": "fk-zimbru-chisinau",
+    "id": 2714
+  },
+  "AY": {
+    "slug": "fc-ararat-erewan",
+    "id": 11912
+  },
+  "FCF": {
+    "slug": "fc-flora-tallinn",
+    "id": 1002
+  },
+  "FKV": {
+    "slug": "vardar-skopje",
+    "id": 77
+  },
+  "GTU": {
+    "slug": "gi-gota",
+    "id": 10537
+  },
+  "HHS": {
+    "slug": "hnk-hajduk-split",
+    "id": 447
+  },
+  "HIB1": {
+    "slug": "hibernians-fc",
+    "id": 10604
+  },
+  "KFT": {
+    "slug": "kf-teuta",
+    "id": 3739
+  },
+  "MH": {
+    "slug": "maccabi-haifa",
+    "id": 1064
+  },
+  "SER": {
+    "slug": "servette-fc",
+    "id": 61
+  },
+  "SIL": {
+    "slug": "silkeborg-if",
+    "id": 1177
+  },
+  "SR5": {
+    "slug": "shamrock-rovers",
+    "id": 3258
+  },
+  "TT": {
+    "slug": "turan-tovuz",
+    "id": 9526
+  },
+  "VCF": {
+    "slug": "vac-fc",
+    "id": 213
+  },
+  "AF2": {
+    "slug": "aalborg-bk",
+    "id": 1053
+  },
+  "BR": {
+    "slug": "blackburn-rovers",
+    "id": 164
+  },
+  "FCN1": {
+    "slug": "fc-nantes",
+    "id": 995
+  },
+  "FR2": {
+    "slug": "olympique-marseille",
+    "id": 244
+  },
+  "PK": {
+    "slug": "fc-barcelona-b",
+    "id": 2464
+  },
+  "AJA1": {
+    "slug": "aj-auxerre",
+    "id": 290
+  },
+  "CV": {
+    "slug": "1-fsv-mainz-05",
+    "id": 39
+  },
+  "DS1": {
+    "slug": "atletico-madrid",
+    "id": 13
+  },
+  "KHR": {
+    "slug": "borussia-dortmund",
+    "id": 16
+  },
+  "LR": {
+    "slug": "borussia-dortmund",
+    "id": 16
+  },
+  "RAP": {
+    "slug": "sk-rapid-wien",
+    "id": 170
+  },
+  "WID": {
+    "slug": "widzew-lodz",
+    "id": 88
+  },
+  "AC": {
+    "slug": "manchester-united",
+    "id": 985
+  },
+  "AS1": {
+    "slug": "ukraine",
+    "id": 3699
+  },
+  "DT1": {
+    "slug": "club-atletico-river-plate",
+    "id": 209
+  },
+  "PC": {
+    "slug": "bsc-young-boys",
+    "id": 452
+  },
+  "SR6": {
+    "slug": "ukraine",
+    "id": 3699
+  },
+  "SR7": {
+    "slug": "tromso-il",
+    "id": 1293
+  },
+  "ATH": {
+    "slug": "athletic-bilbao",
+    "id": 621
+  },
+  "AW2": {
+    "slug": "amica-wronki",
+    "id": 176
+  },
+  "BIR": {
+    "slug": "birkirkara-fc",
+    "id": 10262
+  },
+  "BJ1": {
+    "slug": "beitar-jerusalem",
+    "id": 3793
+  },
+  "BR1": {
+    "slug": "blackburn-rovers",
+    "id": 164
+  },
+  "BRA": {
+    "slug": "sporting-lissabon",
+    "id": 336
+  },
+  "BT1": {
+    "slug": "barry-town-united-fc",
+    "id": 1115
+  },
+  "CC2": {
+    "slug": "cork-city-fc",
+    "id": 27774
+  },
+  "CSG": {
+    "slug": "cs-grevenmacher",
+    "id": 2230
+  },
+  "CV2": {
+    "slug": "celta-vigo",
+    "id": 940
+  },
+  "DM2": {
+    "slug": "dinamo-minsk",
+    "id": 1180
+  },
+  "DM3": {
+    "slug": "dinamo-moskau",
+    "id": 121
+  },
+  "DT2": {
+    "slug": "dinamo-tiflis",
+    "id": 663
+  },
+  "FCV": {
+    "slug": "fc-vaduz",
+    "id": 163
+  },
+  "FS2": {
+    "slug": "fortuna-sittard",
+    "id": 385
+  },
+  "FT": {
+    "slug": "fc-flora-tallinn",
+    "id": 1002
+  },
+  "GLE1": {
+    "slug": "glentoran-fc",
+    "id": 9026
+  },
+  "GRA1": {
+    "slug": "grazer-ak-1902",
+    "id": 316
+  },
+  "HEL": {
+    "slug": "helsingborgs-if",
+    "id": 699
+  },
+  "HIB2": {
+    "slug": "hibernians-fc",
+    "id": 10604
+  },
+  "HJK": {
+    "slug": "hjk-helsinki",
+    "id": 1008
+  },
+  "HM": {
+    "slug": "heart-of-midlothian-fc",
+    "id": 43
+  },
+  "HS2": {
+    "slug": "hnk-hajduk-split",
+    "id": 447
+  },
+  "IST": {
+    "slug": "istanbulspor",
+    "id": 924
+  },
+  "KG": {
+    "slug": "krc-genk",
+    "id": 1184
+  },
+  "KIL": {
+    "slug": "kilmarnock-fc",
+    "id": 2553
+  },
+  "LOK": {
+    "slug": "lokomotiv-moskau",
+    "id": 932
+  },
+  "LU2": {
+    "slug": "leeds-united",
+    "id": 399
+  },
+  "MD": {
+    "slug": "msv-duisburg",
+    "id": 52
+  },
+  "MH1": {
+    "slug": "maccabi-haifa",
+    "id": 1064
+  },
+  "NKO": {
+    "slug": "nk-osijek",
+    "id": 327
+  },
+  "OTE": {
+    "slug": "sc-otelul-galati",
+    "id": 4959
+  },
+  "PA": {
+    "slug": "st-patricks-athletic",
+    "id": 1189
+  },
+  "PW": {
+    "slug": "polonia-warschau",
+    "id": 2745
+  },
+  "RB": {
+    "slug": "fc-rapid-1923",
+    "id": 455
+  },
+  "RE": {
+    "slug": "espanyol-barcelona",
+    "id": 714
+  },
+  "RI": {
+    "slug": "sv-ried",
+    "id": 266
+  },
+  "RM": {
+    "slug": "rcd-mallorca",
+    "id": 237
+  },
+  "SAM": {
+    "slug": "sampdoria-genua",
+    "id": 1038
+  },
+  "SAM1": {
+    "slug": "samsunspor",
+    "id": 152
+  },
+  "SCH": {
+    "slug": "sc-heerenveen",
+    "id": 306
+  },
+  "SK1": {
+    "slug": "sileks-kratovo",
+    "id": 535
+  },
+  "SKB": {
+    "slug": "sk-brann",
+    "id": 1100
+  },
+  "SKT": {
+    "slug": "kf-tirana",
+    "id": 2049
+  },
+  "SM2": {
+    "slug": "spartak-moskau",
+    "id": 232
+  },
+  "SO1": {
+    "slug": "sk-sigma-olmutz",
+    "id": 2311
+  },
+  "SR8": {
+    "slug": "skonto-riga",
+    "id": 1043
+  },
+  "ST": {
+    "slug": "spartak-trnava",
+    "id": 365
+  },
+  "STU_A": {
+    "slug": "sk-sturm-graz",
+    "id": 122
+  },
+  "TS1": {
+    "slug": "jk-tallinna-sadam",
+    "id": 32353
+  },
+  "VEJ1": {
+    "slug": "vejle-boldklub",
+    "id": 443
+  },
+  "VS2": {
+    "slug": "vardar-skopje",
+    "id": 77
+  },
+  "ZV": {
+    "slug": "zalgiris-vilnius",
+    "id": 602
+  },
+  "BB": {
+    "slug": "bate-borisov",
+    "id": 713
+  },
+  "CT1": {
+    "slug": "cwmbran-town-afc",
+    "id": 35195
+  },
+  "CV3": {
+    "slug": "celta-vigo",
+    "id": 940
+  },
+  "DB": {
+    "slug": "fc-dinamo",
+    "id": 312
+  },
+  "DV": {
+    "slug": "debreceni-vsc",
+    "id": 84
+  },
+  "FCM1": {
+    "slug": "fc-mondercange",
+    "id": 21438
+  },
+  "FD": {
+    "slug": "f91-dudelingen",
+    "id": 853
+  },
+  "FKR": {
+    "slug": "fk-riga-bis-2008-",
+    "id": 12883
+  },
+  "FKS": {
+    "slug": "fk-shamkir",
+    "id": 24920
+  },
+  "FKT": {
+    "slug": "fk-teplice",
+    "id": 814
+  },
+  "HB1": {
+    "slug": "hertha-bsc",
+    "id": 44
+  },
+  "HG": {
+    "slug": "nd-gorica",
+    "id": 5862
+  },
+  "LEI": {
+    "slug": "leicester-city",
+    "id": 1003
+  },
+  "LIN": {
+    "slug": "linfield-fc",
+    "id": 3471
+  },
+  "LP": {
+    "slug": "lech-posen",
+    "id": 238
+  },
+  "MOL": {
+    "slug": "molde-fk",
+    "id": 687
+  },
+  "PAR": {
+    "slug": "bandirmaspor",
+    "id": 20760
+  },
+  "RCG": {
+    "slug": "krc-genk",
+    "id": 1184
+  },
+  "SJ": {
+    "slug": "st-johnstone-fc",
+    "id": 2578
+  },
+  "TK": {
+    "slug": "torpedo-kutaisi",
+    "id": 253
+  },
+  "WHU": {
+    "slug": "west-ham-united",
+    "id": 379
+  },
+  "ZC1": {
+    "slug": "fk-zimbru-chisinau",
+    "id": 2714
+  },
+  "AAG": {
+    "slug": "kaa-gent",
+    "id": 157
+  },
+  "ABE": {
+    "slug": "aberdeen-fc",
+    "id": 370
+  },
+  "ANT1": {
+    "slug": "antalyaspor",
+    "id": 589
+  },
+  "BB1": {
+    "slug": "fk-buducnost-banovici",
+    "id": 6801
+  },
+  "BC1": {
+    "slug": "hnk-brotnjo-citluk",
+    "id": 10312
+  },
+  "CS": {
+    "slug": "zska-sofia",
+    "id": 208
+  },
+  "FCG": {
+    "slug": "fc-gueugnon",
+    "id": 1397
+  },
+  "FKD": {
+    "slug": "fk-drnovice",
+    "id": 600
+  },
+  "FKV1": {
+    "slug": "fk-ventspils",
+    "id": 2782
+  },
+  "FT1": {
+    "slug": "fc-flora-tallinn",
+    "id": 1002
+  },
+  "KKR1": {
+    "slug": "kryvbas-kryvyi-rig",
+    "id": 3592
+  },
+  "LLA": {
+    "slug": "the-new-saints-fc",
+    "id": 10734
+  },
+  "LS3": {
+    "slug": "levski-sofia",
+    "id": 156
+  },
+  "MA": {
+    "slug": "mika-erewan",
+    "id": 10639
+  },
+  "NK": {
+    "slug": "fk-napredak-krusevac",
+    "id": 788
+  },
+  "NKR": {
+    "slug": "hnk-rijeka",
+    "id": 144
+  },
+  "OL2": {
+    "slug": "nk-olimpija-ljubljana",
+    "id": 4772
+  },
+  "PP1": {
+    "slug": "pobeda-prilep",
+    "id": 6114
+  },
+  "RIJ": {
+    "slug": "hnk-rijeka",
+    "id": 144
+  },
+  "RS1": {
+    "slug": "rabotnicki-skopje",
+    "id": 4641
+  },
+  "RV": {
+    "slug": "rayo-vallecano",
+    "id": 367
+  },
+  "SG1": {
+    "slug": "fc-shirak-gyumri",
+    "id": 4807
+  },
+  "SL1": {
+    "slug": "fc-slovan-liberec",
+    "id": 697
+  },
+  "SW": {
+    "slug": "sliema-wanderers",
+    "id": 329
+  },
+  "TB": {
+    "slug": "fk-tomori-berat",
+    "id": 27113
+  },
+  "TM": {
+    "slug": "torpedo-moskau",
+    "id": 1186
+  },
+  "VIB": {
+    "slug": "viborg-ff",
+    "id": 1063
+  },
+  "VP": {
+    "slug": "vorskla-poltava",
+    "id": 2740
+  },
+  "AA3": {
+    "slug": "araks-ararat",
+    "id": 8837
+  },
+  "AK": {
+    "slug": "atlantas-klaipeda",
+    "id": 5228
+  },
+  "AM": {
+    "slug": "anzhi-makhachkala",
+    "id": 2700
+  },
+  "DD1": {
+    "slug": "dinaburg-daugavpils",
+    "id": 3810
+  },
+  "FCM2": {
+    "slug": "fc-midtjylland",
+    "id": 865
+  },
+  "FCU": {
+    "slug": "fc-utrecht",
+    "id": 200
+  },
+  "FK1": {
+    "slug": "fbk-kaunas",
+    "id": 1187
+  },
+  "GLE2": {
+    "slug": "glenavon-fc",
+    "id": 3463
+  },
+  "HAL": {
+    "slug": "halmstads-bk",
+    "id": 1011
+  },
+  "HIB": {
+    "slug": "hibernian-fc",
+    "id": 903
+  },
+  "IT": {
+    "slug": "ipswich-town",
+    "id": 677
+  },
+  "LT2": {
+    "slug": "longford-town-fc",
+    "id": 4287
+  },
+  "MAL1": {
+    "slug": "rcd-mallorca",
+    "id": 237
+  },
+  "MTA2": {
+    "slug": "maccabi-tel-aviv",
+    "id": 119
+  },
+  "NB2": {
+    "slug": "neftchi-baku",
+    "id": 8031
+  },
+  "NKM": {
+    "slug": "nk-maribor",
+    "id": 790
+  },
+  "NO": {
+    "slug": "nistru-otaci",
+    "id": 18477
+  },
+  "ON2": {
+    "slug": "omonia-nikosia",
+    "id": 829
+  },
+  "OSI": {
+    "slug": "nk-osijek",
+    "id": 327
+  },
+  "PB1": {
+    "slug": "pelister-bitola",
+    "id": 534
+  },
+  "RZ": {
+    "slug": "real-saragossa",
+    "id": 142
+  },
+  "SA": {
+    "slug": "cs-sedan-ardennes",
+    "id": 1081
+  },
+  "SC": {
+    "slug": "fc-santa-coloma",
+    "id": 10854
+  },
+  "SCF": {
+    "slug": "sc-freiburg",
+    "id": 60
+  },
+  "SER1": {
+    "slug": "servette-fc",
+    "id": 61
+  },
+  "SL2": {
+    "slug": "fc-slovan-liberec",
+    "id": 697
+  },
+  "VCW": {
+    "slug": "kvc-westerlo",
+    "id": 968
+  },
+  "VZ": {
+    "slug": "fk-viktoria-zizkov",
+    "id": 892
+  },
+  "ZS": {
+    "slug": "fk-zeljeznicar-sarajevo",
+    "id": 2573
+  },
+  "ZV1": {
+    "slug": "zalgiris-vilnius",
+    "id": 602
+  },
+  "AB1": {
+    "slug": "fc-avenir-beggen",
+    "id": 1522
+  },
+  "AEK": {
+    "slug": "manchester-united",
+    "id": 985
+  },
+  "AF": {
+    "slug": "anorthosis-famagusta",
+    "id": 3899
+  },
+  "DEN": {
+    "slug": "denizlispor",
+    "id": 833
+  },
+  "DUN1": {
+    "slug": "dundalk-fc",
+    "id": 6066
+  },
+  "EM": {
+    "slug": "excelsior-mouscron",
+    "id": 1433
+  },
+  "FCE": {
+    "slug": "fc-encamp",
+    "id": 24925
+  },
+  "FCL": {
+    "slug": "fc-lugano",
+    "id": 2790
+  },
+  "FCL1": {
+    "slug": "fc-lorient",
+    "id": 1158
+  },
+  "FKH1": {
+    "slug": "fk-gomel",
+    "id": 10694
+  },
+  "FKS1": {
+    "slug": "fk-sarajevo",
+    "id": 282
+  },
+  "FUL": {
+    "slug": "fc-fulham",
+    "id": 931
+  },
+  "HAM1": {
+    "slug": "hammarby-if",
+    "id": 1059
+  },
+  "KA": {
+    "slug": "kairat-almaty",
+    "id": 10482
+  },
+  "MZ": {
+    "slug": "msk-zilina",
+    "id": 1443
+  },
+  "NKZ": {
+    "slug": "nk-zagreb",
+    "id": 5107
+  },
+  "PA2": {
+    "slug": "nd-primorje",
+    "id": 4507
+  },
+  "PY": {
+    "slug": "fc-pyunik-erewan",
+    "id": 10301
+  },
+  "SB3": {
+    "slug": "nk-siroki-brijeg",
+    "id": 1242
+  },
+  "SM5": {
+    "slug": "suduva-marijampole",
+    "id": 8047
+  },
+  "TU": {
+    "slug": "tampere-united",
+    "id": 8045
+  },
+  "ZA": {
+    "slug": "fk-astana-1964",
+    "id": 12019
+  },
+  "ZAL1": {
+    "slug": "zalaegerszegi-te-fc",
+    "id": 1391
+  },
+  "AP": {
+    "slug": "fc-petrzalka",
+    "id": 2781
+  },
+  "BS": {
+    "slug": "belasica-strumica",
+    "id": 20110
+  },
+  "CS2": {
+    "slug": "cementarnica-skopje",
+    "id": 2777
+  },
+  "DC1": {
+    "slug": "derry-city",
+    "id": 920
+  },
+  "DD2": {
+    "slug": "dnipro-dnipropetrovsk",
+    "id": 339
+  },
+  "DUN": {
+    "slug": "dundee-united-fc",
+    "id": 1519
+  },
+  "ESB": {
+    "slug": "esbjerg-fb",
+    "id": 3426
+  },
+  "FKA1": {
+    "slug": "fk-atyrau",
+    "id": 16198
+  },
+  "GAZ": {
+    "slug": "gaziantep-fk",
+    "id": 2832
+  },
+  "GK": {
+    "slug": "gks-katowice",
+    "id": 6456
+  },
+  "IP": {
+    "slug": "irtysh-pavlodar",
+    "id": 10540
+  },
+  "KI": {
+    "slug": "nk-kamen-ingrad-velika",
+    "id": 2776
+  },
+  "NB4": {
+    "slug": "nac-breda",
+    "id": 132
+  },
+  "NH": {
+    "slug": "neman-grodno",
+    "id": 14178
+  },
+  "PAN": {
+    "slug": "panionios-athen",
+    "id": 169
+  },
+  "SOU": {
+    "slug": "fc-southampton",
+    "id": 180
+  },
+  "TT2": {
+    "slug": "tvmk-tallinn",
+    "id": 8964
+  },
+  "VZ1": {
+    "slug": "fk-viktoria-zizkov",
+    "id": 892
+  },
+  "WIS": {
+    "slug": "wisla-krakau",
+    "id": 422
+  },
+  "EE": {
+    "slug": "fc-etzella-ettelbruck",
+    "id": 9283
+  },
+  "FCT2": {
+    "slug": "fc-tiraspol",
+    "id": 13278
+  },
+  "MAR1": {
+    "slug": "marsaxlokk-fc",
+    "id": 10605
+  },
+  "MID": {
+    "slug": "fc-middlesbrough",
+    "id": 641
+  },
+  "NDG": {
+    "slug": "nd-gorica",
+    "id": 5862
+  },
+  "RK3": {
+    "slug": "rubin-kazan",
+    "id": 2698
+  },
+  "SG3": {
+    "slug": "fc-shirak-gyumri",
+    "id": 4807
+  },
+  "SS2": {
+    "slug": "shakhtjor-soligorsk",
+    "id": 10695
+  },
+  "BW1": {
+    "slug": "bolton-wanderers",
+    "id": 355
+  },
+  "CT2": {
+    "slug": "carmarthen-town-afc",
+    "id": 12566
+  },
+  "DC4": {
+    "slug": "dacia-chisinau",
+    "id": 11907
+  },
+  "DOM": {
+    "slug": "nk-domzale",
+    "id": 6248
+  },
+  "DU2": {
+    "slug": "dundee-united-fc",
+    "id": 1519
+  },
+  "EVE": {
+    "slug": "flamengo-rio-de-janeiro",
+    "id": 614
+  },
+  "FCT3": {
+    "slug": "fc-thun",
+    "id": 938
+  },
+  "FM1": {
+    "slug": "1-fsv-mainz-05",
+    "id": 39
+  },
+  "LP3": {
+    "slug": "lokomotive-plovdiv",
+    "id": 2259
+  },
+  "MD2": {
+    "slug": "metalurg-donetsk",
+    "id": 2783
+  },
+  "RCS": {
+    "slug": "rc-strassburg-alsace",
+    "id": 667
+  },
+  "RG": {
+    "slug": "krc-genk",
+    "id": 1184
+  },
+  "SR10": {
+    "slug": "fc-stade-rennes",
+    "id": 273
+  },
+  "AT2": {
+    "slug": "fc-ameri-tiflis",
+    "id": 10427
+  },
+  "ATR": {
+    "slug": "atromitos-athen",
+    "id": 3060
+  },
+  "AZA": {
+    "slug": "az-alkmaar",
+    "id": 1090
+  },
+  "CO": {
+    "slug": "chornomorets-odessa",
+    "id": 6992
+  },
+  "DU3": {
+    "slug": "drogheda-united-fc",
+    "id": 4277
+  },
+  "EA1": {
+    "slug": "ethnikos-achnas",
+    "id": 4590
+  },
+  "FCG1": {
+    "slug": "fc-groningen",
+    "id": 202
+  },
+  "FCT": {
+    "slug": "fc-twente-enschede",
+    "id": 317
+  },
+  "GEF": {
+    "slug": "gefle-if",
+    "id": 4414
+  },
+  "HK": {
+    "slug": "fk-hajduk-1912",
+    "id": 3140
+  },
+  "KAY": {
+    "slug": "kayserispor",
+    "id": 3205
+  },
+  "KFE": {
+    "slug": "kf-elbasani",
+    "id": 6983
+  },
+  "KR1": {
+    "slug": "ksv-roeselare",
+    "id": 2977
+  },
+  "LLA1": {
+    "slug": "llanelli-afc",
+    "id": 11915
+  },
+  "LM3": {
+    "slug": "liepajas-metalurgs",
+    "id": 3811
+  },
+  "MR": {
+    "slug": "mfk-ruzomberok",
+    "id": 7087
+  },
+  "NKD": {
+    "slug": "nk-domzale",
+    "id": 6248
+  },
+  "OB": {
+    "slug": "ofk-belgrad",
+    "id": 53
+  },
+  "RAN1": {
+    "slug": "rangers-fc-andorra-la-vella",
+    "id": 10741
+  },
+  "RAN2": {
+    "slug": "randers-fc",
+    "id": 5724
+  },
+  "SAR": {
+    "slug": "fk-sarajevo",
+    "id": 282
+  },
+  "SB4": {
+    "slug": "sioni-bolnisi",
+    "id": 10531
+  },
+  "SVR": {
+    "slug": "sv-ried",
+    "id": 266
+  },
+  "BP": {
+    "slug": "buducnost-podgorica",
+    "id": 4391
+  },
+  "DS2": {
+    "slug": "dungannon-swifts",
+    "id": 21515
+  },
+  "FRE": {
+    "slug": "fredrikstad-fk",
+    "id": 3837
+  },
+  "GET": {
+    "slug": "fc-getafe",
+    "id": 3709
+  },
+  "GOR": {
+    "slug": "nk-istra-1961",
+    "id": 999
+  },
+  "KE": {
+    "slug": "kayseri-erciyesspor",
+    "id": 6894
+  },
+  "LAR": {
+    "slug": "ae-larisa",
+    "id": 4603
+  },
+  "LS": {
+    "slug": "lokomotiv-sofia",
+    "id": 730
+  },
+  "NS": {
+    "slug": "the-new-saints-fc",
+    "id": 10734
+  },
+  "SVM": {
+    "slug": "sv-mattersburg",
+    "id": 856
+  },
+  "TN": {
+    "slug": "jk-trans-narva",
+    "id": 7130
+  },
+  "TOU": {
+    "slug": "fc-toulouse",
+    "id": 415
+  },
+  "ZG": {
+    "slug": "fk-zeta-golubovac",
+    "id": 1004
+  },
+  "ZM1": {
+    "slug": "hsk-zrinjski-mostar",
+    "id": 6808
+  },
+  "ACB": {
+    "slug": "ac-bellinzona",
+    "id": 2047
+  },
+  "AY1": {
+    "slug": "fc-ararat-erewan",
+    "id": 11912
+  },
+  "BC4": {
+    "slug": "fk-borac-1926-cacak",
+    "id": 2209
+  },
+  "CMV": {
+    "slug": "cherno-more-varna",
+    "id": 967
+  },
+  "FCV1": {
+    "slug": "fc-vaslui-liq-",
+    "id": 8174
+  },
+  "FKM": {
+    "slug": "fk-moskau",
+    "id": 5268
+  },
+  "KAL": {
+    "slug": "kalmar-ff",
+    "id": 3654
+  },
+  "MB2": {
+    "slug": "mogren-budva",
+    "id": 748
+  },
+  "MK1": {
+    "slug": "fk-milano-kumanovo",
+    "id": 12657
+  },
+  "MN": {
+    "slug": "maccabi-netanya",
+    "id": 5223
+  },
+  "OR1": {
+    "slug": "fk-olimps-riga",
+    "id": 9057
+  },
+  "RS2": {
+    "slug": "racing-santander",
+    "id": 630
+  },
+  "SE": {
+    "slug": "as-saint-etienne",
+    "id": 618
+  },
+  "UU": {
+    "slug": "unirea-urziceni",
+    "id": 10442
+  },
+  "VNS1": {
+    "slug": "fk-vojvodina-novi-sad",
+    "id": 448
+  },
+  "VV1": {
+    "slug": "vetra-vilnius",
+    "id": 5956
+  },
+  "AP2": {
+    "slug": "amkar-perm",
+    "id": 4128
+  },
+  "C1C": {
+    "slug": "cfr-cluj",
+    "id": 7769
+  },
+  "CRU": {
+    "slug": "crusaders-fc",
+    "id": 21532
+  },
+  "FAL": {
+    "slug": "falkirk-fc",
+    "id": 1191
+  },
+  "FCD": {
+    "slug": "fc-differdingen-03",
+    "id": 11914
+  },
+  "FCL2": {
+    "slug": "fc-lahti",
+    "id": 2925
+  },
+  "FCZ1": {
+    "slug": "fc-zestafoni",
+    "id": 10719
+  },
+  "GEN": {
+    "slug": "genua-cfc",
+    "id": 252
+  },
+  "GK1": {
+    "slug": "gandzasar-kapan",
+    "id": 23911
+  },
+  "HEE": {
+    "slug": "sc-heerenveen",
+    "id": 306
+  },
+  "ISR": {
+    "slug": "iskra-stali-ribnita",
+    "id": 21717
+  },
+  "KSS1": {
+    "slug": "krylya-sovetov-samara",
+    "id": 2696
+  },
+  "LD": {
+    "slug": "lisburn-distillery-fc",
+    "id": 4421
+  },
+  "MAR2": {
+    "slug": "nk-maribor",
+    "id": 790
+  },
+  "PET": {
+    "slug": "ofk-petrovac",
+    "id": 12889
+  },
+  "RV1": {
+    "slug": "nk-rudar-velenje",
+    "id": 789
+  },
+  "SIV": {
+    "slug": "sivasspor",
+    "id": 2381
+  },
+  "SN": {
+    "slug": "fk-sutjeska-niksic",
+    "id": 3070
+  },
+  "SS3": {
+    "slug": "fk-slavija-sarajevo",
+    "id": 6807
+  },
+  "AAL": {
+    "slug": "aalesunds-fk",
+    "id": 5619
+  },
+  "BBL": {
+    "slug": "fk-borac-banja-luka",
+    "id": 3900
+  },
+  "BSZ": {
+    "slug": "pfc-beroe-stara-zagora",
+    "id": 6764
+  },
+  "BUR1": {
+    "slug": "bursaspor",
+    "id": 20
+  },
+  "CB2": {
+    "slug": "cercle-brugge",
+    "id": 520
+  },
+  "CLI": {
+    "slug": "cliftonville-fc",
+    "id": 1251
+  },
+  "CV6": {
+    "slug": "hnk-cibalia-vinkovci",
+    "id": 314
+  },
+  "FCL4": {
+    "slug": "fc-luzern",
+    "id": 434
+  },
+  "FKJ1": {
+    "slug": "fk-jablonec",
+    "id": 1322
+  },
+  "JB": {
+    "slug": "jagiellonia-bialystok",
+    "id": 2300
+  },
+  "LS6": {
+    "slug": "fc-lausanne-sport",
+    "id": 527
+  },
+  "MS3": {
+    "slug": "metalurg-skopje",
+    "id": 18506
+  },
+  "PTT": {
+    "slug": "port-talbot-town-fc",
+    "id": 9721
+  },
+  "RP2": {
+    "slug": "rudar-pljevlja",
+    "id": 5972
+  },
+  "SC1": {
+    "slug": "ue-santa-coloma",
+    "id": 28633
+  },
+  "SR1": {
+    "slug": "shamrock-rovers",
+    "id": 3258
+  },
+  "TT4": {
+    "slug": "tauras-taurage",
+    "id": 23562
+  },
+  "TT5": {
+    "slug": "teteks-tetovo",
+    "id": 21775
+  },
+  "EG": {
+    "slug": "sc-otelul-galati",
+    "id": 4959
+  },
+  "DK1": {
+    "slug": "dynamo-kiew",
+    "id": 338
+  },
+  "MH2": {
+    "slug": "montpellier-hsc",
+    "id": 969
+  },
+  "AW": {
+    "slug": "fk-austria-wien",
+    "id": 14
+  },
+  "KG2": {
+    "slug": "kaa-gent",
+    "id": 157
+  },
+  "FKR1": {
+    "slug": "fk-rostov",
+    "id": 1083
+  },
+  "AA5": {
+    "slug": "aek-athen",
+    "id": 2441
+  },
+  "FKK": {
+    "slug": "fk-krasnodar",
+    "id": 16704
+  },
+  "SE1": {
+    "slug": "istanbul-basaksehir-fk",
+    "id": 6890
+  },
+  "EF2": {
+    "slug": "eintracht-frankfurt",
+    "id": 24
+  },
+  "FKK2": {
+    "slug": "kairat-almaty",
+    "id": 10482
+  },
+  "RUS": {
+    "slug": "royale-union-saint-gilloise",
+    "id": 3948
+  },
+  "IFK": {
+    "slug": "ifk-goteborg",
+    "id": 801
+  },
+  "PAR_C": {
+    "slug": "bandirmaspor",
+    "id": 20760
+  },
+  "HAJ": {
+    "slug": "hnk-hajduk-split",
+    "id": 447
+  },
+  "SPA": {
+    "slug": "spartak-moskau",
+    "id": 232
+  },
+  "AUX": {
+    "slug": "aj-auxerre",
+    "id": 290
+  },
+  "FCK": {
+    "slug": "1-fc-kaiserslautern",
+    "id": 2
+  },
+  "DEP": {
+    "slug": "deportivo-la-coruna",
+    "id": 897
+  },
+  "LU": {
+    "slug": "leeds-united",
+    "id": 399
+  },
+  "CLV": {
+    "slug": "celta-vigo",
+    "id": 940
+  },
+  "MLA": {
+    "slug": "fc-malaga",
+    "id": 1084
+  },
+  "BMG": {
+    "slug": "borussia-monchengladbach",
+    "id": 18
+  },
+  "EF": {
+    "slug": "eintracht-frankfurt",
+    "id": 24
+  }
+}

@@ -1,0 +1,532 @@
+{
+  "club": "OB",
+  "season": 2011,
+  "name": "OFK Beograd",
+  "squad": [
+    {
+      "playerId": "bojan-saranov-36845",
+      "name": "Bojan Saranov",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "nikola-matek-66761",
+      "name": "Nikola Matek",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "djordje-topalovic-58472",
+      "name": "Djordje Topalovic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 27,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "ivan-kecojevic-69005",
+      "name": "Ivan Kecojevic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "uros-sindjic-46125",
+      "name": "Uros Sindjic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "petar-planic-118005",
+      "name": "Petar Planic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandar-mijatovic-36932",
+      "name": "Aleksandar Mijatovic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 80,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "danilo-nikolic-42459",
+      "name": "Danilo Nikolic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "igor-popovic-36054",
+      "name": "Igor Popovic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "milos-mrvaljevic-71257",
+      "name": "Miloš Mrvaljevic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stevan-markovic-98083",
+      "name": "Stevan Markovic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "filip-pjevic-104279",
+      "name": "Filip Pjevic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "igor-jelic-85105",
+      "name": "Igor Jelic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 74,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marko-milic-48617",
+      "name": "Marko Milic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 35,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "milan-rodic-68978",
+      "name": "Milan Rodic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "novica-milenovic-67960",
+      "name": "Novica Milenovic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marko-petkovic-156722",
+      "name": "Marko Petkovic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 42,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandar-djoric-188204",
+      "name": "Aleksandar Djoric",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "veseljko-trivunovic-46127",
+      "name": "Veseljko Trivunovic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "goran-brkic-68972",
+      "name": "Goran Brkic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "marko-pavlovski-168955",
+      "name": "Marko Pavlovski",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nikola-simic-29370",
+      "name": "Nikola Simic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "milos-zeravica-49819",
+      "name": "Milos Zeravica",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "milos-krstic-46865",
+      "name": "Milos Krstic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "augusto-batioja-144782",
+      "name": "Augusto Batioja",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "luka-milunovic-156721",
+      "name": "Luka Milunovic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "luka-merdovic-98089",
+      "name": "Luka Merdovic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 27,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "milos-filipovic-157383",
+      "name": "Milos Filipovic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 28,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nemanja-milic-71254",
+      "name": "Nemanja Milic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nikola-beljic-42425",
+      "name": "Nikola Beljic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jovan-radivojevic-35933",
+      "name": "Jovan Radivojevic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 36,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nenad-injac-47066",
+      "name": "Nenad Injac",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 76,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "bojan-aleksic-128314",
+      "name": "Bojan Aleksic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mladen-popovic-139595",
+      "name": "Mladen Popovic",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "tamas-takacs-169515",
+      "name": "Tamás Takács",
+      "club": "OB",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

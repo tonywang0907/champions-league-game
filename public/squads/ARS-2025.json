@@ -1,0 +1,560 @@
+{
+  "club": "ARS",
+  "season": 2025,
+  "name": "Arsenal",
+  "squad": [
+    {
+      "playerId": "david-raya-262749",
+      "name": "David Raya",
+      "club": "ARS",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 7.21,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "aaron-ramsdale-427568",
+      "name": "Aaron Ramsdale",
+      "club": "ARS",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jack-porter-1131973",
+      "name": "Jack Porter",
+      "club": "ARS",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexei-rojas-940915",
+      "name": "Alexéi Rojas",
+      "club": "ARS",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tommy-setford-848753",
+      "name": "Tommy Setford",
+      "club": "ARS",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "william-saliba-495666",
+      "name": "William Saliba",
+      "club": "ARS",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 7.21,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "gabriel-435338",
+      "name": "Gabriel",
+      "club": "ARS",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€75.00m",
+      "rawRating": 7.21,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "jakub-kiwior-425918",
+      "name": "Jakub Kiwior",
+      "club": "ARS",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ayden-heaven-1078163",
+      "name": "Ayden Heaven",
+      "club": "ARS",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zane-monlouis-586981",
+      "name": "Zane Monlouis",
+      "club": "ARS",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "maldini-kacurri-903189",
+      "name": "Maldini Kacurri",
+      "club": "ARS",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "brayden-clarke-1005844",
+      "name": "Brayden Clarke",
+      "club": "ARS",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "myles-lewis-skelly-890721",
+      "name": "Myles Lewis-Skelly",
+      "club": "ARS",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 49,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 6.79,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "riccardo-calafiori-502821",
+      "name": "Riccardo Calafiori",
+      "club": "ARS",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 33,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kieran-tierney-300716",
+      "name": "Kieran Tierney",
+      "club": "ARS",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "takehiro-tomiyasu-331560",
+      "name": "Takehiro Tomiyasu",
+      "club": "ARS",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "josh-robinson-878151",
+      "name": "Josh Robinson",
+      "club": "ARS",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "josh-nichols-964554",
+      "name": "Josh Nichols",
+      "club": "ARS",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-partey-230784",
+      "name": "Thomas Partey",
+      "club": "ARS",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 7.38,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "jack-henry-francis-796024",
+      "name": "Jack Henry-Francis",
+      "club": "ARS",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "declan-rice-357662",
+      "name": "Declan Rice",
+      "club": "ARS",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€120.00m",
+      "rawRating": 7.34,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "mikel-merino-338424",
+      "name": "Mikel Merino",
+      "club": "ARS",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 7.02,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "salah-oulad-559330",
+      "name": "Salah Oulad",
+      "club": "ARS",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jimi-gower-890718",
+      "name": "Jimi Gower",
+      "club": "ARS",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "micha-rosiak-742943",
+      "name": "Michał Rosiak",
+      "club": "ARS",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 25,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ethan-nwaneri-890719",
+      "name": "Ethan Nwaneri",
+      "club": "ARS",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 53,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€55.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gabriel-martinelli-655488",
+      "name": "Gabriel Martinelli",
+      "club": "ARS",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€55.00m",
+      "rawRating": 7.01,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "leandro-trossard-144028",
+      "name": "Leandro Trossard",
+      "club": "ARS",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 19,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 7.04,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "reiss-nelson-340325",
+      "name": "Reiss Nelson",
+      "club": "ARS",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bukayo-saka-433177",
+      "name": "Bukayo Saka",
+      "club": "ARS",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 93,
+      "legend": true,
+      "marketValue": "€150.00m",
+      "rawRating": 7.45,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "raheem-sterling-134425",
+      "name": "Raheem Sterling",
+      "club": "ARS",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 30,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ismeal-kabia-964561",
+      "name": "Ismeal Kabia",
+      "club": "ARS",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 32,
+      "force": 82,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kai-havertz-309400",
+      "name": "Kai Havertz",
+      "club": "ARS",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€65.00m",
+      "rawRating": 7.08,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "gabriel-jesus-363205",
+      "name": "Gabriel Jesus",
+      "club": "ARS",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 7.21,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "nathan-butler-oyedeji-638964",
+      "name": "Nathan Butler-Oyedeji",
+      "club": "ARS",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

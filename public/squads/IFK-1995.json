@@ -1,0 +1,337 @@
+{
+  "club": "IFK",
+  "season": 1995,
+  "name": "IFK Göteborg",
+  "squad": [
+    {
+      "playerId": "dick-last-32913",
+      "name": "Dick Last",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-ravelli-101104",
+      "name": "Thomas Ravelli",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 67,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-andersson-597309",
+      "name": "Thomas Andersson",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joachim-bjorklund-3642",
+      "name": "Joachim Björklund",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "johan-anegrund-32863",
+      "name": "Johan Anegrund",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pontus-kamark-102617",
+      "name": "Pontus Kåmark",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jonas-olsson-172472",
+      "name": "Jonas Olsson",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mikael-nilsson-101100",
+      "name": "Mikael Nilsson",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "LE"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "erik-wahlstedt-3732",
+      "name": "Erik Wahlstedt",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "LD"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "magnus-johansson-4632",
+      "name": "Magnus Johansson",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "LD"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "magnus-erlingmark-19215",
+      "name": "Magnus Erlingmark",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-hvenfelt-176016",
+      "name": "Thomas Hvenfelt",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefan-rehn-101105",
+      "name": "Stefan Rehn",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefan-lindqvist-172494",
+      "name": "Stefan Lindqvist",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "peter-eriksson-172480",
+      "name": "Peter Eriksson",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "MD"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jesper-blomqvist-3095",
+      "name": "Jesper Blomqvist",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "ME"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fredrik-leksell-182717",
+      "name": "Fredrik Leksell",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrik-bengtsson-182709",
+      "name": "Patrik Bengtsson",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "PE"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mats-lilienberg-6573",
+      "name": "Mats Lilienberg",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefan-pettersson-149175",
+      "name": "Stefan Pettersson",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mikael-martinsson-172489",
+      "name": "Mikael Martinsson",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "magnus-gustafsson-176015",
+      "name": "Magnus Gustafsson",
+      "club": "IFK",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

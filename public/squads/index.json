@@ -1,0 +1,3154 @@
+[
+  {
+    "club": "BRU",
+    "season": 1993,
+    "slug": "BRU-1993",
+    "name": "Club Brugge",
+    "rated": false
+  },
+  {
+    "club": "CSK",
+    "season": 1993,
+    "slug": "CSK-1993",
+    "name": "CSKA Moscow",
+    "rated": false
+  },
+  {
+    "club": "IFK",
+    "season": 1993,
+    "slug": "IFK-1993",
+    "name": "IFK Göteborg",
+    "rated": false
+  },
+  {
+    "club": "MAR",
+    "season": 1993,
+    "slug": "MAR-1993",
+    "name": "Marseille",
+    "rated": false
+  },
+  {
+    "club": "MIL",
+    "season": 1993,
+    "slug": "MIL-1993",
+    "name": "AC Milan",
+    "rated": false
+  },
+  {
+    "club": "POR",
+    "season": 1993,
+    "slug": "POR-1993",
+    "name": "Porto",
+    "rated": false
+  },
+  {
+    "club": "PSV",
+    "season": 1993,
+    "slug": "PSV-1993",
+    "name": "PSV",
+    "rated": false
+  },
+  {
+    "club": "RAN",
+    "season": 1993,
+    "slug": "RAN-1993",
+    "name": "Rangers",
+    "rated": false
+  },
+  {
+    "club": "AJA",
+    "season": 1994,
+    "slug": "AJA-1994",
+    "name": "Ajax",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 1994,
+    "slug": "ARS-1994",
+    "name": "Arsenal",
+    "rated": false
+  },
+  {
+    "club": "BEN",
+    "season": 1994,
+    "slug": "BEN-1994",
+    "name": "Benfica",
+    "rated": false
+  },
+  {
+    "club": "LEV",
+    "season": 1994,
+    "slug": "LEV-1994",
+    "name": "Bayer Leverkusen",
+    "rated": false
+  },
+  {
+    "club": "PAR_C",
+    "season": 1994,
+    "slug": "PAR_C-1994",
+    "name": "Parma",
+    "rated": false
+  },
+  {
+    "club": "PSG",
+    "season": 1994,
+    "slug": "PSG-1994",
+    "name": "Paris SG",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 1994,
+    "slug": "RMA-1994",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "TOR",
+    "season": 1994,
+    "slug": "TOR-1994",
+    "name": "Torino",
+    "rated": false
+  },
+  {
+    "club": "AJA",
+    "season": 1995,
+    "slug": "AJA-1995",
+    "name": "Ajax",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 1995,
+    "slug": "BAR-1995",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 1995,
+    "slug": "BAY-1995",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "BEN",
+    "season": 1995,
+    "slug": "BEN-1995",
+    "name": "Benfica",
+    "rated": false
+  },
+  {
+    "club": "HAJ",
+    "season": 1995,
+    "slug": "HAJ-1995",
+    "name": "Hajduk Split",
+    "rated": false
+  },
+  {
+    "club": "IFK",
+    "season": 1995,
+    "slug": "IFK-1995",
+    "name": "IFK Göteborg",
+    "rated": false
+  },
+  {
+    "club": "MIL",
+    "season": 1995,
+    "slug": "MIL-1995",
+    "name": "AC Milan",
+    "rated": false
+  },
+  {
+    "club": "PSG",
+    "season": 1995,
+    "slug": "PSG-1995",
+    "name": "Paris SG",
+    "rated": false
+  },
+  {
+    "club": "AJA",
+    "season": 1996,
+    "slug": "AJA-1996",
+    "name": "Ajax",
+    "rated": false
+  },
+  {
+    "club": "BVB",
+    "season": 1996,
+    "slug": "BVB-1996",
+    "name": "Borussia Dortmund",
+    "rated": false
+  },
+  {
+    "club": "JUV",
+    "season": 1996,
+    "slug": "JUV-1996",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "LEG",
+    "season": 1996,
+    "slug": "LEG-1996",
+    "name": "Legia Warsaw",
+    "rated": false
+  },
+  {
+    "club": "NAN",
+    "season": 1996,
+    "slug": "NAN-1996",
+    "name": "Nantes",
+    "rated": false
+  },
+  {
+    "club": "PAO",
+    "season": 1996,
+    "slug": "PAO-1996",
+    "name": "Panathinaikos",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 1996,
+    "slug": "RMA-1996",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "SPA",
+    "season": 1996,
+    "slug": "SPA-1996",
+    "name": "Spartak Moscow",
+    "rated": false
+  },
+  {
+    "club": "AJA",
+    "season": 1997,
+    "slug": "AJA-1997",
+    "name": "Ajax",
+    "rated": false
+  },
+  {
+    "club": "ATM",
+    "season": 1997,
+    "slug": "ATM-1997",
+    "name": "Atlético Madrid",
+    "rated": false
+  },
+  {
+    "club": "AUX",
+    "season": 1997,
+    "slug": "AUX-1997",
+    "name": "Auxerre",
+    "rated": false
+  },
+  {
+    "club": "BVB",
+    "season": 1997,
+    "slug": "BVB-1997",
+    "name": "Borussia Dortmund",
+    "rated": false
+  },
+  {
+    "club": "JUV",
+    "season": 1997,
+    "slug": "JUV-1997",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 1997,
+    "slug": "MUN-1997",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "POR",
+    "season": 1997,
+    "slug": "POR-1997",
+    "name": "Porto",
+    "rated": false
+  },
+  {
+    "club": "ROS",
+    "season": 1997,
+    "slug": "ROS-1997",
+    "name": "Rosenborg",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 1998,
+    "slug": "BAY-1998",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "BVB",
+    "season": 1998,
+    "slug": "BVB-1998",
+    "name": "Borussia Dortmund",
+    "rated": false
+  },
+  {
+    "club": "DYN",
+    "season": 1998,
+    "slug": "DYN-1998",
+    "name": "Dynamo Kyiv",
+    "rated": false
+  },
+  {
+    "club": "JUV",
+    "season": 1998,
+    "slug": "JUV-1998",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "LEV",
+    "season": 1998,
+    "slug": "LEV-1998",
+    "name": "Bayer Leverkusen",
+    "rated": false
+  },
+  {
+    "club": "MON",
+    "season": 1998,
+    "slug": "MON-1998",
+    "name": "Monaco",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 1998,
+    "slug": "MUN-1998",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 1998,
+    "slug": "RMA-1998",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 1999,
+    "slug": "BAY-1999",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "DYN",
+    "season": 1999,
+    "slug": "DYN-1999",
+    "name": "Dynamo Kyiv",
+    "rated": false
+  },
+  {
+    "club": "FCK",
+    "season": 1999,
+    "slug": "FCK-1999",
+    "name": "Kaiserslautern",
+    "rated": false
+  },
+  {
+    "club": "INT",
+    "season": 1999,
+    "slug": "INT-1999",
+    "name": "Inter",
+    "rated": false
+  },
+  {
+    "club": "JUV",
+    "season": 1999,
+    "slug": "JUV-1999",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 1999,
+    "slug": "MUN-1999",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "OLY",
+    "season": 1999,
+    "slug": "OLY-1999",
+    "name": "Olympiacos",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 1999,
+    "slug": "RMA-1999",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2000,
+    "slug": "BAR-2000",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2000,
+    "slug": "BAY-2000",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2000,
+    "slug": "CHE-2000",
+    "name": "Chelsea",
+    "rated": false
+  },
+  {
+    "club": "LAZ",
+    "season": 2000,
+    "slug": "LAZ-2000",
+    "name": "Lazio",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 2000,
+    "slug": "MUN-2000",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "POR",
+    "season": 2000,
+    "slug": "POR-2000",
+    "name": "Porto",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2000,
+    "slug": "RMA-2000",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "VAL",
+    "season": 2000,
+    "slug": "VAL-2000",
+    "name": "Valencia",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2001,
+    "slug": "ARS-2001",
+    "name": "Arsenal",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2001,
+    "slug": "BAY-2001",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "DEP",
+    "season": 2001,
+    "slug": "DEP-2001",
+    "name": "Deportivo La Coruña",
+    "rated": false
+  },
+  {
+    "club": "GAL",
+    "season": 2001,
+    "slug": "GAL-2001",
+    "name": "Galatasaray",
+    "rated": false
+  },
+  {
+    "club": "LU",
+    "season": 2001,
+    "slug": "LU-2001",
+    "name": "Leeds United",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 2001,
+    "slug": "MUN-2001",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2001,
+    "slug": "RMA-2001",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "VAL",
+    "season": 2001,
+    "slug": "VAL-2001",
+    "name": "Valencia",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2002,
+    "slug": "BAR-2002",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2002,
+    "slug": "BAY-2002",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "DEP",
+    "season": 2002,
+    "slug": "DEP-2002",
+    "name": "Deportivo La Coruña",
+    "rated": false
+  },
+  {
+    "club": "LEV",
+    "season": 2002,
+    "slug": "LEV-2002",
+    "name": "Bayer Leverkusen",
+    "rated": false
+  },
+  {
+    "club": "LIV",
+    "season": 2002,
+    "slug": "LIV-2002",
+    "name": "Liverpool",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 2002,
+    "slug": "MUN-2002",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "PAO",
+    "season": 2002,
+    "slug": "PAO-2002",
+    "name": "Panathinaikos",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2002,
+    "slug": "RMA-2002",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "AJA",
+    "season": 2003,
+    "slug": "AJA-2003",
+    "name": "Ajax",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2003,
+    "slug": "BAR-2003",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "INT",
+    "season": 2003,
+    "slug": "INT-2003",
+    "name": "Inter",
+    "rated": false
+  },
+  {
+    "club": "JUV",
+    "season": 2003,
+    "slug": "JUV-2003",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "MIL",
+    "season": 2003,
+    "slug": "MIL-2003",
+    "name": "AC Milan",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 2003,
+    "slug": "MUN-2003",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2003,
+    "slug": "RMA-2003",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "VAL",
+    "season": 2003,
+    "slug": "VAL-2003",
+    "name": "Valencia",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2004,
+    "slug": "ARS-2004",
+    "name": "Arsenal",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2004,
+    "slug": "BAY-2004",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2004,
+    "slug": "CHE-2004",
+    "name": "Chelsea",
+    "rated": false
+  },
+  {
+    "club": "CLV",
+    "season": 2004,
+    "slug": "CLV-2004",
+    "name": "Celta Vigo",
+    "rated": false
+  },
+  {
+    "club": "DEP",
+    "season": 2004,
+    "slug": "DEP-2004",
+    "name": "Deportivo La Coruña",
+    "rated": false
+  },
+  {
+    "club": "JUV",
+    "season": 2004,
+    "slug": "JUV-2004",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "LOK",
+    "season": 2004,
+    "slug": "LOK-2004",
+    "name": "Lokomotiv Moscow",
+    "rated": false
+  },
+  {
+    "club": "LYO",
+    "season": 2004,
+    "slug": "LYO-2004",
+    "name": "Lyon",
+    "rated": false
+  },
+  {
+    "club": "MIL",
+    "season": 2004,
+    "slug": "MIL-2004",
+    "name": "AC Milan",
+    "rated": false
+  },
+  {
+    "club": "MON",
+    "season": 2004,
+    "slug": "MON-2004",
+    "name": "Monaco",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 2004,
+    "slug": "MUN-2004",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "POR",
+    "season": 2004,
+    "slug": "POR-2004",
+    "name": "Porto",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2004,
+    "slug": "RMA-2004",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "RSO",
+    "season": 2004,
+    "slug": "RSO-2004",
+    "name": "Real Sociedad",
+    "rated": false
+  },
+  {
+    "club": "SPP",
+    "season": 2004,
+    "slug": "SPP-2004",
+    "name": "Sparta Prague",
+    "rated": false
+  },
+  {
+    "club": "STU",
+    "season": 2004,
+    "slug": "STU-2004",
+    "name": "VfB Stuttgart",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2005,
+    "slug": "ARS-2005",
+    "name": "Arsenal",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2005,
+    "slug": "BAR-2005",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2005,
+    "slug": "BAY-2005",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2005,
+    "slug": "CHE-2005",
+    "name": "Chelsea",
+    "rated": false
+  },
+  {
+    "club": "INT",
+    "season": 2005,
+    "slug": "INT-2005",
+    "name": "Inter",
+    "rated": false
+  },
+  {
+    "club": "JUV",
+    "season": 2005,
+    "slug": "JUV-2005",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "LEV",
+    "season": 2005,
+    "slug": "LEV-2005",
+    "name": "Bayer Leverkusen",
+    "rated": false
+  },
+  {
+    "club": "LIV",
+    "season": 2005,
+    "slug": "LIV-2005",
+    "name": "Liverpool",
+    "rated": false
+  },
+  {
+    "club": "LYO",
+    "season": 2005,
+    "slug": "LYO-2005",
+    "name": "Lyon",
+    "rated": false
+  },
+  {
+    "club": "MIL",
+    "season": 2005,
+    "slug": "MIL-2005",
+    "name": "AC Milan",
+    "rated": false
+  },
+  {
+    "club": "MON",
+    "season": 2005,
+    "slug": "MON-2005",
+    "name": "Monaco",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 2005,
+    "slug": "MUN-2005",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "POR",
+    "season": 2005,
+    "slug": "POR-2005",
+    "name": "Porto",
+    "rated": false
+  },
+  {
+    "club": "PSV",
+    "season": 2005,
+    "slug": "PSV-2005",
+    "name": "PSV",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2005,
+    "slug": "RMA-2005",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "WER",
+    "season": 2005,
+    "slug": "WER-2005",
+    "name": "Werder Bremen",
+    "rated": false
+  },
+  {
+    "club": "AJA",
+    "season": 2006,
+    "slug": "AJA-2006",
+    "name": "Ajax",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2006,
+    "slug": "ARS-2006",
+    "name": "Arsenal",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2006,
+    "slug": "BAR-2006",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2006,
+    "slug": "BAY-2006",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "BEN",
+    "season": 2006,
+    "slug": "BEN-2006",
+    "name": "Benfica",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2006,
+    "slug": "CHE-2006",
+    "name": "Chelsea",
+    "rated": false
+  },
+  {
+    "club": "INT",
+    "season": 2006,
+    "slug": "INT-2006",
+    "name": "Inter",
+    "rated": false
+  },
+  {
+    "club": "JUV",
+    "season": 2006,
+    "slug": "JUV-2006",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "LIV",
+    "season": 2006,
+    "slug": "LIV-2006",
+    "name": "Liverpool",
+    "rated": false
+  },
+  {
+    "club": "LYO",
+    "season": 2006,
+    "slug": "LYO-2006",
+    "name": "Lyon",
+    "rated": false
+  },
+  {
+    "club": "MIL",
+    "season": 2006,
+    "slug": "MIL-2006",
+    "name": "AC Milan",
+    "rated": false
+  },
+  {
+    "club": "PSV",
+    "season": 2006,
+    "slug": "PSV-2006",
+    "name": "PSV",
+    "rated": false
+  },
+  {
+    "club": "RAN",
+    "season": 2006,
+    "slug": "RAN-2006",
+    "name": "Rangers",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2006,
+    "slug": "RMA-2006",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "VIL",
+    "season": 2006,
+    "slug": "VIL-2006",
+    "name": "Villarreal",
+    "rated": false
+  },
+  {
+    "club": "WER",
+    "season": 2006,
+    "slug": "WER-2006",
+    "name": "Werder Bremen",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2007,
+    "slug": "ARS-2007",
+    "name": "Arsenal",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2007,
+    "slug": "BAR-2007",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2007,
+    "slug": "BAY-2007",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "CEL",
+    "season": 2007,
+    "slug": "CEL-2007",
+    "name": "Celtic",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2007,
+    "slug": "CHE-2007",
+    "name": "Chelsea",
+    "rated": false
+  },
+  {
+    "club": "INT",
+    "season": 2007,
+    "slug": "INT-2007",
+    "name": "Inter",
+    "rated": false
+  },
+  {
+    "club": "LIL",
+    "season": 2007,
+    "slug": "LIL-2007",
+    "name": "Lille",
+    "rated": false
+  },
+  {
+    "club": "LIV",
+    "season": 2007,
+    "slug": "LIV-2007",
+    "name": "Liverpool",
+    "rated": false
+  },
+  {
+    "club": "LYO",
+    "season": 2007,
+    "slug": "LYO-2007",
+    "name": "Lyon",
+    "rated": false
+  },
+  {
+    "club": "MIL",
+    "season": 2007,
+    "slug": "MIL-2007",
+    "name": "AC Milan",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 2007,
+    "slug": "MUN-2007",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "POR",
+    "season": 2007,
+    "slug": "POR-2007",
+    "name": "Porto",
+    "rated": false
+  },
+  {
+    "club": "PSV",
+    "season": 2007,
+    "slug": "PSV-2007",
+    "name": "PSV",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2007,
+    "slug": "RMA-2007",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "ROM",
+    "season": 2007,
+    "slug": "ROM-2007",
+    "name": "Roma",
+    "rated": false
+  },
+  {
+    "club": "VAL",
+    "season": 2007,
+    "slug": "VAL-2007",
+    "name": "Valencia",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2008,
+    "slug": "ARS-2008",
+    "name": "Arsenal",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2008,
+    "slug": "BAR-2008",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "CEL",
+    "season": 2008,
+    "slug": "CEL-2008",
+    "name": "Celtic",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2008,
+    "slug": "CHE-2008",
+    "name": "Chelsea",
+    "rated": false
+  },
+  {
+    "club": "FEN",
+    "season": 2008,
+    "slug": "FEN-2008",
+    "name": "Fenerbahçe",
+    "rated": false
+  },
+  {
+    "club": "INT",
+    "season": 2008,
+    "slug": "INT-2008",
+    "name": "Inter",
+    "rated": false
+  },
+  {
+    "club": "LIV",
+    "season": 2008,
+    "slug": "LIV-2008",
+    "name": "Liverpool",
+    "rated": false
+  },
+  {
+    "club": "LYO",
+    "season": 2008,
+    "slug": "LYO-2008",
+    "name": "Lyon",
+    "rated": false
+  },
+  {
+    "club": "MIL",
+    "season": 2008,
+    "slug": "MIL-2008",
+    "name": "AC Milan",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 2008,
+    "slug": "MUN-2008",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "OLY",
+    "season": 2008,
+    "slug": "OLY-2008",
+    "name": "Olympiacos",
+    "rated": false
+  },
+  {
+    "club": "POR",
+    "season": 2008,
+    "slug": "POR-2008",
+    "name": "Porto",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2008,
+    "slug": "RMA-2008",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "ROM",
+    "season": 2008,
+    "slug": "ROM-2008",
+    "name": "Roma",
+    "rated": false
+  },
+  {
+    "club": "S04",
+    "season": 2008,
+    "slug": "S04-2008",
+    "name": "Schalke 04",
+    "rated": false
+  },
+  {
+    "club": "SEV",
+    "season": 2008,
+    "slug": "SEV-2008",
+    "name": "Sevilla",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2009,
+    "slug": "ARS-2009",
+    "name": "Arsenal"
+  },
+  {
+    "club": "ATM",
+    "season": 2009,
+    "slug": "ATM-2009",
+    "name": "Atlético Madrid",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2009,
+    "slug": "BAR-2009",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2009,
+    "slug": "BAY-2009",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2009,
+    "slug": "CHE-2009",
+    "name": "Chelsea",
+    "rated": false
+  },
+  {
+    "club": "INT",
+    "season": 2009,
+    "slug": "INT-2009",
+    "name": "Inter"
+  },
+  {
+    "club": "JUV",
+    "season": 2009,
+    "slug": "JUV-2009",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "LIV",
+    "season": 2009,
+    "slug": "LIV-2009",
+    "name": "Liverpool",
+    "rated": false
+  },
+  {
+    "club": "LYO",
+    "season": 2009,
+    "slug": "LYO-2009",
+    "name": "Lyon",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 2009,
+    "slug": "MUN-2009",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "PAO",
+    "season": 2009,
+    "slug": "PAO-2009",
+    "name": "Panathinaikos",
+    "rated": false
+  },
+  {
+    "club": "POR",
+    "season": 2009,
+    "slug": "POR-2009",
+    "name": "Porto",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2009,
+    "slug": "RMA-2009",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "ROM",
+    "season": 2009,
+    "slug": "ROM-2009",
+    "name": "Roma",
+    "rated": false
+  },
+  {
+    "club": "SCP",
+    "season": 2009,
+    "slug": "SCP-2009",
+    "name": "Sporting CP",
+    "rated": false
+  },
+  {
+    "club": "VIL",
+    "season": 2009,
+    "slug": "VIL-2009",
+    "name": "Villarreal",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2010,
+    "slug": "ARS-2010",
+    "name": "Arsenal",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2010,
+    "slug": "BAR-2010",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2010,
+    "slug": "BAY-2010",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "BOR",
+    "season": 2010,
+    "slug": "BOR-2010",
+    "name": "Bordeaux",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2010,
+    "slug": "CHE-2010",
+    "name": "Chelsea",
+    "rated": false
+  },
+  {
+    "club": "CSK",
+    "season": 2010,
+    "slug": "CSK-2010",
+    "name": "CSKA Moscow",
+    "rated": false
+  },
+  {
+    "club": "FIO",
+    "season": 2010,
+    "slug": "FIO-2010",
+    "name": "Fiorentina",
+    "rated": false
+  },
+  {
+    "club": "INT",
+    "season": 2010,
+    "slug": "INT-2010",
+    "name": "Inter",
+    "rated": false
+  },
+  {
+    "club": "LYO",
+    "season": 2010,
+    "slug": "LYO-2010",
+    "name": "Lyon",
+    "rated": false
+  },
+  {
+    "club": "MIL",
+    "season": 2010,
+    "slug": "MIL-2010",
+    "name": "AC Milan",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 2010,
+    "slug": "MUN-2010",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "OLY",
+    "season": 2010,
+    "slug": "OLY-2010",
+    "name": "Olympiacos",
+    "rated": false
+  },
+  {
+    "club": "POR",
+    "season": 2010,
+    "slug": "POR-2010",
+    "name": "Porto",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2010,
+    "slug": "RMA-2010",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "SEV",
+    "season": 2010,
+    "slug": "SEV-2010",
+    "name": "Sevilla",
+    "rated": false
+  },
+  {
+    "club": "STU",
+    "season": 2010,
+    "slug": "STU-2010",
+    "name": "VfB Stuttgart",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2011,
+    "slug": "ARS-2011",
+    "name": "Arsenal",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2011,
+    "slug": "BAR-2011",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2011,
+    "slug": "BAY-2011",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2011,
+    "slug": "CHE-2011",
+    "name": "Chelsea",
+    "rated": false
+  },
+  {
+    "club": "INT",
+    "season": 2011,
+    "slug": "INT-2011",
+    "name": "Inter",
+    "rated": false
+  },
+  {
+    "club": "KOB",
+    "season": 2011,
+    "slug": "KOB-2011",
+    "name": "FC Copenhagen",
+    "rated": false
+  },
+  {
+    "club": "LYO",
+    "season": 2011,
+    "slug": "LYO-2011",
+    "name": "Lyon",
+    "rated": false
+  },
+  {
+    "club": "MAR",
+    "season": 2011,
+    "slug": "MAR-2011",
+    "name": "Marseille",
+    "rated": false
+  },
+  {
+    "club": "MIL",
+    "season": 2011,
+    "slug": "MIL-2011",
+    "name": "AC Milan",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 2011,
+    "slug": "MUN-2011",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2011,
+    "slug": "RMA-2011",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "ROM",
+    "season": 2011,
+    "slug": "ROM-2011",
+    "name": "Roma",
+    "rated": false
+  },
+  {
+    "club": "S04",
+    "season": 2011,
+    "slug": "S04-2011",
+    "name": "Schalke 04",
+    "rated": false
+  },
+  {
+    "club": "SHD",
+    "season": 2011,
+    "slug": "SHD-2011",
+    "name": "Shakhtar Donetsk",
+    "rated": false
+  },
+  {
+    "club": "TOT",
+    "season": 2011,
+    "slug": "TOT-2011",
+    "name": "Tottenham",
+    "rated": false
+  },
+  {
+    "club": "VAL",
+    "season": 2011,
+    "slug": "VAL-2011",
+    "name": "Valencia",
+    "rated": false
+  },
+  {
+    "club": "APO",
+    "season": 2012,
+    "slug": "APO-2012",
+    "name": "APOEL",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2012,
+    "slug": "ARS-2012",
+    "name": "Arsenal",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2012,
+    "slug": "BAR-2012",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAS",
+    "season": 2012,
+    "slug": "BAS-2012",
+    "name": "Basel",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2012,
+    "slug": "BAY-2012",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "BEN",
+    "season": 2012,
+    "slug": "BEN-2012",
+    "name": "Benfica",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2012,
+    "slug": "CHE-2012",
+    "name": "Chelsea",
+    "rated": false
+  },
+  {
+    "club": "CSK",
+    "season": 2012,
+    "slug": "CSK-2012",
+    "name": "CSKA Moscow",
+    "rated": false
+  },
+  {
+    "club": "INT",
+    "season": 2012,
+    "slug": "INT-2012",
+    "name": "Inter",
+    "rated": false
+  },
+  {
+    "club": "LEV",
+    "season": 2012,
+    "slug": "LEV-2012",
+    "name": "Bayer Leverkusen",
+    "rated": false
+  },
+  {
+    "club": "LYO",
+    "season": 2012,
+    "slug": "LYO-2012",
+    "name": "Lyon",
+    "rated": false
+  },
+  {
+    "club": "MAR",
+    "season": 2012,
+    "slug": "MAR-2012",
+    "name": "Marseille",
+    "rated": false
+  },
+  {
+    "club": "MIL",
+    "season": 2012,
+    "slug": "MIL-2012",
+    "name": "AC Milan",
+    "rated": false
+  },
+  {
+    "club": "NAP",
+    "season": 2012,
+    "slug": "NAP-2012",
+    "name": "Napoli",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2012,
+    "slug": "RMA-2012",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "ZEN",
+    "season": 2012,
+    "slug": "ZEN-2012",
+    "name": "Zenit",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2013,
+    "slug": "ARS-2013",
+    "name": "Arsenal",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2013,
+    "slug": "BAR-2013",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2013,
+    "slug": "BAY-2013",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "BVB",
+    "season": 2013,
+    "slug": "BVB-2013",
+    "name": "Borussia Dortmund",
+    "rated": false
+  },
+  {
+    "club": "CEL",
+    "season": 2013,
+    "slug": "CEL-2013",
+    "name": "Celtic",
+    "rated": false
+  },
+  {
+    "club": "GAL",
+    "season": 2013,
+    "slug": "GAL-2013",
+    "name": "Galatasaray",
+    "rated": false
+  },
+  {
+    "club": "JUV",
+    "season": 2013,
+    "slug": "JUV-2013",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "MIL",
+    "season": 2013,
+    "slug": "MIL-2013",
+    "name": "AC Milan",
+    "rated": false
+  },
+  {
+    "club": "MLA",
+    "season": 2013,
+    "slug": "MLA-2013",
+    "name": "Málaga CF",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 2013,
+    "slug": "MUN-2013",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "POR",
+    "season": 2013,
+    "slug": "POR-2013",
+    "name": "Porto",
+    "rated": false
+  },
+  {
+    "club": "PSG",
+    "season": 2013,
+    "slug": "PSG-2013",
+    "name": "Paris SG",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2013,
+    "slug": "RMA-2013",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "S04",
+    "season": 2013,
+    "slug": "S04-2013",
+    "name": "Schalke 04"
+  },
+  {
+    "club": "SHD",
+    "season": 2013,
+    "slug": "SHD-2013",
+    "name": "Shakhtar Donetsk",
+    "rated": false
+  },
+  {
+    "club": "VAL",
+    "season": 2013,
+    "slug": "VAL-2013",
+    "name": "Valencia",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2014,
+    "slug": "ARS-2014",
+    "name": "Arsenal",
+    "rated": false
+  },
+  {
+    "club": "ATM",
+    "season": 2014,
+    "slug": "ATM-2014",
+    "name": "Atlético Madrid",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2014,
+    "slug": "BAR-2014",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2014,
+    "slug": "BAY-2014",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "BVB",
+    "season": 2014,
+    "slug": "BVB-2014",
+    "name": "Borussia Dortmund",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2014,
+    "slug": "CHE-2014",
+    "name": "Chelsea",
+    "rated": false
+  },
+  {
+    "club": "GAL",
+    "season": 2014,
+    "slug": "GAL-2014",
+    "name": "Galatasaray",
+    "rated": false
+  },
+  {
+    "club": "LEV",
+    "season": 2014,
+    "slug": "LEV-2014",
+    "name": "Bayer Leverkusen",
+    "rated": false
+  },
+  {
+    "club": "MCI",
+    "season": 2014,
+    "slug": "MCI-2014",
+    "name": "Man City",
+    "rated": false
+  },
+  {
+    "club": "MIL",
+    "season": 2014,
+    "slug": "MIL-2014",
+    "name": "AC Milan",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 2014,
+    "slug": "MUN-2014",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "OLY",
+    "season": 2014,
+    "slug": "OLY-2014",
+    "name": "Olympiacos",
+    "rated": false
+  },
+  {
+    "club": "PSG",
+    "season": 2014,
+    "slug": "PSG-2014",
+    "name": "Paris SG",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2014,
+    "slug": "RMA-2014",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "S04",
+    "season": 2014,
+    "slug": "S04-2014",
+    "name": "Schalke 04"
+  },
+  {
+    "club": "ZEN",
+    "season": 2014,
+    "slug": "ZEN-2014",
+    "name": "Zenit",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2015,
+    "slug": "ARS-2015",
+    "name": "Arsenal",
+    "rated": false
+  },
+  {
+    "club": "ATM",
+    "season": 2015,
+    "slug": "ATM-2015",
+    "name": "Atlético Madrid",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2015,
+    "slug": "BAR-2015",
+    "name": "Barcelona"
+  },
+  {
+    "club": "BAS",
+    "season": 2015,
+    "slug": "BAS-2015",
+    "name": "Basel"
+  },
+  {
+    "club": "BAY",
+    "season": 2015,
+    "slug": "BAY-2015",
+    "name": "Bayern Munich"
+  },
+  {
+    "club": "BVB",
+    "season": 2015,
+    "slug": "BVB-2015",
+    "name": "Borussia Dortmund",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2015,
+    "slug": "CHE-2015",
+    "name": "Chelsea"
+  },
+  {
+    "club": "JUV",
+    "season": 2015,
+    "slug": "JUV-2015",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "LEV",
+    "season": 2015,
+    "slug": "LEV-2015",
+    "name": "Bayer Leverkusen"
+  },
+  {
+    "club": "MCI",
+    "season": 2015,
+    "slug": "MCI-2015",
+    "name": "Man City",
+    "rated": false
+  },
+  {
+    "club": "MON",
+    "season": 2015,
+    "slug": "MON-2015",
+    "name": "Monaco",
+    "rated": false
+  },
+  {
+    "club": "POR",
+    "season": 2015,
+    "slug": "POR-2015",
+    "name": "Porto",
+    "rated": false
+  },
+  {
+    "club": "PSG",
+    "season": 2015,
+    "slug": "PSG-2015",
+    "name": "Paris SG",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2015,
+    "slug": "RMA-2015",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "S04",
+    "season": 2015,
+    "slug": "S04-2015",
+    "name": "Schalke 04"
+  },
+  {
+    "club": "SHD",
+    "season": 2015,
+    "slug": "SHD-2015",
+    "name": "Shakhtar Donetsk",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2016,
+    "slug": "ARS-2016",
+    "name": "Arsenal"
+  },
+  {
+    "club": "ATM",
+    "season": 2016,
+    "slug": "ATM-2016",
+    "name": "Atlético Madrid",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2016,
+    "slug": "BAR-2016",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2016,
+    "slug": "BAY-2016",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "BEN",
+    "season": 2016,
+    "slug": "BEN-2016",
+    "name": "Benfica",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2016,
+    "slug": "CHE-2016",
+    "name": "Chelsea"
+  },
+  {
+    "club": "DYN",
+    "season": 2016,
+    "slug": "DYN-2016",
+    "name": "Dynamo Kyiv",
+    "rated": false
+  },
+  {
+    "club": "JUV",
+    "season": 2016,
+    "slug": "JUV-2016",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "KG",
+    "season": 2016,
+    "slug": "KG-2016",
+    "name": "KAA Gent",
+    "rated": false
+  },
+  {
+    "club": "MCI",
+    "season": 2016,
+    "slug": "MCI-2016",
+    "name": "Man City"
+  },
+  {
+    "club": "PSG",
+    "season": 2016,
+    "slug": "PSG-2016",
+    "name": "Paris SG"
+  },
+  {
+    "club": "PSV",
+    "season": 2016,
+    "slug": "PSV-2016",
+    "name": "PSV"
+  },
+  {
+    "club": "RMA",
+    "season": 2016,
+    "slug": "RMA-2016",
+    "name": "Real Madrid"
+  },
+  {
+    "club": "ROM",
+    "season": 2016,
+    "slug": "ROM-2016",
+    "name": "Roma",
+    "rated": false
+  },
+  {
+    "club": "WOB",
+    "season": 2016,
+    "slug": "WOB-2016",
+    "name": "Wolfsburg"
+  },
+  {
+    "club": "ZEN",
+    "season": 2016,
+    "slug": "ZEN-2016",
+    "name": "Zenit",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2017,
+    "slug": "ARS-2017",
+    "name": "Arsenal"
+  },
+  {
+    "club": "ATM",
+    "season": 2017,
+    "slug": "ATM-2017",
+    "name": "Atlético Madrid",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2017,
+    "slug": "BAR-2017",
+    "name": "Barcelona"
+  },
+  {
+    "club": "BAY",
+    "season": 2017,
+    "slug": "BAY-2017",
+    "name": "Bayern Munich"
+  },
+  {
+    "club": "BEN",
+    "season": 2017,
+    "slug": "BEN-2017",
+    "name": "Benfica",
+    "rated": false
+  },
+  {
+    "club": "BVB",
+    "season": 2017,
+    "slug": "BVB-2017",
+    "name": "Borussia Dortmund"
+  },
+  {
+    "club": "JUV",
+    "season": 2017,
+    "slug": "JUV-2017",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "LEI",
+    "season": 2017,
+    "slug": "LEI-2017",
+    "name": "Leicester City",
+    "rated": false
+  },
+  {
+    "club": "LEV",
+    "season": 2017,
+    "slug": "LEV-2017",
+    "name": "Bayer Leverkusen",
+    "rated": false
+  },
+  {
+    "club": "MCI",
+    "season": 2017,
+    "slug": "MCI-2017",
+    "name": "Man City",
+    "rated": false
+  },
+  {
+    "club": "MON",
+    "season": 2017,
+    "slug": "MON-2017",
+    "name": "Monaco",
+    "rated": false
+  },
+  {
+    "club": "NAP",
+    "season": 2017,
+    "slug": "NAP-2017",
+    "name": "Napoli",
+    "rated": false
+  },
+  {
+    "club": "POR",
+    "season": 2017,
+    "slug": "POR-2017",
+    "name": "Porto",
+    "rated": false
+  },
+  {
+    "club": "PSG",
+    "season": 2017,
+    "slug": "PSG-2017",
+    "name": "Paris SG",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2017,
+    "slug": "RMA-2017",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "SEV",
+    "season": 2017,
+    "slug": "SEV-2017",
+    "name": "Sevilla",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2018,
+    "slug": "BAR-2018",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAS",
+    "season": 2018,
+    "slug": "BAS-2018",
+    "name": "Basel",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2018,
+    "slug": "BAY-2018",
+    "name": "Bayern Munich"
+  },
+  {
+    "club": "BES",
+    "season": 2018,
+    "slug": "BES-2018",
+    "name": "Beşiktaş",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2018,
+    "slug": "CHE-2018",
+    "name": "Chelsea"
+  },
+  {
+    "club": "JUV",
+    "season": 2018,
+    "slug": "JUV-2018",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "LIV",
+    "season": 2018,
+    "slug": "LIV-2018",
+    "name": "Liverpool"
+  },
+  {
+    "club": "MCI",
+    "season": 2018,
+    "slug": "MCI-2018",
+    "name": "Man City"
+  },
+  {
+    "club": "MUN",
+    "season": 2018,
+    "slug": "MUN-2018",
+    "name": "Man United"
+  },
+  {
+    "club": "POR",
+    "season": 2018,
+    "slug": "POR-2018",
+    "name": "Porto",
+    "rated": false
+  },
+  {
+    "club": "PSG",
+    "season": 2018,
+    "slug": "PSG-2018",
+    "name": "Paris SG"
+  },
+  {
+    "club": "RMA",
+    "season": 2018,
+    "slug": "RMA-2018",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "ROM",
+    "season": 2018,
+    "slug": "ROM-2018",
+    "name": "Roma",
+    "rated": false
+  },
+  {
+    "club": "SEV",
+    "season": 2018,
+    "slug": "SEV-2018",
+    "name": "Sevilla",
+    "rated": false
+  },
+  {
+    "club": "SHD",
+    "season": 2018,
+    "slug": "SHD-2018",
+    "name": "Shakhtar Donetsk",
+    "rated": false
+  },
+  {
+    "club": "TOT",
+    "season": 2018,
+    "slug": "TOT-2018",
+    "name": "Tottenham",
+    "rated": false
+  },
+  {
+    "club": "AJA",
+    "season": 2019,
+    "slug": "AJA-2019",
+    "name": "Ajax",
+    "rated": false
+  },
+  {
+    "club": "ATM",
+    "season": 2019,
+    "slug": "ATM-2019",
+    "name": "Atlético Madrid",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2019,
+    "slug": "BAR-2019",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2019,
+    "slug": "BAY-2019",
+    "name": "Bayern Munich"
+  },
+  {
+    "club": "BVB",
+    "season": 2019,
+    "slug": "BVB-2019",
+    "name": "Borussia Dortmund",
+    "rated": false
+  },
+  {
+    "club": "JUV",
+    "season": 2019,
+    "slug": "JUV-2019",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "LIV",
+    "season": 2019,
+    "slug": "LIV-2019",
+    "name": "Liverpool",
+    "rated": false
+  },
+  {
+    "club": "LYO",
+    "season": 2019,
+    "slug": "LYO-2019",
+    "name": "Lyon",
+    "rated": false
+  },
+  {
+    "club": "MCI",
+    "season": 2019,
+    "slug": "MCI-2019",
+    "name": "Man City",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 2019,
+    "slug": "MUN-2019",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "POR",
+    "season": 2019,
+    "slug": "POR-2019",
+    "name": "Porto",
+    "rated": false
+  },
+  {
+    "club": "PSG",
+    "season": 2019,
+    "slug": "PSG-2019",
+    "name": "Paris SG",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2019,
+    "slug": "RMA-2019",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "ROM",
+    "season": 2019,
+    "slug": "ROM-2019",
+    "name": "Roma",
+    "rated": false
+  },
+  {
+    "club": "S04",
+    "season": 2019,
+    "slug": "S04-2019",
+    "name": "Schalke 04",
+    "rated": false
+  },
+  {
+    "club": "TOT",
+    "season": 2019,
+    "slug": "TOT-2019",
+    "name": "Tottenham",
+    "rated": false
+  },
+  {
+    "club": "ATA",
+    "season": 2020,
+    "slug": "ATA-2020",
+    "name": "Atalanta",
+    "rated": false
+  },
+  {
+    "club": "ATM",
+    "season": 2020,
+    "slug": "ATM-2020",
+    "name": "Atlético Madrid",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2020,
+    "slug": "BAR-2020",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2020,
+    "slug": "BAY-2020",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "BVB",
+    "season": 2020,
+    "slug": "BVB-2020",
+    "name": "Borussia Dortmund",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2020,
+    "slug": "CHE-2020",
+    "name": "Chelsea",
+    "rated": false
+  },
+  {
+    "club": "JUV",
+    "season": 2020,
+    "slug": "JUV-2020",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "LIV",
+    "season": 2020,
+    "slug": "LIV-2020",
+    "name": "Liverpool",
+    "rated": false
+  },
+  {
+    "club": "LYO",
+    "season": 2020,
+    "slug": "LYO-2020",
+    "name": "Lyon",
+    "rated": false
+  },
+  {
+    "club": "MCI",
+    "season": 2020,
+    "slug": "MCI-2020",
+    "name": "Man City",
+    "rated": false
+  },
+  {
+    "club": "NAP",
+    "season": 2020,
+    "slug": "NAP-2020",
+    "name": "Napoli",
+    "rated": false
+  },
+  {
+    "club": "PSG",
+    "season": 2020,
+    "slug": "PSG-2020",
+    "name": "Paris SG",
+    "rated": false
+  },
+  {
+    "club": "RBL",
+    "season": 2020,
+    "slug": "RBL-2020",
+    "name": "RB Leipzig",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2020,
+    "slug": "RMA-2020",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "TOT",
+    "season": 2020,
+    "slug": "TOT-2020",
+    "name": "Tottenham",
+    "rated": false
+  },
+  {
+    "club": "VAL",
+    "season": 2020,
+    "slug": "VAL-2020",
+    "name": "Valencia",
+    "rated": false
+  },
+  {
+    "club": "ATA",
+    "season": 2021,
+    "slug": "ATA-2021",
+    "name": "Atalanta",
+    "rated": false
+  },
+  {
+    "club": "ATM",
+    "season": 2021,
+    "slug": "ATM-2021",
+    "name": "Atlético Madrid",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2021,
+    "slug": "BAR-2021",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2021,
+    "slug": "BAY-2021",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "BMG",
+    "season": 2021,
+    "slug": "BMG-2021",
+    "name": "Mönchengladbach",
+    "rated": false
+  },
+  {
+    "club": "BVB",
+    "season": 2021,
+    "slug": "BVB-2021",
+    "name": "Borussia Dortmund",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2021,
+    "slug": "CHE-2021",
+    "name": "Chelsea",
+    "rated": false
+  },
+  {
+    "club": "JUV",
+    "season": 2021,
+    "slug": "JUV-2021",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "LIV",
+    "season": 2021,
+    "slug": "LIV-2021",
+    "name": "Liverpool",
+    "rated": false
+  },
+  {
+    "club": "MCI",
+    "season": 2021,
+    "slug": "MCI-2021",
+    "name": "Man City",
+    "rated": false
+  },
+  {
+    "club": "POR",
+    "season": 2021,
+    "slug": "POR-2021",
+    "name": "Porto",
+    "rated": false
+  },
+  {
+    "club": "PSG",
+    "season": 2021,
+    "slug": "PSG-2021",
+    "name": "Paris SG",
+    "rated": false
+  },
+  {
+    "club": "RBL",
+    "season": 2021,
+    "slug": "RBL-2021",
+    "name": "RB Leipzig",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2021,
+    "slug": "RMA-2021",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "ROM",
+    "season": 2021,
+    "slug": "ROM-2021",
+    "name": "Roma",
+    "rated": false
+  },
+  {
+    "club": "SEV",
+    "season": 2021,
+    "slug": "SEV-2021",
+    "name": "Sevilla",
+    "rated": false
+  },
+  {
+    "club": "AJA",
+    "season": 2022,
+    "slug": "AJA-2022",
+    "name": "Ajax",
+    "rated": false
+  },
+  {
+    "club": "ATM",
+    "season": 2022,
+    "slug": "ATM-2022",
+    "name": "Atlético Madrid",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2022,
+    "slug": "BAY-2022",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "BEN",
+    "season": 2022,
+    "slug": "BEN-2022",
+    "name": "Benfica",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2022,
+    "slug": "CHE-2022",
+    "name": "Chelsea",
+    "rated": false
+  },
+  {
+    "club": "INT",
+    "season": 2022,
+    "slug": "INT-2022",
+    "name": "Inter",
+    "rated": false
+  },
+  {
+    "club": "JUV",
+    "season": 2022,
+    "slug": "JUV-2022",
+    "name": "Juventus",
+    "rated": false
+  },
+  {
+    "club": "LIL",
+    "season": 2022,
+    "slug": "LIL-2022",
+    "name": "Lille",
+    "rated": false
+  },
+  {
+    "club": "LIV",
+    "season": 2022,
+    "slug": "LIV-2022",
+    "name": "Liverpool",
+    "rated": false
+  },
+  {
+    "club": "MCI",
+    "season": 2022,
+    "slug": "MCI-2022",
+    "name": "Man City",
+    "rated": false
+  },
+  {
+    "club": "MUN",
+    "season": 2022,
+    "slug": "MUN-2022",
+    "name": "Man United",
+    "rated": false
+  },
+  {
+    "club": "PSG",
+    "season": 2022,
+    "slug": "PSG-2022",
+    "name": "Paris SG",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2022,
+    "slug": "RMA-2022",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "SAL",
+    "season": 2022,
+    "slug": "SAL-2022",
+    "name": "Red Bull Salzburg",
+    "rated": false
+  },
+  {
+    "club": "SCP",
+    "season": 2022,
+    "slug": "SCP-2022",
+    "name": "Sporting CP",
+    "rated": false
+  },
+  {
+    "club": "VIL",
+    "season": 2022,
+    "slug": "VIL-2022",
+    "name": "Villarreal",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2023,
+    "slug": "BAY-2023",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "BEN",
+    "season": 2023,
+    "slug": "BEN-2023",
+    "name": "Benfica",
+    "rated": false
+  },
+  {
+    "club": "BRU",
+    "season": 2023,
+    "slug": "BRU-2023",
+    "name": "Club Brugge",
+    "rated": false
+  },
+  {
+    "club": "BVB",
+    "season": 2023,
+    "slug": "BVB-2023",
+    "name": "Borussia Dortmund",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2023,
+    "slug": "CHE-2023",
+    "name": "Chelsea",
+    "rated": false
+  },
+  {
+    "club": "EF",
+    "season": 2023,
+    "slug": "EF-2023",
+    "name": "Eintracht Frankfurt",
+    "rated": false
+  },
+  {
+    "club": "INT",
+    "season": 2023,
+    "slug": "INT-2023",
+    "name": "Inter",
+    "rated": false
+  },
+  {
+    "club": "LIV",
+    "season": 2023,
+    "slug": "LIV-2023",
+    "name": "Liverpool",
+    "rated": false
+  },
+  {
+    "club": "MCI",
+    "season": 2023,
+    "slug": "MCI-2023",
+    "name": "Man City",
+    "rated": false
+  },
+  {
+    "club": "MIL",
+    "season": 2023,
+    "slug": "MIL-2023",
+    "name": "AC Milan",
+    "rated": false
+  },
+  {
+    "club": "NAP",
+    "season": 2023,
+    "slug": "NAP-2023",
+    "name": "Napoli",
+    "rated": false
+  },
+  {
+    "club": "POR",
+    "season": 2023,
+    "slug": "POR-2023",
+    "name": "Porto",
+    "rated": false
+  },
+  {
+    "club": "PSG",
+    "season": 2023,
+    "slug": "PSG-2023",
+    "name": "Paris SG",
+    "rated": false
+  },
+  {
+    "club": "RBL",
+    "season": 2023,
+    "slug": "RBL-2023",
+    "name": "RB Leipzig",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2023,
+    "slug": "RMA-2023",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "TOT",
+    "season": 2023,
+    "slug": "TOT-2023",
+    "name": "Tottenham",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2024,
+    "slug": "ARS-2024",
+    "name": "Arsenal",
+    "rated": false
+  },
+  {
+    "club": "ATM",
+    "season": 2024,
+    "slug": "ATM-2024",
+    "name": "Atlético Madrid",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2024,
+    "slug": "BAR-2024",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2024,
+    "slug": "BAY-2024",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "BVB",
+    "season": 2024,
+    "slug": "BVB-2024",
+    "name": "Borussia Dortmund",
+    "rated": false
+  },
+  {
+    "club": "INT",
+    "season": 2024,
+    "slug": "INT-2024",
+    "name": "Inter",
+    "rated": false
+  },
+  {
+    "club": "KOB",
+    "season": 2024,
+    "slug": "KOB-2024",
+    "name": "FC Copenhagen",
+    "rated": false
+  },
+  {
+    "club": "LAZ",
+    "season": 2024,
+    "slug": "LAZ-2024",
+    "name": "Lazio",
+    "rated": false
+  },
+  {
+    "club": "MCI",
+    "season": 2024,
+    "slug": "MCI-2024",
+    "name": "Man City",
+    "rated": false
+  },
+  {
+    "club": "NAP",
+    "season": 2024,
+    "slug": "NAP-2024",
+    "name": "Napoli",
+    "rated": false
+  },
+  {
+    "club": "POR",
+    "season": 2024,
+    "slug": "POR-2024",
+    "name": "Porto",
+    "rated": false
+  },
+  {
+    "club": "PSG",
+    "season": 2024,
+    "slug": "PSG-2024",
+    "name": "Paris SG",
+    "rated": false
+  },
+  {
+    "club": "PSV",
+    "season": 2024,
+    "slug": "PSV-2024",
+    "name": "PSV",
+    "rated": false
+  },
+  {
+    "club": "RBL",
+    "season": 2024,
+    "slug": "RBL-2024",
+    "name": "RB Leipzig",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2024,
+    "slug": "RMA-2024",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "RSO",
+    "season": 2024,
+    "slug": "RSO-2024",
+    "name": "Real Sociedad",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2025,
+    "slug": "ARS-2025",
+    "name": "Arsenal",
+    "rated": false
+  },
+  {
+    "club": "ATM",
+    "season": 2025,
+    "slug": "ATM-2025",
+    "name": "Atlético Madrid",
+    "rated": false
+  },
+  {
+    "club": "AVL",
+    "season": 2025,
+    "slug": "AVL-2025",
+    "name": "Aston Villa",
+    "rated": false
+  },
+  {
+    "club": "BAR",
+    "season": 2025,
+    "slug": "BAR-2025",
+    "name": "Barcelona",
+    "rated": false
+  },
+  {
+    "club": "BAY",
+    "season": 2025,
+    "slug": "BAY-2025",
+    "name": "Bayern Munich",
+    "rated": false
+  },
+  {
+    "club": "BEN",
+    "season": 2025,
+    "slug": "BEN-2025",
+    "name": "Benfica",
+    "rated": false
+  },
+  {
+    "club": "BRU",
+    "season": 2025,
+    "slug": "BRU-2025",
+    "name": "Club Brugge",
+    "rated": false
+  },
+  {
+    "club": "BVB",
+    "season": 2025,
+    "slug": "BVB-2025",
+    "name": "Borussia Dortmund",
+    "rated": false
+  },
+  {
+    "club": "FEY",
+    "season": 2025,
+    "slug": "FEY-2025",
+    "name": "Feyenoord",
+    "rated": false
+  },
+  {
+    "club": "INT",
+    "season": 2025,
+    "slug": "INT-2025",
+    "name": "Inter",
+    "rated": false
+  },
+  {
+    "club": "LEV",
+    "season": 2025,
+    "slug": "LEV-2025",
+    "name": "Bayer Leverkusen",
+    "rated": false
+  },
+  {
+    "club": "LIL",
+    "season": 2025,
+    "slug": "LIL-2025",
+    "name": "Lille",
+    "rated": false
+  },
+  {
+    "club": "LIV",
+    "season": 2025,
+    "slug": "LIV-2025",
+    "name": "Liverpool",
+    "rated": false
+  },
+  {
+    "club": "PSG",
+    "season": 2025,
+    "slug": "PSG-2025",
+    "name": "Paris SG",
+    "rated": false
+  },
+  {
+    "club": "PSV",
+    "season": 2025,
+    "slug": "PSV-2025",
+    "name": "PSV",
+    "rated": false
+  },
+  {
+    "club": "RMA",
+    "season": 2025,
+    "slug": "RMA-2025",
+    "name": "Real Madrid",
+    "rated": false
+  },
+  {
+    "club": "ARS",
+    "season": 2026,
+    "slug": "ARS-2026",
+    "name": "Arsenal"
+  },
+  {
+    "club": "ATA",
+    "season": 2026,
+    "slug": "ATA-2026",
+    "name": "Atalanta"
+  },
+  {
+    "club": "ATM",
+    "season": 2026,
+    "slug": "ATM-2026",
+    "name": "Atlético Madrid"
+  },
+  {
+    "club": "BAR",
+    "season": 2026,
+    "slug": "BAR-2026",
+    "name": "Barcelona"
+  },
+  {
+    "club": "BAY",
+    "season": 2026,
+    "slug": "BAY-2026",
+    "name": "Bayern Munich"
+  },
+  {
+    "club": "BOD",
+    "season": 2026,
+    "slug": "BOD-2026",
+    "name": "Bodø/Glimt",
+    "rated": false
+  },
+  {
+    "club": "CHE",
+    "season": 2026,
+    "slug": "CHE-2026",
+    "name": "Chelsea"
+  },
+  {
+    "club": "GAL",
+    "season": 2026,
+    "slug": "GAL-2026",
+    "name": "Galatasaray",
+    "rated": false
+  },
+  {
+    "club": "LEV",
+    "season": 2026,
+    "slug": "LEV-2026",
+    "name": "Bayer Leverkusen"
+  },
+  {
+    "club": "LIV",
+    "season": 2026,
+    "slug": "LIV-2026",
+    "name": "Liverpool"
+  },
+  {
+    "club": "MCI",
+    "season": 2026,
+    "slug": "MCI-2026",
+    "name": "Man City"
+  },
+  {
+    "club": "NEW",
+    "season": 2026,
+    "slug": "NEW-2026",
+    "name": "Newcastle",
+    "rated": false
+  },
+  {
+    "club": "PSG",
+    "season": 2026,
+    "slug": "PSG-2026",
+    "name": "Paris SG"
+  },
+  {
+    "club": "RMA",
+    "season": 2026,
+    "slug": "RMA-2026",
+    "name": "Real Madrid"
+  },
+  {
+    "club": "SCP",
+    "season": 2026,
+    "slug": "SCP-2026",
+    "name": "Sporting CP"
+  },
+  {
+    "club": "TOT",
+    "season": 2026,
+    "slug": "TOT-2026",
+    "name": "Tottenham",
+    "rated": false
+  }
+]

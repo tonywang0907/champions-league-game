@@ -1,0 +1,626 @@
+{
+  "club": "FEY",
+  "season": 2025,
+  "name": "Feyenoord",
+  "squad": [
+    {
+      "playerId": "justin-bijlow-315121",
+      "name": "Justin Bijlow",
+      "club": "FEY",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "plamen-andreev-859218",
+      "name": "Plamen Andreev",
+      "club": "FEY",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 21,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "liam-bossin-264176",
+      "name": "Liam Bossin",
+      "club": "FEY",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 39,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€450k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mikki-van-sas-646708",
+      "name": "Mikki van Sas",
+      "club": "FEY",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mannou-berger-746973",
+      "name": "Mannou Berger",
+      "club": "FEY",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ismail-ka-886797",
+      "name": "Ismail Ka",
+      "club": "FEY",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gernot-trauner-59145",
+      "name": "Gernot Trauner",
+      "club": "FEY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jeyland-mitchell-856068",
+      "name": "Jeyland Mitchell",
+      "club": "FEY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "neraysho-kasanwirjo-503640",
+      "name": "Neraysho Kasanwirjo",
+      "club": "FEY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "djomar-giersthove-745623",
+      "name": "Djomar Giersthove",
+      "club": "FEY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jan-plug-745625",
+      "name": "Jan Plug",
+      "club": "FEY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "quilindschy-hartman-514285",
+      "name": "Quilindschy Hartman",
+      "club": "FEY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hugo-bueno-698678",
+      "name": "Hugo Bueno",
+      "club": "FEY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gijs-smal-374212",
+      "name": "Gijs Smal",
+      "club": "FEY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcos-lopez-432175",
+      "name": "Marcos López",
+      "club": "FEY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lutsharel-geertruida-420210",
+      "name": "Lutsharel Geertruida",
+      "club": "FEY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "givairo-read-997903",
+      "name": "Givairo Read",
+      "club": "FEY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jordan-lotomba-313094",
+      "name": "Jordan Lotomba",
+      "club": "FEY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 30,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcus-pedersen-583404",
+      "name": "Marcus Pedersen",
+      "club": "FEY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "in-beom-hwang-365394",
+      "name": "In-beom Hwang",
+      "club": "FEY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ramiz-zerrouki-416660",
+      "name": "Ramiz Zerrouki",
+      "club": "FEY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oussama-targhalline-667965",
+      "name": "Oussama Targhalline",
+      "club": "FEY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thijs-kraaijeveld-987370",
+      "name": "Thijs Kraaijeveld",
+      "club": "FEY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gjivai-zechiel-571149",
+      "name": "Gjivai Zechiël",
+      "club": "FEY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "calvin-stengs-409344",
+      "name": "Calvin Stengs",
+      "club": "FEY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luka-ivanusec-387105",
+      "name": "Luka Ivanušec",
+      "club": "FEY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ondrej-lingr-321195",
+      "name": "Ondrej Lingr",
+      "club": "FEY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "chris-kevin-nadje-1057565",
+      "name": "Chris-Kévin Nadje",
+      "club": "FEY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "shiloh-t-zand-595247",
+      "name": "Shiloh 't Zand",
+      "club": "FEY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tobias-van-den-elshout-1087982",
+      "name": "Tobias van den Elshout",
+      "club": "FEY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "igor-paixao-653610",
+      "name": "Igor Paixão",
+      "club": "FEY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 14,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ibrahim-osman-1110406",
+      "name": "Ibrahim Osman",
+      "club": "FEY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 38,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "leo-sauer-710886",
+      "name": "Leo Sauer",
+      "club": "FEY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 33,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aymen-sliti-775257",
+      "name": "Aymen Sliti",
+      "club": "FEY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 57,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "anis-hadj-moussa-917911",
+      "name": "Anis Hadj Moussa",
+      "club": "FEY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 23,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "santiago-gimenez-552955",
+      "name": "Santiago Gimenez",
+      "club": "FEY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ayase-ueda-589128",
+      "name": "Ayase Ueda",
+      "club": "FEY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "julian-carranza-491707",
+      "name": "Julián Carranza",
+      "club": "FEY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stephano-carrillo-955224",
+      "name": "Stéphano Carrillo",
+      "club": "FEY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

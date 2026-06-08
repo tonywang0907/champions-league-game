@@ -1,0 +1,482 @@
+{
+  "club": "LIV",
+  "season": 2025,
+  "name": "Liverpool",
+  "squad": [
+    {
+      "playerId": "alisson-105470",
+      "name": "Alisson",
+      "club": "LIV",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 7.14,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "caoimhin-kelleher-340918",
+      "name": "Caoimhín Kelleher",
+      "club": "LIV",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 62,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "harvey-davies-706815",
+      "name": "Harvey Davies",
+      "club": "LIV",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 95,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ibrahima-konate-357119",
+      "name": "Ibrahima Konaté",
+      "club": "LIV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 7.12,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "joe-gomez-256178",
+      "name": "Joe Gomez",
+      "club": "LIV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jarell-quansah-632349",
+      "name": "Jarell Quansah",
+      "club": "LIV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 78,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "amara-nallo-1108049",
+      "name": "Amara Nallo",
+      "club": "LIV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "konstantinos-tsimikas-338070",
+      "name": "Konstantinos Tsimikas",
+      "club": "LIV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrew-robertson-234803",
+      "name": "Andrew Robertson",
+      "club": "LIV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 26,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 6.84,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "james-norris-618495",
+      "name": "James Norris",
+      "club": "LIV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "trent-alexander-arnold-314353",
+      "name": "Trent Alexander-Arnold",
+      "club": "LIV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 11,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€75.00m",
+      "rawRating": 7.38,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "isaac-mabaya-670843",
+      "name": "Isaac Mabaya",
+      "club": "LIV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ryan-gravenberch-478573",
+      "name": "Ryan Gravenberch",
+      "club": "LIV",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€75.00m",
+      "rawRating": 7.29,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "wataru-endo-146310",
+      "name": "Wataru Endo",
+      "club": "LIV",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "james-mcconnell-845289",
+      "name": "James McConnell",
+      "club": "LIV",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexis-mac-allister-534033",
+      "name": "Alexis Mac Allister",
+      "club": "LIV",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€100.00m",
+      "rawRating": 7.38,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "curtis-jones-433188",
+      "name": "Curtis Jones",
+      "club": "LIV",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 6.75,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "trey-nyoni-1045123",
+      "name": "Trey Nyoni",
+      "club": "LIV",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dominik-szoboszlai-451276",
+      "name": "Dominik Szoboszlai",
+      "club": "LIV",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 7.18,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "harvey-elliott-565822",
+      "name": "Harvey Elliott",
+      "club": "LIV",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luis-diaz-480692",
+      "name": "Luis Díaz",
+      "club": "LIV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 7.37,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "cody-gakpo-434675",
+      "name": "Cody Gakpo",
+      "club": "LIV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 18,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 7.11,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "diogo-jota-340950",
+      "name": "Diogo Jota",
+      "club": "LIV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 6.74,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "trent-kone-doherty-944140",
+      "name": "Trent Kone-Doherty",
+      "club": "LIV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 24,
+      "force": 82,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rio-ngumoha-1108466",
+      "name": "Rio Ngumoha",
+      "club": "LIV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 25,
+      "force": 82,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mohamed-salah-148455",
+      "name": "Mohamed Salah",
+      "club": "LIV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€50.00m",
+      "rawRating": 8,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "federico-chiesa-341092",
+      "name": "Federico Chiesa",
+      "club": "LIV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ranel-young-1038173",
+      "name": "Ranel Young",
+      "club": "LIV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 28,
+      "force": 82,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kieran-morrison-1055345",
+      "name": "Kieran Morrison",
+      "club": "LIV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 29,
+      "force": 82,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jayden-danns-939290",
+      "name": "Jayden Danns",
+      "club": "LIV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

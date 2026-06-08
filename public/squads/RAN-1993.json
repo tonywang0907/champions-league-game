@@ -1,0 +1,442 @@
+{
+  "club": "RAN",
+  "season": 1993,
+  "name": "Rangers",
+  "squad": [
+    {
+      "playerId": "andy-goram-101123",
+      "name": "Andy Goram",
+      "club": "RAN",
+      "season": 1993,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ally-maxwell-179177",
+      "name": "Ally Maxwell",
+      "club": "RAN",
+      "season": 1993,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steven-pressley-12604",
+      "name": "Steven Pressley",
+      "club": "RAN",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "brian-reid-14808",
+      "name": "Brian Reid",
+      "club": "RAN",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oleg-kuznetsov-101021",
+      "name": "Oleg Kuznetsov",
+      "club": "RAN",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "richard-gough-101124",
+      "name": "Richard Gough",
+      "club": "RAN",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dave-mcpherson-101131",
+      "name": "Dave McPherson",
+      "club": "RAN",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "scott-nisbet-131496",
+      "name": "Scott Nisbet",
+      "club": "RAN",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-brown-170369",
+      "name": "John Brown",
+      "club": "RAN",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "davie-robertson-107180",
+      "name": "Davie Robertson",
+      "club": "RAN",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gary-stevens-101384",
+      "name": "Gary Stevens",
+      "club": "RAN",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 11,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "neil-murray-14656",
+      "name": "Neil Murray",
+      "club": "RAN",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ian-ferguson-87164",
+      "name": "Ian Ferguson",
+      "club": "RAN",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lee-robertson-104879",
+      "name": "Lee Robertson",
+      "club": "RAN",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nigel-spackman-175584",
+      "name": "Nigel Spackman",
+      "club": "RAN",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stephen-watson-1234834",
+      "name": "Stephen Watson",
+      "club": "RAN",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stuart-mccall-13529",
+      "name": "Stuart McCall",
+      "club": "RAN",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oleksiy-mykhaylychenko-101040",
+      "name": "Oleksiy Mykhaylychenko",
+      "club": "RAN",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sandy-robertson-180246",
+      "name": "Sandy Robertson",
+      "club": "RAN",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "trevor-steven-101328",
+      "name": "Trevor Steven",
+      "club": "RAN",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 20,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ian-durrant-170374",
+      "name": "Ian Durrant",
+      "club": "RAN",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-hagen-14600",
+      "name": "David Hagen",
+      "club": "RAN",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pieter-huistra-152371",
+      "name": "Pieter Huistra",
+      "club": "RAN",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dale-gordon-182832",
+      "name": "Dale Gordon",
+      "club": "RAN",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gary-mcswegan-12734",
+      "name": "Gary McSwegan",
+      "club": "RAN",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ally-mccoist-101126",
+      "name": "Ally McCoist",
+      "club": "RAN",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mark-hateley-117192",
+      "name": "Mark Hateley",
+      "club": "RAN",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-rideout-177275",
+      "name": "Paul Rideout",
+      "club": "RAN",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "davie-dodds-180243",
+      "name": "Davie Dodds",
+      "club": "RAN",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

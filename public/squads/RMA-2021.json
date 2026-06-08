@@ -1,0 +1,501 @@
+{
+  "club": "RMA",
+  "season": 2021,
+  "name": "Real Madrid",
+  "squad": [
+    {
+      "playerId": "thibaut-courtois-108390",
+      "name": "Thibaut Courtois",
+      "club": "RMA",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€60.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andriy-lunin-404839",
+      "name": "Andriy Lunin",
+      "club": "RMA",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-altube-549069",
+      "name": "Diego Altube",
+      "club": "RMA",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luis-lopez-623525",
+      "name": "Luis López",
+      "club": "RMA",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lucas-canizares-568154",
+      "name": "Lucas Cañizares",
+      "club": "RMA",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 42,
+      "force": 67,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raphael-varane-164770",
+      "name": "Raphaël Varane",
+      "club": "RMA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-ramos-25557",
+      "name": "Sergio Ramos",
+      "club": "RMA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€10.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nacho-fernandez-58884",
+      "name": "Nacho Fernández",
+      "club": "RMA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "victor-chust-495625",
+      "name": "Víctor Chust",
+      "club": "RMA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pablo-ramon-629511",
+      "name": "Pablo Ramón",
+      "club": "RMA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 39,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcelo-44501",
+      "name": "Marcelo",
+      "club": "RMA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "miguel-gutierrez-525299",
+      "name": "Miguel Gutiérrez",
+      "club": "RMA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 35,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-vazquez-221316",
+      "name": "Lucas Vázquez",
+      "club": "RMA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marvin-park-603940",
+      "name": "Marvin Park",
+      "club": "RMA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 28,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-santos-537759",
+      "name": "Sergio Santos",
+      "club": "RMA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 40,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "casemiro-16306",
+      "name": "Casemiro",
+      "club": "RMA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-blanco-495621",
+      "name": "Antonio Blanco",
+      "club": "RMA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "federico-valverde-369081",
+      "name": "Federico Valverde",
+      "club": "RMA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€65.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "toni-kroos-31909",
+      "name": "Toni Kroos",
+      "club": "RMA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luka-modric-27992",
+      "name": "Luka Modrić",
+      "club": "RMA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "martin-degaard-316264",
+      "name": "Martin Ødegaard",
+      "club": "RMA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-asensio-296622",
+      "name": "Marco Asensio",
+      "club": "RMA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "isco-85288",
+      "name": "Isco",
+      "club": "RMA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-arribas-537762",
+      "name": "Sergio Arribas",
+      "club": "RMA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eden-hazard-50202",
+      "name": "Eden Hazard",
+      "club": "RMA",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vinicius-junior-371998",
+      "name": "Vinicius Junior",
+      "club": "RMA",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 6.86,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "oscar-aranda-652332",
+      "name": "Óscar Aranda",
+      "club": "RMA",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 43,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luka-jovic-257462",
+      "name": "Luka Jović",
+      "club": "RMA",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "borja-mayoral-298976",
+      "name": "Borja Mayoral",
+      "club": "RMA",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mariano-diaz-225020",
+      "name": "Mariano Díaz",
+      "club": "RMA",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hugo-duro-573775",
+      "name": "Hugo Duro",
+      "club": "RMA",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    }
+  ]
+}

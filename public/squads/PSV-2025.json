@@ -1,0 +1,567 @@
+{
+  "club": "PSV",
+  "season": 2025,
+  "name": "PSV",
+  "squad": [
+    {
+      "playerId": "walter-benitez-296802",
+      "name": "Walter Benítez",
+      "club": "PSV",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 6.79,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "joel-drommel-333640",
+      "name": "Joël Drommel",
+      "club": "PSV",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "niek-schiks-723005",
+      "name": "Niek Schiks",
+      "club": "PSV",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tijn-smolenaars-720805",
+      "name": "Tijn Smolenaars",
+      "club": "PSV",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ryan-flamingo-586429",
+      "name": "Ryan Flamingo",
+      "club": "PSV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 7.16,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "olivier-boscagli-318508",
+      "name": "Olivier Boscagli",
+      "club": "PSV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 7.71,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "adamo-nagalo-800976",
+      "name": "Adamo Nagalo",
+      "club": "PSV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 39,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "armando-obispo-339337",
+      "name": "Armando Obispo",
+      "club": "PSV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "wessel-kuhn-942070",
+      "name": "Wessel Kuhn",
+      "club": "PSV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emmanuel-van-de-blaak-738481",
+      "name": "Emmanuel van de Blaak",
+      "club": "PSV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€450k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-bresser-1088684",
+      "name": "Michael Bresser",
+      "club": "PSV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "samuel-gomez-van-hoogen-1024744",
+      "name": "Samuel Gomez Van Hoogen",
+      "club": "PSV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mauro-junior-323910",
+      "name": "Mauro Júnior",
+      "club": "PSV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 7.53,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "tyrell-malacia-339340",
+      "name": "Tyrell Malacia",
+      "club": "PSV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "matteo-dams-654918",
+      "name": "Matteo Dams",
+      "club": "PSV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergino-dest-361104",
+      "name": "Sergiño Dest",
+      "club": "PSV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jordan-teze-364245",
+      "name": "Jordan Teze",
+      "club": "PSV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rick-karsdorp-205006",
+      "name": "Rick Karsdorp",
+      "club": "PSV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "richard-ledezma-575367",
+      "name": "Richard Ledezma",
+      "club": "PSV",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 37,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 7.21,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "joey-veerman-408574",
+      "name": "Joey Veerman",
+      "club": "PSV",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 7.55,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "tygo-land-816974",
+      "name": "Tygo Land",
+      "club": "PSV",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "malik-tillman-467437",
+      "name": "Malik Tillman",
+      "club": "PSV",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 7.74,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "ismael-saibari-702869",
+      "name": "Ismael Saibari",
+      "club": "PSV",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€27.00m",
+      "rawRating": 7.47,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "guus-til-372267",
+      "name": "Guus Til",
+      "club": "PSV",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 7.2,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "isaac-babadi-813437",
+      "name": "Isaac Babadi",
+      "club": "PSV",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "noa-lang-339332",
+      "name": "Noa Lang",
+      "club": "PSV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 7.69,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "hirving-lozano-316889",
+      "name": "Hirving Lozano",
+      "club": "PSV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 27,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "couhaib-driouech-593837",
+      "name": "Couhaib Driouech",
+      "club": "PSV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivan-perisic-42460",
+      "name": "Ivan Perišić",
+      "club": "PSV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 5,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 7.41,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "johan-bakayoko-565424",
+      "name": "Johan Bakayoko",
+      "club": "PSV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 7.11,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "esmir-bajraktarevic-925862",
+      "name": "Esmir Bajraktarevic",
+      "club": "PSV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tay-abed-921345",
+      "name": "Tay Abed",
+      "club": "PSV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 32,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ricardo-pepi-627207",
+      "name": "Ricardo Pepi",
+      "club": "PSV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 7.16,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "jesper-uneken-746988",
+      "name": "Jesper Uneken",
+      "club": "PSV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lucas-perez-73185",
+      "name": "Lucas Pérez",
+      "club": "PSV",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

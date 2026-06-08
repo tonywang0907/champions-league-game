@@ -1,0 +1,502 @@
+{
+  "club": "CHE",
+  "season": 2000,
+  "name": "Chelsea",
+  "squad": [
+    {
+      "playerId": "kevin-hitchcock-26168",
+      "name": "Kevin Hitchcock",
+      "club": "CHE",
+      "season": 2000,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ed-de-goey-3150",
+      "name": "Ed de Goey",
+      "club": "CHE",
+      "season": 2000,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlo-cudicini-3151",
+      "name": "Carlo Cudicini",
+      "club": "CHE",
+      "season": 2000,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 23,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luca-percassi-300684",
+      "name": "Luca Percassi",
+      "club": "CHE",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frank-leboeuf-5314",
+      "name": "Frank Leboeuf",
+      "club": "CHE",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bernard-lambourde-5580",
+      "name": "Bernard Lambourde",
+      "club": "CHE",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jes-h-gh-102755",
+      "name": "Jes Høgh",
+      "club": "CHE",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcel-desailly-3154",
+      "name": "Marcel Desailly",
+      "club": "CHE",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-terry-3160",
+      "name": "John Terry",
+      "club": "CHE",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emerson-thome-3643",
+      "name": "Émerson Thome",
+      "club": "CHE",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 30,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "celestine-babayaro-3153",
+      "name": "Celestine Babayaro",
+      "club": "CHE",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "graeme-le-saux-3157",
+      "name": "Graeme Le Saux",
+      "club": "CHE",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jon-harley-4014",
+      "name": "Jon Harley",
+      "club": "CHE",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 34,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dan-petrescu-102023",
+      "name": "Dan Petrescu",
+      "club": "CHE",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mario-melchiot-3158",
+      "name": "Mario Melchiot",
+      "club": "CHE",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "albert-ferrer-3152",
+      "name": "Albert Ferrer",
+      "club": "CHE",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "neil-clement-3789",
+      "name": "Neil Clement",
+      "club": "CHE",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 28,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "didier-deschamps-75553",
+      "name": "Didier Deschamps",
+      "club": "CHE",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dennis-wise-4006",
+      "name": "Dennis Wise",
+      "club": "CHE",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-hughes-33494",
+      "name": "Paul Hughes",
+      "club": "CHE",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bjarne-goldbaek-3105",
+      "name": "Bjarne Goldbaek",
+      "club": "CHE",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-di-matteo-103679",
+      "name": "Roberto Di Matteo",
+      "club": "CHE",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jody-morris-3171",
+      "name": "Jody Morris",
+      "club": "CHE",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "samuele-dalla-bona-4291",
+      "name": "Samuele Dalla Bona",
+      "club": "CHE",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-wolleaston-3174",
+      "name": "Robert Wolleaston",
+      "club": "CHE",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gabriele-ambrosetti-3167",
+      "name": "Gabriele Ambrosetti",
+      "club": "CHE",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 18,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gustavo-poyet-3361",
+      "name": "Gustavo Poyet",
+      "club": "CHE",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gianfranco-zola-3177",
+      "name": "Gianfranco Zola",
+      "club": "CHE",
+      "season": 2000,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "george-weah-8542",
+      "name": "George Weah",
+      "club": "CHE",
+      "season": 2000,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "chris-sutton-7453",
+      "name": "Chris Sutton",
+      "club": "CHE",
+      "season": 2000,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tore-andre-flo-3081",
+      "name": "Tore André Flo",
+      "club": "CHE",
+      "season": 2000,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mark-nicholls-107095",
+      "name": "Mark Nicholls",
+      "club": "CHE",
+      "season": 2000,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mikael-forssell-3127",
+      "name": "Mikael Forssell",
+      "club": "CHE",
+      "season": 2000,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

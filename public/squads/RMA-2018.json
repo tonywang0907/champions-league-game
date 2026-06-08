@@ -1,0 +1,470 @@
+{
+  "club": "RMA",
+  "season": 2018,
+  "name": "Real Madrid",
+  "squad": [
+    {
+      "playerId": "keylor-navas-79422",
+      "name": "Keylor Navas",
+      "club": "RMA",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kiko-casilla-27486",
+      "name": "Kiko Casilla",
+      "club": "RMA",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luca-zidane-283489",
+      "name": "Luca Zidane",
+      "club": "RMA",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "moha-ramos-495602",
+      "name": "Moha Ramos",
+      "club": "RMA",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 73,
+      "legend": false,
+      "rawRating": 7.22,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "raphael-varane-164770",
+      "name": "Raphaël Varane",
+      "club": "RMA",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-ramos-25557",
+      "name": "Sergio Ramos",
+      "club": "RMA",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 93,
+      "legend": true,
+      "marketValue": "€45.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nacho-fernandez-58884",
+      "name": "Nacho Fernández",
+      "club": "RMA",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jesus-vallejo-251896",
+      "name": "Jesús Vallejo",
+      "club": "RMA",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manu-hernando-396161",
+      "name": "Manu Hernando",
+      "club": "RMA",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcelo-44501",
+      "name": "Marcelo",
+      "club": "RMA",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "theo-hernandez-339808",
+      "name": "Theo Hernández",
+      "club": "RMA",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luismi-quezada-282428",
+      "name": "Luismi Quezada",
+      "club": "RMA",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 31,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-vazquez-221316",
+      "name": "Lucas Vázquez",
+      "club": "RMA",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcos-llorente-282411",
+      "name": "Marcos Llorente",
+      "club": "RMA",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "achraf-hakimi-398073",
+      "name": "Achraf Hakimi",
+      "club": "RMA",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-tejero-290273",
+      "name": "Álvaro Tejero",
+      "club": "RMA",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "casemiro-16306",
+      "name": "Casemiro",
+      "club": "RMA",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "toni-kroos-31909",
+      "name": "Toni Kroos",
+      "club": "RMA",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€80.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mateo-kovacic-51471",
+      "name": "Mateo Kovacic",
+      "club": "RMA",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luka-modric-27992",
+      "name": "Luka Modrić",
+      "club": "RMA",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dani-ceballos-319745",
+      "name": "Dani Ceballos",
+      "club": "RMA",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jaime-seoane-340867",
+      "name": "Jaime Seoane",
+      "club": "RMA",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-asensio-296622",
+      "name": "Marco Asensio",
+      "club": "RMA",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€75.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "isco-85288",
+      "name": "Isco",
+      "club": "RMA",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€75.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "franchu-458466",
+      "name": "Franchu",
+      "club": "RMA",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cristo-339707",
+      "name": "Cristo",
+      "club": "RMA",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 37,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gareth-bale-39381",
+      "name": "Gareth Bale",
+      "club": "RMA",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€90.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristiano-ronaldo-8198",
+      "name": "Cristiano Ronaldo",
+      "club": "RMA",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 96,
+      "legend": true,
+      "marketValue": "€100.00m",
+      "rawRating": 94,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "borja-mayoral-298976",
+      "name": "Borja Mayoral",
+      "club": "RMA",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    }
+  ]
+}

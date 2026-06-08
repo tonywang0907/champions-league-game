@@ -1,0 +1,562 @@
+{
+  "club": "RMA",
+  "season": 2002,
+  "name": "Real Madrid",
+  "squad": [
+    {
+      "playerId": "diego-arroyo-72803",
+      "name": "Diego Arroyo",
+      "club": "RMA",
+      "season": 2002,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "iker-casillas-3979",
+      "name": "Iker Casillas",
+      "club": "RMA",
+      "season": 2002,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cesar-sanchez-7510",
+      "name": "César Sánchez",
+      "club": "RMA",
+      "season": 2002,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlos-sanchez-7509",
+      "name": "Carlos Sánchez",
+      "club": "RMA",
+      "season": 2002,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 27,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-hierro-7513",
+      "name": "Fernando Hierro",
+      "club": "RMA",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cesar-navas-29056",
+      "name": "César Navas",
+      "club": "RMA",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivan-helguera-7514",
+      "name": "Iván Helguera",
+      "club": "RMA",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aitor-karanka-7619",
+      "name": "Aitor Karanka",
+      "club": "RMA",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "francisco-pavon-7517",
+      "name": "Francisco Pavón",
+      "club": "RMA",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raul-bravo-3771",
+      "name": "Raúl Bravo",
+      "club": "RMA",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 30,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ruben-gonzalez-7519",
+      "name": "Rubén González",
+      "club": "RMA",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-carlos-7518",
+      "name": "Roberto Carlos",
+      "club": "RMA",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michel-salgado-7515",
+      "name": "Míchel Salgado",
+      "club": "RMA",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oscar-minambres-7516",
+      "name": "Óscar Miñambres",
+      "club": "RMA",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "esteban-cambiasso-7520",
+      "name": "Esteban Cambiasso",
+      "club": "RMA",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivan-campo-3274",
+      "name": "Iván Campo",
+      "club": "RMA",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "albert-celades-7521",
+      "name": "Albert Celades",
+      "club": "RMA",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claude-makelele-4182",
+      "name": "Claude Makélélé",
+      "club": "RMA",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "borja-fernandez-7512",
+      "name": "Borja Fernández",
+      "club": "RMA",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "guti-7530",
+      "name": "Guti",
+      "club": "RMA",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "flavio-conceicao-7279",
+      "name": "Flávio Conceição",
+      "club": "RMA",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alberto-rivera-23306",
+      "name": "Alberto Rivera",
+      "club": "RMA",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steve-mcmanaman-3980",
+      "name": "Steve McManaman",
+      "club": "RMA",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "njitap-geremi-3374",
+      "name": "Njitap Geremi",
+      "club": "RMA",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "santiago-solari-7527",
+      "name": "Santiago Solari",
+      "club": "RMA",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-sousa-7820",
+      "name": "David Sousa",
+      "club": "RMA",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zinedine-zidane-3111",
+      "name": "Zinédine Zidane",
+      "club": "RMA",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "savio-7976",
+      "name": "Sávio",
+      "club": "RMA",
+      "season": 2002,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "elvir-baljic-6900",
+      "name": "Elvir Baljic",
+      "club": "RMA",
+      "season": 2002,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 19,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luis-figo-3446",
+      "name": "Luís Figo",
+      "club": "RMA",
+      "season": 2002,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "valdo-7528",
+      "name": "Valdo",
+      "club": "RMA",
+      "season": 2002,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 32,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raul-7349",
+      "name": "Raúl",
+      "club": "RMA",
+      "season": 2002,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pedro-munitis-7864",
+      "name": "Pedro Munitis",
+      "club": "RMA",
+      "season": 2002,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ronaldo-3140",
+      "name": "Ronaldo",
+      "club": "RMA",
+      "season": 2002,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-morientes-7531",
+      "name": "Fernando Morientes",
+      "club": "RMA",
+      "season": 2002,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlos-aranda-7841",
+      "name": "Carlos Aranda",
+      "club": "RMA",
+      "season": 2002,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javier-portillo-7532",
+      "name": "Javier Portillo",
+      "club": "RMA",
+      "season": 2002,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

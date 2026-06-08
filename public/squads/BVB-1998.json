@@ -1,0 +1,517 @@
+{
+  "club": "BVB",
+  "season": 1998,
+  "name": "Borussia Dortmund",
+  "squad": [
+    {
+      "playerId": "wolfgang-de-beer-108",
+      "name": "Wolfgang de Beer",
+      "club": "BVB",
+      "season": 1998,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefan-klos-3442",
+      "name": "Stefan Klos",
+      "club": "BVB",
+      "season": 1998,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "wolfgang-feiersinger-111",
+      "name": "Wolfgang Feiersinger",
+      "club": "BVB",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "matthias-sammer-77010",
+      "name": "Matthias Sammer",
+      "club": "BVB",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "manfred-binz-1523",
+      "name": "Manfred Binz",
+      "club": "BVB",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bjorn-mehnert-4027",
+      "name": "Björn Mehnert",
+      "club": "BVB",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "julio-cesar-30945",
+      "name": "Júlio César",
+      "club": "BVB",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "deniz-sahin-2454",
+      "name": "Deniz Sahin",
+      "club": "BVB",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rene-schneider-247",
+      "name": "René Schneider",
+      "club": "BVB",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jurgen-kohler-119",
+      "name": "Jürgen Kohler",
+      "club": "BVB",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martin-kree-84184",
+      "name": "Martin Kree",
+      "club": "BVB",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "benjamin-knoche-118",
+      "name": "Benjamin Knoche",
+      "club": "BVB",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 30,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jorg-heinrich-113",
+      "name": "Jörg Heinrich",
+      "club": "BVB",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jorg-sauerland-133",
+      "name": "Jörg Sauerland",
+      "club": "BVB",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steinar-pedersen-26682",
+      "name": "Steinar Pedersen",
+      "club": "BVB",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 31,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-zorc-38033",
+      "name": "Michael Zorc",
+      "club": "BVB",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-lambert-3982",
+      "name": "Paul Lambert",
+      "club": "BVB",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steffen-freund-3990",
+      "name": "Steffen Freund",
+      "club": "BVB",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulo-sousa-1536",
+      "name": "Paulo Sousa",
+      "club": "BVB",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frank-riethmann-104909",
+      "name": "Frank Riethmann",
+      "club": "BVB",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefan-reuter-130",
+      "name": "Stefan Reuter",
+      "club": "BVB",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "knut-reinhardt-17990",
+      "name": "Knut Reinhardt",
+      "club": "BVB",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bashiru-gambo-112",
+      "name": "Bashiru Gambo",
+      "club": "BVB",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 13,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andreas-moller-124",
+      "name": "Andreas Möller",
+      "club": "BVB",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lars-ricken-131",
+      "name": "Lars Ricken",
+      "club": "BVB",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vladimir-but-106",
+      "name": "Vladimir But",
+      "club": "BVB",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-timm-51",
+      "name": "Christian Timm",
+      "club": "BVB",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jovan-kirovski-3474",
+      "name": "Jovan Kirovski",
+      "club": "BVB",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 30,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ibrahim-tanko-136",
+      "name": "Ibrahim Tanko",
+      "club": "BVB",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "karl-heinz-riedle-13806",
+      "name": "Karl-Heinz Riedle",
+      "club": "BVB",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stephane-chapuisat-3501",
+      "name": "Stéphane Chapuisat",
+      "club": "BVB",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "heiko-herrlich-114",
+      "name": "Heiko Herrlich",
+      "club": "BVB",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "scott-booth-3558",
+      "name": "Scott Booth",
+      "club": "BVB",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "harry-decheiver-13980",
+      "name": "Harry Decheiver",
+      "club": "BVB",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

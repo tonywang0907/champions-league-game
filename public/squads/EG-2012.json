@@ -1,0 +1,472 @@
+{
+  "club": "EG",
+  "season": 2012,
+  "name": "Oţelul Galaţi",
+  "squad": [
+    {
+      "playerId": "branko-grahovac-54843",
+      "name": "Branko Grahovac",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "cristian-branet-47487",
+      "name": "Cristian Brăneț",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "milos-buchta-34470",
+      "name": "Milos Buchta",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "tadas-simaitis-113587",
+      "name": "Tadas Simaitis",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "milan-perendija-46175",
+      "name": "Milan Perendija",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 55,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "cristian-sirghi-48687",
+      "name": "Cristian Sîrghi",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "zoran-ljubinkovic-13904",
+      "name": "Zoran Ljubinkovic",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sergiu-costin-47409",
+      "name": "Sergiu Costin",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alexandru-benga-202800",
+      "name": "Alexandru Benga",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "adrian-salageanu-69518",
+      "name": "Adrian Sălăgeanu",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "cornel-rapa-96290",
+      "name": "Cornel Râpă",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nejc-skubic-91434",
+      "name": "Nejc Skubic",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "samoel-cojoc-69818",
+      "name": "Samoel Cojoc",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ioan-filip-169272",
+      "name": "Ioan Filip",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ionut-neagu-112942",
+      "name": "Ionuț Neagu",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "danut-enescu-203088",
+      "name": "Danut Enescu",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "gabriel-giurgiu-47640",
+      "name": "Gabriel Giurgiu",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "laurentiu-bus-54728",
+      "name": "Laurențiu Buș",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "silviu-ilie-53362",
+      "name": "Silviu Ilie",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "ME"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sorin-frunza-26648",
+      "name": "Sorin Frunză",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "gabriel-viglianti-69455",
+      "name": "Gabriel Viglianti",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "gabriel-paraschiv-47454",
+      "name": "Gabriel Paraschiv",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jaka-stromajer-54747",
+      "name": "Jaka Stromajer",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "PE"
+      ],
+      "number": 15,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "john-ike-ibeh-73798",
+      "name": "John Ike Ibeh",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "PE"
+      ],
+      "number": 24,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "liviu-antal-123256",
+      "name": "Liviu Antal",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "PD"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "laurentiu-iorga-59694",
+      "name": "Laurențiu Iorga",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "didi-24733",
+      "name": "Didi",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "CA"
+      ],
+      "number": 2,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marius-pena-81495",
+      "name": "Marius Pena",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "bratislav-punosevac-46973",
+      "name": "Bratislav Punosevac",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "daniel-chavez-37999",
+      "name": "Daniel Chávez",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "georgian-butoi-289309",
+      "name": "Georgian Butoi",
+      "club": "EG",
+      "season": 2012,
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

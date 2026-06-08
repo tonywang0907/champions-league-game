@@ -1,0 +1,487 @@
+{
+  "club": "BRA",
+  "season": 2011,
+  "name": "Braga",
+  "squad": [
+    {
+      "playerId": "rui-patricio-45026",
+      "name": "Rui Patrício",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "timo-hildebrand-598",
+      "name": "Timo Hildebrand",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 81,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "tiago-ferreira-14512",
+      "name": "Tiago Ferreira",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "daniel-carrico-37712",
+      "name": "Daniel Carriço",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 79,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "anderson-polga-13882",
+      "name": "Ânderson Polga",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 74,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marco-torsiglieri-53523",
+      "name": "Marco Torsiglieri",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 67,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nuno-andre-coelho-40858",
+      "name": "Nuno André Coelho",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 44,
+      "force": 70,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marco-caneira-6242",
+      "name": "Marco Caneira",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "evaldo-25106",
+      "name": "Evaldo",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "leandro-grimi-45317",
+      "name": "Leandro Grimi",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "joao-pereira-13217",
+      "name": "João Pereira",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 47,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "cedric-soares-112988",
+      "name": "Cédric Soares",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 41,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "abel-ferreira-13138",
+      "name": "Abel Ferreira",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 78,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "miguel-veloso-43848",
+      "name": "Miguel Veloso",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 77,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "alberto-zapater-26153",
+      "name": "Alberto Zapater",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "andre-santos-61743",
+      "name": "André Santos",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "william-carvalho-100131",
+      "name": "William Carvalho",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 49,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jaime-valdes-22131",
+      "name": "Jaime Valdés",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "pedro-mendes-9811",
+      "name": "Pedro Mendes",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "maniche-9822",
+      "name": "Maniche",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "zezinho-118324",
+      "name": "Zezinho",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 43,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "matias-fernandez-37918",
+      "name": "Matías Fernández",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 73,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "marat-izmailov-9645",
+      "name": "Marat Izmailov",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 83,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "tales-95159",
+      "name": "Tales",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 55,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "yannick-djalo-43845",
+      "name": "Yannick Djaló",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "cristiano-33739",
+      "name": "Cristiano",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 80,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "simon-vukcevic-27239",
+      "name": "Simon Vukcevic",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 77,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "diogo-salomao-145918",
+      "name": "Diogo Salomão",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 33,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "florent-sinama-pongolle-4216",
+      "name": "Florent Sinama-Pongolle",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 71,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "helder-postiga-5169",
+      "name": "Hélder Postiga",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 69,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "carlos-saleiro-45368",
+      "name": "Carlos Saleiro",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "liedson-13952",
+      "name": "Liedson",
+      "club": "BRA",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

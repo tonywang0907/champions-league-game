@@ -1,0 +1,517 @@
+{
+  "club": "MUN",
+  "season": 2003,
+  "name": "Man United",
+  "squad": [
+    {
+      "playerId": "ben-williams-3322",
+      "name": "Ben Williams",
+      "club": "MUN",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabien-barthez-3289",
+      "name": "Fabien Barthez",
+      "club": "MUN",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roy-carroll-3534",
+      "name": "Roy Carroll",
+      "club": "MUN",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ricardo-3535",
+      "name": "Ricardo",
+      "club": "MUN",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "laurent-blanc-3113",
+      "name": "Laurent Blanc",
+      "club": "MUN",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rio-ferdinand-3235",
+      "name": "Rio Ferdinand",
+      "club": "MUN",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-may-3538",
+      "name": "David May",
+      "club": "MUN",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-o-shea-3540",
+      "name": "John O'Shea",
+      "club": "MUN",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "wes-brown-3405",
+      "name": "Wes Brown",
+      "club": "MUN",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-tierney-4231",
+      "name": "Paul Tierney",
+      "club": "MUN",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "quinton-fortune-3541",
+      "name": "Quinton Fortune",
+      "club": "MUN",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "danny-pugh-3546",
+      "name": "Danny Pugh",
+      "club": "MUN",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 26,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mikael-silvestre-3393",
+      "name": "Mikaël Silvestre",
+      "club": "MUN",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 27,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kieran-richardson-3548",
+      "name": "Kieran Richardson",
+      "club": "MUN",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 42,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gary-neville-3403",
+      "name": "Gary Neville",
+      "club": "MUN",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "phil-neville-3404",
+      "name": "Phil Neville",
+      "club": "MUN",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lee-roche-3545",
+      "name": "Lee Roche",
+      "club": "MUN",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 34,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mark-lynch-3537",
+      "name": "Mark Lynch",
+      "club": "MUN",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 38,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicky-butt-3543",
+      "name": "Nicky Butt",
+      "club": "MUN",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-sebastian-veron-3143",
+      "name": "Juan Sebastián Verón",
+      "club": "MUN",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roy-keane-3396",
+      "name": "Roy Keane",
+      "club": "MUN",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-stewart-3246",
+      "name": "Michael Stewart",
+      "club": "MUN",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-scholes-3397",
+      "name": "Paul Scholes",
+      "club": "MUN",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "darren-fletcher-3547",
+      "name": "Darren Fletcher",
+      "club": "MUN",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-beckham-3139",
+      "name": "David Beckham",
+      "club": "MUN",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ryan-giggs-3406",
+      "name": "Ryan Giggs",
+      "club": "MUN",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luke-chadwick-3658",
+      "name": "Luke Chadwick",
+      "club": "MUN",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jimmy-davis-4245",
+      "name": "Jimmy Davis",
+      "club": "MUN",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 28,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mads-timm-3542",
+      "name": "Mads Timm",
+      "club": "MUN",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 43,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ruud-van-nistelrooy-3407",
+      "name": "Ruud van Nistelrooy",
+      "club": "MUN",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ole-gunnar-solskjaer-3394",
+      "name": "Ole Gunnar Solskjaer",
+      "club": "MUN",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-forlan-3408",
+      "name": "Diego Forlán",
+      "club": "MUN",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "danny-webber-3551",
+      "name": "Danny Webber",
+      "club": "MUN",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-nardiello-3536",
+      "name": "Daniel Nardiello",
+      "club": "MUN",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 40,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

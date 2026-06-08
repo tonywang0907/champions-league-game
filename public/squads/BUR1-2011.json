@@ -1,0 +1,532 @@
+{
+  "club": "BUR1",
+  "season": 2011,
+  "name": "Bursaspor",
+  "squad": [
+    {
+      "playerId": "dimitar-ivankov-15256",
+      "name": "Dimitar Ivankov",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 27,
+      "force": 81,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "yavuz-ozkan-45007",
+      "name": "Yavuz Özkan",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "harun-tekin-85213",
+      "name": "Harun Tekin",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 89,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "gustav-svensson-41362",
+      "name": "Gustav Svensson",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "omer-erdogan-7423",
+      "name": "Ömer Erdoğan",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ibrahim-ozturk-58660",
+      "name": "İbrahim Öztürk",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 38,
+      "force": 65,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "milan-stepanov-28698",
+      "name": "Milan Stepanov",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 55,
+      "force": 74,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "serdar-aziz-44996",
+      "name": "Serdar Aziz",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ramazan-sal-58624",
+      "name": "Ramazan Sal",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 58,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "taha-can-velioglu-176442",
+      "name": "Taha Can Velioğlu",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "wederson-21480",
+      "name": "Wederson",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mustafa-keceli-7072",
+      "name": "Mustafa Keçeli",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 67,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "eren-albayrak-59931",
+      "name": "Eren Albayrak",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 8,
+      "force": 67,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mehmet-sak-58622",
+      "name": "Mehmet Sak",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 90,
+      "force": 62,
+      "legend": false,
+      "rawRating": 48,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ali-tandogan-7054",
+      "name": "Ali Tandoğan",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "huseyin-cimsir-6897",
+      "name": "Hüseyin Çimşir",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "giani-kirita-7065",
+      "name": "Giani Kiriță",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 66,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ivan-ergic-2893",
+      "name": "Ivan Ergic",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "bekir-ozan-has-7023",
+      "name": "Bekir Ozan Has",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "abdulmuttalip-alt-n-176438",
+      "name": "Abdulmuttalip Altın",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "pablo-batalla-26432",
+      "name": "Pablo Batalla",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 69,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "federico-insua-4193",
+      "name": "Federico Insúa",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "emre-pehlivan-159045",
+      "name": "Emre Pehlivan",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 93,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "volkan-sen-56386",
+      "name": "Volkan Şen",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ozan-ipek-77362",
+      "name": "Ozan İpek",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "leonel-nunez-26741",
+      "name": "Leonel Núñez",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 72,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "okan-deniz-176439",
+      "name": "Okan Deniz",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 15,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ilhan-depe-166725",
+      "name": "İlhan Depe",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 26,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "sercan-y-ld-r-m-47604",
+      "name": "Sercan Yıldırım",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ahmet-ar-68506",
+      "name": "Ahmet Arı",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 72,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "haktan-odabas-139956",
+      "name": "Haktan Odabaşı",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 35,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "kenny-miller-4750",
+      "name": "Kenny Miller",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 83,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "turgay-bahad-r-16499",
+      "name": "Turgay Bahadır",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jozy-altidore-39378",
+      "name": "Jozy Altidore",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 12,
+      "force": 78,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "damian-steinert-55894",
+      "name": "Damián Steinert",
+      "club": "BUR1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

@@ -1,0 +1,708 @@
+{
+  "club": "ARS",
+  "season": 2010,
+  "name": "Arsenal",
+  "squad": [
+    {
+      "playerId": "manuel-almunia-16621",
+      "name": "Manuel Almunia",
+      "club": "ARS",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vito-mannone-33781",
+      "name": "Vito Mannone",
+      "club": "ARS",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wojciech-szczesny-44058",
+      "name": "Wojciech Szczesny",
+      "club": "ARS",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€475k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "james-shea-91340",
+      "name": "James Shea",
+      "club": "ARS",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 64,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-vermaelen-15904",
+      "name": "Thomas Vermaelen",
+      "club": "ARS",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "william-gallas-3156",
+      "name": "William Gallas",
+      "club": "ARS",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "johan-djourou-34561",
+      "name": "Johan Djourou",
+      "club": "ARS",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "philippe-senderos-4277",
+      "name": "Philippe Senderos",
+      "club": "ARS",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sol-campbell-3198",
+      "name": "Sol Campbell",
+      "club": "ARS",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 31,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kyle-bartley-67421",
+      "name": "Kyle Bartley",
+      "club": "ARS",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€175k",
+      "rawRating": 56,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gael-clichy-7449",
+      "name": "Gaël Clichy",
+      "club": "ARS",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kieran-gibbs-44792",
+      "name": "Kieran Gibbs",
+      "club": "ARS",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 28,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "armand-traore-33783",
+      "name": "Armand Traoré",
+      "club": "ARS",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 30,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mikael-silvestre-3393",
+      "name": "Mikaël Silvestre",
+      "club": "ARS",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-cruise-67425",
+      "name": "Thomas Cruise",
+      "club": "ARS",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bacary-sagna-26764",
+      "name": "Bacary Sagna",
+      "club": "ARS",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€14.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emmanuel-eboue-13058",
+      "name": "Emmanuel Eboué",
+      "club": "ARS",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kerrea-gilbert-34562",
+      "name": "Kerrea Gilbert",
+      "club": "ARS",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luke-ayling-67420",
+      "name": "Luke Ayling",
+      "club": "ARS",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-song-27394",
+      "name": "Alex Song",
+      "club": "ARS",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "denilson-42352",
+      "name": "Denílson",
+      "club": "ARS",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emmanuel-frimpong-93056",
+      "name": "Emmanuel Frimpong",
+      "club": "ARS",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francis-coquelin-74869",
+      "name": "Francis Coquelin",
+      "club": "ARS",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cesc-fabregas-8806",
+      "name": "Cesc Fàbregas",
+      "club": "ARS",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€55.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "abou-diaby-26763",
+      "name": "Abou Diaby",
+      "club": "ARS",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aaron-ramsey-50057",
+      "name": "Aaron Ramsey",
+      "club": "ARS",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jack-wilshere-74223",
+      "name": "Jack Wilshere",
+      "club": "ARS",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fran-merida-42920",
+      "name": "Fran Mérida",
+      "club": "ARS",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "henri-lansbury-44794",
+      "name": "Henri Lansbury",
+      "club": "ARS",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "craig-eastmond-67426",
+      "name": "Craig Eastmond",
+      "club": "ARS",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mark-randall-44799",
+      "name": "Mark Randall",
+      "club": "ARS",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "conor-henderson-91330",
+      "name": "Conor Henderson",
+      "club": "ARS",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 64,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "samir-nasri-18935",
+      "name": "Samir Nasri",
+      "club": "ARS",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tomas-rosicky-132",
+      "name": "Tomas Rosicky",
+      "club": "ARS",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nacer-barazite-44787",
+      "name": "Nacer Barazite",
+      "club": "ARS",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jay-emmanuel-thomas-27969",
+      "name": "Jay Emmanuel-Thomas",
+      "club": "ARS",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrey-arshavin-15378",
+      "name": "Andrey Arshavin",
+      "club": "ARS",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€26.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sanchez-watt-67430",
+      "name": "Sanchez Watt",
+      "club": "ARS",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 38,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "theo-walcott-33713",
+      "name": "Theo Walcott",
+      "club": "ARS",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carlos-vela-35773",
+      "name": "Carlos Vela",
+      "club": "ARS",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 12,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gilles-sunu-54933",
+      "name": "Gilles Sunu",
+      "club": "ARS",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 41,
+      "force": 64,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robin-van-persie-4380",
+      "name": "Robin van Persie",
+      "club": "ARS",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eduardo-24633",
+      "name": "Eduardo",
+      "club": "ARS",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€10.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicklas-bendtner-34557",
+      "name": "Nicklas Bendtner",
+      "club": "ARS",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 52,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    }
+  ]
+}

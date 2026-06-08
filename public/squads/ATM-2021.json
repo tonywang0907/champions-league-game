@@ -1,0 +1,583 @@
+{
+  "club": "ATM",
+  "season": 2021,
+  "name": "Atlético Madrid",
+  "squad": [
+    {
+      "playerId": "jan-oblak-121483",
+      "name": "Jan Oblak",
+      "club": "ATM",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€70.00m",
+      "rawRating": 91,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivo-grbic-226073",
+      "name": "Ivo Grbic",
+      "club": "ATM",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "miguel-san-roman-396337",
+      "name": "Miguel San Román",
+      "club": "ATM",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jose-maria-gimenez-250845",
+      "name": "José María Giménez",
+      "club": "ATM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 6.89,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "mario-hermoso-281769",
+      "name": "Mario Hermoso",
+      "club": "ATM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefan-savic-107010",
+      "name": "Stefan Savic",
+      "club": "ATM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "felipe-156501",
+      "name": "Felipe",
+      "club": "ATM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€12.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nehuen-perez-491693",
+      "name": "Nehuén Pérez",
+      "club": "ATM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "renan-lodi-476352",
+      "name": "Renan Lodi",
+      "club": "ATM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manu-sanchez-618809",
+      "name": "Manu Sánchez",
+      "club": "ATM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juan-manuel-sanabria-446106",
+      "name": "Juan Manuel Sanabria",
+      "club": "ATM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 35,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "adrian-corral-708388",
+      "name": "Adrián Corral",
+      "club": "ATM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 49,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcos-llorente-282411",
+      "name": "Marcos Llorente",
+      "club": "ATM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kieran-trippier-95810",
+      "name": "Kieran Trippier",
+      "club": "ATM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sime-vrsaljko-76061",
+      "name": "Sime Vrsaljko",
+      "club": "ATM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ricard-sanchez-388545",
+      "name": "Ricard Sánchez",
+      "club": "ATM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 29,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-partey-230784",
+      "name": "Thomas Partey",
+      "club": "ATM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-torreira-318077",
+      "name": "Lucas Torreira",
+      "club": "ATM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "saul-niguez-148928",
+      "name": "Saúl Ñíguez",
+      "club": "ATM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hector-herrera-122043",
+      "name": "Héctor Herrera",
+      "club": "ATM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "toni-moya-295065",
+      "name": "Toni Moya",
+      "club": "ATM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "josep-calavera-408472",
+      "name": "Josep Calavera",
+      "club": "ATM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oscar-castro-536823",
+      "name": "Óscar Castro",
+      "club": "ATM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-lemar-205562",
+      "name": "Thomas Lemar",
+      "club": "ATM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-soriano-568148",
+      "name": "Mario Soriano",
+      "club": "ATM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 42,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yannick-carrasco-140776",
+      "name": "Yannick Carrasco",
+      "club": "ATM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 21,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vitolo-67082",
+      "name": "Vitolo",
+      "club": "ATM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "german-valera-548188",
+      "name": "Germán Valera",
+      "club": "ATM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 30,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "victor-mollejo-505673",
+      "name": "Víctor Mollejo",
+      "club": "ATM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 26,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-felix-462250",
+      "name": "João Félix",
+      "club": "ATM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "angel-correa-266807",
+      "name": "Ángel Correa",
+      "club": "ATM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "moussa-dembele-229004",
+      "name": "Moussa Dembélé",
+      "club": "ATM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luis-suarez-44352",
+      "name": "Luis Suárez",
+      "club": "ATM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 7.41,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "diego-costa-44779",
+      "name": "Diego Costa",
+      "club": "ATM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-camello-505674",
+      "name": "Sergio Camello",
+      "club": "ATM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.30m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivan-saponjic-274347",
+      "name": "Ivan Saponjic",
+      "club": "ATM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    }
+  ]
+}

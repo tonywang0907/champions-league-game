@@ -1,0 +1,610 @@
+{
+  "club": "BES",
+  "season": 2018,
+  "name": "Beşiktaş",
+  "squad": [
+    {
+      "playerId": "fabri-45882",
+      "name": "Fabri",
+      "club": "BES",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "denys-boyko-91931",
+      "name": "Denys Boyko",
+      "club": "BES",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "utku-yuvakuran-342995",
+      "name": "Utku Yuvakuran",
+      "club": "BES",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 97,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tolga-zengin-16816",
+      "name": "Tolga Zengin",
+      "club": "BES",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 29,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ersin-destanoglu-500091",
+      "name": "Ersin Destanoğlu",
+      "club": "BES",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "domagoj-vida-46083",
+      "name": "Domagoj Vida",
+      "club": "BES",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matej-mitrovic-206734",
+      "name": "Matej Mitrovic",
+      "club": "BES",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dusko-tosic-17184",
+      "name": "Dusko Tosic",
+      "club": "BES",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pepe-14132",
+      "name": "Pepe",
+      "club": "BES",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "at-nc-nukan-149516",
+      "name": "Atınç Nukan",
+      "club": "BES",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fatih-aksoy-338794",
+      "name": "Fatih Aksoy",
+      "club": "BES",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "abdullah-celik-321551",
+      "name": "Abdullah Celik",
+      "club": "BES",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alpay-celebi-388188",
+      "name": "Alpay Çelebi",
+      "club": "BES",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adriano-34495",
+      "name": "Adriano",
+      "club": "BES",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andreas-beck-31182",
+      "name": "Andreas Beck",
+      "club": "BES",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gokhan-gonul-33793",
+      "name": "Gökhan Gönül",
+      "club": "BES",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 77,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "necip-uysal-77710",
+      "name": "Necip Uysal",
+      "club": "BES",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "atiba-hutchinson-16101",
+      "name": "Atiba Hutchinson",
+      "club": "BES",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oguzhan-ozyakup-77966",
+      "name": "Oğuzhan Özyakup",
+      "club": "BES",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "veli-kavlak-29622",
+      "name": "Veli Kavlak",
+      "club": "BES",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€450k",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yusuf-can-abay-402536",
+      "name": "Yusuf Can Abay",
+      "club": "BES",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "talisca-258626",
+      "name": "Talisca",
+      "club": "BES",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 94,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tolgay-arslan-53536",
+      "name": "Tolgay Arslan",
+      "club": "BES",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ryan-babel-16135",
+      "name": "Ryan Babel",
+      "club": "BES",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 8,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sedat-sahinturk-388210",
+      "name": "Sedat Şahintürk",
+      "club": "BES",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 25,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jeremain-lens-38497",
+      "name": "Jeremain Lens",
+      "club": "BES",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gokhan-tore-82130",
+      "name": "Gökhan Töre",
+      "club": "BES",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 55,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ricardo-quaresma-4188",
+      "name": "Ricardo Quaresma",
+      "club": "BES",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "orkan-c-nar-233113",
+      "name": "Orkan Çınar",
+      "club": "BES",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 29,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aras-ozbiliz-124891",
+      "name": "Aras Özbiliz",
+      "club": "BES",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 30,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€650k",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eray-karatas-369291",
+      "name": "Eray Karataş",
+      "club": "BES",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 31,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mertcan-ac-kgoz-461944",
+      "name": "Mertcan Açıkgöz",
+      "club": "BES",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 32,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cenk-tosun-45671",
+      "name": "Cenk Tosun",
+      "club": "BES",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€23.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cyle-larin-343463",
+      "name": "Cyle Larin",
+      "club": "BES",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 95,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-negredo-18644",
+      "name": "Álvaro Negredo",
+      "club": "BES",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vagner-love-18829",
+      "name": "Vágner Love",
+      "club": "BES",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mustafa-pektemek-58602",
+      "name": "Mustafa Pektemek",
+      "club": "BES",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mustafa-apard-336252",
+      "name": "Mustafa Apardı",
+      "club": "BES",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

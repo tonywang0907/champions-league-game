@@ -1,0 +1,711 @@
+{
+  "club": "INT",
+  "season": 2011,
+  "name": "Inter",
+  "squad": [
+    {
+      "playerId": "julio-cesar-22412",
+      "name": "Júlio César",
+      "club": "INT",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€19.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luca-castellazzi-6058",
+      "name": "Luca Castellazzi",
+      "club": "INT",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alberto-gallinetta-150552",
+      "name": "Alberto Gallinetta",
+      "club": "INT",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 92,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paolo-orlandoni-21797",
+      "name": "Paolo Orlandoni",
+      "club": "INT",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 21,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raffaele-di-gennaro-70580",
+      "name": "Raffaele Di Gennaro",
+      "club": "INT",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 41,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrea-ranocchia-44327",
+      "name": "Andrea Ranocchia",
+      "club": "INT",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€17.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristian-chivu-4314",
+      "name": "Cristian Chivu",
+      "club": "INT",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "walter-samuel-5938",
+      "name": "Walter Samuel",
+      "club": "INT",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucio-77",
+      "name": "Lúcio",
+      "club": "INT",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivan-cordoba-5772",
+      "name": "Iván Córdoba",
+      "club": "INT",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€2.80m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nelson-rivas-52580",
+      "name": "Nelson Rivas",
+      "club": "INT",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-materazzi-5778",
+      "name": "Marco Materazzi",
+      "club": "INT",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "felice-natalino-110933",
+      "name": "Felice Natalino",
+      "club": "INT",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 57,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simone-benedetti-99923",
+      "name": "Simone Benedetti",
+      "club": "INT",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 36,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marek-kysela-124557",
+      "name": "Marek Kysela",
+      "club": "INT",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 62,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yuto-nagatomo-79522",
+      "name": "Yuto Nagatomo",
+      "club": "INT",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 55,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "davide-santon-84344",
+      "name": "Davide Santon",
+      "club": "INT",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 39,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristiano-biraghi-124555",
+      "name": "Cristiano Biraghi",
+      "club": "INT",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 34,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maicon-18301",
+      "name": "Maicon",
+      "club": "INT",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€24.50m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javier-zanetti-1161",
+      "name": "Javier Zanetti",
+      "club": "INT",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 4,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "davide-faraoni-73926",
+      "name": "Davide Faraoni",
+      "club": "INT",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 37,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "esteban-cambiasso-7520",
+      "name": "Esteban Cambiasso",
+      "club": "INT",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€24.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thiago-motta-7602",
+      "name": "Thiago Motta",
+      "club": "INT",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mcdonald-mariga-37124",
+      "name": "McDonald Mariga",
+      "club": "INT",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nwankwo-obiora-127769",
+      "name": "Nwankwo Obiora",
+      "club": "INT",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 40,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lorenzo-crisetig-110928",
+      "name": "Lorenzo Crisetig",
+      "club": "INT",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 48,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastian-carlsen-112996",
+      "name": "Sebastian Carlsén",
+      "club": "INT",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 56,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dejan-stankovic-3428",
+      "name": "Dejan Stanković",
+      "club": "INT",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sulley-muntari-17129",
+      "name": "Sulley Muntari",
+      "club": "INT",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "houssine-kharja-21822",
+      "name": "Houssine Kharja",
+      "club": "INT",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.30m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joel-obi-45581",
+      "name": "Joel Obi",
+      "club": "INT",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrea-romano-136130",
+      "name": "Andrea Romanò",
+      "club": "INT",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniel-bessa-140757",
+      "name": "Daniel Bessa",
+      "club": "INT",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 61,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "wesley-sneijder-4673",
+      "name": "Wesley Sneijder",
+      "club": "INT",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€40.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "philippe-coutinho-80444",
+      "name": "Philippe Coutinho",
+      "club": "INT",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mancini-15291",
+      "name": "Mancini",
+      "club": "INT",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 30,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jonathan-biabiany-45567",
+      "name": "Jonathan Biabiany",
+      "club": "INT",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 88,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "goran-pandev-12563",
+      "name": "Goran Pandev",
+      "club": "INT",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€12.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "samuel-eto-o-4257",
+      "name": "Samuel Eto'o",
+      "club": "INT",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€42.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giampaolo-pazzini-19447",
+      "name": "Giampaolo Pazzini",
+      "club": "INT",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€21.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-milito-22202",
+      "name": "Diego Milito",
+      "club": "INT",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-suazo-20749",
+      "name": "David Suazo",
+      "club": "INT",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "denis-alibec-81396",
+      "name": "Denis Alibec",
+      "club": "INT",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simone-dell-agnello-110929",
+      "name": "Simone Dell'Agnello",
+      "club": "INT",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 54,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    }
+  ]
+}

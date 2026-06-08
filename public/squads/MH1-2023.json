@@ -1,0 +1,532 @@
+{
+  "club": "MH1",
+  "season": 2023,
+  "name": "Maccabi Haifa",
+  "squad": [
+    {
+      "playerId": "josh-cohen-398015",
+      "name": "Josh Cohen",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "GOL"
+      ],
+      "number": 44,
+      "force": 72,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "roi-mishpati-200575",
+      "name": "Roi Mishpati",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "GOL"
+      ],
+      "number": 90,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "sharif-kaiuf-496005",
+      "name": "Sharif Kaiuf",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "roei-fucs-411030",
+      "name": "Roei Fucs",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "GOL"
+      ],
+      "number": 77,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "abdoulaye-seck-265383",
+      "name": "Abdoulaye Seck",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 30,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dylan-batubinsika-289432",
+      "name": "Dylan Batubinsika",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "shon-goldberg-204982",
+      "name": "Shon Goldberg",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ori-dahan-527295",
+      "name": "Ori Dahan",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "rami-gershon-125745",
+      "name": "Rami Gershon",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 55,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "bogdan-planic-180360",
+      "name": "Bogdan Planic",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "yonatan-laish-930551",
+      "name": "Yonatan Laish",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sun-menahem-255254",
+      "name": "Sun Menahem",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "daniel-sundgren-107612",
+      "name": "Daniel Sundgren",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 78,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "raz-meir-247633",
+      "name": "Raz Meir",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "yinon-eliyahu-311858",
+      "name": "Yinon Eliyahu",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "LD"
+      ],
+      "number": 36,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ali-mohamed-339006",
+      "name": "Ali Mohamed",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "neta-lavi-470811",
+      "name": "Neta Lavi",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "goni-naor-396645",
+      "name": "Goni Naor",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ofri-arad-200495",
+      "name": "Ofri Arad",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mahmoud-jaber-467151",
+      "name": "Mahmoud Jaber",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aviel-zargari-668676",
+      "name": "Aviel Zargari",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mohammed-abu-fani-414243",
+      "name": "Mohammed Abu Fani",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "maor-levi-466538",
+      "name": "Maor Levi",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "basam-zaarura-929371",
+      "name": "Basam Zaarura",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "anan-khalaili-945021",
+      "name": "Anan Khalaili",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "MD"
+      ],
+      "number": 25,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dia-saba-193928",
+      "name": "Dia Saba",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "MEI"
+      ],
+      "number": 91,
+      "force": 81,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "tjaronn-chery-76326",
+      "name": "Tjaronn Chery",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ziv-ben-shimol-1057294",
+      "name": "Ziv Ben Shimol",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mavis-tchibota-189553",
+      "name": "Mavis Tchibota",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "suf-podgoreanu-540827",
+      "name": "Suf Podgoreanu",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "PE"
+      ],
+      "number": 17,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "omer-atzili-294568",
+      "name": "Omer Atzili",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "frantzdy-pierrot-492955",
+      "name": "Frantzdy Pierrot",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dean-david-314129",
+      "name": "Dean David",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nikita-rukavytsya-50135",
+      "name": "Nikita Rukavytsya",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "CA"
+      ],
+      "number": 13,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ben-sahar-40436",
+      "name": "Ben Sahar",
+      "club": "MH1",
+      "season": 2023,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

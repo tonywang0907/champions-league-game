@@ -1,0 +1,427 @@
+{
+  "club": "BAY",
+  "season": 1995,
+  "name": "Bayern Munich",
+  "squad": [
+    {
+      "playerId": "uwe-gospodarek-6",
+      "name": "Uwe Gospodarek",
+      "club": "BAY",
+      "season": 1995,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oliver-kahn-206",
+      "name": "Oliver Kahn",
+      "club": "BAY",
+      "season": 1995,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sven-scheuer-216",
+      "name": "Sven Scheuer",
+      "club": "BAY",
+      "season": 1995,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tomas-tomic-63322",
+      "name": "Tomas Tomic",
+      "club": "BAY",
+      "season": 1995,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bernhard-hirmer-111103",
+      "name": "Bernhard Hirmer",
+      "club": "BAY",
+      "season": 1995,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "markus-babbel-192",
+      "name": "Markus Babbel",
+      "club": "BAY",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "samuel-kuffour-208",
+      "name": "Samuel Kuffour",
+      "club": "BAY",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oliver-kreuzer-1053",
+      "name": "Oliver Kreuzer",
+      "club": "BAY",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-grimm-1299",
+      "name": "Marco Grimm",
+      "club": "BAY",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-helmer-12405",
+      "name": "Thomas Helmer",
+      "club": "BAY",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hans-pflugler-81644",
+      "name": "Hans Pflügler",
+      "club": "BAY",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dieter-frey-527",
+      "name": "Dieter Frey",
+      "club": "BAY",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jorginho-17166",
+      "name": "Jorginho",
+      "club": "BAY",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-nerlinger-125",
+      "name": "Christian Nerlinger",
+      "club": "BAY",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dietmar-hamann-919",
+      "name": "Dietmar Hamann",
+      "club": "BAY",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lothar-matthaus-1527",
+      "name": "Lothar Matthäus",
+      "club": "BAY",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tobias-hager-116806",
+      "name": "Tobias Hager",
+      "club": "BAY",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-sternkopf-155",
+      "name": "Michael Sternkopf",
+      "club": "BAY",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-ziege-916",
+      "name": "Christian Ziege",
+      "club": "BAY",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alain-sutter-17169",
+      "name": "Alain Sutter",
+      "club": "BAY",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mehmet-scholl-217",
+      "name": "Mehmet Scholl",
+      "club": "BAY",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "markus-schupp-17932",
+      "name": "Markus Schupp",
+      "club": "BAY",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emil-kostadinov-17167",
+      "name": "Emil Kostadinov",
+      "club": "BAY",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 23,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcel-witeczek-807",
+      "name": "Marcel Witeczek",
+      "club": "BAY",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jean-pierre-papin-17168",
+      "name": "Jean-Pierre Papin",
+      "club": "BAY",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexander-zickler-227",
+      "name": "Alexander Zickler",
+      "club": "BAY",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mazinho-49131",
+      "name": "Mazinho",
+      "club": "BAY",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "adolfo-valencia-84610",
+      "name": "Adolfo Valencia",
+      "club": "BAY",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

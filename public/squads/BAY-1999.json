@@ -1,0 +1,457 @@
+{
+  "club": "BAY",
+  "season": 1999,
+  "name": "Bayern Munich",
+  "squad": [
+    {
+      "playerId": "oliver-kahn-206",
+      "name": "Oliver Kahn",
+      "club": "BAY",
+      "season": 1999,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sven-scheuer-216",
+      "name": "Sven Scheuer",
+      "club": "BAY",
+      "season": 1999,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bernd-dreher-196",
+      "name": "Bernd Dreher",
+      "club": "BAY",
+      "season": 1999,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "markus-weinzierl-1273",
+      "name": "Markus Weinzierl",
+      "club": "BAY",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "markus-babbel-192",
+      "name": "Markus Babbel",
+      "club": "BAY",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "samuel-kuffour-208",
+      "name": "Samuel Kuffour",
+      "club": "BAY",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-helmer-12405",
+      "name": "Thomas Helmer",
+      "club": "BAY",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-linke-209",
+      "name": "Thomas Linke",
+      "club": "BAY",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexander-klitzpera-147",
+      "name": "Alexander Klitzpera",
+      "club": "BAY",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-saba-2450",
+      "name": "Christian Saba",
+      "club": "BAY",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bixente-lizarazu-210",
+      "name": "Bixente Lizarazu",
+      "club": "BAY",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexander-bugera-362",
+      "name": "Alexander Bugera",
+      "club": "BAY",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-tarnat-222",
+      "name": "Michael Tarnat",
+      "club": "BAY",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frank-wiblishauser-768",
+      "name": "Frank Wiblishauser",
+      "club": "BAY",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nils-eric-johansson-205",
+      "name": "Nils-Eric Johansson",
+      "club": "BAY",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 30,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-strunz-221",
+      "name": "Thomas Strunz",
+      "club": "BAY",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lothar-matthaus-1527",
+      "name": "Lothar Matthäus",
+      "club": "BAY",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jens-jeremies-204",
+      "name": "Jens Jeremies",
+      "club": "BAY",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thorsten-fink-199",
+      "name": "Thorsten Fink",
+      "club": "BAY",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emanuel-bentil-194",
+      "name": "Emanuel Bentil",
+      "club": "BAY",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-jarolim-773",
+      "name": "David Jarolím",
+      "club": "BAY",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mario-basler-2",
+      "name": "Mario Basler",
+      "club": "BAY",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 14,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hasan-salihamidzic-214",
+      "name": "Hasan Salihamidzic",
+      "club": "BAY",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mehmet-scholl-217",
+      "name": "Mehmet Scholl",
+      "club": "BAY",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefan-effenberg-197",
+      "name": "Stefan Effenberg",
+      "club": "BAY",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giovane-elber-198",
+      "name": "Giovane Élber",
+      "club": "BAY",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carsten-jancker-202",
+      "name": "Carsten Jancker",
+      "club": "BAY",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexander-zickler-227",
+      "name": "Alexander Zickler",
+      "club": "BAY",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ali-daei-335",
+      "name": "Ali Daei",
+      "club": "BAY",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "berkant-goktan-200",
+      "name": "Berkant Göktan",
+      "club": "BAY",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

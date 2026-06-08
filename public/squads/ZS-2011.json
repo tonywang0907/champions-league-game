@@ -1,0 +1,502 @@
+{
+  "club": "ZS",
+  "season": 2011,
+  "name": "Zeljeznicar Sarajevo",
+  "squad": [
+    {
+      "playerId": "ibrahim-sehic-46252",
+      "name": "Ibrahim Sehic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "elvis-karic-28424",
+      "name": "Elvis Karic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "adnan-guso-26653",
+      "name": "Adnan Guso",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "elvis-mesic-38729",
+      "name": "Elvis Mesic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jadranko-bogicevic-19698",
+      "name": "Jadranko Bogicevic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "milan-culum-36823",
+      "name": "Milan Culum",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "velibor-vasilic-90263",
+      "name": "Velibor Vasilic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "patrick-gerhardt-nyema-56275",
+      "name": "Patrick Gerhardt Nyema",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "goran-gancev-53565",
+      "name": "Goran Gancev",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "semir-kerla-100723",
+      "name": "Semir Kerla",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nermin-zolotic-131740",
+      "name": "Nermin Zolotic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "srdjan-stanic-47470",
+      "name": "Srdjan Stanic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mirko-radovanovic-37076",
+      "name": "Mirko Radovanovic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 78,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "elvir-colic-46279",
+      "name": "Elvir Colic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "benjamin-colic-122227",
+      "name": "Benjamin Colic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "goran-markovic-46378",
+      "name": "Goran Markovic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "perica-stanceski-37554",
+      "name": "Perica Stanceski",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "srdjan-savic-46391",
+      "name": "Srdjan Savic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 74,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "nermin-jamak-46302",
+      "name": "Nermin Jamak",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "goran-perak-34550",
+      "name": "Goran Perak",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "muamer-svraka-48194",
+      "name": "Muamer Svraka",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nikola-odovic-145920",
+      "name": "Nikola Odovic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mirsad-beslija-13269",
+      "name": "Mirsad Beslija",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandar-nikolic-129547",
+      "name": "Aleksandar Nikolic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "zajko-zeba-41798",
+      "name": "Zajko Zeba",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "haris-beslija-28714",
+      "name": "Haris Beslija",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "edin-visca-109217",
+      "name": "Edin Visca",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 13,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "lazar-popovic-46701",
+      "name": "Lazar Popovic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "damir-rovcanin-52016",
+      "name": "Damir Rovcanin",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "alen-mesanovic-28445",
+      "name": "Alen Mesanovic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "bajro-spahic-141138",
+      "name": "Bajro Spahic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 2,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "omar-baljic-87464",
+      "name": "Omar Baljic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mirsad-ramic-184367",
+      "name": "Mirsad Ramic",
+      "club": "ZS",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

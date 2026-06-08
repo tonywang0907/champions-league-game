@@ -1,0 +1,637 @@
+{
+  "club": "TN",
+  "season": 2011,
+  "name": "Trans Narva",
+  "squad": [
+    {
+      "playerId": "modestas-stonys-42805",
+      "name": "Modestas Stonys",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "sergiy-ussoltsev-80090",
+      "name": "Sergiy Ussoltsev",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "valeri-smelkov-80088",
+      "name": "Valeri Smelkov",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "mantas-galdikas-150647",
+      "name": "Mantas Galdikas",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "nikita-tokaitsuk-192542",
+      "name": "Nikita Tokaitsuk",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "nikita-godenov-196204",
+      "name": "Nikita Godenov",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "dmitri-vyalchinov-180035",
+      "name": "Dmitri Vyalchinov",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "ilja-bordikov-196207",
+      "name": "Ilja Bordikov",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "reimo-austa-149383",
+      "name": "Reimo Austa",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandr-kulik-89210",
+      "name": "Aleksandr Kulik",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tomas-rimas-82673",
+      "name": "Tomas Rimas",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sergei-starovoitov-117990",
+      "name": "Sergei Starovoitov",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "donatas-strockis-113590",
+      "name": "Donatas Strockis",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stanislav-kitto-42869",
+      "name": "Stanislav Kitto",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sergiy-mitin-262133",
+      "name": "Sergiy Mitin",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "eero-eessaar-150944",
+      "name": "Eero Eessaar",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandrs-abramenko-80081",
+      "name": "Aleksandrs Abramenko",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "georgi-ivanov-151206",
+      "name": "Georgi Ivanov",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dmitrij-siskin-169513",
+      "name": "Dmitrij Siskin",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksei-gorskov-110940",
+      "name": "Aleksei Gorskov",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "oleg-lepik-80082",
+      "name": "Oleg Lepik",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "igor-ovsjannikov-110943",
+      "name": "Igor Ovsjannikov",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vladislav-fjodorov-117984",
+      "name": "Vladislav Fjodorov",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "levon-ghasaboghlyan-157037",
+      "name": "Levon Ghasaboghlyan",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ernestas-biskys-113633",
+      "name": "Ernestas Biskys",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sergei-kazakov-42867",
+      "name": "Sergei Kazakov",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "maksim-bazyukin-110937",
+      "name": "Maksim Bazyukin",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "oliver-avasoo-148411",
+      "name": "Oliver Avasoo",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "marius-bezykornovas-141920",
+      "name": "Marius Bezykornovas",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "erik-grigorjev-179990",
+      "name": "Erik Grigorjev",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sergey-leontovich-123955",
+      "name": "Sergey Leontovich",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandr-tarassenkov-42895",
+      "name": "Aleksandr Tarassenkov",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mandinho-123959",
+      "name": "Mandinho",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmitrijs-vorobjovs-152096",
+      "name": "Dmitrijs Vorobjovs",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 34,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vitaliy-kutuzov-161907",
+      "name": "Vitaliy Kutuzov",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 35,
+      "force": 80,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "maksim-gruznov-42861",
+      "name": "Maksim Gruznov",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "viktor-plotnikov-135153",
+      "name": "Viktor Plotnikov",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 12,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dainius-saulenas-57550",
+      "name": "Dainius Saulenas",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "rustam-rustamov-130680",
+      "name": "Rustam Rustamov",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "felipe-rodrigues-144065",
+      "name": "Felipe Rodrigues",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 40,
+      "force": 76,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "aleksandrs-cekulajevs-152279",
+      "name": "Aleksandrs Cekulajevs",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "anton-epikhin-113222",
+      "name": "Anton Epikhin",
+      "club": "TN",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

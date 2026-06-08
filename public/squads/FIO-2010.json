@@ -1,0 +1,726 @@
+{
+  "club": "FIO",
+  "season": 2010,
+  "name": "Fiorentina",
+  "squad": [
+    {
+      "playerId": "sebastien-frey-5854",
+      "name": "Sébastien Frey",
+      "club": "FIO",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrea-seculin-85380",
+      "name": "Andrea Seculin",
+      "club": "FIO",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 90,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vlada-avramov-22185",
+      "name": "Vlada Avramov",
+      "club": "FIO",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tommaso-scuffia-96851",
+      "name": "Tommaso Scuffia",
+      "club": "FIO",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcao-160188",
+      "name": "Marcão",
+      "club": "FIO",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessandro-gamberini-16868",
+      "name": "Alessandro Gamberini",
+      "club": "FIO",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "felipe-17127",
+      "name": "Felipe",
+      "club": "FIO",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "per-kroldrup-12112",
+      "name": "Per Kröldrup",
+      "club": "FIO",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dario-dainelli-5970",
+      "name": "Dario Dainelli",
+      "club": "FIO",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cesare-natali-16870",
+      "name": "Cesare Natali",
+      "club": "FIO",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manuel-da-costa-37398",
+      "name": "Manuel da Costa",
+      "club": "FIO",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 54,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrea-bagnai-62712",
+      "name": "Andrea Bagnai",
+      "club": "FIO",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 42,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michele-camporese-62716",
+      "name": "Michele Camporese",
+      "club": "FIO",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 44,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "samuele-bettoni-57634",
+      "name": "Samuele Bettoni",
+      "club": "FIO",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 43,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "federico-masi-57651",
+      "name": "Federico Masi",
+      "club": "FIO",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 48,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-manuel-vargas-30584",
+      "name": "Juan Manuel Vargas",
+      "club": "FIO",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 6,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manuel-pasqual-23284",
+      "name": "Manuel Pasqual",
+      "club": "FIO",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "massimo-gobbi-28020",
+      "name": "Massimo Gobbi",
+      "club": "FIO",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.80m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lorenzo-de-silvestri-33571",
+      "name": "Lorenzo De Silvestri",
+      "club": "FIO",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 29,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gianluca-comotto-16685",
+      "name": "Gianluca Comotto",
+      "club": "FIO",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€3.80m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "riccardo-montolivo-19446",
+      "name": "Riccardo Montolivo",
+      "club": "FIO",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-donadel-6427",
+      "name": "Marco Donadel",
+      "club": "FIO",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristiano-zanetti-5783",
+      "name": "Cristiano Zanetti",
+      "club": "FIO",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-bolatti-52343",
+      "name": "Mario Bolatti",
+      "club": "FIO",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francesco-di-tacchio-84766",
+      "name": "Francesco Di Tacchio",
+      "club": "FIO",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 52,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "federico-carraro-62718",
+      "name": "Federico Carraro",
+      "club": "FIO",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 45,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 50,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniel-kofi-agyei-132801",
+      "name": "Daniel Kofi Agyei",
+      "club": "FIO",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 47,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "zdravko-kuzmanovic-25441",
+      "name": "Zdravko Kuzmanovic",
+      "club": "FIO",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matteo-arati-84572",
+      "name": "Matteo Arati",
+      "club": "FIO",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-marchionni-5873",
+      "name": "Marco Marchionni",
+      "club": "FIO",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 32,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "martin-j-rgensen-5892",
+      "name": "Martin Jørgensen",
+      "club": "FIO",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adem-ljajic-69374",
+      "name": "Adem Ljajic",
+      "club": "FIO",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "adrian-mutu-5879",
+      "name": "Adrian Mutu",
+      "club": "FIO",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-santana-6721",
+      "name": "Mario Santana",
+      "club": "FIO",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "savio-nsereko-43100",
+      "name": "Savio Nsereko",
+      "club": "FIO",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "n-diaye-papa-waigo-21871",
+      "name": "N'Diaye Papa Waigo",
+      "club": "FIO",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 13,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maxwell-acosty-102249",
+      "name": "Maxwell Acosty",
+      "club": "FIO",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 40,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giacomo-lepri-57650",
+      "name": "Giacomo Lepri",
+      "club": "FIO",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 47,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stevan-jovetic-46104",
+      "name": "Stevan Jovetić",
+      "club": "FIO",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alberto-gilardino-5878",
+      "name": "Alberto Gilardino",
+      "club": "FIO",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "keirrison-68821",
+      "name": "Keirrison",
+      "club": "FIO",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "khouma-babacar-124902",
+      "name": "Khouma Babacar",
+      "club": "FIO",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-castillo-41561",
+      "name": "José Castillo",
+      "club": "FIO",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "haris-seferovic-109256",
+      "name": "Haris Seferovic",
+      "club": "FIO",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 41,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pietro-iemmello-62735",
+      "name": "Pietro Iemmello",
+      "club": "FIO",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 46,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

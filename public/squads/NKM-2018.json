@@ -1,0 +1,577 @@
+{
+  "club": "NKM",
+  "season": 2018,
+  "name": "NK Maribor",
+  "squad": [
+    {
+      "playerId": "matko-obradovic-176588",
+      "name": "Matko Obradovic",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "GOL"
+      ],
+      "number": 69,
+      "force": 80,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "jasmin-handanovic-47015",
+      "name": "Jasmin Handanovic",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 86,
+      "legend": false,
+      "rawRating": 87,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "nino-irgolic-340396",
+      "name": "Nino Irgolic",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "aljaz-cotman-149784",
+      "name": "Aljaz Cotman",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "denis-sme-149830",
+      "name": "Denis Sme",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jean-claude-billong-391192",
+      "name": "Jean-Claude Billong",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksander-rajcevic-50337",
+      "name": "Aleksander Rajcevic",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sasa-ivkovic-189100",
+      "name": "Sasa Ivkovic",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 31,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "kassim-doumbia-101133",
+      "name": "Kassim Doumbia",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marko-suler-26128",
+      "name": "Marko Suler",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "luka-uskokovic-340401",
+      "name": "Luka Uskokovic",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mitja-viler-50387",
+      "name": "Mitja Viler",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "LE"
+      ],
+      "number": 28,
+      "force": 67,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "zan-kolmanic-469686",
+      "name": "Žan Kolmanič",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "martin-milec-94523",
+      "name": "Martin Milec",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 74,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "matej-palcic-183896",
+      "name": "Matej Palcic",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "adis-hodzic-371854",
+      "name": "Adis Hodzic",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marwan-kabha-147520",
+      "name": "Marwan Kabha",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "blaz-vrhovec-165579",
+      "name": "Blaz Vrhovec",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "alexandru-cretu-216661",
+      "name": "Alexandru Crețu",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ales-mertelj-79977",
+      "name": "Ales Mertelj",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 70,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleks-pihler-167931",
+      "name": "Aleks Pihler",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "amir-dervisevic-148940",
+      "name": "Amir Dervisevic",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "valon-ahmedi-226178",
+      "name": "Valon Ahmedi",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dejan-vokic-290698",
+      "name": "Dejan Vokic",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 63,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "sandi-ogrinec-320858",
+      "name": "Sandi Ogrinec",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "or-inbrum-342700",
+      "name": "Or Inbrum",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "PE"
+      ],
+      "number": 26,
+      "force": 66,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "damjan-bohar-174504",
+      "name": "Damjan Bohar",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "PE"
+      ],
+      "number": 39,
+      "force": 68,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "martin-kramaric-318705",
+      "name": "Martin Kramaric",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "PE"
+      ],
+      "number": 97,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dino-hotic-183836",
+      "name": "Dino Hotic",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marcos-tavares-69184",
+      "name": "Marcos Tavares",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dare-vrsic-19579",
+      "name": "Dare Vrsic",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "CA"
+      ],
+      "number": 12,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "luka-zahovic-169362",
+      "name": "Luka Zahovic",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jasmin-mesanovic-149238",
+      "name": "Jasmin Mesanovic",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jan-mlakar-309180",
+      "name": "Jan Mlakar",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 65,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "gregor-bajde-149807",
+      "name": "Gregor Bajde",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "anel-hajric-262624",
+      "name": "Anel Hajric",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "adnan-ahmetovic-448905",
+      "name": "Adnan Ahmetovic",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sunny-omoregie-256966",
+      "name": "Sunny Omoregie",
+      "club": "NKM",
+      "season": 2018,
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 71,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

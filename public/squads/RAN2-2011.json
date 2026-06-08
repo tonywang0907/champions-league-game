@@ -1,0 +1,577 @@
+{
+  "club": "RAN2",
+  "season": 2011,
+  "name": "Randers FC",
+  "squad": [
+    {
+      "playerId": "david-ousted-22913",
+      "name": "David Ousted",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "peter-friis-jensen-68847",
+      "name": "Peter Friis Jensen",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 62,
+      "legend": false,
+      "rawRating": 50,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "christopher-hazra-167459",
+      "name": "Christopher Hazra",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 34,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "anders-egholm-20841",
+      "name": "Anders Egholm",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 71,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "s-ren-jensen-37634",
+      "name": "Søren Jensen",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mads-fenger-100980",
+      "name": "Mads Fenger",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "issah-ahmed-38759",
+      "name": "Issah Ahmed",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 67,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "christian-traore-14975",
+      "name": "Christian Traoré",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "robert-arzumanyan-44084",
+      "name": "Robert Arzumanyan",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marc-pedersen-48888",
+      "name": "Marc Pedersen",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 62,
+      "legend": false,
+      "rawRating": 51,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alexander-juel-andersen-63459",
+      "name": "Alexander Juel Andersen",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jeppe-juhl-jensen-163729",
+      "name": "Jeppe Juhl Jensen",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 57,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dennis-cagara-7374",
+      "name": "Dennis Cagara",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mikkel-cramer-119533",
+      "name": "Mikkel Cramer",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 39,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alexander-fischer-61335",
+      "name": "Alexander Fischer",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "s-ren-pedersen-22916",
+      "name": "Søren Pedersen",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 8,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ricki-olsen-69578",
+      "name": "Ricki Olsen",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 62,
+      "legend": false,
+      "rawRating": 52,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "rune-hastrup-155042",
+      "name": "Rune Hastrup",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 42,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "rasmus-hansen-37525",
+      "name": "Rasmus Hansen",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "morten-karlsen-7299",
+      "name": "Morten Karlsen",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 64,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "kasper-lorentzen-22896",
+      "name": "Kasper Lorentzen",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 66,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "tijan-jaiteh-48927",
+      "name": "Tijan Jaiteh",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "tidiane-sane-43015",
+      "name": "Tidiane Sané",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 65,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jonas-brix-damborg-40023",
+      "name": "Jonas Brix-Damborg",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "gokhan-tokay-289838",
+      "name": "Gökhan Tokay",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 40,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "christopher-geertsen-146038",
+      "name": "Christopher Geertsen",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 46,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jonas-kamper-15039",
+      "name": "Jonas Kamper",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 17,
+      "force": 79,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ousmane-sarr-33931",
+      "name": "Ousmane Sarr",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 23,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mathias-bersang-s-rensen-110271",
+      "name": "Mathias Bersang Sørensen",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 33,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "s-ren-berg-15386",
+      "name": "Søren Berg",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 68,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "yura-movsisyan-39280",
+      "name": "Yura Movsisyan",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mikkel-beckmann-23389",
+      "name": "Mikkel Beckmann",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "erton-fejzullahu-53250",
+      "name": "Erton Fejzullahu",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 68,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "frank-kristensen-22489",
+      "name": "Frank Kristensen",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "lasse-rise-61423",
+      "name": "Lasse Rise",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "george-odhiambo-166435",
+      "name": "George Odhiambo",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nicolai-brock-madsen-154051",
+      "name": "Nicolai Brock-Madsen",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 44,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "kasper-lynge-159123",
+      "name": "Kasper Lynge",
+      "club": "RAN2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

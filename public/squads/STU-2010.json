@@ -1,0 +1,551 @@
+{
+  "club": "STU",
+  "season": 2010,
+  "name": "VfB Stuttgart",
+  "squad": [
+    {
+      "playerId": "jens-lehmann-122",
+      "name": "Jens Lehmann",
+      "club": "STU",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sven-ulreich-40680",
+      "name": "Sven Ulreich",
+      "club": "STU",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alexander-stolz-10329",
+      "name": "Alexander Stolz",
+      "club": "STU",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "serdar-tasc-34593",
+      "name": "Serdar Taşçı",
+      "club": "STU",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "matthieu-delpierre-5636",
+      "name": "Matthieu Delpierre",
+      "club": "STU",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "khalid-boulahrouz-4489",
+      "name": "Khalid Boulahrouz",
+      "club": "STU",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "georg-niedermeier-31570",
+      "name": "Georg Niedermeier",
+      "club": "STU",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-pischorn-29864",
+      "name": "Marco Pischorn",
+      "club": "STU",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 42,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristian-molinaro-21972",
+      "name": "Cristian Molinaro",
+      "club": "STU",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arthur-boka-13038",
+      "name": "Arthur Boka",
+      "club": "STU",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ludovic-magnin-1427",
+      "name": "Ludovic Magnin",
+      "club": "STU",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefano-celozzi-33729",
+      "name": "Stefano Celozzi",
+      "club": "STU",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roberto-hilbert-3256",
+      "name": "Roberto Hilbert",
+      "club": "STU",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ricardo-osorio-31352",
+      "name": "Ricardo Osorio",
+      "club": "STU",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-trasch-38440",
+      "name": "Christian Träsch",
+      "club": "STU",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "martin-lanig-3942",
+      "name": "Martin Lanig",
+      "club": "STU",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastian-rudy-57051",
+      "name": "Sebastian Rudy",
+      "club": "STU",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "patrick-funk-40670",
+      "name": "Patrick Funk",
+      "club": "STU",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sami-khedira-29401",
+      "name": "Sami Khedira",
+      "club": "STU",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "zdravko-kuzmanovic-25441",
+      "name": "Zdravko Kuzmanovic",
+      "club": "STU",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-hitzlsperger-1573",
+      "name": "Thomas Hitzlsperger",
+      "club": "STU",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matthias-schwarz-39740",
+      "name": "Matthias Schwarz",
+      "club": "STU",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessandro-riedle-86506",
+      "name": "Alessandro Riedle",
+      "club": "STU",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "clemens-walch-37831",
+      "name": "Clemens Walch",
+      "club": "STU",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 38,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandr-hleb-597",
+      "name": "Aleksandr Hleb",
+      "club": "STU",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "timo-gebhart-42463",
+      "name": "Timo Gebhart",
+      "club": "STU",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "elson-29248",
+      "name": "Élson",
+      "club": "STU",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "y-ld-ray-basturk-618",
+      "name": "Yıldıray Baştürk",
+      "club": "STU",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jan-simak-903",
+      "name": "Jan Simak",
+      "club": "STU",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-didavi-57995",
+      "name": "Daniel Didavi",
+      "club": "STU",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pavel-pogrebnyak-15074",
+      "name": "Pavel Pogrebnyak",
+      "club": "STU",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cacau-1426",
+      "name": "Cacau",
+      "club": "STU",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ciprian-marica-16833",
+      "name": "Ciprian Marica",
+      "club": "STU",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-schieber-58124",
+      "name": "Julian Schieber",
+      "club": "STU",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    }
+  ]
+}

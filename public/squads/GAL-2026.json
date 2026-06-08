@@ -1,0 +1,263 @@
+{
+  "club": "GAL",
+  "season": 2026,
+  "name": "Galatasaray",
+  "squad": [
+    {
+      "playerId": "batuhan-sen-352659",
+      "name": "Batuhan Şen",
+      "club": "GAL",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gunay-guvenc-114422",
+      "name": "Günay Güvenç",
+      "club": "GAL",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "enes-emre-buyuk-1105505",
+      "name": "Enes Emre Büyük",
+      "club": "GAL",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 70,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€23.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "arda-unyay-1048118",
+      "name": "Arda Ünyay",
+      "club": "GAL",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 91,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ismail-jakobs-375137",
+      "name": "Ismail Jakobs",
+      "club": "GAL",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roland-sallai-332798",
+      "name": "Roland Sallai",
+      "club": "GAL",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sacha-boey-475413",
+      "name": "Sacha Boey",
+      "club": "GAL",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 93,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-torreira-318077",
+      "name": "Lucas Torreira",
+      "club": "GAL",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-lemina-170934",
+      "name": "Mario Lemina",
+      "club": "GAL",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 99,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "renato-nhaga-1396595",
+      "name": "Renato Nhaga",
+      "club": "GAL",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 74,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ilkay-gundogan-53622",
+      "name": "İlkay Gündoğan",
+      "club": "GAL",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gokdeniz-gurpuz-884821",
+      "name": "Gökdeniz Gürpüz",
+      "club": "GAL",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ahmed-kutucu-452084",
+      "name": "Ahmed Kutucu",
+      "club": "GAL",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 21,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yaser-asprilla-857818",
+      "name": "Yáser Asprilla",
+      "club": "GAL",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "armando-guner-1070983",
+      "name": "Armando Güner",
+      "club": "GAL",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 27,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "victor-osimhen-401923",
+      "name": "Victor Osimhen",
+      "club": "GAL",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 45,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€75.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    }
+  ]
+}

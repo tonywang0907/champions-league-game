@@ -1,0 +1,442 @@
+{
+  "club": "POR",
+  "season": 1997,
+  "name": "Porto",
+  "squad": [
+    {
+      "playerId": "silvino-126892",
+      "name": "Silvino",
+      "club": "POR",
+      "season": 1997,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 15,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrzej-wozniak-165414",
+      "name": "Andrzej Wozniak",
+      "club": "POR",
+      "season": 1997,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lars-eriksson-101093",
+      "name": "Lars Eriksson",
+      "club": "POR",
+      "season": 1997,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hilario-13886",
+      "name": "Hilário",
+      "club": "POR",
+      "season": 1997,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aloisio-62619",
+      "name": "Aloísio",
+      "club": "POR",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lula-172427",
+      "name": "Lula",
+      "club": "POR",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joao-manuel-pinto-17412",
+      "name": "João Manuel Pinto",
+      "club": "POR",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jorge-costa-9810",
+      "name": "Jorge Costa",
+      "club": "POR",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alejandro-diaz-808528",
+      "name": "Alejandro Díaz",
+      "club": "POR",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-mendes-30046",
+      "name": "Fernando Mendes",
+      "club": "POR",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rui-jorge-13820",
+      "name": "Rui Jorge",
+      "club": "POR",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joao-pinto-106937",
+      "name": "João Pinto",
+      "club": "POR",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "darko-butorovic-172061",
+      "name": "Darko Butorovic",
+      "club": "POR",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 29,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rui-oscar-13165",
+      "name": "Rui Óscar",
+      "club": "POR",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 30,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulinho-santos-33318",
+      "name": "Paulinho Santos",
+      "club": "POR",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "costa-17371",
+      "name": "Costa",
+      "club": "POR",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "barroso-13962",
+      "name": "Barroso",
+      "club": "POR",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "arnold-wetl-3067",
+      "name": "Arnold Wetl",
+      "club": "POR",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bino-14122",
+      "name": "Bino",
+      "club": "POR",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zlatko-zahovic-13234",
+      "name": "Zlatko Zahovic",
+      "club": "POR",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rui-barros-108757",
+      "name": "Rui Barros",
+      "club": "POR",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ljubinko-drulovic-3627",
+      "name": "Ljubinko Drulovic",
+      "club": "POR",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-folha-17351",
+      "name": "António Folha",
+      "club": "POR",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edmilson-26717",
+      "name": "Edmílson",
+      "club": "POR",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergio-conceicao-7912",
+      "name": "Sérgio Conceição",
+      "club": "POR",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "artur-oliveira-172226",
+      "name": "Artur Oliveira",
+      "club": "POR",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "domingos-paciencia-92085",
+      "name": "Domingos Paciência",
+      "club": "POR",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jardel-3625",
+      "name": "Jardel",
+      "club": "POR",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "grzegorz-mielcarski-172158",
+      "name": "Grzegorz Mielcarski",
+      "club": "POR",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

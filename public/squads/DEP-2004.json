@@ -1,0 +1,427 @@
+{
+  "club": "DEP",
+  "season": 2004,
+  "name": "Deportivo La Coruña",
+  "squad": [
+    {
+      "playerId": "juanmi-7484",
+      "name": "Juanmi",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-francisco-molina-7485",
+      "name": "José Francisco Molina",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gustavo-munua-9091",
+      "name": "Gustavo Munúa",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jacques-songo-o-102615",
+      "name": "Jacques Songo'o",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-yanez-34567",
+      "name": "David Yañez",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "noureddine-naybet-7493",
+      "name": "Noureddine Naybet",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cesar-martin-7487",
+      "name": "César Martín",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jorge-andrade-7491",
+      "name": "Jorge Andrade",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pablo-amo-7508",
+      "name": "Pablo Amo",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "enrique-romero-7494",
+      "name": "Enrique Romero",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joan-capdevila-7486",
+      "name": "Joan Capdevila",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "manuel-pablo-7492",
+      "name": "Manuel Pablo",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lionel-scaloni-7499",
+      "name": "Lionel Scaloni",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hector-berenguel-7490",
+      "name": "Héctor Berenguel",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mauro-silva-15476",
+      "name": "Mauro Silva",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jaime-2758",
+      "name": "Jaime",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aldo-duscher-3954",
+      "name": "Aldo Duscher",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergio-gonzalez-7500",
+      "name": "Sergio González",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fran-7498",
+      "name": "Fran",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "ME"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-amavisca-7496",
+      "name": "José Amavisca",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "djalminha-2960",
+      "name": "Djalminha",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-carlos-valeron-7501",
+      "name": "Juan Carlos Valerón",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "albert-luque-7506",
+      "name": "Albert Luque",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "PE"
+      ],
+      "number": 19,
+      "force": 74,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "victor-sanchez-7502",
+      "name": "Víctor Sánchez",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "PD"
+      ],
+      "number": 18,
+      "force": 74,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pedro-munitis-7864",
+      "name": "Pedro Munitis",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 74,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "walter-pandiani-7691",
+      "name": "Walter Pandiani",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 74,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-tristan-7504",
+      "name": "Diego Tristán",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivan-perez-7505",
+      "name": "Iván Pérez",
+      "club": "DEP",
+      "season": 2004,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 74,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

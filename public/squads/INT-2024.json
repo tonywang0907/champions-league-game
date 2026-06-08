@@ -1,0 +1,535 @@
+{
+  "club": "INT",
+  "season": 2024,
+  "name": "Inter",
+  "squad": [
+    {
+      "playerId": "yann-sommer-42205",
+      "name": "Yann Sommer",
+      "club": "INT",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emil-audero-256339",
+      "name": "Emil Audero",
+      "club": "INT",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 77,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raffaele-di-gennaro-70580",
+      "name": "Raffaele Di Gennaro",
+      "club": "INT",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessandro-calligaris-746711",
+      "name": "Alessandro Calligaris",
+      "club": "INT",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-bastoni-315853",
+      "name": "Alessandro Bastoni",
+      "club": "INT",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 95,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "benjamin-pavard-353366",
+      "name": "Benjamin Pavard",
+      "club": "INT",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yann-bisseck-441986",
+      "name": "Yann Bisseck",
+      "club": "INT",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 31,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francesco-acerbi-131075",
+      "name": "Francesco Acerbi",
+      "club": "INT",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giacomo-stabile-936503",
+      "name": "Giacomo Stabile",
+      "club": "INT",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "federico-dimarco-198116",
+      "name": "Federico Dimarco",
+      "club": "INT",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 32,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carlos-augusto-585982",
+      "name": "Carlos Augusto",
+      "club": "INT",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 30,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matteo-motta-937342",
+      "name": "Matteo Motta",
+      "club": "INT",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "denzel-dumfries-321528",
+      "name": "Denzel Dumfries",
+      "club": "INT",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€24.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matteo-darmian-54906",
+      "name": "Matteo Darmian",
+      "club": "INT",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 36,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tommaso-guercio-717900",
+      "name": "Tommaso Guercio",
+      "club": "INT",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hakan-calhanoglu-126414",
+      "name": "Hakan Çalhanoğlu",
+      "club": "INT",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€45.00m",
+      "rawRating": 7.88,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "kristjan-asllani-543771",
+      "name": "Kristjan Asllani",
+      "club": "INT",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucien-agoume-569384",
+      "name": "Lucien Agoumé",
+      "club": "INT",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 42,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleksandar-stankovic-780136",
+      "name": "Aleksandar Stanković",
+      "club": "INT",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicolo-barella-255942",
+      "name": "Nicolò Barella",
+      "club": "INT",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€80.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "davide-frattesi-394300",
+      "name": "Davide Frattesi",
+      "club": "INT",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "henrikh-mkhitaryan-55735",
+      "name": "Henrikh Mkhitaryan",
+      "club": "INT",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "davy-klaassen-182932",
+      "name": "Davy Klaassen",
+      "club": "INT",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefano-sensi-216179",
+      "name": "Stefano Sensi",
+      "club": "INT",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ebenezer-akinsanmiro-969192",
+      "name": "Ebenezer Akinsanmiro",
+      "club": "INT",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "issiaka-kamate-885623",
+      "name": "Issiaka Kamate",
+      "club": "INT",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-cuadrado-91970",
+      "name": "Juan Cuadrado",
+      "club": "INT",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tajon-buchanan-638793",
+      "name": "Tajon Buchanan",
+      "club": "INT",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joaquin-correa-227081",
+      "name": "Joaquín Correa",
+      "club": "INT",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexis-sanchez-40433",
+      "name": "Alexis Sánchez",
+      "club": "INT",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 70,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcus-thuram-318528",
+      "name": "Marcus Thuram",
+      "club": "INT",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€65.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marko-arnautovic-41384",
+      "name": "Marko Arnautovic",
+      "club": "INT",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 6.64,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "amadou-sarr-723771",
+      "name": "Amadou Sarr",
+      "club": "INT",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

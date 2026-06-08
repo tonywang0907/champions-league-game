@@ -1,0 +1,442 @@
+{
+  "club": "ZM1",
+  "season": 2010,
+  "name": "Zrinjski Mostar",
+  "squad": [
+    {
+      "playerId": "igor-melher-28444",
+      "name": "Igor Melher",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 77,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "adnan-hadzic-49916",
+      "name": "Adnan Hadzic",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 65,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "igor-budimir-84302",
+      "name": "Igor Budimir",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "william-etchu-tabi-28474",
+      "name": "William Etchu Tabi",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "marin-anicic-60784",
+      "name": "Marin Anicic",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "damir-dzidic-38489",
+      "name": "Damir Dzidic",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "semir-cilic-108486",
+      "name": "Semir Cilic",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stanko-cvitkovic-119145",
+      "name": "Stanko Cvitkovic",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "josip-anicic-120762",
+      "name": "Josip Anicic",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "igor-zurzinov-38512",
+      "name": "Igor Zurzinov",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "danijel-stojanovic-46256",
+      "name": "Danijel Stojanovic",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "goran-markovic-46378",
+      "name": "Goran Markovic",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mateo-susic-83287",
+      "name": "Mateo Susic",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ivo-zlatic-119156",
+      "name": "Ivo Zlatic",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stanley-afedzie-119142",
+      "name": "Stanley Afedzie",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "pero-zovko-119157",
+      "name": "Pero Zovko",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ivan-rezdeusek-46427",
+      "name": "Ivan Rezdeusek",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 69,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mile-pehar-119151",
+      "name": "Mile Pehar",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "MD"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mario-ivankovic-46164",
+      "name": "Mario Ivankovic",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "ME"
+      ],
+      "number": 14,
+      "force": 82,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ivan-sarac-108490",
+      "name": "Ivan Sarac",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "ME"
+      ],
+      "number": 7,
+      "force": 68,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mladen-zizovic-38511",
+      "name": "Mladen Zizovic",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "vlado-zadro-50749",
+      "name": "Vlado Zadro",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "igor-musa-34479",
+      "name": "Igor Musa",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 71,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "prince-bobby-119143",
+      "name": "Prince Bobby",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "pavle-susic-47056",
+      "name": "Pavle Susic",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "josip-turic-119154",
+      "name": "Josip Turic",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "kresimir-kordic-27878",
+      "name": "Kresimir Kordic",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mate-dragicevic-25748",
+      "name": "Mate Dragicevic",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vernes-selimovic-38738",
+      "name": "Vernes Selimovic",
+      "club": "ZM1",
+      "season": 2010,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

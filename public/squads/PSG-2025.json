@@ -1,0 +1,500 @@
+{
+  "club": "PSG",
+  "season": 2025,
+  "name": "Paris SG",
+  "squad": [
+    {
+      "playerId": "gianluigi-donnarumma-315858",
+      "name": "Gianluigi Donnarumma",
+      "club": "PSG",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 6.8,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "matvey-safonov-318470",
+      "name": "Matvey Safonov",
+      "club": "PSG",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 39,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "arnau-tenas-466783",
+      "name": "Arnau Tenas",
+      "club": "PSG",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 80,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "louis-mouquet-810067",
+      "name": "Louis Mouquet",
+      "club": "PSG",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "willian-pacho-661171",
+      "name": "Willian Pacho",
+      "club": "PSG",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 51,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€65.00m",
+      "rawRating": 7.19,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "lucas-beraldo-872171",
+      "name": "Lucas Beraldo",
+      "club": "PSG",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 7.2,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "presnel-kimpembe-282041",
+      "name": "Presnel Kimpembe",
+      "club": "PSG",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "axel-tape-1077670",
+      "name": "Axel Tape",
+      "club": "PSG",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 48,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "noham-kamara-1275040",
+      "name": "Noham Kamara",
+      "club": "PSG",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 43,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nuno-mendes-616341",
+      "name": "Nuno Mendes",
+      "club": "PSG",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 25,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 7.31,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "lucas-hernandez-281963",
+      "name": "Lucas Hernández",
+      "club": "PSG",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "achraf-hakimi-398073",
+      "name": "Achraf Hakimi",
+      "club": "PSG",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€80.00m",
+      "rawRating": 7.91,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "yoram-zague-1047097",
+      "name": "Yoram Zague",
+      "club": "PSG",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 42,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "naoufel-el-hannach-1053148",
+      "name": "Naoufel El Hannach",
+      "club": "PSG",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vitinha-487469",
+      "name": "Vitinha",
+      "club": "PSG",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 7.53,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "gabriel-moscardo-1086636",
+      "name": "Gabriel Moscardo",
+      "club": "PSG",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joao-neves-670681",
+      "name": "João Neves",
+      "club": "PSG",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 87,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 7.56,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "warren-zaire-emery-810092",
+      "name": "Warren Zaïre-Emery",
+      "club": "PSG",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€55.00m",
+      "rawRating": 7.12,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "fabian-ruiz-350219",
+      "name": "Fabián Ruiz",
+      "club": "PSG",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 7.38,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "carlos-soler-372246",
+      "name": "Carlos Soler",
+      "club": "PSG",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "senny-mayulu-903693",
+      "name": "Senny Mayulu",
+      "club": "PSG",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kang-in-lee-557149",
+      "name": "Kang-in Lee",
+      "club": "PSG",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 7.31,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "marco-asensio-296622",
+      "name": "Marco Asensio",
+      "club": "PSG",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "khvicha-kvaratskhelia-502670",
+      "name": "Khvicha Kvaratskhelia",
+      "club": "PSG",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€90.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bradley-barcola-708265",
+      "name": "Bradley Barcola",
+      "club": "PSG",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 7.5,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "quentin-ndjantou-1053208",
+      "name": "Quentin Ndjantou",
+      "club": "PSG",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 26,
+      "force": 82,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "desire-doue-914562",
+      "name": "Désiré Doué",
+      "club": "PSG",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€90.00m",
+      "rawRating": 7.37,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "ibrahim-mbaye-1185888",
+      "name": "Ibrahim Mbaye",
+      "club": "PSG",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 49,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ousmane-dembele-288230",
+      "name": "Ousmane Dembélé",
+      "club": "PSG",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€90.00m",
+      "rawRating": 7.91,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "goncalo-ramos-550550",
+      "name": "Gonçalo Ramos",
+      "club": "PSG",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 7.11,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "randal-kolo-muani-487969",
+      "name": "Randal Kolo Muani",
+      "club": "PSG",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

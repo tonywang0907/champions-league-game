@@ -1,0 +1,517 @@
+{
+  "club": "HS2",
+  "season": 2011,
+  "name": "Hajduk Split",
+  "squad": [
+    {
+      "playerId": "danijel-subasic-27941",
+      "name": "Danijel Subasic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "bozidar-radosevic-46407",
+      "name": "Bozidar Radosevic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "lovre-kalinic-46405",
+      "name": "Lovre Kalinic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "hrvoje-cubic-187080",
+      "name": "Hrvoje Cubic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "mario-maloca-48873",
+      "name": "Mario Maloca",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jurica-buljat-34390",
+      "name": "Jurica Buljat",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "josip-barisic-28383",
+      "name": "Josip Barisic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "matej-jonjic-86631",
+      "name": "Matej Jonjic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "hrvoje-vejic-25778",
+      "name": "Hrvoje Vejic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "antonio-milic-179896",
+      "name": "Antonio Milic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ivan-strinic-39799",
+      "name": "Ivan Strinic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "goran-jozinovic-46420",
+      "name": "Goran Jozinovic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 29,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tonci-kukoc-101465",
+      "name": "Tonci Kukoc",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mario-ticinovic-66638",
+      "name": "Mario Ticinovic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marijan-buljat-1449",
+      "name": "Marijan Buljat",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "srdjan-andric-19350",
+      "name": "Srdjan Andric",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mario-brkljaca-27834",
+      "name": "Mario Brkljaca",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "marin-ljubicic-39792",
+      "name": "Marin Ljubicic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ante-rezic-46428",
+      "name": "Ante Rezic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "kreso-ljubicic-39958",
+      "name": "Kreso Ljubicic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "domagoj-boljat-143959",
+      "name": "Domagoj Boljat",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mirko-oremus-46424",
+      "name": "Mirko Oremus",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ervin-bulku-49114",
+      "name": "Ervin Bulku",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 88,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "senijad-ibricic-27861",
+      "name": "Senijad Ibricic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dinko-trebotic-46433",
+      "name": "Dinko Trebotic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "franko-andrijasevic-107377",
+      "name": "Franko Andrijasevic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "anas-sharbini-34458",
+      "name": "Anas Sharbini",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 99,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marin-tomasov-47474",
+      "name": "Marin Tomasov",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ante-vukusic-99345",
+      "name": "Ante Vukusic",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 13,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "duje-cop-46415",
+      "name": "Duje Cop",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 90,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ahmad-sharbini-27932",
+      "name": "Ahmad Sharbini",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ivan-lendric-133822",
+      "name": "Ivan Lendric",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mario-sacer-89593",
+      "name": "Mario Sacer",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ivan-jakov-dzoni-165459",
+      "name": "Ivan Jakov Dzoni",
+      "club": "HS2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

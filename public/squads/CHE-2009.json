@@ -1,0 +1,532 @@
+{
+  "club": "CHE",
+  "season": 2009,
+  "name": "Chelsea",
+  "squad": [
+    {
+      "playerId": "petr-cech-5658",
+      "name": "Petr Cech",
+      "club": "CHE",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€27.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlo-cudicini-3151",
+      "name": "Carlo Cudicini",
+      "club": "CHE",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hilario-13886",
+      "name": "Hilário",
+      "club": "CHE",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rhys-taylor-45560",
+      "name": "Rhys Taylor",
+      "club": "CHE",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "john-terry-3160",
+      "name": "John Terry",
+      "club": "CHE",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€35.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ricardo-carvalho-9828",
+      "name": "Ricardo Carvalho",
+      "club": "CHE",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€17.50m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-15420",
+      "name": "Alex",
+      "club": "CHE",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michael-mancienne-38100",
+      "name": "Michael Mancienne",
+      "club": "CHE",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 42,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ashley-cole-3182",
+      "name": "Ashley Cole",
+      "club": "CHE",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wayne-bridge-3682",
+      "name": "Wayne Bridge",
+      "club": "CHE",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bosingwa-9813",
+      "name": "Bosingwa",
+      "club": "CHE",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€21.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "branislav-ivanovic-36827",
+      "name": "Branislav Ivanovic",
+      "club": "CHE",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juliano-belletti-7829",
+      "name": "Juliano Belletti",
+      "club": "CHE",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 35,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paulo-ferreira-9832",
+      "name": "Paulo Ferreira",
+      "club": "CHE",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michael-essien-5588",
+      "name": "Michael Essien",
+      "club": "CHE",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "john-obi-mikel-30739",
+      "name": "John Obi Mikel",
+      "club": "CHE",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€17.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mineiro-35198",
+      "name": "Mineiro",
+      "club": "CHE",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "frank-lampard-3163",
+      "name": "Frank Lampard",
+      "club": "CHE",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michael-ballack-63",
+      "name": "Michael Ballack",
+      "club": "CHE",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lee-sawyer-45558",
+      "name": "Lee Sawyer",
+      "club": "CHE",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 64,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michael-woods-16665",
+      "name": "Michael Woods",
+      "club": "CHE",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 44,
+      "force": 65,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joe-cole-3876",
+      "name": "Joe Cole",
+      "club": "CHE",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€21.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "deco-8564",
+      "name": "Deco",
+      "club": "CHE",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gael-kakuta-74297",
+      "name": "Gaël Kakuta",
+      "club": "CHE",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 48,
+      "force": 67,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "florent-malouda-5461",
+      "name": "Florent Malouda",
+      "club": "CHE",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 15,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "salomon-kalou-7971",
+      "name": "Salomon Kalou",
+      "club": "CHE",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "scott-sinclair-31552",
+      "name": "Scott Sinclair",
+      "club": "CHE",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 19,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "miroslav-stoch-45559",
+      "name": "Miroslav Stoch",
+      "club": "CHE",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 43,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ricardo-quaresma-4188",
+      "name": "Ricardo Quaresma",
+      "club": "CHE",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 18,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€17.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "shaun-wright-phillips-3467",
+      "name": "Shaun Wright-Phillips",
+      "club": "CHE",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 24,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "didier-drogba-3924",
+      "name": "Didier Drogba",
+      "club": "CHE",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€35.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolas-anelka-3226",
+      "name": "Nicolas Anelka",
+      "club": "CHE",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€27.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "franco-di-santo-59783",
+      "name": "Franco Di Santo",
+      "club": "CHE",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.30m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    }
+  ]
+}

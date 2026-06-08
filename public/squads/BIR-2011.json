@@ -1,0 +1,547 @@
+{
+  "club": "BIR",
+  "season": 2011,
+  "name": "Birkirkara",
+  "squad": [
+    {
+      "playerId": "michael-fraser-14695",
+      "name": "Michael Fraser",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 75,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "bernard-paris-80826",
+      "name": "Bernard Paris",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "manuel-bartolo-206627",
+      "name": "Manuel Bartolo",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "esequiel-lovizon-154660",
+      "name": "Esequiel Lovizon",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "omar-borg-70124",
+      "name": "Omar Borg",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "thomas-paris-80827",
+      "name": "Thomas Paris",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "andreas-galea-155685",
+      "name": "Andreas Galea",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "branko-nisevic-154662",
+      "name": "Branko Nisevic",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "karl-pulo-125041",
+      "name": "Karl Pulo",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "andrew-scicluna-117988",
+      "name": "Andrew Scicluna",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ryan-harding-13930",
+      "name": "Ryan Harding",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andrei-agius-107032",
+      "name": "Andrei Agius",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nikola-vukanac-154664",
+      "name": "Nikola Vukanac",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "patrick-borg-86639",
+      "name": "Patrick Borg",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "joseph-zerafa-80832",
+      "name": "Joseph Zerafa",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andrew-de-cesare-154665",
+      "name": "Andrew de Cesare",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "keith-fenech-155656",
+      "name": "Keith Fenech",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "fabian-zammit-155687",
+      "name": "Fabian Zammit",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "simon-zahra-223716",
+      "name": "Simon Zahra",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "alan-tabone-80829",
+      "name": "Alan Tabone",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "martin-anastasi-80816",
+      "name": "Martin Anastasi",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "george-mallia-43867",
+      "name": "George Mallia",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ryan-scicluna-155686",
+      "name": "Ryan Scicluna",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "rowen-muscat-117987",
+      "name": "Rowen Muscat",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ryan-camenzuli-191723",
+      "name": "Ryan Camenzuli",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 25,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "paul-fenech-80821",
+      "name": "Paul Fenech",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "shaun-bajada-80817",
+      "name": "Shaun Bajada",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "michael-camilleri-203384",
+      "name": "Michael Camilleri",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 79,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "trevor-cilia-117982",
+      "name": "Trevor Cilia",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "rawRating": 50,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ibrahim-babatunde-20220",
+      "name": "Ibrahim Babatunde",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "alemao-44771",
+      "name": "Alemão",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "terence-vella-130188",
+      "name": "Terence Vella",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "emiliano-lattes-153991",
+      "name": "Emiliano Lattes",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jacopo-camilli-154658",
+      "name": "Jacopo Camilli",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 69,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "michael-galea-80823",
+      "name": "Michael Galea",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "angus-buhagiar-80834",
+      "name": "Angus Buhagiar",
+      "club": "BIR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    }
+  ]
+}

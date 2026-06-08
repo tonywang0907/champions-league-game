@@ -1,0 +1,472 @@
+{
+  "club": "BEN",
+  "season": 1995,
+  "name": "Benfica",
+  "squad": [
+    {
+      "playerId": "michel-preud-homme-34524",
+      "name": "Michel Preud'homme",
+      "club": "BEN",
+      "season": 1995,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "neno-107857",
+      "name": "Neno",
+      "club": "BEN",
+      "season": 1995,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tomas-1042939",
+      "name": "Tomás",
+      "club": "BEN",
+      "season": 1995,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulo-madeira-13194",
+      "name": "Paulo Madeira",
+      "club": "BEN",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "helder-cristovao-13214",
+      "name": "Hélder Cristóvão",
+      "club": "BEN",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nelson-verissimo-14384",
+      "name": "Nélson Veríssimo",
+      "club": "BEN",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlos-mozer-126890",
+      "name": "Carlos Mozer",
+      "club": "BEN",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "william-176031",
+      "name": "William",
+      "club": "BEN",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulao-176032",
+      "name": "Paulão",
+      "club": "BEN",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulo-pereira-177948",
+      "name": "Paulo Pereira",
+      "club": "BEN",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pedro-henriques-13865",
+      "name": "Pedro Henriques",
+      "club": "BEN",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kenedy-14123",
+      "name": "Kenedy",
+      "club": "BEN",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dimas-17563",
+      "name": "Dimas",
+      "club": "BEN",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "abel-xavier-3211",
+      "name": "Abel Xavier",
+      "club": "BEN",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "veloso-107429",
+      "name": "Veloso",
+      "club": "BEN",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulo-bento-13826",
+      "name": "Paulo Bento",
+      "club": "BEN",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tavares-373489",
+      "name": "Tavares",
+      "club": "BEN",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "silas-117636",
+      "name": "Silas",
+      "club": "BEN",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nelo-176033",
+      "name": "Nelo",
+      "club": "BEN",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rui-esteves-270858",
+      "name": "Rui Esteves",
+      "club": "BEN",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claudio-caniggia-10367",
+      "name": "Claudio Caniggia",
+      "club": "BEN",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mario-stanic-3164",
+      "name": "Mario Stanic",
+      "club": "BEN",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edgar-3621",
+      "name": "Edgar",
+      "club": "BEN",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 23,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vitor-paneira-103758",
+      "name": "Vítor Paneira",
+      "club": "BEN",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "amaral-256908",
+      "name": "Amaral",
+      "club": "BEN",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 25,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joao-pinto-3628",
+      "name": "João Pinto",
+      "club": "BEN",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "akwa-38815",
+      "name": "Akwá",
+      "club": "BEN",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edilson-130295",
+      "name": "Edílson",
+      "club": "BEN",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cesar-brito-150441",
+      "name": "César Brito",
+      "club": "BEN",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "isaias-176034",
+      "name": "Isaías",
+      "club": "BEN",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "clovis-1103077",
+      "name": "Clóvis",
+      "club": "BEN",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

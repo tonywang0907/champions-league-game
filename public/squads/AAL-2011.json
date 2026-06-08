@@ -1,0 +1,517 @@
+{
+  "club": "AAL",
+  "season": 2011,
+  "name": "Aalesunds FK",
+  "squad": [
+    {
+      "playerId": "anders-lindegaard-22491",
+      "name": "Anders Lindegaard",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 80,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "jonas-sandqvist-25239",
+      "name": "Jonas Sandqvist",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "sten-grytebust-73417",
+      "name": "Sten Grytebust",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 62,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "mathias-rasmussen-221501",
+      "name": "Mathias Rasmussen",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "ole-christian-r-rvik-173478",
+      "name": "Ole-Christian Rørvik",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 62,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "amund-skiri-27649",
+      "name": "Amund Skiri",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jonatan-tollas-nation-73441",
+      "name": "Jonatan Tollås Nation",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "daniel-arnefjord-36309",
+      "name": "Daniel Arnefjord",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ville-jalasto-47961",
+      "name": "Ville Jalasto",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sander-post-48939",
+      "name": "Sander Post",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "edvard-skagestad-146798",
+      "name": "Edvard Skagestad",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dan-peter-ulvestad-155555",
+      "name": "Dan Peter Ulvestad",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "rawRating": 52,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jonathan-parr-41665",
+      "name": "Jonathan Parr",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 73,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "demar-phillips-58323",
+      "name": "Demar Phillips",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 68,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jo-nymo-matland-41337",
+      "name": "Jo Nymo Matland",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "robert-sandnes-173480",
+      "name": "Robert Sandnes",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 62,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "enar-jaager-38793",
+      "name": "Enar Jääger",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "johan-arneng-15205",
+      "name": "Johan Arneng",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 77,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jason-morrison-93266",
+      "name": "Jason Morrison",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 66,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "trond-fredriksen-27632",
+      "name": "Trond Fredriksen",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 62,
+      "legend": false,
+      "rawRating": 52,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "fredrik-ulvestad-158022",
+      "name": "Fredrik Ulvestad",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 62,
+      "legend": false,
+      "rawRating": 47,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "michael-barrantes-79619",
+      "name": "Michael Barrantes",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 65,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "fredrik-carlsen-73330",
+      "name": "Fredrik Carlsen",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "peter-orry-larsen-62072",
+      "name": "Peter Orry Larsen",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 67,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "adam-sellami-honningsvag-211400",
+      "name": "Adam Sellami Honningsvåg",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "pablo-herrera-102381",
+      "name": "Pablo Herrera",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "lars-fuhre-62102",
+      "name": "Lars Fuhre",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 25,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "alexander-mathisen-26673",
+      "name": "Alexander Mathisen",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 28,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "christian-myklebust-182269",
+      "name": "Christian Myklebust",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 18,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "tor-hogne-aar-y-27626",
+      "name": "Tor Hogne Aarøy",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 70,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "solomon-okoronkwo-20455",
+      "name": "Solomon Okoronkwo",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 75,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "magnus-olsen-61987",
+      "name": "Magnus Olsen",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 6,
+      "force": 64,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "kjell-rune-sellin-85496",
+      "name": "Kjell Rune Sellin",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "didrik-fl-tre-110707",
+      "name": "Didrik Fløtre",
+      "club": "AAL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 62,
+      "legend": false,
+      "rawRating": 52,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

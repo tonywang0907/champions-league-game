@@ -1,0 +1,533 @@
+{
+  "club": "ARS",
+  "season": 2011,
+  "name": "Arsenal",
+  "squad": [
+    {
+      "playerId": "manuel-almunia-16621",
+      "name": "Manuel Almunia",
+      "club": "ARS",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wojciech-szczesny-44058",
+      "name": "Wojciech Szczesny",
+      "club": "ARS",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 53,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vito-mannone-33781",
+      "name": "Vito Mannone",
+      "club": "ARS",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "james-shea-91340",
+      "name": "James Shea",
+      "club": "ARS",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jens-lehmann-122",
+      "name": "Jens Lehmann",
+      "club": "ARS",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-vermaelen-15904",
+      "name": "Thomas Vermaelen",
+      "club": "ARS",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "laurent-koscielny-76277",
+      "name": "Laurent Koscielny",
+      "club": "ARS",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "johan-djourou-34561",
+      "name": "Johan Djourou",
+      "club": "ARS",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastien-squillaci-5293",
+      "name": "Sébastien Squillaci",
+      "club": "ARS",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ignasi-miquel-70245",
+      "name": "Ignasi Miquel",
+      "club": "ARS",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 65,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gael-clichy-7449",
+      "name": "Gaël Clichy",
+      "club": "ARS",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kieran-gibbs-44792",
+      "name": "Kieran Gibbs",
+      "club": "ARS",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 28,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bacary-sagna-26764",
+      "name": "Bacary Sagna",
+      "club": "ARS",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emmanuel-eboue-13058",
+      "name": "Emmanuel Eboué",
+      "club": "ARS",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-song-27394",
+      "name": "Alex Song",
+      "club": "ARS",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "denilson-42352",
+      "name": "Denílson",
+      "club": "ARS",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "havard-nordtveit-42234",
+      "name": "Håvard Nordtveit",
+      "club": "ARS",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cesc-fabregas-8806",
+      "name": "Cesc Fàbregas",
+      "club": "ARS",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€55.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jack-wilshere-74223",
+      "name": "Jack Wilshere",
+      "club": "ARS",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "abou-diaby-26763",
+      "name": "Abou Diaby",
+      "club": "ARS",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 2,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aaron-ramsey-50057",
+      "name": "Aaron Ramsey",
+      "club": "ARS",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "henri-lansbury-44794",
+      "name": "Henri Lansbury",
+      "club": "ARS",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "craig-eastmond-67426",
+      "name": "Craig Eastmond",
+      "club": "ARS",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "conor-henderson-91330",
+      "name": "Conor Henderson",
+      "club": "ARS",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "samir-nasri-18935",
+      "name": "Samir Nasri",
+      "club": "ARS",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tomas-rosicky-132",
+      "name": "Tomas Rosicky",
+      "club": "ARS",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jay-emmanuel-thomas-27969",
+      "name": "Jay Emmanuel-Thomas",
+      "club": "ARS",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrey-arshavin-15378",
+      "name": "Andrey Arshavin",
+      "club": "ARS",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€21.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "theo-walcott-33713",
+      "name": "Theo Walcott",
+      "club": "ARS",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carlos-vela-35773",
+      "name": "Carlos Vela",
+      "club": "ARS",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robin-van-persie-4380",
+      "name": "Robin van Persie",
+      "club": "ARS",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€24.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marouane-chamakh-19085",
+      "name": "Marouane Chamakh",
+      "club": "ARS",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicklas-bendtner-34557",
+      "name": "Nicklas Bendtner",
+      "club": "ARS",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 52,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    }
+  ]
+}

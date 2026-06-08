@@ -1,0 +1,592 @@
+{
+  "club": "BRA",
+  "season": 2013,
+  "name": "Braga",
+  "squad": [
+    {
+      "playerId": "rui-patricio-45026",
+      "name": "Rui Patrício",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "marcelo-boeck-27346",
+      "name": "Marcelo Boeck",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "victor-golas-122844",
+      "name": "Victor Golas",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "hugo-ventura-58301",
+      "name": "Hugo Ventura",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "xandao-100009",
+      "name": "Xandão",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marcos-rojo-93176",
+      "name": "Marcos Rojo",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 68,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "daniel-carrico-37712",
+      "name": "Daniel Carriço",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "khalid-boulahrouz-4489",
+      "name": "Khalid Boulahrouz",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "eric-dier-175722",
+      "name": "Eric Dier",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 54,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tiago-ilori-177859",
+      "name": "Tiago Ilori",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 64,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "pedro-mendes-72857",
+      "name": "Pedro Mendes",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 40,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "emiliano-insua-45599",
+      "name": "Emiliano Insúa",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "LE"
+      ],
+      "number": 48,
+      "force": 81,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "joaozinho-138651",
+      "name": "Joãozinho",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "danijel-pranjic-25617",
+      "name": "Danijel Pranjic",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "LE"
+      ],
+      "number": 30,
+      "force": 62,
+      "legend": false,
+      "rawRating": 50,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "miguel-lopes-59248",
+      "name": "Miguel Lopes",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "cedric-soares-112988",
+      "name": "Cédric Soares",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "LD"
+      ],
+      "number": 41,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ricardo-esgaio-139395",
+      "name": "Ricardo Esgaio",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "LD"
+      ],
+      "number": 47,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "santiago-arias-120443",
+      "name": "Santiago Arias",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stijn-schaars-4698",
+      "name": "Stijn Schaars",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "fabian-rinaudo-89027",
+      "name": "Fabián Rinaudo",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 79,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "gelson-fernandes-20081",
+      "name": "Gelson Fernandes",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 86,
+      "force": 68,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "fabrice-fokobo-234449",
+      "name": "Fabrice Fokobo",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 71,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "andre-carrillo-135057",
+      "name": "André Carrillo",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "elias-74600",
+      "name": "Elias",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 77,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "andre-martins-90367",
+      "name": "André Martins",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "adrien-silva-56810",
+      "name": "Adrien Silva",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "zezinho-118324",
+      "name": "Zezinho",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 90,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "marat-izmailov-9645",
+      "name": "Marat Izmailov",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 84,
+      "legend": false,
+      "rawRating": 81,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "zakaria-labyad-123349",
+      "name": "Zakaria Labyad",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "joao-mario-149729",
+      "name": "João Mário",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 49,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "diego-capel-27471",
+      "name": "Diego Capel",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "valentin-viola-150568",
+      "name": "Valentín Viola",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "PE"
+      ],
+      "number": 16,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "bruma-139396",
+      "name": "Bruma",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "PE"
+      ],
+      "number": 51,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nii-plange-179350",
+      "name": "Nii Plange",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "PE"
+      ],
+      "number": 60,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jeffren-53309",
+      "name": "Jeffrén",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 74,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "pereirinha-45889",
+      "name": "Pereirinha",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "PD"
+      ],
+      "number": 25,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ricky-van-wolfswinkel-41355",
+      "name": "Ricky van Wolfswinkel",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "betinho-149717",
+      "name": "Betinho",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "CA"
+      ],
+      "number": 87,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "gael-etock-65235",
+      "name": "Gaël Etock",
+      "club": "BRA",
+      "season": 2013,
+      "positions": [
+        "CA"
+      ],
+      "number": 99,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

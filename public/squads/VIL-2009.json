@@ -1,0 +1,502 @@
+{
+  "club": "VIL",
+  "season": 2009,
+  "name": "Villarreal",
+  "squad": [
+    {
+      "playerId": "diego-lopez-34370",
+      "name": "Diego López",
+      "club": "VIL",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastian-viera-33531",
+      "name": "Sebastián Viera",
+      "club": "VIL",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.60m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juan-carlos-39004",
+      "name": "Juan Carlos",
+      "club": "VIL",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gonzalo-rodriguez-19998",
+      "name": "Gonzalo Rodríguez",
+      "club": "VIL",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-godin-54928",
+      "name": "Diego Godín",
+      "club": "VIL",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabricio-fuentes-12505",
+      "name": "Fabricio Fuentes",
+      "club": "VIL",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pascal-cygan-3193",
+      "name": "Pascal Cygan",
+      "club": "VIL",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kiko-olivas-51667",
+      "name": "Kiko Olivas",
+      "club": "VIL",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 36,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-gaspar-73250",
+      "name": "Mario Gaspar",
+      "club": "VIL",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 37,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joan-capdevila-7486",
+      "name": "Joan Capdevila",
+      "club": "VIL",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joan-oriol-73215",
+      "name": "Joan Oriol",
+      "club": "VIL",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "angel-lopez-15500",
+      "name": "Ángel López",
+      "club": "VIL",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javi-venta-7831",
+      "name": "Javi Venta",
+      "club": "VIL",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.60m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcos-senna-7840",
+      "name": "Marcos Senna",
+      "club": "VIL",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastian-eguren-35590",
+      "name": "Sebastián Eguren",
+      "club": "VIL",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bruno-soriano-44412",
+      "name": "Bruno Soriano",
+      "club": "VIL",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.40m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "edmilson-5343",
+      "name": "Edmílson",
+      "club": "VIL",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "santi-cazorla-15799",
+      "name": "Santi Cazorla",
+      "club": "VIL",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javier-matilla-73269",
+      "name": "Javier Matilla",
+      "club": "VIL",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cristobal-marquez-72281",
+      "name": "Cristóbal Márquez",
+      "club": "VIL",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jordi-pablo-59360",
+      "name": "Jordi Pablo",
+      "club": "VIL",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robert-pires-3185",
+      "name": "Robert Pirès",
+      "club": "VIL",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 7,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ariel-ibagaza-7682",
+      "name": "Ariel Ibagaza",
+      "club": "VIL",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matias-fernandez-37918",
+      "name": "Matías Fernández",
+      "club": "VIL",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cani-7983",
+      "name": "Cani",
+      "club": "VIL",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joan-tomas-64419",
+      "name": "Joan Tomás",
+      "club": "VIL",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 30,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giuseppe-rossi-19104",
+      "name": "Giuseppe Rossi",
+      "club": "VIL",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nihat-kahveci-6569",
+      "name": "Nihat Kahveci",
+      "club": "VIL",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joseba-llorente-7480",
+      "name": "Joseba Llorente",
+      "club": "VIL",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "guillermo-franco-37558",
+      "name": "Guillermo Franco",
+      "club": "VIL",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jozy-altidore-39378",
+      "name": "Jozy Altidore",
+      "club": "VIL",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    }
+  ]
+}

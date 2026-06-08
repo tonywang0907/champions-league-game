@@ -1,0 +1,637 @@
+{
+  "club": "POR",
+  "season": 2004,
+  "name": "Porto",
+  "squad": [
+    {
+      "playerId": "bruno-vale-9817",
+      "name": "Bruno Vale",
+      "club": "POR",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nuno-espirito-santo-9827",
+      "name": "Nuno Espírito Santo",
+      "club": "POR",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vasco-viana-103741",
+      "name": "Vasco Viana",
+      "club": "POR",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vitor-baia-8016",
+      "name": "Vítor Baía",
+      "club": "POR",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 99,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pepe-14132",
+      "name": "Pepe",
+      "club": "POR",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jorge-costa-9810",
+      "name": "Jorge Costa",
+      "club": "POR",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pedro-emanuel-9812",
+      "name": "Pedro Emanuel",
+      "club": "POR",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ricardo-carvalho-9828",
+      "name": "Ricardo Carvalho",
+      "club": "POR",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ricardo-costa-9819",
+      "name": "Ricardo Costa",
+      "club": "POR",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pedro-ribeiro-35246",
+      "name": "Pedro Ribeiro",
+      "club": "POR",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 49,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nuno-valente-9831",
+      "name": "Nuno Valente",
+      "club": "POR",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mario-silva-9818",
+      "name": "Mário Silva",
+      "club": "POR",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 30,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "evaldo-25106",
+      "name": "Evaldo",
+      "club": "POR",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 58,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "secretario-9829",
+      "name": "Secretário",
+      "club": "POR",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 7,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "georgios-seitaridis-9841",
+      "name": "Georgios Seitaridis",
+      "club": "POR",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bosingwa-9813",
+      "name": "Bosingwa",
+      "club": "POR",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulo-ferreira-9832",
+      "name": "Paulo Ferreira",
+      "club": "POR",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "costinha-9826",
+      "name": "Costinha",
+      "club": "POR",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andre-vilas-boas-14263",
+      "name": "André Vilas Boas",
+      "club": "POR",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tiago-9820",
+      "name": "Tiago",
+      "club": "POR",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 66,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dmitriy-alenichev-9804",
+      "name": "Dmitriy Alenichev",
+      "club": "POR",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "maniche-9822",
+      "name": "Maniche",
+      "club": "POR",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pedro-mendes-9811",
+      "name": "Pedro Mendes",
+      "club": "POR",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulo-machado-29039",
+      "name": "Paulo Machado",
+      "club": "POR",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 55,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-4248",
+      "name": "Diego",
+      "club": "POR",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "deco-8564",
+      "name": "Deco",
+      "club": "POR",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlos-alberto-15783",
+      "name": "Carlos Alberto",
+      "club": "POR",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ricardo-fernandes-9833",
+      "name": "Ricardo Fernandes",
+      "club": "POR",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcio-sousa-103877",
+      "name": "Márcio Sousa",
+      "club": "POR",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 40,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cesar-peixoto-9830",
+      "name": "César Peixoto",
+      "club": "POR",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 16,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ricardo-quaresma-4188",
+      "name": "Ricardo Quaresma",
+      "club": "POR",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 31,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergio-conceicao-7912",
+      "name": "Sérgio Conceição",
+      "club": "POR",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-ferreira-9806",
+      "name": "Marco Ferreira",
+      "club": "POR",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 20,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "maciel-14107",
+      "name": "Maciel",
+      "club": "POR",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "helder-postiga-5169",
+      "name": "Hélder Postiga",
+      "club": "POR",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luis-fabiano-19082",
+      "name": "Luís Fabiano",
+      "club": "POR",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edgaras-jankauskas-9816",
+      "name": "Edgaras Jankauskas",
+      "club": "POR",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "derlei-9809",
+      "name": "Derlei",
+      "club": "POR",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bruno-moraes-9814",
+      "name": "Bruno Moraes",
+      "club": "POR",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hugo-almeida-9824",
+      "name": "Hugo Almeida",
+      "club": "POR",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "furtado-39089",
+      "name": "Furtado",
+      "club": "POR",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 44,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "benni-mccarthy-3091",
+      "name": "Benni McCarthy",
+      "club": "POR",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 77,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

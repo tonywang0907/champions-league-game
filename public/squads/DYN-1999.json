@@ -1,0 +1,517 @@
+{
+  "club": "DYN",
+  "season": 1999,
+  "name": "Dynamo Kyiv",
+  "squad": [
+    {
+      "playerId": "ilya-blyznyuk-25059",
+      "name": "Ilya Blyznyuk",
+      "club": "DYN",
+      "season": 1999,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vsevolod-romanenko-27204",
+      "name": "Vsevolod Romanenko",
+      "club": "DYN",
+      "season": 1999,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oleksandr-shovkovskyi-9775",
+      "name": "Oleksandr Shovkovskyi",
+      "club": "DYN",
+      "season": 1999,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vyacheslav-kernozenko-24022",
+      "name": "Vyacheslav Kernozenko",
+      "club": "DYN",
+      "season": 1999,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "volodymyr-kovalyuk-91530",
+      "name": "Volodymyr Kovalyuk",
+      "club": "DYN",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oleksandr-golovko-9782",
+      "name": "Oleksandr Golovko",
+      "club": "DYN",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vladyslav-vashchuk-15114",
+      "name": "Vladyslav Vashchuk",
+      "club": "DYN",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kakhaber-kaladze-3430",
+      "name": "Kakhaber Kaladze",
+      "club": "DYN",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergiy-fedorov-9781",
+      "name": "Sergiy Fedorov",
+      "club": "DYN",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andriy-nesmachnyi-9787",
+      "name": "Andriy Nesmachnyi",
+      "club": "DYN",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oleksandr-radchenko-24046",
+      "name": "Oleksandr Radchenko",
+      "club": "DYN",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oleg-luzhnyi-3196",
+      "name": "Oleg Luzhnyi",
+      "club": "DYN",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yuriy-dmytrulin-9780",
+      "name": "Yuriy Dmytrulin",
+      "club": "DYN",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 6,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oleksandr-kiryukhin-135968",
+      "name": "Oleksandr Kiryukhin",
+      "club": "DYN",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "volodymyr-yezerskyi-24006",
+      "name": "Volodymyr Yezerskyi",
+      "club": "DYN",
+      "season": 1999,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergiy-chernyak-369495",
+      "name": "Sergiy Chernyak",
+      "club": "DYN",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andriy-gusin-9788",
+      "name": "Andriy Gusin",
+      "club": "DYN",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleksandr-khatskevich-9792",
+      "name": "Aleksandr Khatskevich",
+      "club": "DYN",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vasyl-kardash-27154",
+      "name": "Vasyl Kardash",
+      "club": "DYN",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergiy-konovalov-27159",
+      "name": "Sergiy Konovalov",
+      "club": "DYN",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "denys-onyshchenko-9795",
+      "name": "Denys Onyshchenko",
+      "club": "DYN",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mikhail-makovskiy-92633",
+      "name": "Mikhail Makovskiy",
+      "club": "DYN",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dmytro-mykhaylenko-24039",
+      "name": "Dmytro Mykhaylenko",
+      "club": "DYN",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergiy-serebrennikov-9631",
+      "name": "Sergiy Serebrennikov",
+      "club": "DYN",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergey-kormiltsev-15099",
+      "name": "Sergey Kormiltsev",
+      "club": "DYN",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "artem-yashkin-66092",
+      "name": "Artem Yashkin",
+      "club": "DYN",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 30,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yuriy-kalitvintsev-67108",
+      "name": "Yuriy Kalitvintsev",
+      "club": "DYN",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "valentin-belkevich-9784",
+      "name": "Valentin Belkevich",
+      "club": "DYN",
+      "season": 1999,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vitaliy-kosovskyi-117021",
+      "name": "Vitaliy Kosovskyi",
+      "club": "DYN",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 9,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergiy-rebrov-3122",
+      "name": "Sergiy Rebrov",
+      "club": "DYN",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vladimir-makovskiy-158439",
+      "name": "Vladimir Makovskiy",
+      "club": "DYN",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleksey-gerasimenko-135527",
+      "name": "Aleksey Gerasimenko",
+      "club": "DYN",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andriy-shevchenko-3522",
+      "name": "Andriy Shevchenko",
+      "club": "DYN",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oleg-venglynskyi-16004",
+      "name": "Oleg Venglynskyi",
+      "club": "DYN",
+      "season": 1999,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

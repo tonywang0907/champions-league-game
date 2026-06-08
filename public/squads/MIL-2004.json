@@ -1,0 +1,577 @@
+{
+  "club": "MIL",
+  "season": 2004,
+  "name": "AC Milan",
+  "squad": [
+    {
+      "playerId": "valerio-fiori-5799",
+      "name": "Valerio Fiori",
+      "club": "MIL",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dida-5800",
+      "name": "Dida",
+      "club": "MIL",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-taddonio-610010",
+      "name": "Marco Taddonio",
+      "club": "MIL",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 44,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "davide-gobbato-561952",
+      "name": "Davide Gobbato",
+      "club": "MIL",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 50,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-abbiati-3507",
+      "name": "Christian Abbiati",
+      "club": "MIL",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 77,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "davide-canini-537644",
+      "name": "Davide Canini",
+      "club": "MIL",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 46,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kakhaber-kaladze-3430",
+      "name": "Kakhaber Kaladze",
+      "club": "MIL",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-nesta-4171",
+      "name": "Alessandro Nesta",
+      "club": "MIL",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dario-simic-2540",
+      "name": "Dario Simic",
+      "club": "MIL",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-costacurta-10055",
+      "name": "Alessandro Costacurta",
+      "club": "MIL",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martin-laursen-3503",
+      "name": "Martin Laursen",
+      "club": "MIL",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roque-junior-5807",
+      "name": "Roque Júnior",
+      "club": "MIL",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "elia-legati-77970",
+      "name": "Elia Legati",
+      "club": "MIL",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 47,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claiton-139169",
+      "name": "Claiton",
+      "club": "MIL",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 51,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paolo-maldini-5803",
+      "name": "Paolo Maldini",
+      "club": "MIL",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "serginho-5819",
+      "name": "Serginho",
+      "club": "MIL",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 27,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cafu-5937",
+      "name": "Cafu",
+      "club": "MIL",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giuseppe-pancaro-5833",
+      "name": "Giuseppe Pancaro",
+      "club": "MIL",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ignazio-abate-16631",
+      "name": "Ignazio Abate",
+      "club": "MIL",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 45,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-redondo-5811",
+      "name": "Fernando Redondo",
+      "club": "MIL",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrea-pirlo-5817",
+      "name": "Andrea Pirlo",
+      "club": "MIL",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mattia-dal-bello-148589",
+      "name": "Mattia Dal Bello",
+      "club": "MIL",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gennaro-gattuso-5813",
+      "name": "Gennaro Gattuso",
+      "club": "MIL",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "clarence-seedorf-4168",
+      "name": "Clarence Seedorf",
+      "club": "MIL",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "massimo-ambrosini-5818",
+      "name": "Massimo Ambrosini",
+      "club": "MIL",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cristian-brocchi-5812",
+      "name": "Cristian Brocchi",
+      "club": "MIL",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrick-kalambay-45113",
+      "name": "Patrick Kalambay",
+      "club": "MIL",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 48,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rui-costa-3624",
+      "name": "Rui Costa",
+      "club": "MIL",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rivaldo-3372",
+      "name": "Rivaldo",
+      "club": "MIL",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kaka-3366",
+      "name": "Kaká",
+      "club": "MIL",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michele-piccolo-151314",
+      "name": "Michele Piccolo",
+      "club": "MIL",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 52,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andriy-shevchenko-3522",
+      "name": "Andriy Shevchenko",
+      "club": "MIL",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "filippo-inzaghi-5821",
+      "name": "Filippo Inzaghi",
+      "club": "MIL",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jon-dahl-tomasson-4169",
+      "name": "Jon Dahl Tomasson",
+      "club": "MIL",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-borriello-5825",
+      "name": "Marco Borriello",
+      "club": "MIL",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-bortolotto-110826",
+      "name": "Roberto Bortolotto",
+      "club": "MIL",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 42,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-matri-40660",
+      "name": "Alessandro Matri",
+      "club": "MIL",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 43,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicola-pozzi-16117",
+      "name": "Nicola Pozzi",
+      "club": "MIL",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 86,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

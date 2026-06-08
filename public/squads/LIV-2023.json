@@ -1,0 +1,533 @@
+{
+  "club": "LIV",
+  "season": 2023,
+  "name": "Liverpool",
+  "squad": [
+    {
+      "playerId": "alisson-105470",
+      "name": "Alisson",
+      "club": "LIV",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€35.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "caoimhin-kelleher-340918",
+      "name": "Caoimhín Kelleher",
+      "club": "LIV",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 62,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrian-san-miguel-71271",
+      "name": "Adrián San Miguel",
+      "club": "LIV",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "harvey-davies-706815",
+      "name": "Harvey Davies",
+      "club": "LIV",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 95,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ibrahima-konate-357119",
+      "name": "Ibrahima Konaté",
+      "club": "LIV",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€38.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joe-gomez-256178",
+      "name": "Joe Gomez",
+      "club": "LIV",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joel-matip-82105",
+      "name": "Joël Matip",
+      "club": "LIV",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sepp-van-den-berg-541231",
+      "name": "Sepp van den Berg",
+      "club": "LIV",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 72,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nat-phillips-371814",
+      "name": "Nat Phillips",
+      "club": "LIV",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 47,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rhys-williams-503679",
+      "name": "Rhys Williams",
+      "club": "LIV",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 46,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jarell-quansah-632349",
+      "name": "Jarell Quansah",
+      "club": "LIV",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 78,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luke-chambers-670861",
+      "name": "Luke Chambers",
+      "club": "LIV",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 88,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrew-robertson-234803",
+      "name": "Andrew Robertson",
+      "club": "LIV",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 26,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "konstantinos-tsimikas-338070",
+      "name": "Konstantinos Tsimikas",
+      "club": "LIV",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "trent-alexander-arnold-314353",
+      "name": "Trent Alexander-Arnold",
+      "club": "LIV",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 66,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€65.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "calvin-ramsay-633652",
+      "name": "Calvin Ramsay",
+      "club": "LIV",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefan-bajcetic-864799",
+      "name": "Stefan Bajcetic",
+      "club": "LIV",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 43,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jordan-henderson-61651",
+      "name": "Jordan Henderson",
+      "club": "LIV",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "curtis-jones-433188",
+      "name": "Curtis Jones",
+      "club": "LIV",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thiago-alcantara-60444",
+      "name": "Thiago Alcántara",
+      "club": "LIV",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arthur-melo-362842",
+      "name": "Arthur Melo",
+      "club": "LIV",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "naby-keita-302215",
+      "name": "Naby Keïta",
+      "club": "LIV",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "james-milner-3333",
+      "name": "James Milner",
+      "club": "LIV",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bobby-clark-712117",
+      "name": "Bobby Clark",
+      "club": "LIV",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 42,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jake-cain-565420",
+      "name": "Jake Cain",
+      "club": "LIV",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 64,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "harvey-elliott-565822",
+      "name": "Harvey Elliott",
+      "club": "LIV",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luis-diaz-480692",
+      "name": "Luis Díaz",
+      "club": "LIV",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€75.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cody-gakpo-434675",
+      "name": "Cody Gakpo",
+      "club": "LIV",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 18,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€55.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diogo-jota-340950",
+      "name": "Diogo Jota",
+      "club": "LIV",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mohamed-salah-148455",
+      "name": "Mohamed Salah",
+      "club": "LIV",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€65.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ben-gannon-doak-719673",
+      "name": "Ben Gannon-Doak",
+      "club": "LIV",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 50,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "melkamu-frauendorf-594721",
+      "name": "Melkamu Frauendorf",
+      "club": "LIV",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 94,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-firmino-131789",
+      "name": "Roberto Firmino",
+      "club": "LIV",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    }
+  ]
+}

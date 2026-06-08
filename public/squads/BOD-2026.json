@@ -1,0 +1,337 @@
+{
+  "club": "BOD",
+  "season": 2026,
+  "name": "Bodø/Glimt",
+  "squad": [
+    {
+      "playerId": "nikita-haikin-255440",
+      "name": "Nikita Haikin",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 82,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-faye-lund-358726",
+      "name": "Julian Faye Lund",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 78,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "isak-sjong-1109643",
+      "name": "Isak Sjong",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "GOL"
+      ],
+      "number": 45,
+      "force": 62,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": 56,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "odin-bj-rtuft-502558",
+      "name": "Odin Bjørtuft",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 74,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "villads-nielsen-953067",
+      "name": "Villads Nielsen",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 67,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jostein-gundersen-342129",
+      "name": "Jostein Gundersen",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "haitam-aleesami-230166",
+      "name": "Haitam Aleesami",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "isak-dybvik-maatta-664809",
+      "name": "Isak Dybvik Määttä",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "LE"
+      ],
+      "number": 25,
+      "force": 80,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fredrik-sj-vold-912959",
+      "name": "Fredrik Sjøvold",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hakon-evjen-394688",
+      "name": "Håkon Evjen",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 79,
+      "legend": false,
+      "category": "MID",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sondre-auklend-581112",
+      "name": "Sondre Auklend",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 66,
+      "legend": false,
+      "category": "MID",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "magnus-riisn-s-715508",
+      "name": "Magnus Riisnæs",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 64,
+      "legend": false,
+      "category": "MID",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sondre-brunstad-fet-335298",
+      "name": "Sondre Brunstad Fet",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 81,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "anders-klynge-542762",
+      "name": "Anders Klynge",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 68,
+      "legend": false,
+      "category": "MID",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jens-petter-hauge-422355",
+      "name": "Jens Petter Hauge",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 81,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-bassi-1015245",
+      "name": "Daniel Bassi",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "PE"
+      ],
+      "number": 24,
+      "force": 63,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ole-didrik-blomberg-644607",
+      "name": "Ole Didrik Blomberg",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 82,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "august-mikkelsen-600732",
+      "name": "August Mikkelsen",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "CA"
+      ],
+      "number": 94,
+      "force": 82,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kasper-h-gh-542877",
+      "name": "Kasper Høgh",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 70,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ola-brynhildsen-499759",
+      "name": "Ola Brynhildsen",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andreas-helmersen-333012",
+      "name": "Andreas Helmersen",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 65,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mikkel-bro-hansen-1189915",
+      "name": "Mikkel Bro Hansen",
+      "club": "BOD",
+      "season": 2026,
+      "positions": [
+        "CA"
+      ],
+      "number": 77,
+      "force": 82,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

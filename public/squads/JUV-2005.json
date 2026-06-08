@@ -1,0 +1,619 @@
+{
+  "club": "JUV",
+  "season": 2005,
+  "name": "Juventus",
+  "squad": [
+    {
+      "playerId": "gianluigi-buffon-5023",
+      "name": "Gianluigi Buffon",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-chimenti-5745",
+      "name": "Antonio Chimenti",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "landry-bonnefoi-19119",
+      "name": "Landry Bonnefoi",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicola-avitabile-423974",
+      "name": "Nicola Avitabile",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claudio-scarzanella-83385",
+      "name": "Claudio Scarzanella",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabio-cannavaro-5775",
+      "name": "Fabio Cannavaro",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jonathan-zebina-5942",
+      "name": "Jonathan Zebina",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicola-legrottaglie-5925",
+      "name": "Nicola Legrottaglie",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lilian-thuram-3521",
+      "name": "Lilian Thuram",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "igor-tudor-5752",
+      "name": "Igor Tudor",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mark-iuliano-5750",
+      "name": "Mark Iuliano",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paolo-montero-5747",
+      "name": "Paolo Montero",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ciro-ferrara-5749",
+      "name": "Ciro Ferrara",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrea-masiello-34198",
+      "name": "Andrea Masiello",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gianluca-pessotto-5751",
+      "name": "Gianluca Pessotto",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 7,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "domenico-criscito-44136",
+      "name": "Domenico Criscito",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 31,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrea-rossi-44280",
+      "name": "Andrea Rossi",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 35,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paolo-de-ceglie-44709",
+      "name": "Paolo De Ceglie",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 36,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gianluca-zambrotta-5757",
+      "name": "Gianluca Zambrotta",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-birindelli-5753",
+      "name": "Alessandro Birindelli",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emerson-70",
+      "name": "Emerson",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessio-tacchinardi-5748",
+      "name": "Alessio Tacchinardi",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stephen-appiah-5975",
+      "name": "Stephen Appiah",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrea-luci-43271",
+      "name": "Andrea Luci",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "manuele-blasi-6090",
+      "name": "Manuele Blasi",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ruben-olivera-5768",
+      "name": "Rubén Olivera",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claudio-marchisio-44716",
+      "name": "Claudio Marchisio",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "simone-bentivoglio-34909",
+      "name": "Simone Bentivoglio",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 40,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mauro-camoranesi-5762",
+      "name": "Mauro Camoranesi",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "MD"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pavel-nedved-3603",
+      "name": "Pavel Nedved",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "olivier-kapo-5438",
+      "name": "Olivier Kapo",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "adrian-mutu-5879",
+      "name": "Adrian Mutu",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "PE"
+      ],
+      "number": 30,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-del-piero-4289",
+      "name": "Alessandro Del Piero",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zlatan-ibrahimovic-3455",
+      "name": "Zlatan Ibrahimović",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-trezeguet-4146",
+      "name": "David Trezeguet",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabrizio-miccoli-6097",
+      "name": "Fabrizio Miccoli",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcelo-zalayeta-5767",
+      "name": "Marcelo Zalayeta",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rey-volpato-35847",
+      "name": "Rey Volpato",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 74,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michele-paolucci-41311",
+      "name": "Michele Paolucci",
+      "club": "JUV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 74,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

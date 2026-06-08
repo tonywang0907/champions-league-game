@@ -1,0 +1,427 @@
+{
+  "club": "VAL",
+  "season": 2001,
+  "name": "Valencia",
+  "squad": [
+    {
+      "playerId": "santiago-canizares-7562",
+      "name": "Santiago Cañizares",
+      "club": "VAL",
+      "season": 2001,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jorge-bartual-187795",
+      "name": "Jorge Bartual",
+      "club": "VAL",
+      "season": 2001,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andres-palop-7563",
+      "name": "Andrés Palop",
+      "club": "VAL",
+      "season": 2001,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joachim-bjorklund-3642",
+      "name": "Joachim Björklund",
+      "club": "VAL",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mauricio-pellegrino-7573",
+      "name": "Mauricio Pellegrino",
+      "club": "VAL",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "miroslav-djukic-7569",
+      "name": "Miroslav Djukic",
+      "club": "VAL",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-ayala-7565",
+      "name": "Roberto Ayala",
+      "club": "VAL",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-amarilla-94561",
+      "name": "Roberto Amarilla",
+      "club": "VAL",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "amedeo-carboni-7566",
+      "name": "Amedeo Carboni",
+      "club": "VAL",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabio-aurelio-7570",
+      "name": "Fábio Aurélio",
+      "club": "VAL",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jocelyn-angloma-51776",
+      "name": "Jocelyn Angloma",
+      "club": "VAL",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gerardo-garcia-7783",
+      "name": "Gerardo García",
+      "club": "VAL",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "didier-deschamps-75553",
+      "name": "Didier Deschamps",
+      "club": "VAL",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-albelda-7575",
+      "name": "David Albelda",
+      "club": "VAL",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ruben-baraja-4191",
+      "name": "Rubén Baraja",
+      "club": "VAL",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luis-milla-147796",
+      "name": "Luis Milla",
+      "club": "VAL",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "miguel-albiol-72184",
+      "name": "Miguel Albiol",
+      "club": "VAL",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gaizka-mendieta-7603",
+      "name": "Gaizka Mendieta",
+      "club": "VAL",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kily-gonzalez-7438",
+      "name": "Kily González",
+      "club": "VAL",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 18,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zlatko-zahovic-13234",
+      "name": "Zlatko Zahovic",
+      "club": "VAL",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pablo-aimar-3411",
+      "name": "Pablo Aimar",
+      "club": "VAL",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "libero-parri-8326",
+      "name": "Líbero Parri",
+      "club": "VAL",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vicente-7582",
+      "name": "Vicente",
+      "club": "VAL",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 14,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "miguel-angel-angulo-7579",
+      "name": "Miguel Ángel Angulo",
+      "club": "VAL",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-sanchez-7585",
+      "name": "Juan Sánchez",
+      "club": "VAL",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-carew-3570",
+      "name": "John Carew",
+      "club": "VAL",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-alonso-7868",
+      "name": "Diego Alonso",
+      "club": "VAL",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "adrian-ilie-9536",
+      "name": "Adrian Ilie",
+      "club": "VAL",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

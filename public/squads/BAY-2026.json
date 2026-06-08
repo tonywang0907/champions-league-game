@@ -1,0 +1,393 @@
+{
+  "club": "BAY",
+  "season": 2026,
+  "name": "Bayern Munich",
+  "squad": [
+    {
+      "playerId": "j-kimmich-212622",
+      "name": "J. Kimmich",
+      "club": "BAY",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI",
+        "LD"
+      ],
+      "number": 6,
+      "force": 89,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "h-kane-202126",
+      "name": "H. Kane",
+      "club": "BAY",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 89,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "j-musiala-256790",
+      "name": "J. Musiala",
+      "club": "BAY",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI",
+        "ME",
+        "CA"
+      ],
+      "number": 10,
+      "force": 88,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "j-tah-213331",
+      "name": "J. Tah",
+      "club": "BAY",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 87,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-olise-247827",
+      "name": "M. Olise",
+      "club": "BAY",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "MD",
+        "PD"
+      ],
+      "number": 17,
+      "force": 86,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "l-diaz-241084",
+      "name": "L. Díaz",
+      "club": "BAY",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "ME",
+        "PE",
+        "CA"
+      ],
+      "number": 14,
+      "force": 85,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "d-upamecano-229558",
+      "name": "D. Upamecano",
+      "club": "BAY",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 85,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "a-davies-234396",
+      "name": "A. Davies",
+      "club": "BAY",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LE",
+        "ME"
+      ],
+      "number": 19,
+      "force": 84,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-neuer-167495",
+      "name": "M. Neuer",
+      "club": "BAY",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 84,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "l-goretzka-209658",
+      "name": "L. Goretzka",
+      "club": "BAY",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 82,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "k-laimer-225375",
+      "name": "K. Laimer",
+      "club": "BAY",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LD",
+        "MEI",
+        "MD"
+      ],
+      "number": 27,
+      "force": 82,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "s-gnabry-206113",
+      "name": "S. Gnabry",
+      "club": "BAY",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "ME",
+        "MD",
+        "CA",
+        "MEI"
+      ],
+      "number": 7,
+      "force": 82,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "kim-min-jae-237086",
+      "name": "Kim Min Jae",
+      "club": "BAY",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 82,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "r-guerreiro-209889",
+      "name": "R. Guerreiro",
+      "club": "BAY",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LE",
+        "MEI",
+        "LD",
+        "ME"
+      ],
+      "number": 22,
+      "force": 80,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "n-jackson-259197",
+      "name": "N. Jackson",
+      "club": "BAY",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 80,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "a-pavlovic-275298",
+      "name": "A. Pavlović",
+      "club": "BAY",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 45,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "h-ito-234205",
+      "name": "H. Ito",
+      "club": "BAY",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG",
+        "LE",
+        "ME"
+      ],
+      "number": 21,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "j-stanisic-250955",
+      "name": "J. Stanišić",
+      "club": "BAY",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG",
+        "LD",
+        "LE",
+        "MD"
+      ],
+      "number": 44,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "s-boey-248266",
+      "name": "S. Boey",
+      "club": "BAY",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 77,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "t-bischof-263765",
+      "name": "T. Bischof",
+      "club": "BAY",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI",
+        "MD"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "j-urbig-263887",
+      "name": "J. Urbig",
+      "club": "BAY",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 74,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "s-ulreich-186569",
+      "name": "S. Ulreich",
+      "club": "BAY",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 73,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "l-karl-78063",
+      "name": "L. Karl",
+      "club": "BAY",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI",
+        "MD"
+      ],
+      "number": 46,
+      "force": 63,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "david-santos-daiber-79317",
+      "name": "David Santos Daiber",
+      "club": "BAY",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 47,
+      "force": 59,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "j-bartl-81240",
+      "name": "J. Bärtl",
+      "club": "BAY",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 58,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "l-klanac-76337",
+      "name": "L. Klanac",
+      "club": "BAY",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 48,
+      "force": 56,
+      "legend": false,
+      "ratingSource": "fifa26"
+    }
+  ]
+}

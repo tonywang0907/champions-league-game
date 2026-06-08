@@ -1,0 +1,592 @@
+{
+  "club": "SM2",
+  "season": 2018,
+  "name": "Spartak Moskva",
+  "squad": [
+    {
+      "playerId": "aleksandr-selikhov-265153",
+      "name": "Aleksandr Selikhov",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "GOL"
+      ],
+      "number": 57,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "artem-rebrov-15680",
+      "name": "Artem Rebrov",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 69,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "aleksandr-maksimenko-351419",
+      "name": "Aleksandr Maksimenko",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "GOL"
+      ],
+      "number": 98,
+      "force": 62,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "nikola-maksimovic-124715",
+      "name": "Nikola Maksimović",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 81,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "georgiy-dzhikiya-185024",
+      "name": "Georgiy Dzhikiya",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 71,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ilya-kutepov-129096",
+      "name": "Ilya Kutepov",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 67,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "salvatore-bocchetti-42678",
+      "name": "Salvatore Bocchetti",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "serdar-tasc-34593",
+      "name": "Serdar Taşçı",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "artem-mamin-282630",
+      "name": "Artem Mamin",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "leonid-mironov-423897",
+      "name": "Leonid Mironov",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dmitriy-kombarov-38782",
+      "name": "Dmitriy Kombarov",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 67,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "georgiy-tigiev-150746",
+      "name": "Georgiy Tigiev",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "shamsiddin-shanbiev-330783",
+      "name": "Shamsiddin Shanbiev",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marko-petkovic-156722",
+      "name": "Marko Petkovic",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nikolay-rasskazov-285868",
+      "name": "Nikolay Rasskazov",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andrey-eshchenko-48987",
+      "name": "Andrey Eshchenko",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "LD"
+      ],
+      "number": 38,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "konstantin-shcherbakov-286710",
+      "name": "Konstantin Shcherbakov",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "fernando-105456",
+      "name": "Fernando",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 79,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "artem-timofeev-211727",
+      "name": "Artem Timofeev",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 40,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "artem-samsonov-181204",
+      "name": "Artem Samsonov",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "igor-leontjev-181203",
+      "name": "Igor Leontjev",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mario-pasalic-205938",
+      "name": "Mario Pašalić",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 50,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "denis-glushakov-55336",
+      "name": "Denis Glushakov",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "vladislav-panteleev-260681",
+      "name": "Vladislav Panteleev",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sergey-eremenko-340694",
+      "name": "Sergey Eremenko",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 45,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "sofiane-hanni-113358",
+      "name": "Sofiane Hanni",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 72,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ivelin-popov-38340",
+      "name": "Ivelin Popov",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 72,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jano-ananidze-105496",
+      "name": "Jano Ananidze",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mikhail-ignatov-419672",
+      "name": "Mikhail Ignatov",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "quincy-promes-182381",
+      "name": "Quincy Promes",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 84,
+      "legend": false,
+      "rawRating": 82,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "fashion-sakala-485729",
+      "name": "Fashion Sakala",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "PE"
+      ],
+      "number": 31,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "aleksandr-samedov-15076",
+      "name": "Aleksandr Samedov",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "PD"
+      ],
+      "number": 19,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "zelimkhan-bakaev-279242",
+      "name": "Zelimkhan Bakaev",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "PD"
+      ],
+      "number": 18,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "aleksandr-lomovitskiy-292837",
+      "name": "Aleksandr Lomovitskiy",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "PD"
+      ],
+      "number": 34,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "luiz-adriano-48974",
+      "name": "Luiz Adriano",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "CA"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ze-luis-134602",
+      "name": "Zé Luís",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "lorenzo-melgarejo-127822",
+      "name": "Lorenzo Melgarejo",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 68,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "denis-davydov-214240",
+      "name": "Denis Davydov",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "sylvanus-nimely-291744",
+      "name": "Sylvanus Nimely",
+      "club": "SM2",
+      "season": 2018,
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

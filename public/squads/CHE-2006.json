@@ -1,0 +1,486 @@
+{
+  "club": "CHE",
+  "season": 2006,
+  "name": "Chelsea",
+  "squad": [
+    {
+      "playerId": "petr-cech-5658",
+      "name": "Petr Cech",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€23.00m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlo-cudicini-3151",
+      "name": "Carlo Cudicini",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 23,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lenny-pidgeley-3181",
+      "name": "Lenny Pidgeley",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yves-makabu-makalambay-6168",
+      "name": "Yves Makabu-Makalambay",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 41,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-terry-3160",
+      "name": "John Terry",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ricardo-carvalho-9828",
+      "name": "Ricardo Carvalho",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€17.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "william-gallas-3156",
+      "name": "William Gallas",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.70m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-huth-2998",
+      "name": "Robert Huth",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.75m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-mancienne-38100",
+      "name": "Michael Mancienne",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "asier-del-horno-7617",
+      "name": "Asier del Horno",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "wayne-bridge-3682",
+      "name": "Wayne Bridge",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€7.75m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulo-ferreira-9832",
+      "name": "Paulo Ferreira",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "glen-johnson-3881",
+      "name": "Glen Johnson",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-essien-5588",
+      "name": "Michael Essien",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claude-makelele-4182",
+      "name": "Claude Makélélé",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lassana-diarra-23914",
+      "name": "Lassana Diarra",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frank-lampard-3163",
+      "name": "Frank Lampard",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€38.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "maniche-9822",
+      "name": "Maniche",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tiago-mendes-8538",
+      "name": "Tiago Mendes",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jimmy-smith-39929",
+      "name": "Jimmy Smith",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 74,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "damien-duff-3259",
+      "name": "Damien Duff",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "MD"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "njitap-geremi-3374",
+      "name": "Njitap Geremi",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "MD"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "filipe-morais-38085",
+      "name": "Filipe Morais",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "MD"
+      ],
+      "number": 23,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joe-cole-3876",
+      "name": "Joe Cole",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€16.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "arjen-robben-4360",
+      "name": "Arjen Robben",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "PD"
+      ],
+      "number": 16,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€25.70m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "shaun-wright-phillips-3467",
+      "name": "Shaun Wright-Phillips",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "PD"
+      ],
+      "number": 24,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "didier-drogba-3924",
+      "name": "Didier Drogba",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€24.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hernan-crespo-3410",
+      "name": "Hernán Crespo",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eidur-gudjohnsen-3176",
+      "name": "Eidur Gudjohnsen",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlton-cole-3179",
+      "name": "Carlton Cole",
+      "club": "CHE",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

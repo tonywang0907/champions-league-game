@@ -1,0 +1,470 @@
+{
+  "club": "BAY",
+  "season": 2015,
+  "name": "Bayern Munich",
+  "squad": [
+    {
+      "playerId": "pepe-reina-7825",
+      "name": "Pepe Reina",
+      "club": "BAY",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 23,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tom-starke-80",
+      "name": "Tom Starke",
+      "club": "BAY",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivan-lucic-164145",
+      "name": "Ivan Lucic",
+      "club": "BAY",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 53,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jerome-boateng-26485",
+      "name": "Jérôme Boateng",
+      "club": "BAY",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-alaba-59016",
+      "name": "David Alaba",
+      "club": "BAY",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€38.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javi-martinez-44017",
+      "name": "Javi Martínez",
+      "club": "BAY",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "medhi-benatia-45124",
+      "name": "Medhi Benatia",
+      "club": "BAY",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dante-16136",
+      "name": "Dante",
+      "club": "BAY",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "holger-badstuber-54659",
+      "name": "Holger Badstuber",
+      "club": "BAY",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juan-bernat-126719",
+      "name": "Juan Bernat",
+      "club": "BAY",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "philipp-lahm-2219",
+      "name": "Philipp Lahm",
+      "club": "BAY",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€28.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rafinha-33947",
+      "name": "Rafinha",
+      "club": "BAY",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "xabi-alonso-7476",
+      "name": "Xabi Alonso",
+      "club": "BAY",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pierre-emile-h-jbjerg-167799",
+      "name": "Pierre-Emile Højbjerg",
+      "club": "BAY",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rico-strieder-94768",
+      "name": "Rico Strieder",
+      "club": "BAY",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bastian-schweinsteiger-2514",
+      "name": "Bastian Schweinsteiger",
+      "club": "BAY",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thiago-alcantara-60444",
+      "name": "Thiago Alcántara",
+      "club": "BAY",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastian-rode-44466",
+      "name": "Sebastian Rode",
+      "club": "BAY",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-green-161204",
+      "name": "Julian Green",
+      "club": "BAY",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-scholl-195064",
+      "name": "Lucas Scholl",
+      "club": "BAY",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 64,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lukas-gortler-179638",
+      "name": "Lukas Görtler",
+      "club": "BAY",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 21,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-gotze-74842",
+      "name": "Mario Götze",
+      "club": "BAY",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "xherdan-shaqiri-86792",
+      "name": "Xherdan Shaqiri",
+      "club": "BAY",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "franck-ribery-22068",
+      "name": "Franck Ribéry",
+      "club": "BAY",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sinan-kurt-170530",
+      "name": "Sinan Kurt",
+      "club": "BAY",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 24,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arjen-robben-4360",
+      "name": "Arjen Robben",
+      "club": "BAY",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€33.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-muller-58358",
+      "name": "Thomas Müller",
+      "club": "BAY",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€55.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robert-lewandowski-38253",
+      "name": "Robert Lewandowski",
+      "club": "BAY",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "claudio-pizarro-532",
+      "name": "Claudio Pizarro",
+      "club": "BAY",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    }
+  ]
+}

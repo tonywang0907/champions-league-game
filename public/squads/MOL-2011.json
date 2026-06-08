@@ -1,0 +1,607 @@
+{
+  "club": "MOL",
+  "season": 2011,
+  "name": "Molde FK",
+  "squad": [
+    {
+      "playerId": "espen-bugge-pettersen-37256",
+      "name": "Espen Bugge Pettersen",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 65,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "knut-lillebakk-37183",
+      "name": "Knut Lillebakk",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "elias-valderhaug-62096",
+      "name": "Elias Valderhaug",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "sivert-beinset-209432",
+      "name": "Sivert Beinset",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 34,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "vegard-forren-62054",
+      "name": "Vegard Forren",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "christian-steen-27651",
+      "name": "Christian Steen",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "b-rre-steenslid-41880",
+      "name": "Børre Steenslid",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 65,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marcus-andreasson-37174",
+      "name": "Marcus Andreasson",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "yvind-gjerde-37177",
+      "name": "Øyvind Gjerde",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "krister-wemberg-106431",
+      "name": "Krister Wemberg",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "torjus-aaland-168426",
+      "name": "Torjus Aaland",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 62,
+      "legend": false,
+      "rawRating": 53,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sean-cunningham-176885",
+      "name": "Sean Cunningham",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 62,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ivar-furu-180752",
+      "name": "Ivar Furu",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "knut-olav-rindar-y-37190",
+      "name": "Knut Olav Rindarøy",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "emil-johansson-36559",
+      "name": "Emil Johansson",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "kristoffer-vatshaug-73456",
+      "name": "Kristoffer Vatshaug",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "magne-simonsen-41666",
+      "name": "Magne Simonsen",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "daniel-berg-hestad-15643",
+      "name": "Daniel Berg Hestad",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "pal-erik-ulvestad-180754",
+      "name": "Pal Erik Ulvestad",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "makhtar-thioune-42175",
+      "name": "Makhtar Thioune",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "magne-hoseth-16979",
+      "name": "Magne Hoseth",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 79,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "thomas-holm-3444",
+      "name": "Thomas Holm",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jacob-meidell-103551",
+      "name": "Jacob Meidell",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 62,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "magnus-stamnestr-157226",
+      "name": "Magnus Stamnestrø",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 62,
+      "legend": false,
+      "rawRating": 53,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "abdou-karim-camara-209434",
+      "name": "Abdou Karim Camara",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 62,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jo-inge-berget-73323",
+      "name": "Jo Inge Berget",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 81,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "aksel-berget-skj-lsvik-73454",
+      "name": "Aksel Berget Skjølsvik",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "davy-claude-angan-86106",
+      "name": "Davy Claude Angan",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mamadou-ba-209431",
+      "name": "Mamadou Ba",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "zlatko-tripic-195274",
+      "name": "Zlatko Tripic",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "simon-markeng-147448",
+      "name": "Simon Markeng",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 31,
+      "force": 62,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mattias-mostrom-18099",
+      "name": "Mattias Moström",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 9,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "joshua-gatt-140798",
+      "name": "Joshua Gatt",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "pape-pate-diouf-41654",
+      "name": "Pape Paté Diouf",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "magnus-wolff-eikrem-54775",
+      "name": "Magnus Wolff Eikrem",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 72,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "djiby-fall-43012",
+      "name": "Djiby Fall",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 74,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "bjorn-runstrom-3454",
+      "name": "Björn Runström",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 67,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jose-mota-37478",
+      "name": "José Mota",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 66,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "daniel-chima-chukwu-146561",
+      "name": "Daniel Chima Chukwu",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vini-dantas-191526",
+      "name": "Vini Dantas",
+      "club": "MOL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

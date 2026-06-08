@@ -1,0 +1,545 @@
+{
+  "club": "RMA",
+  "season": 2005,
+  "name": "Real Madrid",
+  "squad": [
+    {
+      "playerId": "iker-casillas-3979",
+      "name": "Iker Casillas",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cesar-sanchez-7510",
+      "name": "César Sánchez",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-lopez-34370",
+      "name": "Diego López",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "walter-samuel-5938",
+      "name": "Walter Samuel",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jonathan-woodgate-3224",
+      "name": "Jonathan Woodgate",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivan-helguera-7514",
+      "name": "Iván Helguera",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.75m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "francisco-pavon-7517",
+      "name": "Francisco Pavón",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raul-bravo-3771",
+      "name": "Raúl Bravo",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alvaro-mejia-16634",
+      "name": "Álvaro Mejía",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-carlos-7518",
+      "name": "Roberto Carlos",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€13.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javier-paredes-35512",
+      "name": "Javier Paredes",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michel-salgado-7515",
+      "name": "Míchel Salgado",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€9.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juanfran-torres-16635",
+      "name": "Juanfran Torres",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 32,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alvaro-arbeloa-28260",
+      "name": "Álvaro Arbeloa",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "miguel-palencia-25504",
+      "name": "Miguel Palencia",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 28,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-gravesen-301",
+      "name": "Thomas Gravesen",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "albert-celades-7521",
+      "name": "Albert Celades",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "borja-fernandez-7512",
+      "name": "Borja Fernández",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javi-garcia-36350",
+      "name": "Javi García",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "guti-7530",
+      "name": "Guti",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ruben-de-la-red-35522",
+      "name": "Rubén de la Red",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-beckham-3139",
+      "name": "David Beckham",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "MD"
+      ],
+      "number": 23,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "santiago-solari-7527",
+      "name": "Santiago Solari",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "ME"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zinedine-zidane-3111",
+      "name": "Zinédine Zidane",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-manuel-jurado-28261",
+      "name": "José Manuel Jurado",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jotha-perez-28262",
+      "name": "Jotha Pérez",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 43,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alex-perez-7941",
+      "name": "Álex Pérez",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "PE"
+      ],
+      "number": 27,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luis-figo-3446",
+      "name": "Luís Figo",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raul-7349",
+      "name": "Raúl",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ronaldo-3140",
+      "name": "Ronaldo",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€33.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-owen-1397",
+      "name": "Michael Owen",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-morientes-7531",
+      "name": "Fernando Morientes",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javier-portillo-7532",
+      "name": "Javier Portillo",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-soldado-34870",
+      "name": "Roberto Soldado",
+      "club": "RMA",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 74,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

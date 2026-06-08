@@ -1,0 +1,469 @@
+{
+  "club": "RMA",
+  "season": 2023,
+  "name": "Real Madrid",
+  "squad": [
+    {
+      "playerId": "thibaut-courtois-108390",
+      "name": "Thibaut Courtois",
+      "club": "RMA",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€45.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andriy-lunin-404839",
+      "name": "Andriy Lunin",
+      "club": "RMA",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-de-luis-717952",
+      "name": "Mario de Luis",
+      "club": "RMA",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 43,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luis-lopez-623525",
+      "name": "Luis López",
+      "club": "RMA",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-canizares-568154",
+      "name": "Lucas Cañizares",
+      "club": "RMA",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-pineiro-926850",
+      "name": "Diego Piñeiro",
+      "club": "RMA",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 38,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fran-gonzalez-1055220",
+      "name": "Fran González",
+      "club": "RMA",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 44,
+      "force": 65,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-alaba-59016",
+      "name": "David Alaba",
+      "club": "RMA",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-rudiger-86202",
+      "name": "Antonio Rüdiger",
+      "club": "RMA",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nacho-fernandez-58884",
+      "name": "Nacho Fernández",
+      "club": "RMA",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jesus-vallejo-251896",
+      "name": "Jesús Vallejo",
+      "club": "RMA",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marvel-935229",
+      "name": "Marvel",
+      "club": "RMA",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 41,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lucas-vazquez-221316",
+      "name": "Lucas Vázquez",
+      "club": "RMA",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vinicius-tobias-743587",
+      "name": "Vinícius Tobias",
+      "club": "RMA",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 37,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aurelien-tchouameni-413112",
+      "name": "Aurélien Tchouaméni",
+      "club": "RMA",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€85.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "casemiro-16306",
+      "name": "Casemiro",
+      "club": "RMA",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€40.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-martin-948273",
+      "name": "Mario Martín",
+      "club": "RMA",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "federico-valverde-369081",
+      "name": "Federico Valverde",
+      "club": "RMA",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€100.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eduardo-camavinga-640428",
+      "name": "Eduardo Camavinga",
+      "club": "RMA",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€85.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "toni-kroos-31909",
+      "name": "Toni Kroos",
+      "club": "RMA",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dani-ceballos-319745",
+      "name": "Dani Ceballos",
+      "club": "RMA",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luka-modric-27992",
+      "name": "Luka Modrić",
+      "club": "RMA",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carlos-dotor-623524",
+      "name": "Carlos Dotor",
+      "club": "RMA",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-asensio-296622",
+      "name": "Marco Asensio",
+      "club": "RMA",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-arribas-537762",
+      "name": "Sergio Arribas",
+      "club": "RMA",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vinicius-junior-371998",
+      "name": "Vinicius Junior",
+      "club": "RMA",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€150.00m",
+      "rawRating": 7.63,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "eden-hazard-50202",
+      "name": "Eden Hazard",
+      "club": "RMA",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-rodriguez-948275",
+      "name": "Álvaro Rodríguez",
+      "club": "RMA",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mariano-diaz-225020",
+      "name": "Mariano Díaz",
+      "club": "RMA",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    }
+  ]
+}

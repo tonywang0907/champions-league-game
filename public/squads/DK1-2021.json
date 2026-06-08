@@ -1,0 +1,577 @@
+{
+  "club": "DK1",
+  "season": 2021,
+  "name": "Dinamo Kiev",
+  "squad": [
+    {
+      "playerId": "georgiy-bushchan-206888",
+      "name": "Georgiy Bushchan",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "ruslan-neshcheret-417242",
+      "name": "Ruslan Neshcheret",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "denys-boyko-91931",
+      "name": "Denys Boyko",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 71,
+      "force": 75,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "valentyn-morgun-539425",
+      "name": "Valentyn Morgun",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 51,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "denys-ignatenko-726012",
+      "name": "Denys Ignatenko",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "ilya-zabarnyi-659089",
+      "name": "Ilya Zabarnyi",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tomasz-kedziora-181118",
+      "name": "Tomasz Kedziora",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 94,
+      "force": 78,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "denys-popov-404841",
+      "name": "Denys Popov",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "oleksandr-syrota-505463",
+      "name": "Oleksandr Syrota",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "artem-shabanov-236468",
+      "name": "Artem Shabanov",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mykyta-burda-213865",
+      "name": "Mykyta Burda",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 72,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "anton-bol-838384",
+      "name": "Anton Bol",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vitaliy-mykolenko-404842",
+      "name": "Vitaliy Mykolenko",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sidcley-330060",
+      "name": "Sidcley",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "volodymyr-kostevych-208469",
+      "name": "Volodymyr Kostevych",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 64,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "oleksandr-karavaev-59322",
+      "name": "Oleksandr Karavaev",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "danil-skorko-631819",
+      "name": "Danil Skorko",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sergiy-sydorchuk-124182",
+      "name": "Sergiy Sydorchuk",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "tudor-baluta-433976",
+      "name": "Tudor Băluță",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "akhmed-alibekov-343175",
+      "name": "Akhmed Alibekov",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 77,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mykola-shaparenko-368611",
+      "name": "Mykola Shaparenko",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "volodymyr-shepelev-294746",
+      "name": "Volodymyr Shepelev",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 71,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "oleksandr-andriyevskyi-207074",
+      "name": "Oleksandr Andriyevskyi",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "bogdan-lednev-423606",
+      "name": "Bogdan Lednev",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "denys-garmash-70754",
+      "name": "Denys Garmash",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "sergiy-buletsa-404846",
+      "name": "Sergiy Buletsa",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "benjamin-verbic-188180",
+      "name": "Benjamin Verbic",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 81,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "carlos-de-pena-257740",
+      "name": "Carlos de Pena",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "giorgi-tsitaishvili-419067",
+      "name": "Giorgi Tsitaishvili",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mikkel-duelund-320265",
+      "name": "Mikkel Duelund",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 99,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "viktor-tsygankov-264372",
+      "name": "Viktor Tsygankov",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "PD"
+      ],
+      "number": 15,
+      "force": 84,
+      "legend": false,
+      "rawRating": 80,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vladyslav-supryaga-419061",
+      "name": "Vladyslav Supryaga",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 89,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "gerson-rodrigues-282734",
+      "name": "Gerson Rodrigues",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "artem-besedin-305415",
+      "name": "Artem Besedin",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 41,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "fran-sol-164292",
+      "name": "Fran Sol",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "artem-kravets-58405",
+      "name": "Artem Kravets",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nazariy-rusyn-366729",
+      "name": "Nazariy Rusyn",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "clayton-250007",
+      "name": "Clayton",
+      "club": "DK1",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

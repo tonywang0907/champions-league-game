@@ -1,0 +1,607 @@
+{
+  "club": "DK1",
+  "season": 2017,
+  "name": "Dinamo Kiev",
+  "squad": [
+    {
+      "playerId": "artur-rudko-129646",
+      "name": "Artur Rudko",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "GOL"
+      ],
+      "number": 72,
+      "force": 76,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "maksym-koval-120211",
+      "name": "Maksym Koval",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "georgiy-bushchan-206888",
+      "name": "Georgiy Bushchan",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "oleksandr-shovkovskyi-9775",
+      "name": "Oleksandr Shovkovskyi",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "aleksandar-dragovic-59032",
+      "name": "Aleksandar Dragovic",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 83,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "domagoj-vida-46083",
+      "name": "Domagoj Vida",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "yevgen-khacheridi-69004",
+      "name": "Yevgen Khacheridi",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandar-pantic-167093",
+      "name": "Aleksandar Pantic",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 74,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tamas-kadar-64313",
+      "name": "Tamás Kádár",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 44,
+      "force": 72,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "zurab-ochigava-339844",
+      "name": "Zurab Ochigava",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mykyta-burda-213865",
+      "name": "Mykyta Burda",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "pavlo-lukyanchuk-248935",
+      "name": "Pavlo Lukyanchuk",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 42,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "antunes-44699",
+      "name": "Antunes",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andriy-tsurikov-155964",
+      "name": "Andriy Tsurikov",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "bogdan-mykhaylichenko-294730",
+      "name": "Bogdan Mykhaylichenko",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "danilo-silva-61952",
+      "name": "Danilo Silva",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mykola-morozyuk-59389",
+      "name": "Mykola Morozyuk",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "LD"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mykyta-kravchenko-370399",
+      "name": "Mykyta Kravchenko",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sergiy-sydorchuk-124182",
+      "name": "Sergiy Sydorchuk",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sergiy-rybalka-81649",
+      "name": "Sergiy Rybalka",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "yevgen-makarenko-96455",
+      "name": "Yevgen Makarenko",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nikita-korzun-244165",
+      "name": "Nikita Korzun",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "volodymyr-shepelev-294746",
+      "name": "Volodymyr Shepelev",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "valeriy-fedorchuk-82599",
+      "name": "Valeriy Fedorchuk",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "pavlo-orikhovskyi-248936",
+      "name": "Pavlo Orikhovskyi",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "oleg-gusev-9794",
+      "name": "Oleg Gusev",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "MD"
+      ],
+      "number": 26,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "younes-belhanda-118022",
+      "name": "Younès Belhanda",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 81,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "denys-garmash-70754",
+      "name": "Denys Garmash",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "artem-gromov-122088",
+      "name": "Artem Gromov",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 68,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "sergiy-myakushko-193158",
+      "name": "Sergiy Myakushko",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "PE"
+      ],
+      "number": 30,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "andriy-yarmolenko-69015",
+      "name": "Andriy Yarmolenko",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "viktor-tsygankov-264372",
+      "name": "Viktor Tsygankov",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "PD"
+      ],
+      "number": 15,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "derlis-gonzalez-182577",
+      "name": "Derlis González",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "lukasz-teodorczyk-157849",
+      "name": "Lukasz Teodorczyk",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dieumerci-mbokani-44624",
+      "name": "Dieumerci Mbokani",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 79,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "artem-kravets-58405",
+      "name": "Artem Kravets",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 71,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "junior-moraes-52915",
+      "name": "Júnior Moraes",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "artem-besedin-305415",
+      "name": "Artem Besedin",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "CA"
+      ],
+      "number": 41,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "oleksandr-gladkyi-53270",
+      "name": "Oleksandr Gladkyi",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "roman-yaremchuk-221958",
+      "name": "Roman Yaremchuk",
+      "club": "DK1",
+      "season": 2017,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

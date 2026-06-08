@@ -1,0 +1,531 @@
+{
+  "club": "CHE",
+  "season": 2011,
+  "name": "Chelsea",
+  "squad": [
+    {
+      "playerId": "petr-cech-5658",
+      "name": "Petr Cech",
+      "club": "CHE",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€26.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ross-turnbull-29159",
+      "name": "Ross Turnbull",
+      "club": "CHE",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hilario-13886",
+      "name": "Hilário",
+      "club": "CHE",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "john-terry-3160",
+      "name": "John Terry",
+      "club": "CHE",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€34.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-luiz-46741",
+      "name": "David Luiz",
+      "club": "CHE",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alex-15420",
+      "name": "Alex",
+      "club": "CHE",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michael-mancienne-38100",
+      "name": "Michael Mancienne",
+      "club": "CHE",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 42,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jeffrey-bruma-88721",
+      "name": "Jeffrey Bruma",
+      "club": "CHE",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 43,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ashley-cole-3182",
+      "name": "Ashley Cole",
+      "club": "CHE",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€27.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ryan-bertrand-40611",
+      "name": "Ryan Bertrand",
+      "club": "CHE",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 34,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "patrick-van-aanholt-52119",
+      "name": "Patrick van Aanholt",
+      "club": "CHE",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 38,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "branislav-ivanovic-36827",
+      "name": "Branislav Ivanovic",
+      "club": "CHE",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€21.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bosingwa-9813",
+      "name": "Bosingwa",
+      "club": "CHE",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paulo-ferreira-9832",
+      "name": "Paulo Ferreira",
+      "club": "CHE",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michael-essien-5588",
+      "name": "Michael Essien",
+      "club": "CHE",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€36.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "john-obi-mikel-30739",
+      "name": "John Obi Mikel",
+      "club": "CHE",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nathaniel-chalobah-128900",
+      "name": "Nathaniel Chalobah",
+      "club": "CHE",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frank-lampard-3163",
+      "name": "Frank Lampard",
+      "club": "CHE",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€25.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ramires-54170",
+      "name": "Ramires",
+      "club": "CHE",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "josh-mceachran-128905",
+      "name": "Josh McEachran",
+      "club": "CHE",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 46,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jacob-mellis-50379",
+      "name": "Jacob Mellis",
+      "club": "CHE",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 64,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jacopo-sala-96806",
+      "name": "Jacopo Sala",
+      "club": "CHE",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 65,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "billy-clifford-128194",
+      "name": "Billy Clifford",
+      "club": "CHE",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 64,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yuriy-zhirkov-16760",
+      "name": "Yuriy Zhirkov",
+      "club": "CHE",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 18,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gael-kakuta-74297",
+      "name": "Gaël Kakuta",
+      "club": "CHE",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 44,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "florent-malouda-5461",
+      "name": "Florent Malouda",
+      "club": "CHE",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 15,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "salomon-kalou-7971",
+      "name": "Salomon Kalou",
+      "club": "CHE",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yossi-benayoun-7858",
+      "name": "Yossi Benayoun",
+      "club": "CHE",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fernando-torres-7767",
+      "name": "Fernando Torres",
+      "club": "CHE",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€46.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "didier-drogba-3924",
+      "name": "Didier Drogba",
+      "club": "CHE",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€25.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolas-anelka-3226",
+      "name": "Nicolas Anelka",
+      "club": "CHE",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniel-sturridge-47082",
+      "name": "Daniel Sturridge",
+      "club": "CHE",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabio-borini-96754",
+      "name": "Fabio Borini",
+      "club": "CHE",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    }
+  ]
+}

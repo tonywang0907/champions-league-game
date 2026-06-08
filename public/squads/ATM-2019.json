@@ -1,0 +1,581 @@
+{
+  "club": "ATM",
+  "season": 2019,
+  "name": "Atlético Madrid",
+  "squad": [
+    {
+      "playerId": "jan-oblak-121483",
+      "name": "Jan Oblak",
+      "club": "ATM",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€100.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-adan-44062",
+      "name": "Antonio Adán",
+      "club": "ATM",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-dos-santos-396341",
+      "name": "Álex dos Santos",
+      "club": "ATM",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 37,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jose-maria-gimenez-250845",
+      "name": "José María Giménez",
+      "club": "ATM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefan-savic-107010",
+      "name": "Stefan Savic",
+      "club": "ATM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-godin-54928",
+      "name": "Diego Godín",
+      "club": "ATM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 93,
+      "legend": true,
+      "marketValue": "€20.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javi-montero-396333",
+      "name": "Javi Montero",
+      "club": "ATM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 35,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nehuen-perez-491693",
+      "name": "Nehuén Pérez",
+      "club": "ATM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tachi-354697",
+      "name": "Tachi",
+      "club": "ATM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 36,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-hernandez-281963",
+      "name": "Lucas Hernández",
+      "club": "ATM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "filipe-luis-21725",
+      "name": "Filipe Luís",
+      "club": "ATM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manu-sanchez-618809",
+      "name": "Manu Sánchez",
+      "club": "ATM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 54,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "santiago-arias-120443",
+      "name": "Santiago Arias",
+      "club": "ATM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 4,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juanfran-torres-16635",
+      "name": "Juanfran Torres",
+      "club": "ATM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andres-solano-461618",
+      "name": "Andrés Solano",
+      "club": "ATM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 33,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carlos-isaac-396324",
+      "name": "Carlos Isaac",
+      "club": "ATM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 38,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rodri-357565",
+      "name": "Rodri",
+      "club": "ATM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-partey-230784",
+      "name": "Thomas Partey",
+      "club": "ATM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gustavo-assuncao-461629",
+      "name": "Gustavo Assunção",
+      "club": "ATM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 57,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "saul-niguez-148928",
+      "name": "Saúl Ñíguez",
+      "club": "ATM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€90.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roberto-olabe-242299",
+      "name": "Roberto Olabe",
+      "club": "ATM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "toni-moya-295065",
+      "name": "Toni Moya",
+      "club": "ATM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 43,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristian-rodriguez-442802",
+      "name": "Cristian Rodríguez",
+      "club": "ATM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mikel-carro-396327",
+      "name": "Mikel Carro",
+      "club": "ATM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-lemar-205562",
+      "name": "Thomas Lemar",
+      "club": "ATM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vitolo-67082",
+      "name": "Vitolo",
+      "club": "ATM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joaquin-munoz-396334",
+      "name": "Joaquín Muñoz",
+      "club": "ATM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 47,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gelson-martins-257448",
+      "name": "Gelson Martins",
+      "club": "ATM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "victor-mollejo-505673",
+      "name": "Víctor Mollejo",
+      "club": "ATM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 40,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antoine-griezmann-125781",
+      "name": "Antoine Griezmann",
+      "club": "ATM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€130.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "angel-correa-266807",
+      "name": "Ángel Correa",
+      "club": "ATM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-morata-128223",
+      "name": "Álvaro Morata",
+      "club": "ATM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-costa-44779",
+      "name": "Diego Costa",
+      "club": "ATM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nikola-kalinic-36371",
+      "name": "Nikola Kalinić",
+      "club": "ATM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "borja-garces-566036",
+      "name": "Borja Garcés",
+      "club": "ATM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergio-camello-505674",
+      "name": "Sergio Camello",
+      "club": "ATM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 55,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    }
+  ]
+}

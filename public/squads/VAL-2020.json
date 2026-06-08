@@ -1,0 +1,470 @@
+{
+  "club": "VAL",
+  "season": 2020,
+  "name": "Valencia",
+  "squad": [
+    {
+      "playerId": "jasper-cillessen-146227",
+      "name": "Jasper Cillessen",
+      "club": "VAL",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€14.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jaume-domenech-227805",
+      "name": "Jaume Doménech",
+      "club": "VAL",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristian-rivero-398131",
+      "name": "Cristian Rivero",
+      "club": "VAL",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 28,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gabriel-paulista-149498",
+      "name": "Gabriel Paulista",
+      "club": "VAL",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€17.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eliaquim-mangala-90681",
+      "name": "Eliaquim Mangala",
+      "club": "VAL",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristiano-piccini-163086",
+      "name": "Cristiano Piccini",
+      "club": "VAL",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ezequiel-garay-35939",
+      "name": "Ezequiel Garay",
+      "club": "VAL",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€4.80m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javi-jimenez-251860",
+      "name": "Javi Jiménez",
+      "club": "VAL",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jaume-costa-65318",
+      "name": "Jaume Costa",
+      "club": "VAL",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€3.20m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrian-guerrero-282724",
+      "name": "Adrián Guerrero",
+      "club": "VAL",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 31,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-florenzi-130365",
+      "name": "Alessandro Florenzi",
+      "club": "VAL",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 25,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thierry-correia-367466",
+      "name": "Thierry Correia",
+      "club": "VAL",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.70m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "guillem-molina-602156",
+      "name": "Guillem Molina",
+      "club": "VAL",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 37,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "francis-coquelin-74869",
+      "name": "Francis Coquelin",
+      "club": "VAL",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€19.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hugo-guillamon-495629",
+      "name": "Hugo Guillamón",
+      "club": "VAL",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlos-soler-372246",
+      "name": "Carlos Soler",
+      "club": "VAL",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dani-parejo-59561",
+      "name": "Dani Parejo",
+      "club": "VAL",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniel-wass-63463",
+      "name": "Daniel Wass",
+      "club": "VAL",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "koba-koindredi-569375",
+      "name": "Koba Koindredi",
+      "club": "VAL",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kang-in-lee-557149",
+      "name": "Kang-in Lee",
+      "club": "VAL",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€13.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vicente-esquerdo-599263",
+      "name": "Vicente Esquerdo",
+      "club": "VAL",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pablo-gozalbez-622992",
+      "name": "Pablo Gozálbez",
+      "club": "VAL",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 42,
+      "force": 70,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "goncalo-guedes-225122",
+      "name": "Gonçalo Guedes",
+      "club": "VAL",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€22.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "denis-cheryshev-98322",
+      "name": "Denis Cheryshev",
+      "club": "VAL",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€4.80m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manu-vallejo-527350",
+      "name": "Manu Vallejo",
+      "club": "VAL",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€4.80m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ferran-torres-398184",
+      "name": "Ferran Torres",
+      "club": "VAL",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rodrigo-131505",
+      "name": "Rodrigo",
+      "club": "VAL",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kevin-gameiro-27389",
+      "name": "Kévin Gameiro",
+      "club": "VAL",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruben-sobrino-85383",
+      "name": "Rubén Sobrino",
+      "club": "VAL",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.40m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    }
+  ]
+}

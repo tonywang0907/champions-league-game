@@ -1,0 +1,422 @@
+{
+  "club": "BAR",
+  "season": 2026,
+  "name": "Barcelona",
+  "squad": [
+    {
+      "playerId": "raphinha-233419",
+      "name": "Raphinha",
+      "club": "BAR",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "ME",
+        "PE"
+      ],
+      "number": 11,
+      "force": 89,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "pedri-251854",
+      "name": "Pedri",
+      "club": "BAR",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 89,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "lamine-yamal-277643",
+      "name": "Lamine Yamal",
+      "club": "BAR",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "MD",
+        "PD"
+      ],
+      "number": 10,
+      "force": 89,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "r-lewandowski-188545",
+      "name": "R. Lewandowski",
+      "club": "BAR",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 88,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "f-de-jong-228702",
+      "name": "F. de Jong",
+      "club": "BAR",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 87,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "j-kounde-241486",
+      "name": "J. Koundé",
+      "club": "BAR",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LD",
+        "ZAG",
+        "MD"
+      ],
+      "number": 23,
+      "force": 87,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-ter-stegen-192448",
+      "name": "M. ter Stegen",
+      "club": "BAR",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 86,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "dani-olmo-244260",
+      "name": "Dani Olmo",
+      "club": "BAR",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI",
+        "CA"
+      ],
+      "number": 20,
+      "force": 85,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "w-szczesny-186153",
+      "name": "W. Szczęsny",
+      "club": "BAR",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 84,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "gavi-264240",
+      "name": "Gavi",
+      "club": "BAR",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "ferran-torres-241461",
+      "name": "Ferran Torres",
+      "club": "BAR",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "PE",
+        "PD",
+        "CA",
+        "ME"
+      ],
+      "number": 7,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "balde-263578",
+      "name": "Balde",
+      "club": "BAR",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LE",
+        "ME"
+      ],
+      "number": 3,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "r-araujo-253163",
+      "name": "R. Araujo",
+      "club": "BAR",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG",
+        "LD"
+      ],
+      "number": 4,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "joan-garcia-259532",
+      "name": "Joan García",
+      "club": "BAR",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "pau-cubarsi-278046",
+      "name": "Pau Cubarsí",
+      "club": "BAR",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 82,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "fermin-277179",
+      "name": "Fermín",
+      "club": "BAR",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "MEI",
+        "PE",
+        "CA"
+      ],
+      "number": 16,
+      "force": 80,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-rashford-231677",
+      "name": "M. Rashford",
+      "club": "BAR",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "ME",
+        "PE",
+        "CA"
+      ],
+      "number": 14,
+      "force": 80,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "a-christensen-213661",
+      "name": "A. Christensen",
+      "club": "BAR",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG",
+        "MEI"
+      ],
+      "number": 15,
+      "force": 80,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "marc-casado-272600",
+      "name": "Marc Casadó",
+      "club": "BAR",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "eric-garcia-245037",
+      "name": "Eric García",
+      "club": "BAR",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG",
+        "LD",
+        "MEI",
+        "MD"
+      ],
+      "number": 24,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "gerard-martin-74462",
+      "name": "Gerard Martín",
+      "club": "BAR",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LE",
+        "ZAG",
+        "ME"
+      ],
+      "number": 18,
+      "force": 74,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "marc-bernal-74463",
+      "name": "Marc Bernal",
+      "club": "BAR",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "r-bardghji-265600",
+      "name": "R. Bardghji",
+      "club": "BAR",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "MD",
+        "PD"
+      ],
+      "number": 28,
+      "force": 69,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "toni-fernandez-75156",
+      "name": "Toni Fernández",
+      "club": "BAR",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "PD",
+        "MD"
+      ],
+      "number": 29,
+      "force": 64,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "jofre-torrents-80663",
+      "name": "Jofre Torrents",
+      "club": "BAR",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LE",
+        "ME"
+      ],
+      "number": 26,
+      "force": 61,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "guille-fernandez-75068",
+      "name": "Guille Fernández",
+      "club": "BAR",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 60,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "dro-80674",
+      "name": "Dro",
+      "club": "BAR",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 59,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "d-kochen-277908",
+      "name": "D. Kochen",
+      "club": "BAR",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 58,
+      "legend": false,
+      "ratingSource": "fifa26"
+    }
+  ]
+}

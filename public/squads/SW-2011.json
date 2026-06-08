@@ -1,0 +1,562 @@
+{
+  "club": "SW",
+  "season": 2011,
+  "name": "Sliema Wanderers",
+  "squad": [
+    {
+      "playerId": "viktor-szentpeteri-73598",
+      "name": "Viktor Szentpéteri",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "ini-etim-akpan-153977",
+      "name": "Ini Etim Akpan",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "henry-bonello-125033",
+      "name": "Henry Bonello",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "julian-briffa-206633",
+      "name": "Julian Briffa",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "josef-mifsud-53626",
+      "name": "Josef Mifsud",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "matthew-bartolo-120472",
+      "name": "Matthew Bartolo",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "rudi-alinho-206447",
+      "name": "Rudi Alinho",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "clifford-baldacchino-120471",
+      "name": "Clifford Baldacchino",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ian-azzopardi-43880",
+      "name": "Ian Azzopardi",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "steven-bezzina-81720",
+      "name": "Steven Bezzina",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "lucian-dronca-120474",
+      "name": "Lucian Dronca",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ian-ciantar-44109",
+      "name": "Ian Ciantar",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alex-muscat-99558",
+      "name": "Alex Muscat",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sekou-souare-98499",
+      "name": "Sékou Souaré",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "noel-turner-63628",
+      "name": "Noel Turner",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "roderick-bajada-75321",
+      "name": "Roderick Bajada",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "andrew-caligari-153981",
+      "name": "Andrew Caligari",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "amadeo-mercieca-153993",
+      "name": "Amadeo Mercieca",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "klinsmann-grech-154733",
+      "name": "Klinsmann Grech",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "luca-martinelli-198796",
+      "name": "Luca Martinelli",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jackson-lima-206668",
+      "name": "Jackson Lima",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 74,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "adam-spiteri-223491",
+      "name": "Adam Spiteri",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ryan-fenech-75323",
+      "name": "Ryan Fenech",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mark-scerri-120482",
+      "name": "Mark Scerri",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "james-paris-121412",
+      "name": "James Paris",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 25,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "john-mintoff-120478",
+      "name": "John Mintoff",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "andre-cabete-portulez-153998",
+      "name": "André Cabete Portulez",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "miguel-ciantar-126331",
+      "name": "Miguel Ciantar",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "clayton-failla-78518",
+      "name": "Clayton Failla",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 77,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ryan-dalli-214812",
+      "name": "Ryan Dalli",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "giuseppe-muscat-125039",
+      "name": "Giuseppe Muscat",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 31,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "etienne-barbara-43861",
+      "name": "Etienne Barbara",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "chakib-lachkham-69102",
+      "name": "Chakib Lachkham",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "obinna-obiefule-82548",
+      "name": "Obinna Obiefule",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 72,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "emiliano-lattes-153991",
+      "name": "Emiliano Lattes",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jean-pierre-mifsud-triganza-80825",
+      "name": "Jean Pierre Mifsud Triganza",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ivan-woods-43871",
+      "name": "Ivan Woods",
+      "club": "SW",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

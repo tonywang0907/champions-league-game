@@ -1,0 +1,599 @@
+{
+  "club": "ARS",
+  "season": 2006,
+  "name": "Arsenal",
+  "squad": [
+    {
+      "playerId": "jens-lehmann-122",
+      "name": "Jens Lehmann",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mart-poom-3715",
+      "name": "Mart Poom",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 21,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "manuel-almunia-16621",
+      "name": "Manuel Almunia",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mark-howard-25186",
+      "name": "Mark Howard",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 39,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€125k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sol-campbell-3198",
+      "name": "Sol Campbell",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kolo-toure-3202",
+      "name": "Kolo Touré",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "philippe-senderos-4277",
+      "name": "Philippe Senderos",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pascal-cygan-3193",
+      "name": "Pascal Cygan",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.40m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "johan-djourou-34561",
+      "name": "Johan Djourou",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 36,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "matthew-connolly-34559",
+      "name": "Matthew Connolly",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ashley-cole-3182",
+      "name": "Ashley Cole",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gael-clichy-7449",
+      "name": "Gaël Clichy",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lauren-3189",
+      "name": "Laurén",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emmanuel-eboue-13058",
+      "name": "Emmanuel Eboué",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "justin-hoyte-7335",
+      "name": "Justin Hoyte",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 31,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kerrea-gilbert-34562",
+      "name": "Kerrea Gilbert",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 38,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gilberto-silva-3194",
+      "name": "Gilberto Silva",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€7.75m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mathieu-flamini-17396",
+      "name": "Mathieu Flamini",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alex-song-27394",
+      "name": "Alex Song",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cesc-fabregas-8806",
+      "name": "Cesc Fàbregas",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€13.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "abou-diaby-26763",
+      "name": "Abou Diaby",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrick-cregg-34560",
+      "name": "Patrick Cregg",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sebastian-larsson-31720",
+      "name": "Sebastian Larsson",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€175k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabrice-muamba-35586",
+      "name": "Fabrice Muamba",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "freddie-ljungberg-3134",
+      "name": "Freddie Ljungberg",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "MD"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-pires-3185",
+      "name": "Robert Pirès",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "ME"
+      ],
+      "number": 7,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleksandr-hleb-597",
+      "name": "Aleksandr Hleb",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€11.25m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "quincy-owusu-abeyie-14551",
+      "name": "Quincy Owusu-Abeyie",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "PE"
+      ],
+      "number": 26,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-antonio-reyes-7717",
+      "name": "José Antonio Reyes",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "PD"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "theo-walcott-33713",
+      "name": "Theo Walcott",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "PD"
+      ],
+      "number": 32,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dennis-bergkamp-3187",
+      "name": "Dennis Bergkamp",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.25m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thierry-henry-3207",
+      "name": "Thierry Henry",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emmanuel-adebayor-8883",
+      "name": "Emmanuel Adebayor",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robin-van-persie-4380",
+      "name": "Robin van Persie",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "arturo-lupoli-22227",
+      "name": "Arturo Lupoli",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 41,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.38m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicklas-bendtner-34557",
+      "name": "Nicklas Bendtner",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€350k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "anthony-stokes-35587",
+      "name": "Anthony Stokes",
+      "club": "ARS",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

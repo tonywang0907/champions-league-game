@@ -1,0 +1,487 @@
+{
+  "club": "MIL",
+  "season": 1995,
+  "name": "AC Milan",
+  "squad": [
+    {
+      "playerId": "carlo-cudicini-3151",
+      "name": "Carlo Cudicini",
+      "club": "MIL",
+      "season": 1995,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-colombo-43411",
+      "name": "Roberto Colombo",
+      "club": "MIL",
+      "season": 1995,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sebastiano-rossi-106923",
+      "name": "Sebastiano Rossi",
+      "club": "MIL",
+      "season": 1995,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mario-ielpo-177673",
+      "name": "Mario Ielpo",
+      "club": "MIL",
+      "season": 1995,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "franco-baresi-42049",
+      "name": "Franco Baresi",
+      "club": "MIL",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcel-desailly-3154",
+      "name": "Marcel Desailly",
+      "club": "MIL",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-costacurta-10055",
+      "name": "Alessandro Costacurta",
+      "club": "MIL",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefano-nava-91795",
+      "name": "Stefano Nava",
+      "club": "MIL",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "filippo-galli-106898",
+      "name": "Filippo Galli",
+      "club": "MIL",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "francesco-coco-3508",
+      "name": "Francesco Coco",
+      "club": "MIL",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paolo-maldini-5803",
+      "name": "Paolo Maldini",
+      "club": "MIL",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-orlando-177685",
+      "name": "Alessandro Orlando",
+      "club": "MIL",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-lorenzini-223470",
+      "name": "Roberto Lorenzini",
+      "club": "MIL",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-panucci-5940",
+      "name": "Christian Panucci",
+      "club": "MIL",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mauro-tassotti-102483",
+      "name": "Mauro Tassotti",
+      "club": "MIL",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "demetrio-albertini-3390",
+      "name": "Demetrio Albertini",
+      "club": "MIL",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nathan-schiavon-148878",
+      "name": "Nathan Schiavon",
+      "club": "MIL",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefano-eranio-4227",
+      "name": "Stefano Eranio",
+      "club": "MIL",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-donadoni-102474",
+      "name": "Roberto Donadoni",
+      "club": "MIL",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gianluca-sordo-142983",
+      "name": "Gianluca Sordo",
+      "club": "MIL",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dejan-savicevic-35894",
+      "name": "Dejan Savicevic",
+      "club": "MIL",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zvonimir-boban-89545",
+      "name": "Zvonimir Boban",
+      "club": "MIL",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ruud-gullit-101045",
+      "name": "Ruud Gullit",
+      "club": "MIL",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giovanni-stroppa-167574",
+      "name": "Giovanni Stroppa",
+      "club": "MIL",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "massimo-orlando-175938",
+      "name": "Massimo Orlando",
+      "club": "MIL",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gianluigi-lentini-171685",
+      "name": "Gianluigi Lentini",
+      "club": "MIL",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 26,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-simone-3524",
+      "name": "Marco Simone",
+      "club": "MIL",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "francesco-de-francesco-226066",
+      "name": "Francesco De Francesco",
+      "club": "MIL",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paolo-di-canio-3699",
+      "name": "Paolo Di Canio",
+      "club": "MIL",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-van-basten-74471",
+      "name": "Marco van Basten",
+      "club": "MIL",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniele-massaro-102480",
+      "name": "Daniele Massaro",
+      "club": "MIL",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-melli-169663",
+      "name": "Alessandro Melli",
+      "club": "MIL",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

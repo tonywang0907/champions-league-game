@@ -1,0 +1,892 @@
+{
+  "club": "RK3",
+  "season": 2011,
+  "name": "Rubin Kazan",
+  "squad": [
+    {
+      "playerId": "sergey-ryzhikov-25035",
+      "name": "Sergey Ryzhikov",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 84,
+      "legend": false,
+      "rawRating": 81,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "giedrius-arlauskis-69001",
+      "name": "Giedrius Arlauskis",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "alireza-haghighi-171206",
+      "name": "Alireza Haghighi",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "ilie-cebanu-42300",
+      "name": "Ilie Cebanu",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 98,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "evgeniy-cheremisin-89209",
+      "name": "Evgeniy Cheremisin",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "dmitriy-volkotrub-181833",
+      "name": "Dmitriy Volkotrub",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 68,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "yuriy-nesterenko-147072",
+      "name": "Yuriy Nesterenko",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 79,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "salvatore-bocchetti-42678",
+      "name": "Salvatore Bocchetti",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 77,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "cesar-navas-29056",
+      "name": "César Navas",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 74,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandr-orekhov-25866",
+      "name": "Aleksandr Orekhov",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "lasha-salukvadze-24787",
+      "name": "Lasha Salukvadze",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jordi-figueras-62941",
+      "name": "Jordi Figueras",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "roman-sharonov-15872",
+      "name": "Roman Sharonov",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 76,
+      "force": 69,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "maksim-zhestokov-122592",
+      "name": "Maksim Zhestokov",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 65,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "solomon-kvirkvelia-157391",
+      "name": "Solomon Kvirkvelia",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 67,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "cristian-ansaldi-55854",
+      "name": "Cristian Ansaldi",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 79,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "iskandar-dzhalilov-104837",
+      "name": "Iskandar Dzhalilov",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 29,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "oleg-kuzmin-38799",
+      "name": "Oleg Kuzmin",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vitaliy-kaleshin-25856",
+      "name": "Vitaliy Kaleshin",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dmitriy-tarabrikov-104695",
+      "name": "Dmitriy Tarabrikov",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vladimir-chernov-98534",
+      "name": "Vladimir Chernov",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 83,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "evgeniy-balyajkin-48491",
+      "name": "Evgeniy Balyajkin",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sergey-kislyak-45613",
+      "name": "Sergey Kislyak",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "macbeth-sibaya-15873",
+      "name": "MacBeth Sibaya",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ilsur-samigullin-104701",
+      "name": "Ilsur Samigullin",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandr-ryazantsev-7252",
+      "name": "Aleksandr Ryazantsev",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "rafal-murawski-32301",
+      "name": "Rafal Murawski",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "petr-nemov-25023",
+      "name": "Petr Nemov",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 9,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksey-kotlyarov-104728",
+      "name": "Aleksey Kotlyarov",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 43,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "vagiz-galiulin-86100",
+      "name": "Vagiz Galiulin",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 49,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "petr-bystrov-24986",
+      "name": "Petr Bystrov",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 7,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "carlos-eduardo-52406",
+      "name": "Carlos Eduardo",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 87,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "roman-eremenko-44367",
+      "name": "Roman Eremenko",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "bibars-natcho-56976",
+      "name": "Bibars Natcho",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 66,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksey-eremenko-jr-16519",
+      "name": "Aleksey Eremenko Jr.",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "alisher-dzhalilov-104697",
+      "name": "Alisher Dzhalilov",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 63,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nikita-bocharov-127308",
+      "name": "Nikita Bocharov",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jonathan-valle-16131",
+      "name": "Jonathan Valle",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ruslan-makhmutov-98549",
+      "name": "Ruslan Makhmutov",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 56,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "alan-kasaev-36212",
+      "name": "Alan Kasaev",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "gokdeniz-karadeniz-6871",
+      "name": "Gökdeniz Karadeniz",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 61,
+      "force": 75,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ildar-bikchantaev-104696",
+      "name": "Ildar Bikchantaev",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 81,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "alexandru-antoniuc-98804",
+      "name": "Alexandru Antoniuc",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "georgiy-nurov-104514",
+      "name": "Georgiy Nurov",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 44,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ilya-kukharchuk-104700",
+      "name": "Ilya Kukharchuk",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 68,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "obafemi-martins-5794",
+      "name": "Obafemi Martins",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 5,
+      "force": 82,
+      "legend": false,
+      "rawRating": 80,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nelson-valdez-2050",
+      "name": "Nelson Valdez",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "sergey-kornilenko-15881",
+      "name": "Sergey Kornilenko",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 88,
+      "force": 72,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "fatih-tekke-6924",
+      "name": "Fatih Tekke",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 71,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vladimir-dyadyun-56637",
+      "name": "Vladimir Dyadyun",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "sergey-davydov-51630",
+      "name": "Sergey Davydov",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 51,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "igor-lebedenko-15102",
+      "name": "Igor Lebedenko",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "aleksey-medvedev-25017",
+      "name": "Aleksey Medvedev",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 67,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "igor-portnyagin-104705",
+      "name": "Igor Portnyagin",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 97,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "walter-chala-160208",
+      "name": "Wálter Chalá",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "bakhodir-nasimov-143820",
+      "name": "Bakhodir Nasimov",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "davron-mirzaev-104703",
+      "name": "Davron Mirzaev",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 67,
+      "force": 62,
+      "legend": false,
+      "rawRating": 47,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "merabi-uridia-114022",
+      "name": "Merabi Uridia",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 58,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vahyt-orazsahedov-104704",
+      "name": "Vahyt Orazsahedov",
+      "club": "RK3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 92,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

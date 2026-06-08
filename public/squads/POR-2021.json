@@ -1,0 +1,503 @@
+{
+  "club": "POR",
+  "season": 2021,
+  "name": "Porto",
+  "squad": [
+    {
+      "playerId": "claudio-ramos-155396",
+      "name": "Cláudio Ramos",
+      "club": "POR",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francisco-meixedo-564968",
+      "name": "Francisco Meixedo",
+      "club": "POR",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 71,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "danilo-pereira-141050",
+      "name": "Danilo Pereira",
+      "club": "POR",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "chancel-mbemba-203348",
+      "name": "Chancel Mbemba",
+      "club": "POR",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diogo-leite-357156",
+      "name": "Diogo Leite",
+      "club": "POR",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "malang-sarr-344596",
+      "name": "Malang Sarr",
+      "club": "POR",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pepe-14132",
+      "name": "Pepe",
+      "club": "POR",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivan-marcano-57723",
+      "name": "Iván Marcano",
+      "club": "POR",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-telles-255755",
+      "name": "Alex Telles",
+      "club": "POR",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "zaidu-sanusi-544784",
+      "name": "Zaidu Sanusi",
+      "club": "POR",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wilson-manafa-257388",
+      "name": "Wilson Manafá",
+      "club": "POR",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-mario-537602",
+      "name": "João Mário",
+      "club": "POR",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nanu-291399",
+      "name": "Nanu",
+      "club": "POR",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 31,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carraca-291941",
+      "name": "Carraça",
+      "club": "POR",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matheus-uribe-214538",
+      "name": "Matheus Uribe",
+      "club": "POR",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "romario-baro-375383",
+      "name": "Romário Baró",
+      "club": "POR",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mamadou-loum-364237",
+      "name": "Mamadou Loum",
+      "club": "POR",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-oliveira-112465",
+      "name": "Sérgio Oliveira",
+      "club": "POR",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€19.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "otavio-231289",
+      "name": "Otávio",
+      "club": "POR",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€24.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabio-vieira-537598",
+      "name": "Fábio Vieira",
+      "club": "POR",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 50,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "shoya-nakajima-188911",
+      "name": "Shoya Nakajima",
+      "club": "POR",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luis-diaz-480692",
+      "name": "Luis Díaz",
+      "club": "POR",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "felipe-anderson-159372",
+      "name": "Felipe Anderson",
+      "club": "POR",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 28,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jesus-corona-125165",
+      "name": "Jesús Corona",
+      "club": "POR",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francisco-conceicao-487474",
+      "name": "Francisco Conceição",
+      "club": "POR",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 85,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mehdi-taremi-307058",
+      "name": "Mehdi Taremi",
+      "club": "POR",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "moussa-marega-283130",
+      "name": "Moussa Marega",
+      "club": "POR",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "evanilson-711337",
+      "name": "Evanilson",
+      "club": "POR",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tiquinho-soares-103381",
+      "name": "Tiquinho Soares",
+      "club": "POR",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "toni-martinez-302371",
+      "name": "Toni Martínez",
+      "club": "POR",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ze-luis-134602",
+      "name": "Zé Luís",
+      "club": "POR",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    }
+  ]
+}

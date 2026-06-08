@@ -1,0 +1,487 @@
+{
+  "club": "ATM",
+  "season": 2020,
+  "name": "Atlético Madrid",
+  "squad": [
+    {
+      "playerId": "jan-oblak-121483",
+      "name": "Jan Oblak",
+      "club": "ATM",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€80.00m",
+      "rawRating": 91,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-adan-44062",
+      "name": "Antonio Adán",
+      "club": "ATM",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-dos-santos-396341",
+      "name": "Álex dos Santos",
+      "club": "ATM",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 37,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jose-maria-gimenez-250845",
+      "name": "José María Giménez",
+      "club": "ATM",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€56.00m",
+      "rawRating": 6.83,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "stefan-savic-107010",
+      "name": "Stefan Savic",
+      "club": "ATM",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€25.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "felipe-156501",
+      "name": "Felipe",
+      "club": "ATM",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€25.50m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-hermoso-281769",
+      "name": "Mario Hermoso",
+      "club": "ATM",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "renan-lodi-476352",
+      "name": "Renan Lodi",
+      "club": "ATM",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€31.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manu-sanchez-618809",
+      "name": "Manu Sánchez",
+      "club": "ATM",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 35,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.70m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kieran-trippier-95810",
+      "name": "Kieran Trippier",
+      "club": "ATM",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcos-llorente-282411",
+      "name": "Marcos Llorente",
+      "club": "ATM",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "santiago-arias-120443",
+      "name": "Santiago Arias",
+      "club": "ATM",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sime-vrsaljko-76061",
+      "name": "Sime Vrsaljko",
+      "club": "ATM",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ricard-sanchez-388545",
+      "name": "Ricard Sánchez",
+      "club": "ATM",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 42,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-partey-230784",
+      "name": "Thomas Partey",
+      "club": "ATM",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "saul-niguez-148928",
+      "name": "Saúl Ñíguez",
+      "club": "ATM",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€72.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hector-herrera-122043",
+      "name": "Héctor Herrera",
+      "club": "ATM",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "toni-moya-295065",
+      "name": "Toni Moya",
+      "club": "ATM",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-lemar-205562",
+      "name": "Thomas Lemar",
+      "club": "ATM",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€24.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yannick-carrasco-140776",
+      "name": "Yannick Carrasco",
+      "club": "ATM",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 21,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€22.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vitolo-67082",
+      "name": "Vitolo",
+      "club": "ATM",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€14.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rodrigo-riquelme-461617",
+      "name": "Rodrigo Riquelme",
+      "club": "ATM",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 32,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.30m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "german-valera-548188",
+      "name": "Germán Valera",
+      "club": "ATM",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 48,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joao-felix-462250",
+      "name": "João Félix",
+      "club": "ATM",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€81.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "angel-correa-266807",
+      "name": "Ángel Correa",
+      "club": "ATM",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-morata-128223",
+      "name": "Álvaro Morata",
+      "club": "ATM",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€36.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-costa-44779",
+      "name": "Diego Costa",
+      "club": "ATM",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€14.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-camello-505674",
+      "name": "Sergio Camello",
+      "club": "ATM",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.30m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivan-saponjic-274347",
+      "name": "Ivan Saponjic",
+      "club": "ATM",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dario-poveda-399780",
+      "name": "Darío Poveda",
+      "club": "ATM",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 40,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

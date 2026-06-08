@@ -1,0 +1,582 @@
+{
+  "club": "BAY",
+  "season": 2025,
+  "name": "Bayern Munich",
+  "squad": [
+    {
+      "playerId": "jonas-urbig-607720",
+      "name": "Jonas Urbig",
+      "club": "BAY",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-peretz-468539",
+      "name": "Daniel Peretz",
+      "club": "BAY",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "max-schmitt-937713",
+      "name": "Max Schmitt",
+      "club": "BAY",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sven-ulreich-40680",
+      "name": "Sven Ulreich",
+      "club": "BAY",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "anthony-pavlesic-1104725",
+      "name": "Anthony Pavlesic",
+      "club": "BAY",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "leon-klanac-1009439",
+      "name": "Leon Klanac",
+      "club": "BAY",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dayot-upamecano-344695",
+      "name": "Dayot Upamecano",
+      "club": "BAY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 7.62,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "min-jae-kim-503482",
+      "name": "Min-jae Kim",
+      "club": "BAY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 7.37,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "jonathan-tah-196357",
+      "name": "Jonathan Tah",
+      "club": "BAY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hiroki-ito-353892",
+      "name": "Hiroki Ito",
+      "club": "BAY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eric-dier-175722",
+      "name": "Eric Dier",
+      "club": "BAY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 7.32,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "tarek-buchmann-744729",
+      "name": "Tarek Buchmann",
+      "club": "BAY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raphael-guerreiro-170986",
+      "name": "Raphaël Guerreiro",
+      "club": "BAY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 7.49,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "adam-aznou-938146",
+      "name": "Adam Aznou",
+      "club": "BAY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 49,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "josip-stanisic-483046",
+      "name": "Josip Stanisic",
+      "club": "BAY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 44,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "konrad-laimer-223967",
+      "name": "Konrad Laimer",
+      "club": "BAY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 6.96,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "sacha-boey-475413",
+      "name": "Sacha Boey",
+      "club": "BAY",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleksandar-pavlovic-792380",
+      "name": "Aleksandar Pavlovic",
+      "club": "BAY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 45,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€55.00m",
+      "rawRating": 7.31,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "joshua-kimmich-161056",
+      "name": "Joshua Kimmich",
+      "club": "BAY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€45.00m",
+      "rawRating": 7.93,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "joao-palhinha-257455",
+      "name": "João Palhinha",
+      "club": "BAY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "noel-aseko-904974",
+      "name": "Noel Aseko",
+      "club": "BAY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tom-bischof-822959",
+      "name": "Tom Bischof",
+      "club": "BAY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "leon-goretzka-153084",
+      "name": "Leon Goretzka",
+      "club": "BAY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 7.21,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "jamal-musiala-580195",
+      "name": "Jamal Musiala",
+      "club": "BAY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 42,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€140.00m",
+      "rawRating": 7.77,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "arijon-ibrahimovic-744728",
+      "name": "Arijon Ibrahimovic",
+      "club": "BAY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "maurice-krattenmacher-829316",
+      "name": "Maurice Krattenmacher",
+      "club": "BAY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jonathan-asp-jensen-856274",
+      "name": "Jonathan Asp Jensen",
+      "club": "BAY",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kingsley-coman-243714",
+      "name": "Kingsley Coman",
+      "club": "BAY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 7.21,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "gabriel-vidovic-604327",
+      "name": "Gabriel Vidovic",
+      "club": "BAY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-olise-566723",
+      "name": "Michael Olise",
+      "club": "BAY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€100.00m",
+      "rawRating": 7.99,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "leroy-sane-192565",
+      "name": "Leroy Sané",
+      "club": "BAY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 7.36,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "nestory-irankunda-956920",
+      "name": "Nestory Irankunda",
+      "club": "BAY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 32,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-muller-58358",
+      "name": "Thomas Müller",
+      "club": "BAY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 6.8,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "harry-kane-132098",
+      "name": "Harry Kane",
+      "club": "BAY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€75.00m",
+      "rawRating": 7.86,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "mathys-tel-801734",
+      "name": "Mathys Tel",
+      "club": "BAY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jonah-kusi-asare-1069512",
+      "name": "Jonah Kusi-Asare",
+      "club": "BAY",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "club": "SHD",
+  "season": 2018,
+  "name": "Shakhtar Donetsk",
+  "squad": [
+    {
+      "playerId": "andriy-pyatov-39996",
+      "name": "Andriy Pyatov",
+      "club": "SHD",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mykyta-shevchenko-80312",
+      "name": "Mykyta Shevchenko",
+      "club": "SHD",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oleg-kudryk-341485",
+      "name": "Oleg Kudryk",
+      "club": "SHD",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 55,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yaroslav-rakitskyi-89222",
+      "name": "Yaroslav Rakitskyi",
+      "club": "SHD",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 44,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivan-ordets-118850",
+      "name": "Ivan Ordets",
+      "club": "SHD",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergiy-kryvtsov-74089",
+      "name": "Sergiy Kryvtsov",
+      "club": "SHD",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "davit-khocholava-165825",
+      "name": "Davit Khocholava",
+      "club": "SHD",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ismaily-124028",
+      "name": "Ismaily",
+      "club": "SHD",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 31,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcio-azevedo-55484",
+      "name": "Márcio Azevedo",
+      "club": "SHD",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 66,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bogdan-butko-94922",
+      "name": "Bogdan Butko",
+      "club": "SHD",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dodo-401529",
+      "name": "Dodô",
+      "club": "SHD",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 98,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "darijo-srna-14942",
+      "name": "Darijo Srna",
+      "club": "SHD",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 33,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "taras-stepanenko-59970",
+      "name": "Taras Stepanenko",
+      "club": "SHD",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maksym-malyshev-256213",
+      "name": "Maksym Malyshev",
+      "club": "SHD",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dmytro-grechyshkin-130041",
+      "name": "Dmytro Grechyshkin",
+      "club": "SHD",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fred-191614",
+      "name": "Fred",
+      "club": "SHD",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "viktor-kovalenko-203842",
+      "name": "Viktor Kovalenko",
+      "club": "SHD",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 74,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vyacheslav-tankovskyi-213980",
+      "name": "Vyacheslav Tankovskyi",
+      "club": "SHD",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oleksandr-pikhalyonok-294780",
+      "name": "Oleksandr Pikhalyonok",
+      "club": "SHD",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 67,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alan-patrick-104505",
+      "name": "Alan Patrick",
+      "club": "SHD",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bernard-175169",
+      "name": "Bernard",
+      "club": "SHD",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "taison-76028",
+      "name": "Taison",
+      "club": "SHD",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marlos-68778",
+      "name": "Marlos",
+      "club": "SHD",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wellington-nem-121988",
+      "name": "Wellington Nem",
+      "club": "SHD",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 12,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oleksandr-zubkov-289075",
+      "name": "Oleksandr Zubkov",
+      "club": "SHD",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 59,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "olarenwaju-kayode-131694",
+      "name": "Olarenwaju Kayode",
+      "club": "SHD",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 88,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dentinho-52787",
+      "name": "Dentinho",
+      "club": "SHD",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gustavo-blanco-leschuk-181006",
+      "name": "Gustavo Blanco Leschuk",
+      "club": "SHD",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 99,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    }
+  ]
+}

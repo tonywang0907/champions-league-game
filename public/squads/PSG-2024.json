@@ -1,0 +1,501 @@
+{
+  "club": "PSG",
+  "season": 2024,
+  "name": "Paris SG",
+  "squad": [
+    {
+      "playerId": "gianluigi-donnarumma-315858",
+      "name": "Gianluigi Donnarumma",
+      "club": "PSG",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 99,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arnau-tenas-466783",
+      "name": "Arnau Tenas",
+      "club": "PSG",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 80,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "keylor-navas-79422",
+      "name": "Keylor Navas",
+      "club": "PSG",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alexandre-letellier-93730",
+      "name": "Alexandre Letellier",
+      "club": "PSG",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "louis-mouquet-810067",
+      "name": "Louis Mouquet",
+      "club": "PSG",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lucas-beraldo-872171",
+      "name": "Lucas Beraldo",
+      "club": "PSG",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 35,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "presnel-kimpembe-282041",
+      "name": "Presnel Kimpembe",
+      "club": "PSG",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "danilo-pereira-141050",
+      "name": "Danilo Pereira",
+      "club": "PSG",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nuno-mendes-616341",
+      "name": "Nuno Mendes",
+      "club": "PSG",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 25,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€55.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-hernandez-281963",
+      "name": "Lucas Hernández",
+      "club": "PSG",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "layvin-kurzawa-126710",
+      "name": "Layvin Kurzawa",
+      "club": "PSG",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 97,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "serif-nhaga-1102761",
+      "name": "Serif Nhaga",
+      "club": "PSG",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "achraf-hakimi-398073",
+      "name": "Achraf Hakimi",
+      "club": "PSG",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nordi-mukiele-348026",
+      "name": "Nordi Mukiele",
+      "club": "PSG",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yoram-zague-1047097",
+      "name": "Yoram Zague",
+      "club": "PSG",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 42,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vitinha-487469",
+      "name": "Vitinha",
+      "club": "PSG",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manuel-ugarte-476701",
+      "name": "Manuel Ugarte",
+      "club": "PSG",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "warren-zaire-emery-810092",
+      "name": "Warren Zaïre-Emery",
+      "club": "PSG",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabian-ruiz-350219",
+      "name": "Fabián Ruiz",
+      "club": "PSG",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 7.27,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "carlos-soler-372246",
+      "name": "Carlos Soler",
+      "club": "PSG",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "senny-mayulu-903693",
+      "name": "Senny Mayulu",
+      "club": "PSG",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cher-ndour-651005",
+      "name": "Cher Ndour",
+      "club": "PSG",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kang-in-lee-557149",
+      "name": "Kang-in Lee",
+      "club": "PSG",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-asensio-296622",
+      "name": "Marco Asensio",
+      "club": "PSG",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bradley-barcola-708265",
+      "name": "Bradley Barcola",
+      "club": "PSG",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ismael-gharbi-810096",
+      "name": "Ismaël Gharbi",
+      "club": "PSG",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 26,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ethan-mbappe-903666",
+      "name": "Ethan Mbappé",
+      "club": "PSG",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 38,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€1.50m",
+      "rawRating": 7.91,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "kylian-mbappe-342229",
+      "name": "Kylian Mbappé",
+      "club": "PSG",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€180.00m",
+      "rawRating": 7.91,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "ousmane-dembele-288230",
+      "name": "Ousmane Dembélé",
+      "club": "PSG",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 7.49,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "goncalo-ramos-550550",
+      "name": "Gonçalo Ramos",
+      "club": "PSG",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 7.16,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "randal-kolo-muani-487969",
+      "name": "Randal Kolo Muani",
+      "club": "PSG",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    }
+  ]
+}

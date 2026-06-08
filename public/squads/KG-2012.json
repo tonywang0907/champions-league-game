@@ -1,0 +1,562 @@
+{
+  "club": "KG",
+  "season": 2012,
+  "name": "KRC Genk",
+  "squad": [
+    {
+      "playerId": "laszlo-koteles-57188",
+      "name": "László Köteles",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 64,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "grzegorz-sandomierski-55263",
+      "name": "Grzegorz Sandomierski",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 66,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "davino-verhulst-33480",
+      "name": "Davino Verhulst",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "logan-bailly-13021",
+      "name": "Logan Bailly",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "GOL"
+      ],
+      "number": 23,
+      "force": 64,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "gilles-lentz-169504",
+      "name": "Gilles Lentz",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "derrick-tshimanga-78507",
+      "name": "Derrick Tshimanga",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 68,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jeroen-simaeys-33894",
+      "name": "Jeroen Simaeys",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 68,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "torben-joneleit-42989",
+      "name": "Torben Joneleit",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nadson-19108",
+      "name": "Nadson",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "abel-masuero-56574",
+      "name": "Abel Masuero",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mohamed-sarr-19450",
+      "name": "Mohamed Sarr",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "daniel-pudil-35583",
+      "name": "Daniel Pudil",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 64,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "leandro-grimi-45317",
+      "name": "Leandro Grimi",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marvin-ofori-129587",
+      "name": "Marvin Ofori",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "anele-ngcongca-63846",
+      "name": "Anele Ngcongca",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "anthony-vanden-borre-15844",
+      "name": "Anthony Vanden Borre",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "LD"
+      ],
+      "number": 11,
+      "force": 67,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "timothy-durwael-102195",
+      "name": "Timothy Durwael",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sandy-walsh-187329",
+      "name": "Sandy Walsh",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "david-hubert-52811",
+      "name": "David Hubert",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "khaleem-hyland-77663",
+      "name": "Khaleem Hyland",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 64,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "daniel-tozser-15888",
+      "name": "Dániel Tőzsér",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "kennedy-nwanganga-101088",
+      "name": "Kennedy Nwanganga",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "stef-peeters-208542",
+      "name": "Stef Peeters",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 62,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "rachid-farssi-13309",
+      "name": "Rachid Farssi",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "ME"
+      ],
+      "number": 23,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "kevin-de-bruyne-88755",
+      "name": "Kevin De Bruyne",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 82,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "fabien-camus-22377",
+      "name": "Fabien Camus",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "anthony-limbombe-140803",
+      "name": "Anthony Limbombe",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "PE"
+      ],
+      "number": 35,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ayub-masika-150076",
+      "name": "Ayub Masika",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "PE"
+      ],
+      "number": 36,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "leandro-trossard-144028",
+      "name": "Leandro Trossard",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "leo-njengo-317660",
+      "name": "Leo Njengo",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "PE"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "thomas-buffel-4377",
+      "name": "Thomas Buffel",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "PD"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dugary-ndabashinze-65681",
+      "name": "Dugary Ndabashinze",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jordy-croux-129581",
+      "name": "Jordy Croux",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "PD"
+      ],
+      "number": 37,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jelle-vossen-42748",
+      "name": "Jelle Vossen",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marvin-ogunjimi-33870",
+      "name": "Marvin Ogunjimi",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 73,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "christian-benteke-50201",
+      "name": "Christian Benteke",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "elyaniv-barda-24458",
+      "name": "Elyaniv Barda",
+      "club": "KG",
+      "season": 2012,
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 80,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

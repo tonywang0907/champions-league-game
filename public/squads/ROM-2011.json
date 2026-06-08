@@ -1,0 +1,679 @@
+{
+  "club": "ROM",
+  "season": 2011,
+  "name": "Roma",
+  "squad": [
+    {
+      "playerId": "julio-sergio-20052",
+      "name": "Júlio Sérgio",
+      "club": "ROM",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 27,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€2.80m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "doni-20392",
+      "name": "Doni",
+      "club": "ROM",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bogdan-lobont-4310",
+      "name": "Bogdan Lobonț",
+      "club": "ROM",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mirko-pigliacelli-165893",
+      "name": "Mirko Pigliacelli",
+      "club": "ROM",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 41,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexandru-pena-82423",
+      "name": "Alexandru Pena",
+      "club": "ROM",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "philippe-mexes-5422",
+      "name": "Philippe Mexès",
+      "club": "ROM",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juan-1599",
+      "name": "Juan",
+      "club": "ROM",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolas-burdisso-3417",
+      "name": "Nicolás Burdisso",
+      "club": "ROM",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "guillermo-burdisso-104233",
+      "name": "Guillermo Burdisso",
+      "club": "ROM",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.30m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simone-loria-20741",
+      "name": "Simone Loria",
+      "club": "ROM",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luca-antei-146743",
+      "name": "Luca Antei",
+      "club": "ROM",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 50,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sebastian-mladen-96790",
+      "name": "Sebastian Mladen",
+      "club": "ROM",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 44,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-arne-riise-3220",
+      "name": "John Arne Riise",
+      "club": "ROM",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paolo-castellini-16891",
+      "name": "Paolo Castellini",
+      "club": "ROM",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antunes-44699",
+      "name": "Antunes",
+      "club": "ROM",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paolo-frascatore-165885",
+      "name": "Paolo Frascatore",
+      "club": "ROM",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 42,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€175k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleandro-rosi-34239",
+      "name": "Aleandro Rosi",
+      "club": "ROM",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 87,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cicinho-26101",
+      "name": "Cicinho",
+      "club": "ROM",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-cassetti-16975",
+      "name": "Marco Cassetti",
+      "club": "ROM",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 77,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessandro-florenzi-130365",
+      "name": "Alessandro Florenzi",
+      "club": "ROM",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 48,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€125k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefano-sabelli-167491",
+      "name": "Stefano Sabelli",
+      "club": "ROM",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 49,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€125k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "valerio-virga-24062",
+      "name": "Valerio Virga",
+      "club": "ROM",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniele-de-rossi-5947",
+      "name": "Daniele De Rossi",
+      "club": "ROM",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€31.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ricardo-faty-33953",
+      "name": "Ricardo Faty",
+      "club": "ROM",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.60m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ahmed-barusso-40979",
+      "name": "Ahmed Barusso",
+      "club": "ROM",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-pizarro-5896",
+      "name": "David Pizarro",
+      "club": "ROM",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matteo-brighi-5868",
+      "name": "Matteo Brighi",
+      "club": "ROM",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabio-simplicio-24716",
+      "name": "Fábio Simplício",
+      "club": "ROM",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leandro-greco-39831",
+      "name": "Leandro Greco",
+      "club": "ROM",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrian-pit-19924",
+      "name": "Adrian Piț",
+      "club": "ROM",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 26,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julio-baptista-15952",
+      "name": "Júlio Baptista",
+      "club": "ROM",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simone-perrotta-5922",
+      "name": "Simone Perrotta",
+      "club": "ROM",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rodrigo-taddei-15342",
+      "name": "Rodrigo Taddei",
+      "club": "ROM",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francesco-totti-5958",
+      "name": "Francesco Totti",
+      "club": "ROM",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gianluca-caprari-146752",
+      "name": "Gianluca Caprari",
+      "club": "ROM",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 47,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mirko-vucinic-6448",
+      "name": "Mirko Vučinić",
+      "club": "ROM",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jeremy-menez-16993",
+      "name": "Jérémy Ménez",
+      "club": "ROM",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 94,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-borriello-5825",
+      "name": "Marco Borriello",
+      "club": "ROM",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefano-okaka-35249",
+      "name": "Stefano Okaka",
+      "club": "ROM",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 89,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.90m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adriano-5876",
+      "name": "Adriano",
+      "club": "ROM",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefano-pettinari-130369",
+      "name": "Stefano Pettinari",
+      "club": "ROM",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 45,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mattia-montini-130368",
+      "name": "Mattia Montini",
+      "club": "ROM",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 43,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€125k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

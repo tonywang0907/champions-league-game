@@ -1,0 +1,472 @@
+{
+  "club": "CSG",
+  "season": 2011,
+  "name": "CS Grevenmacher",
+  "squad": [
+    {
+      "playerId": "marc-pleimling-82337",
+      "name": "Marc Pleimling",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "rene-ronk-121883",
+      "name": "René Ronk",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "arnaud-schaab-166554",
+      "name": "Arnaud Schaab",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "christian-braun-118133",
+      "name": "Christian Braun",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jeff-wampach-118138",
+      "name": "Jeff Wampach",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "tim-heinz-40886",
+      "name": "Tim Heinz",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tobias-lorig-1704",
+      "name": "Tobias Lorig",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "khalid-benichou-47955",
+      "name": "Khalid Benichou",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dariusz-brzyski-147643",
+      "name": "Dariusz Brzyski",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sammy-habte-3124",
+      "name": "Sammy Habte",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "adis-omerovic-79962",
+      "name": "Adis Omerovic",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jonathan-furst-93026",
+      "name": "Jonathan Furst",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "igor-stojadinovic-82341",
+      "name": "Igor Stojadinovic",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "bobby-mendes-91626",
+      "name": "Bobby Mendes",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "samir-meriem-59955",
+      "name": "Samir Meriem",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 81,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "sebastian-hartung-2063",
+      "name": "Sebastian Hartung",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "gil-lopes-121882",
+      "name": "Gil Lopes",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 69,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "fabio-gaspar-56242",
+      "name": "Fábio Gaspar",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "gabriel-gaspar-56243",
+      "name": "Gabriel Gaspar",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jo-reuland-111032",
+      "name": "Jo Reuland",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "samir-louadj-18991",
+      "name": "Samir Louadj",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "richard-paul-166320",
+      "name": "Richard Paul",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "adrien-baur-151750",
+      "name": "Adrien Baur",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "christian-muller-2320",
+      "name": "Christian Müller",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 24,
+      "force": 73,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "florian-gaspar-178129",
+      "name": "Florian Gaspar",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 25,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "goncalo-almeida-145845",
+      "name": "Gonçalo Almeida",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 26,
+      "force": 68,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ahmed-boussi-56238",
+      "name": "Ahmed Boussi",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "daniel-huss-3756",
+      "name": "Daniel Huss",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "sebastien-hoffmann-82330",
+      "name": "Sébastien Hoffmann",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 67,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "malick-traore-42980",
+      "name": "Malick Traoré",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mino-fiorentino-158587",
+      "name": "Mino Fiorentino",
+      "club": "CSG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    }
+  ]
+}

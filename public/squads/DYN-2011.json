@@ -1,0 +1,517 @@
+{
+  "club": "DYN",
+  "season": 2011,
+  "name": "Dynamo Kyiv",
+  "squad": [
+    {
+      "playerId": "maksym-koval-120211",
+      "name": "Maksym Koval",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "stanislav-bogush-59933",
+      "name": "Stanislav Bogush",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "oleksandr-shovkovskyi-9775",
+      "name": "Oleksandr Shovkovskyi",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "denys-boyko-91931",
+      "name": "Denys Boyko",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 71,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "artem-kychak-88879",
+      "name": "Artem Kychak",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "taras-mykhalyk-45196",
+      "name": "Taras Mykhalyk",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "betao-18445",
+      "name": "Betão",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "yevgen-khacheridi-69004",
+      "name": "Yevgen Khacheridi",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "leandro-almeida-52960",
+      "name": "Leandro Almeida",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 44,
+      "force": 72,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ayila-yussuf-25780",
+      "name": "Ayila Yussuf",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 37,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "badr-el-kaddouri-9790",
+      "name": "Badr El Kaddouri",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 30,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "goran-popov-19721",
+      "name": "Goran Popov",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andriy-nesmachnyi-9787",
+      "name": "Andriy Nesmachnyi",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 26,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "danilo-silva-61952",
+      "name": "Danilo Silva",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andrey-eshchenko-48987",
+      "name": "Andrey Eshchenko",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ognjen-vukojevic-27954",
+      "name": "Ognjen Vukojevic",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sergiy-rybalka-81649",
+      "name": "Sergiy Rybalka",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "tiberiu-ghioane-9793",
+      "name": "Tiberiu Ghioane",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "oleg-gusev-9794",
+      "name": "Oleg Gusev",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "gerson-magrao-27303",
+      "name": "Gerson Magrão",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "oleksandr-aliev-9796",
+      "name": "Oleksandr Aliev",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "roman-eremenko-44367",
+      "name": "Roman Eremenko",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 80,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "milos-ninkovic-48740",
+      "name": "Milos Ninkovic",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "guilherme-54160",
+      "name": "Guilherme",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "facundo-bertoglio-107525",
+      "name": "Facundo Bertoglio",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "denys-garmash-70754",
+      "name": "Denys Garmash",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "vladyslav-kalitvintsev-108710",
+      "name": "Vladyslav Kalitvintsev",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "frank-temile-76400",
+      "name": "Frank Temile",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "andriy-yarmolenko-69015",
+      "name": "Andriy Yarmolenko",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "artem-milevskyi-9800",
+      "name": "Artem Milevskyi",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "andriy-shevchenko-3522",
+      "name": "Andriy Shevchenko",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "andre-felipe-104509",
+      "name": "André Felipe",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "artem-kravets-58405",
+      "name": "Artem Kravets",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "roman-zozulya-70767",
+      "name": "Roman Zozulya",
+      "club": "DYN",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 49,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

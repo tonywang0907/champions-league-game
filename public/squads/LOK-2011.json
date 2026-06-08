@@ -1,0 +1,817 @@
+{
+  "club": "LOK",
+  "season": 2011,
+  "name": "Lokomotiv Moscow",
+  "squad": [
+    {
+      "playerId": "guilherme-55369",
+      "name": "Guilherme",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 81,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "anton-amelchenko-36903",
+      "name": "Anton Amelchenko",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "artem-gomelko-70217",
+      "name": "Artem Gomelko",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "marek-cech-35580",
+      "name": "Marek Cech",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "aleksandr-filtsov-98544",
+      "name": "Aleksandr Filtsov",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "malkhaz-asatiani-9624",
+      "name": "Malkhaz Asatiani",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 70,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "rodolfo-25737",
+      "name": "Rodolfo",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marko-basa-17179",
+      "name": "Marko Basa",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "manuel-da-costa-37398",
+      "name": "Manuel da Costa",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jan-durica-34421",
+      "name": "Jan Durica",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "taras-burlak-70212",
+      "name": "Taras Burlak",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "branko-ilic-29977",
+      "name": "Branko Ilic",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "milan-milanovic-70574",
+      "name": "Milan Milanovic",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dmitriy-sennikov-9661",
+      "name": "Dmitriy Sennikov",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 67,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "maksim-belyaev-98533",
+      "name": "Maksim Belyaev",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "igor-golban-128936",
+      "name": "Igor Golban",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vitaliy-dyakov-112088",
+      "name": "Vitaliy Dyakov",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "renat-yanbaev-48583",
+      "name": "Renat Yanbaev",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 55,
+      "force": 76,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ruslan-nakhushev-15590",
+      "name": "Ruslan Nakhushev",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 51,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andrey-ivanov-52470",
+      "name": "Andrey Ivanov",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 24,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "oleg-kuzmin-38799",
+      "name": "Oleg Kuzmin",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "roman-shishkin-28937",
+      "name": "Roman Shishkin",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 49,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vladislav-ignatjev-51897",
+      "name": "Vladislav Ignatjev",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andrey-eshchenko-48987",
+      "name": "Andrey Eshchenko",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "igor-smolnikov-46635",
+      "name": "Igor Smolnikov",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 25,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alberto-zapater-26153",
+      "name": "Alberto Zapater",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmitriy-tarasov-48560",
+      "name": "Dmitriy Tarasov",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "charles-16335",
+      "name": "Charles",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 69,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "yan-tigorev-26357",
+      "name": "Yan Tigorev",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "magomed-ozdoev-137206",
+      "name": "Magomed Ozdoev",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "rawRating": 53,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ruslan-kambolov-58568",
+      "name": "Ruslan Kambolov",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "tomislav-dujmovic-27986",
+      "name": "Tomislav Dujmovic",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "denis-glushakov-55336",
+      "name": "Denis Glushakov",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmitriy-torbinskiy-15083",
+      "name": "Dmitriy Torbinskiy",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "stanislav-ivanov-25653",
+      "name": "Stanislav Ivanov",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 77,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "alan-gatagov-96898",
+      "name": "Alan Gatagov",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 99,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "oleksandr-aliev-9796",
+      "name": "Oleksandr Aliev",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "senijad-ibricic-27861",
+      "name": "Senijad Ibricic",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 9,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "wagner-45720",
+      "name": "Wagner",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 79,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmitriy-loskov-9646",
+      "name": "Dmitriy Loskov",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 71,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "vyacheslav-podberezkin-207528",
+      "name": "Vyacheslav Podberezkin",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandr-marenich-48533",
+      "name": "Aleksandr Marenich",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 17,
+      "force": 64,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "draman-haminu-34395",
+      "name": "Draman Haminu",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 15,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dmitriy-poloz-98539",
+      "name": "Dmitriy Poloz",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 44,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "maicon-bolt-70484",
+      "name": "Maicon Bolt",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 90,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "georgiy-nurov-104514",
+      "name": "Georgiy Nurov",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 46,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "victor-obinna-35852",
+      "name": "Victor Obinna",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 13,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "roman-pavlyuchenko-15072",
+      "name": "Roman Pavlyuchenko",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 48,
+      "force": 83,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "felipe-caicedo-37834",
+      "name": "Felipe Caicedo",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 68,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dmitriy-sychev-3989",
+      "name": "Dmitriy Sychev",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "djiby-fall-43012",
+      "name": "Djiby Fall",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dramane-traore-36732",
+      "name": "Dramane Traoré",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 52,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "aleksandr-minchenkov-70223",
+      "name": "Aleksandr Minchenkov",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 45,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "maksim-grigorjev-49251",
+      "name": "Maksim Grigorjev",
+      "club": "LOK",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 54,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

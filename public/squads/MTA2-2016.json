@@ -1,0 +1,442 @@
+{
+  "club": "MTA2",
+  "season": 2016,
+  "name": "Maccabi Tel Aviv",
+  "squad": [
+    {
+      "playerId": "predrag-rajkovic-190263",
+      "name": "Predrag Rajković",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "GOL"
+      ],
+      "number": 95,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "juan-pablo-colinas-27685",
+      "name": "Juan Pablo Colinas",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "daniel-lifshitz-96391",
+      "name": "Daniel Lifshitz",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 76,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "carlos-garcia-15762",
+      "name": "Carlos García",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 31,
+      "force": 72,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "eli-dasa-163847",
+      "name": "Eli Dasa",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "eitan-tibi-129771",
+      "name": "Eitan Tibi",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "shon-goldberg-204982",
+      "name": "Shon Goldberg",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tal-ben-haim-20714",
+      "name": "Tal Ben Haim",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "omri-ben-harush-129835",
+      "name": "Omri Ben Harush",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "yoav-ziv-43991",
+      "name": "Yoav Ziv",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "oz-raly-112681",
+      "name": "Oz Raly",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "LD"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "yuval-shpungin-48536",
+      "name": "Yuval Shpungin",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gal-alberman-24068",
+      "name": "Gal Alberman",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "haris-medunjanin-30666",
+      "name": "Haris Medunjanin",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 81,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "nosa-igiebor-108636",
+      "name": "Nosa Igiebor",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 40,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "shlomi-azulay-169684",
+      "name": "Shlomi Azulay",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "nikola-mitrovic-46962",
+      "name": "Nikola Mitrovic",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "eliel-peretz-444018",
+      "name": "Eliel Peretz",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "gil-vermouth-44894",
+      "name": "Gil Vermouth",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "MD"
+      ],
+      "number": 19,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dor-micha-178195",
+      "name": "Dor Micha",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "avi-rikan-113486",
+      "name": "Avi Rikan",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "tal-ben-haim-129806",
+      "name": "Tal Ben Haim",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "eylon-almog-396641",
+      "name": "Eylon Almog",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "eran-zahavi-85093",
+      "name": "Eran Zahavi",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "eden-ben-basat-24459",
+      "name": "Eden Ben Basat",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "orlando-sa-64535",
+      "name": "Orlando Sá",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "CA"
+      ],
+      "number": 70,
+      "force": 79,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dejan-radonjic-67856",
+      "name": "Dejan Radonjic",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "barak-badash-129787",
+      "name": "Barak Badash",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "barak-itzhaki-50811",
+      "name": "Barak Itzhaki",
+      "club": "MTA2",
+      "season": 2016,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

@@ -1,0 +1,603 @@
+{
+  "club": "POR",
+  "season": 2010,
+  "name": "Porto",
+  "squad": [
+    {
+      "playerId": "helton-14098",
+      "name": "Helton",
+      "club": "POR",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€6.10m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "beto-35242",
+      "name": "Beto",
+      "club": "POR",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€4.40m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nuno-espirito-santo-9827",
+      "name": "Nuno Espírito Santo",
+      "club": "POR",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tiago-maia-139335",
+      "name": "Tiago Maia",
+      "club": "POR",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 64,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bruno-alves-13121",
+      "name": "Bruno Alves",
+      "club": "POR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€16.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rolando-27300",
+      "name": "Rolando",
+      "club": "POR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€8.80m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristian-sapunaru-25942",
+      "name": "Cristian Săpunaru",
+      "club": "POR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nuno-andre-coelho-40858",
+      "name": "Nuno André Coelho",
+      "club": "POR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "abdoulaye-ba-106837",
+      "name": "Abdoulaye Ba",
+      "club": "POR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 43,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alvaro-pereira-54859",
+      "name": "Álvaro Pereira",
+      "club": "POR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-addy-80599",
+      "name": "David Addy",
+      "club": "POR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bacar-balde-166371",
+      "name": "Bacar Baldé",
+      "club": "POR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 51,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jorge-fucile-44057",
+      "name": "Jorge Fucile",
+      "club": "POR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€5.20m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "miguel-lopes-59248",
+      "name": "Miguel Lopes",
+      "club": "POR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.40m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bosingwa-86810",
+      "name": "Bosingwa",
+      "club": "POR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 42,
+      "force": 84,
+      "legend": false,
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-bruno-126964",
+      "name": "David Bruno",
+      "club": "POR",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 44,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-51174",
+      "name": "Fernando",
+      "club": "POR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.10m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tomas-costa-55164",
+      "name": "Tomás Costa",
+      "club": "POR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.90m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastian-prediger-61504",
+      "name": "Sebastián Prediger",
+      "club": "POR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ricardo-dias-85763",
+      "name": "Ricardo Dias",
+      "club": "POR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 46,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raul-meireles-13168",
+      "name": "Raúl Meireles",
+      "club": "POR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€10.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruben-micael-84491",
+      "name": "Rúben Micael",
+      "club": "POR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fredy-guarin-39090",
+      "name": "Fredy Guarín",
+      "club": "POR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€3.30m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-oliveira-112465",
+      "name": "Sérgio Oliveira",
+      "club": "POR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 45,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-amorim-100128",
+      "name": "João Amorim",
+      "club": "POR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 48,
+      "force": 69,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristian-rodriguez-33448",
+      "name": "Cristian Rodríguez",
+      "club": "POR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 10,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€8.60m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-valeri-54588",
+      "name": "Diego Váleri",
+      "club": "POR",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€2.10m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "varela-31316",
+      "name": "Varela",
+      "club": "POR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 17,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-86811",
+      "name": "Alex",
+      "club": "POR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 41,
+      "force": 81,
+      "legend": false,
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "engin-bekdemir-83943",
+      "name": "Engin Bekdemir",
+      "club": "POR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 50,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mariano-gonzalez-21409",
+      "name": "Mariano González",
+      "club": "POR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€3.80m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hulk-80562",
+      "name": "Hulk",
+      "club": "POR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 12,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€12.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "radamel-falcao-39152",
+      "name": "Radamel Falcao",
+      "club": "POR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€12.20m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ernesto-farias-18539",
+      "name": "Ernesto Farías",
+      "club": "POR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€3.20m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "orlando-sa-64535",
+      "name": "Orlando Sá",
+      "club": "POR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.10m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kalidou-yero-98320",
+      "name": "Kalidou Yero",
+      "club": "POR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 49,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andre-claro-86804",
+      "name": "André Claro",
+      "club": "POR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 47,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gilmar-168645",
+      "name": "Gilmar",
+      "club": "POR",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 52,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    }
+  ]
+}

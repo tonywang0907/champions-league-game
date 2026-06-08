@@ -1,0 +1,486 @@
+{
+  "club": "RBL",
+  "season": 2021,
+  "name": "RB Leipzig",
+  "squad": [
+    {
+      "playerId": "peter-gulacsi-57071",
+      "name": "Péter Gulácsi",
+      "club": "RBL",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "josep-martinez-388516",
+      "name": "Josep Martínez",
+      "club": "RBL",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "philipp-tschauner-21726",
+      "name": "Philipp Tschauner",
+      "club": "RBL",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dayot-upamecano-344695",
+      "name": "Dayot Upamecano",
+      "club": "RBL",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ibrahima-konate-357119",
+      "name": "Ibrahima Konaté",
+      "club": "RBL",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lukas-klostermann-215599",
+      "name": "Lukas Klostermann",
+      "club": "RBL",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€27.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "willi-orban-93740",
+      "name": "Willi Orbán",
+      "club": "RBL",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcel-halstenberg-70243",
+      "name": "Marcel Halstenberg",
+      "club": "RBL",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "angelino-277179",
+      "name": "Angeliño",
+      "club": "RBL",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "konrad-laimer-223967",
+      "name": "Konrad Laimer",
+      "club": "RBL",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€26.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nordi-mukiele-348026",
+      "name": "Nordi Mukiele",
+      "club": "RBL",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "benjamin-henrichs-202591",
+      "name": "Benjamin Henrichs",
+      "club": "RBL",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 39,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hugo-novoa-668276",
+      "name": "Hugo Novoa",
+      "club": "RBL",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 38,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tyler-adams-332705",
+      "name": "Tyler Adams",
+      "club": "RBL",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eric-martel-597000",
+      "name": "Eric Martel",
+      "club": "RBL",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcel-sabitzer-106987",
+      "name": "Marcel Sabitzer",
+      "club": "RBL",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€42.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "amadou-haidara-402008",
+      "name": "Amadou Haidara",
+      "club": "RBL",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€24.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kevin-kampl-53418",
+      "name": "Kevin Kampl",
+      "club": "RBL",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 44,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sidney-raebiger-717345",
+      "name": "Sidney Raebiger",
+      "club": "RBL",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dani-olmo-293385",
+      "name": "Dani Olmo",
+      "club": "RBL",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dominik-szoboszlai-451276",
+      "name": "Dominik Szoboszlai",
+      "club": "RBL",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "justin-kluivert-330659",
+      "name": "Justin Kluivert",
+      "club": "RBL",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lazar-samardzic-528833",
+      "name": "Lazar Samardžić",
+      "club": "RBL",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joscha-wosz-597004",
+      "name": "Joscha Wosz",
+      "club": "RBL",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 47,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ademola-lookman-406040",
+      "name": "Ademola Lookman",
+      "club": "RBL",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 25,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabrice-hartmann-405685",
+      "name": "Fabrice Hartmann",
+      "club": "RBL",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 35,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christopher-nkunku-344381",
+      "name": "Christopher Nkunku",
+      "club": "RBL",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€43.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yussuf-poulsen-157635",
+      "name": "Yussuf Poulsen",
+      "club": "RBL",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€21.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alexander-s-rloth-238407",
+      "name": "Alexander Sørloth",
+      "club": "RBL",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hee-chan-hwang-292246",
+      "name": "Hee-chan Hwang",
+      "club": "RBL",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    }
+  ]
+}

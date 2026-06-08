@@ -1,0 +1,599 @@
+{
+  "club": "MUN",
+  "season": 2005,
+  "name": "Man United",
+  "squad": [
+    {
+      "playerId": "tim-howard-4267",
+      "name": "Tim Howard",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roy-carroll-3534",
+      "name": "Roy Carroll",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luke-steele-3539",
+      "name": "Luke Steele",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ricardo-3535",
+      "name": "Ricardo",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rio-ferdinand-3235",
+      "name": "Rio Ferdinand",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€29.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gabriel-heinze-5555",
+      "name": "Gabriel Heinze",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-o-shea-3540",
+      "name": "John O'Shea",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "wes-brown-3405",
+      "name": "Wes Brown",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gerard-pique-18944",
+      "name": "Gerard Piqué",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.30m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jonathan-spector-24637",
+      "name": "Jonathan Spector",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-mcshane-24636",
+      "name": "Paul McShane",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mikael-silvestre-3393",
+      "name": "Mikaël Silvestre",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 27,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "quinton-fortune-3541",
+      "name": "Quinton Fortune",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 25,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kieran-richardson-3548",
+      "name": "Kieran Richardson",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gary-neville-3403",
+      "name": "Gary Neville",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.25m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "phil-neville-3404",
+      "name": "Phil Neville",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "phil-bardsley-15773",
+      "name": "Phil Bardsley",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eric-djemba-djemba-5509",
+      "name": "Eric Djemba Djemba",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "floribert-n-galula-4218",
+      "name": "Floribert N'Galula",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-scholes-3397",
+      "name": "Paul Scholes",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€21.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roy-keane-3396",
+      "name": "Roy Keane",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alan-smith-3768",
+      "name": "Alan Smith",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kleberson-3365",
+      "name": "Kléberson",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "darren-fletcher-3547",
+      "name": "Darren Fletcher",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "liam-miller-9505",
+      "name": "Liam Miller",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-jones-24634",
+      "name": "David Jones",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ryan-giggs-3406",
+      "name": "Ryan Giggs",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€19.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "chris-eagles-24635",
+      "name": "Chris Eagles",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "PD"
+      ],
+      "number": 33,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ruud-van-nistelrooy-3407",
+      "name": "Ruud van Nistelrooy",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "wayne-rooney-3332",
+      "name": "Wayne Rooney",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€31.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cristiano-ronaldo-8198",
+      "name": "Cristiano Ronaldo",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€22.80m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "louis-saha-4015",
+      "name": "Louis Saha",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-forlan-3408",
+      "name": "Diego Forlán",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ole-gunnar-solskjaer-3394",
+      "name": "Ole Gunnar Solskjaer",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.75m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-bellion-3115",
+      "name": "David Bellion",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 12,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.25m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giuseppe-rossi-19104",
+      "name": "Giuseppe Rossi",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 42,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sylvan-ebanks-blake-27621",
+      "name": "Sylvan Ebanks-Blake",
+      "club": "MUN",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 40,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

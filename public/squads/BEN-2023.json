@@ -1,0 +1,661 @@
+{
+  "club": "BEN",
+  "season": 2023,
+  "name": "Benfica",
+  "squad": [
+    {
+      "playerId": "odysseas-vlachodimos-124419",
+      "name": "Odysseas Vlachodimos",
+      "club": "BEN",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 99,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "samuel-soares-504072",
+      "name": "Samuel Soares",
+      "club": "BEN",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andre-gomes-670710",
+      "name": "André Gomes",
+      "club": "BEN",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 75,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "helton-leite-175383",
+      "name": "Helton Leite",
+      "club": "BEN",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 77,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.30m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leo-kokubo-501737",
+      "name": "Leo Kokubo",
+      "club": "BEN",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 45,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€125k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-silva-650568",
+      "name": "António Silva",
+      "club": "BEN",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 66,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "morato-673492",
+      "name": "Morato",
+      "club": "BEN",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 91,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-victor-671145",
+      "name": "João Victor",
+      "club": "BEN",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 38,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-verissimo-411662",
+      "name": "Lucas Veríssimo",
+      "club": "BEN",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jan-vertonghen-43250",
+      "name": "Jan Vertonghen",
+      "club": "BEN",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alejandro-grimaldo-193082",
+      "name": "Alejandro Grimaldo",
+      "club": "BEN",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mihailo-ristic-271455",
+      "name": "Mihailo Ristic",
+      "club": "BEN",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rafa-rodrigues-549034",
+      "name": "Rafa Rodrigues",
+      "club": "BEN",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 65,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€1.30m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alexander-bah-452607",
+      "name": "Alexander Bah",
+      "club": "BEN",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 6,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gilberto-231614",
+      "name": "Gilberto",
+      "club": "BEN",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-tome-551981",
+      "name": "João Tomé",
+      "club": "BEN",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 71,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€850k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andre-almeida-83466",
+      "name": "André Almeida",
+      "club": "BEN",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 34,
+      "force": 67,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "florentino-357162",
+      "name": "Florentino",
+      "club": "BEN",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 61,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-weigl-196792",
+      "name": "Julian Weigl",
+      "club": "BEN",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "enzo-fernandez-648195",
+      "name": "Enzo Fernández",
+      "club": "BEN",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fredrik-aursnes-223367",
+      "name": "Fredrik Aursnes",
+      "club": "BEN",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-neves-670681",
+      "name": "João Neves",
+      "club": "BEN",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 87,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulo-bernardo-504090",
+      "name": "Paulo Bernardo",
+      "club": "BEN",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 55,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cher-ndour-651005",
+      "name": "Cher Ndour",
+      "club": "BEN",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 73,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-moreira-655006",
+      "name": "Diego Moreira",
+      "club": "BEN",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 96,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-mario-149729",
+      "name": "João Mário",
+      "club": "BEN",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "chiquinho-334557",
+      "name": "Chiquinho",
+      "club": "BEN",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hugo-felix-670683",
+      "name": "Hugo Félix",
+      "club": "BEN",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 94,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "goncalo-guedes-225122",
+      "name": "Gonçalo Guedes",
+      "club": "BEN",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 15,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€23.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andreas-schjelderup-670103",
+      "name": "Andreas Schjelderup",
+      "club": "BEN",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 21,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-draxler-85148",
+      "name": "Julian Draxler",
+      "club": "BEN",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 93,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diogo-goncalves-258015",
+      "name": "Diogo Gonçalves",
+      "club": "BEN",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 17,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-neres-469822",
+      "name": "David Neres",
+      "club": "BEN",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gil-dias-329723",
+      "name": "Gil Dias",
+      "club": "BEN",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 31,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rafa-silva-238055",
+      "name": "Rafa Silva",
+      "club": "BEN",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "goncalo-ramos-550550",
+      "name": "Gonçalo Ramos",
+      "club": "BEN",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 88,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "petar-musa-387110",
+      "name": "Petar Musa",
+      "club": "BEN",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "casper-tengstedt-464598",
+      "name": "Casper Tengstedt",
+      "club": "BEN",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roman-yaremchuk-221958",
+      "name": "Roman Yaremchuk",
+      "club": "BEN",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "henrique-araujo-617267",
+      "name": "Henrique Araújo",
+      "club": "BEN",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rodrigo-pinho-366278",
+      "name": "Rodrigo Pinho",
+      "club": "BEN",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "club": "ARS",
+  "season": 2026,
+  "name": "Arsenal",
+  "squad": [
+    {
+      "playerId": "b-saka-246669",
+      "name": "B. Saka",
+      "club": "ARS",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "PD",
+        "MD"
+      ],
+      "number": 7,
+      "force": 88,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "gabriel-232580",
+      "name": "Gabriel",
+      "club": "ARS",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 88,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "d-rice-234378",
+      "name": "D. Rice",
+      "club": "ARS",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 87,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-degaard-222665",
+      "name": "M. Ødegaard",
+      "club": "ARS",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 87,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "v-gyokeres-241651",
+      "name": "V. Gyökeres",
+      "club": "ARS",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 87,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "w-saliba-243715",
+      "name": "W. Saliba",
+      "club": "ARS",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 87,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "david-raya-220901",
+      "name": "David Raya",
+      "club": "ARS",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 87,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "mikel-merino-225193",
+      "name": "Mikel Merino",
+      "club": "ARS",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI",
+        "CA"
+      ],
+      "number": 23,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "zubimendi-248148",
+      "name": "Zubimendi",
+      "club": "ARS",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "e-eze-235794",
+      "name": "E. Eze",
+      "club": "ARS",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "MEI",
+        "PE",
+        "CA"
+      ],
+      "number": 10,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "l-trossard-207421",
+      "name": "L. Trossard",
+      "club": "ARS",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "PE",
+        "CA",
+        "ME"
+      ],
+      "number": 19,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "p-hincapie-256197",
+      "name": "P. Hincapié",
+      "club": "ARS",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG",
+        "LE",
+        "ME"
+      ],
+      "number": 5,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "b-white-231936",
+      "name": "B. White",
+      "club": "ARS",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 4,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "k-havertz-235790",
+      "name": "K. Havertz",
+      "club": "ARS",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA",
+        "MEI"
+      ],
+      "number": 29,
+      "force": 82,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "j-timber-251805",
+      "name": "J. Timber",
+      "club": "ARS",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LD",
+        "LE",
+        "ZAG",
+        "MD"
+      ],
+      "number": 12,
+      "force": 82,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "gabriel-martinelli-251566",
+      "name": "Gabriel Martinelli",
+      "club": "ARS",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "PE",
+        "ME"
+      ],
+      "number": 11,
+      "force": 81,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "gabriel-jesus-230666",
+      "name": "Gabriel Jesus",
+      "club": "ARS",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA",
+        "MEI"
+      ],
+      "number": 9,
+      "force": 80,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "c-n-rgaard-210697",
+      "name": "C. Nørgaard",
+      "club": "ARS",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 80,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "n-madueke-254796",
+      "name": "N. Madueke",
+      "club": "ARS",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "PD",
+        "MD"
+      ],
+      "number": 20,
+      "force": 80,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "kepa-206585",
+      "name": "Kepa",
+      "club": "ARS",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-lewis-skelly-278773",
+      "name": "M. Lewis-Skelly",
+      "club": "ARS",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LE",
+        "MEI"
+      ],
+      "number": 49,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "r-calafiori-257711",
+      "name": "R. Calafiori",
+      "club": "ARS",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LE",
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "mosquera-264846",
+      "name": "Mosquera",
+      "club": "ARS",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 77,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "e-nwaneri-271807",
+      "name": "E. Nwaneri",
+      "club": "ARS",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "PD",
+        "MEI",
+        "MD"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "ratingSource": "fifa26"
+    }
+  ]
+}

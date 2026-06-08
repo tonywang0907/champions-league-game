@@ -1,0 +1,485 @@
+{
+  "club": "LYO",
+  "season": 2019,
+  "name": "Lyon",
+  "squad": [
+    {
+      "playerId": "anthony-lopes-60561",
+      "name": "Anthony Lopes",
+      "club": "LYO",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mathieu-gorgelin-60543",
+      "name": "Mathieu Gorgelin",
+      "club": "LYO",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "anthony-racioppi-395671",
+      "name": "Anthony Racioppi",
+      "club": "LYO",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jason-denayer-277114",
+      "name": "Jason Denayer",
+      "club": "LYO",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€12.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcelo-52920",
+      "name": "Marcelo",
+      "club": "LYO",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mapou-yanga-mbiwa-57480",
+      "name": "Mapou Yanga-Mbiwa",
+      "club": "LYO",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oumar-solet-463665",
+      "name": "Oumar Solet",
+      "club": "LYO",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcal-137745",
+      "name": "Marçal",
+      "club": "LYO",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jeremy-morel-23960",
+      "name": "Jérémy Morel",
+      "club": "LYO",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leo-dubois-236400",
+      "name": "Léo Dubois",
+      "club": "LYO",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€13.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rafael-61892",
+      "name": "Rafael",
+      "club": "LYO",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 4,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kenny-tete-206746",
+      "name": "Kenny Tete",
+      "club": "LYO",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christopher-martins-248054",
+      "name": "Christopher Martins",
+      "club": "LYO",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "elisha-owusu-395695",
+      "name": "Elisha Owusu",
+      "club": "LYO",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ousseynou-ndiaye-627924",
+      "name": "Ousseynou Ndiaye",
+      "club": "LYO",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tanguy-ndombele-450936",
+      "name": "Tanguy Ndombélé",
+      "club": "LYO",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€65.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-tousart-353948",
+      "name": "Lucas Tousart",
+      "club": "LYO",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pape-cheikh-336828",
+      "name": "Pape Cheikh",
+      "club": "LYO",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jordan-ferri-118284",
+      "name": "Jordan Ferri",
+      "club": "LYO",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "olivier-kemen-243725",
+      "name": "Olivier Kemen",
+      "club": "LYO",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maxence-caqueret-395237",
+      "name": "Maxence Caqueret",
+      "club": "LYO",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nabil-fekir-203496",
+      "name": "Nabil Fekir",
+      "club": "LYO",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "houssem-aouar-395693",
+      "name": "Houssem Aouar",
+      "club": "LYO",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yassin-fekir-395694",
+      "name": "Yassin Fekir",
+      "club": "LYO",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lenny-pintor-418660",
+      "name": "Lenny Pintor",
+      "club": "LYO",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 17,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bertrand-traore-131996",
+      "name": "Bertrand Traoré",
+      "club": "LYO",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "memphis-depay-167850",
+      "name": "Memphis Depay",
+      "club": "LYO",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "moussa-dembele-229004",
+      "name": "Moussa Dembélé",
+      "club": "LYO",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€27.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mariano-diaz-225020",
+      "name": "Mariano Díaz",
+      "club": "LYO",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "amine-gouiri-418659",
+      "name": "Amine Gouiri",
+      "club": "LYO",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    }
+  ]
+}

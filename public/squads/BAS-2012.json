@@ -1,0 +1,487 @@
+{
+  "club": "BAS",
+  "season": 2012,
+  "name": "Basel",
+  "squad": [
+    {
+      "playerId": "yann-sommer-42205",
+      "name": "Yann Sommer",
+      "club": "BAS",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "massimo-colomba-4892",
+      "name": "Massimo Colomba",
+      "club": "BAS",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 23,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcel-herzog-2884",
+      "name": "Marcel Herzog",
+      "club": "BAS",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 18,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandar-dragovic-59032",
+      "name": "Aleksandar Dragovic",
+      "club": "BAS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-abraham-58178",
+      "name": "David Abraham",
+      "club": "BAS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "radoslav-kovac-9702",
+      "name": "Radoslav Kovac",
+      "club": "BAS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "genseric-kusunga-39533",
+      "name": "Genséric Kusunga",
+      "club": "BAS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arlind-ajeti-159288",
+      "name": "Arlind Ajeti",
+      "club": "BAS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ju-ho-park-111900",
+      "name": "Ju-ho Park",
+      "club": "BAS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kay-voser-40140",
+      "name": "Kay Voser",
+      "club": "BAS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "markus-steinhofer-16726",
+      "name": "Markus Steinhöfer",
+      "club": "BAS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "philipp-degen-2895",
+      "name": "Philipp Degen",
+      "club": "BAS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 4,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "granit-xhaka-111455",
+      "name": "Granit Xhaka",
+      "club": "BAS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabian-frei-52595",
+      "name": "Fabian Frei",
+      "club": "BAS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gilles-yapi-yapo-13105",
+      "name": "Gilles Yapi Yapo",
+      "club": "BAS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€1.70m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sandro-wieser-130227",
+      "name": "Sandro Wieser",
+      "club": "BAS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cabral-33046",
+      "name": "Cabral",
+      "club": "BAS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "benjamin-huggel-2889",
+      "name": "Benjamin Huggel",
+      "club": "BAS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "taulant-xhaka-113125",
+      "name": "Taulant Xhaka",
+      "club": "BAS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stephan-andrist-59991",
+      "name": "Stephan Andrist",
+      "club": "BAS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 28,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "scott-chipperfield-2894",
+      "name": "Scott Chipperfield",
+      "club": "BAS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pascal-schurpf-65290",
+      "name": "Pascal Schürpf",
+      "club": "BAS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 7,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "darko-jevtic-159718",
+      "name": "Darko Jevtic",
+      "club": "BAS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 53,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "valentin-stocker-45178",
+      "name": "Valentin Stocker",
+      "club": "BAS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 14,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fwayo-tembo-66313",
+      "name": "Fwayo Tembo",
+      "club": "BAS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 30,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-frei-4977",
+      "name": "Alex Frei",
+      "club": "BAS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 13,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-streller-4879",
+      "name": "Marco Streller",
+      "club": "BAS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jacques-zoua-106181",
+      "name": "Jacques Zoua",
+      "club": "BAS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kwang-ryong-pak-181882",
+      "name": "Kwang-ryong Pak",
+      "club": "BAS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roman-buess-111430",
+      "name": "Roman Buess",
+      "club": "BAS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    }
+  ]
+}

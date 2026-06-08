@@ -1,0 +1,457 @@
+{
+  "club": "NAN",
+  "season": 1996,
+  "name": "Nantes",
+  "squad": [
+    {
+      "playerId": "eric-loussouarn-12510",
+      "name": "Eric Loussouarn",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dominique-casagrande-148105",
+      "name": "Dominique Casagrande",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 67,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-marraud-173562",
+      "name": "David Marraud",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 67,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bruno-carotti-5691",
+      "name": "Bruno Carotti",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eddy-capron-108879",
+      "name": "Eddy Capron",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eric-decroix-134024",
+      "name": "Éric Decroix",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "laurent-guyot-155593",
+      "name": "Laurent Guyot",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ludovic-mary-28341",
+      "name": "Ludovic Mary",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "LE"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christophe-pignol-155749",
+      "name": "Christophe Pignol",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "LE"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jean-marc-chanelet-5341",
+      "name": "Jean-Marc Chanelet",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "LD"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicolas-savinaud-5506",
+      "name": "Nicolas Savinaud",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "LD"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yves-deroff-5609",
+      "name": "Yves Deroff",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "serge-le-dizet-173561",
+      "name": "Serge Le Dizet",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sebastien-piocelle-3925",
+      "name": "Sébastien Piocelle",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claude-makelele-4182",
+      "name": "Claude Makélélé",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jean-michel-ferri-168517",
+      "name": "Jean-Michel Ferri",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabrice-lemasson-539206",
+      "name": "Fabrice Lemasson",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mickael-garciau-1244443",
+      "name": "Mickaël Garciau",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "benoit-cauet-15882",
+      "name": "Benoît Cauet",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "reynald-pedros-5594",
+      "name": "Reynald Pedros",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "ME"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eric-carriere-5349",
+      "name": "Éric Carrière",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jocelyn-gourvennec-5590",
+      "name": "Jocelyn Gourvennec",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-garcion-151307",
+      "name": "David Garcion",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sebastien-le-paih-160054",
+      "name": "Sébastien Le Paih",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "franck-renou-173567",
+      "name": "Franck Renou",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frederic-da-rocha-5517",
+      "name": "Frédéric Da Rocha",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "PD"
+      ],
+      "number": 8,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "laurent-peyrelade-23968",
+      "name": "Laurent Peyrelade",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roman-kosecki-91661",
+      "name": "Roman Kosecki",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicolas-ouedec-133930",
+      "name": "Nicolas Ouédec",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "japhet-n-doram-172539",
+      "name": "Japhet N'Doram",
+      "club": "NAN",
+      "season": 1996,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

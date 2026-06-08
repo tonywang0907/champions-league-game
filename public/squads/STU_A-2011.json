@@ -1,0 +1,412 @@
+{
+  "club": "STU_A",
+  "season": 2011,
+  "name": "Sturm Graz",
+  "squad": [
+    {
+      "playerId": "christian-gratzei-3050",
+      "name": "Christian Gratzei",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 81,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "silvije-cavlina-27838",
+      "name": "Silvije Cavlina",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "daniel-bartosch-53850",
+      "name": "Daniel Bartosch",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 62,
+      "legend": false,
+      "rawRating": 52,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "alexander-schachner-52372",
+      "name": "Alexander Schachner",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 34,
+      "force": 62,
+      "legend": false,
+      "rawRating": 49,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "gordon-schildenfeld-38870",
+      "name": "Gordon Schildenfeld",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 79,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ferdinand-feldhofer-2934",
+      "name": "Ferdinand Feldhofer",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 65,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "thomas-burgstaller-6294",
+      "name": "Thomas Burgstaller",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dominic-purcher-46068",
+      "name": "Dominic Pürcher",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "martin-ehrenreich-31725",
+      "name": "Martin Ehrenreich",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "timo-perthel-42086",
+      "name": "Timo Perthel",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 2,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "christian-klem-58948",
+      "name": "Christian Klem",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andreas-holzl-17094",
+      "name": "Andreas Hölzl",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "joachim-standfest-5005",
+      "name": "Joachim Standfest",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "patrick-mevoungou-118746",
+      "name": "Patrick Mevoungou",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 67,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "sandro-foda-52265",
+      "name": "Sandro Foda",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "manuel-weber-16587",
+      "name": "Manuel Weber",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 66,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mario-kienzl-15309",
+      "name": "Mario Kienzl",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "patrick-wolf-18816",
+      "name": "Patrick Wolf",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 33,
+      "force": 65,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "haris-bukva-41331",
+      "name": "Haris Bukva",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 9,
+      "force": 72,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "klaus-salmutter-3072",
+      "name": "Klaus Salmutter",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 21,
+      "force": 64,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "samir-muratovic-15315",
+      "name": "Samir Muratovic",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "florian-kainz-106270",
+      "name": "Florian Kainz",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "imre-szabics-3074",
+      "name": "Imre Szabics",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "roman-kienast-7416",
+      "name": "Roman Kienast",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mario-haas-3069",
+      "name": "Mario Haas",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dominic-hassler-2981",
+      "name": "Dominic Hassler",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 12,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marvin-weinberger-55577",
+      "name": "Marvin Weinberger",
+      "club": "STU_A",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 62,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

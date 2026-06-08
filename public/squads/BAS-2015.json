@@ -1,0 +1,455 @@
+{
+  "club": "BAS",
+  "season": 2015,
+  "name": "Basel",
+  "squad": [
+    {
+      "playerId": "tomas-vaclik-64000",
+      "name": "Tomáš Vaclík",
+      "club": "BAS",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.75m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "germano-vailati-20104",
+      "name": "Germano Vailati",
+      "club": "BAS",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 18,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pascal-albrecht-183445",
+      "name": "Pascal Albrecht",
+      "club": "BAS",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 23,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 51,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabian-schar-135343",
+      "name": "Fabian Schär",
+      "club": "BAS",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivan-ivanov-38305",
+      "name": "Ivan Ivanov",
+      "club": "BAS",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "naser-aliji-172982",
+      "name": "Naser Aliji",
+      "club": "BAS",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€850k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "walter-samuel-5938",
+      "name": "Walter Samuel",
+      "club": "BAS",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arlind-ajeti-159288",
+      "name": "Arlind Ajeti",
+      "club": "BAS",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adama-traore-70209",
+      "name": "Adama Traoré",
+      "club": "BAS",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "rawRating": 51,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "behrang-safari-18807",
+      "name": "Behrang Safari",
+      "club": "BAS",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "philipp-degen-2895",
+      "name": "Philipp Degen",
+      "club": "BAS",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 4,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabian-frei-52595",
+      "name": "Fabian Frei",
+      "club": "BAS",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mohamed-elneny-160438",
+      "name": "Mohamed Elneny",
+      "club": "BAS",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€3.75m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "taulant-xhaka-113125",
+      "name": "Taulant Xhaka",
+      "club": "BAS",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "geoffroy-serey-die-77708",
+      "name": "Geoffroy Serey Dié",
+      "club": "BAS",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robin-huser-243873",
+      "name": "Robin Huser",
+      "club": "BAS",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": 46,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luca-zuffi-59246",
+      "name": "Luca Zuffi",
+      "club": "BAS",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€2.25m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arxhend-cani-223381",
+      "name": "Arxhend Cani",
+      "club": "BAS",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": 47,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "davide-calla-4774",
+      "name": "Davide Callà",
+      "club": "BAS",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 39,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matias-delgado-8886",
+      "name": "Matías Delgado",
+      "club": "BAS",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "shkelzen-gashi-32704",
+      "name": "Shkëlzen Gashi",
+      "club": "BAS",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ahmed-hamoudi-158011",
+      "name": "Ahmed Hamoudi",
+      "club": "BAS",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 24,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "derlis-gonzalez-182577",
+      "name": "Derlis González",
+      "club": "BAS",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.75m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yoichiro-kakitani-114198",
+      "name": "Yoichiro Kakitani",
+      "club": "BAS",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "breel-embolo-237662",
+      "name": "Breel Embolo",
+      "club": "BAS",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giovanni-sio-76293",
+      "name": "Giovanni Sio",
+      "club": "BAS",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-streller-4879",
+      "name": "Marco Streller",
+      "club": "BAS",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "albian-ajeti-195906",
+      "name": "Albian Ajeti",
+      "club": "BAS",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    }
+  ]
+}

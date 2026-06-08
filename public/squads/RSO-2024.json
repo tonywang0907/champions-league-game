@@ -1,0 +1,615 @@
+{
+  "club": "RSO",
+  "season": 2024,
+  "name": "Real Sociedad",
+  "squad": [
+    {
+      "playerId": "alex-remiro-212862",
+      "name": "Álex Remiro",
+      "club": "RSO",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gaizka-ayesa-561702",
+      "name": "Gaizka Ayesa",
+      "club": "RSO",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "unai-marrero-625657",
+      "name": "Unai Marrero",
+      "club": "RSO",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aitor-fraga-668313",
+      "name": "Aitor Fraga",
+      "club": "RSO",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robin-le-normand-351809",
+      "name": "Robin Le Normand",
+      "club": "RSO",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "igor-zubeldia-355628",
+      "name": "Igor Zubeldia",
+      "club": "RSO",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jon-pacheco-580560",
+      "name": "Jon Pacheco",
+      "club": "RSO",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 6.78,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "aritz-elustondo-229804",
+      "name": "Aritz Elustondo",
+      "club": "RSO",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jon-martin-1018938",
+      "name": "Jon Martín",
+      "club": "RSO",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kieran-tierney-300716",
+      "name": "Kieran Tierney",
+      "club": "RSO",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aihen-munoz-517842",
+      "name": "Aihen Muñoz",
+      "club": "RSO",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 6.92,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "javi-galan-448628",
+      "name": "Javi Galán",
+      "club": "RSO",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-rico-249513",
+      "name": "Diego Rico",
+      "club": "RSO",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hamari-traore-297070",
+      "name": "Hamari Traoré",
+      "club": "RSO",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 6.95,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "jon-aramburu-661145",
+      "name": "Jon Aramburu",
+      "club": "RSO",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alberto-dadie-711377",
+      "name": "Alberto Dadie",
+      "club": "RSO",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "inaki-ruperez-1055860",
+      "name": "Iñaki Rupérez",
+      "club": "RSO",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martin-zubimendi-423440",
+      "name": "Martín Zubimendi",
+      "club": "RSO",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "urko-gonzalez-de-zarate-625651",
+      "name": "Urko González de Zárate",
+      "club": "RSO",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mikel-merino-338424",
+      "name": "Mikel Merino",
+      "club": "RSO",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "benat-turrientes-634431",
+      "name": "Beñat Turrientes",
+      "club": "RSO",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jon-ander-olasagasti-625660",
+      "name": "Jon Ander Olasagasti",
+      "club": "RSO",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "brais-mendez-309110",
+      "name": "Brais Méndez",
+      "club": "RSO",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 7.17,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "arsen-zakharyan-555143",
+      "name": "Arsen Zakharyan",
+      "club": "RSO",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pablo-marin-907813",
+      "name": "Pablo Marín",
+      "club": "RSO",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jon-magunazelaia-625655",
+      "name": "Jon Magunazelaia",
+      "club": "RSO",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ander-barrenetxea-616369",
+      "name": "Ander Barrenetxea",
+      "club": "RSO",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sheraldo-becker-188888",
+      "name": "Sheraldo Becker",
+      "club": "RSO",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "martin-merquelanz-289272",
+      "name": "Martín Merquelanz",
+      "club": "RSO",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "takefusa-kubo-405398",
+      "name": "Takefusa Kubo",
+      "club": "RSO",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mohamed-ali-cho-670847",
+      "name": "Mohamed-Ali Cho",
+      "club": "RSO",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robert-navarro-563137",
+      "name": "Robert Navarro",
+      "club": "RSO",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 32,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-sola-434990",
+      "name": "Álex Sola",
+      "club": "RSO",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 33,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "umar-sadiq-337715",
+      "name": "Umar Sadiq",
+      "club": "RSO",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andre-silva-198008",
+      "name": "André Silva",
+      "club": "RSO",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jon-karrikaburu-711382",
+      "name": "Jon Karrikaburu",
+      "club": "RSO",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carlos-fernandez-216464",
+      "name": "Carlos Fernández",
+      "club": "RSO",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bryan-fiabema-581113",
+      "name": "Bryan Fiabema",
+      "club": "RSO",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    }
+  ]
+}

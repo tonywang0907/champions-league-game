@@ -1,0 +1,519 @@
+{
+  "club": "BAR",
+  "season": 2012,
+  "name": "Barcelona",
+  "squad": [
+    {
+      "playerId": "victor-valdes-7589",
+      "name": "Víctor Valdés",
+      "club": "BAR",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oier-olazabal-8176",
+      "name": "Oier Olazábal",
+      "club": "BAR",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 36,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ruben-mino-65266",
+      "name": "Rubén Miño",
+      "club": "BAR",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jose-manuel-pinto-7537",
+      "name": "José Manuel Pinto",
+      "club": "BAR",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gerard-pique-18944",
+      "name": "Gerard Piqué",
+      "club": "BAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€38.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carles-puyol-7594",
+      "name": "Carles Puyol",
+      "club": "BAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andreu-fontas-65237",
+      "name": "Andreu Fontàs",
+      "club": "BAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marc-muniesa-74228",
+      "name": "Marc Muniesa",
+      "club": "BAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marc-bartra-99922",
+      "name": "Marc Bartra",
+      "club": "BAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergi-gomez-92947",
+      "name": "Sergi Gómez",
+      "club": "BAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "adriano-34495",
+      "name": "Adriano",
+      "club": "BAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eric-abidal-5283",
+      "name": "Éric Abidal",
+      "club": "BAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maxwell-4317",
+      "name": "Maxwell",
+      "club": "BAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dani-alves-15951",
+      "name": "Dani Alves",
+      "club": "BAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€36.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "martin-montoya-68645",
+      "name": "Martín Montoya",
+      "club": "BAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 35,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kiko-femenia-76467",
+      "name": "Kiko Femenía",
+      "club": "BAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 38,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergio-busquets-65230",
+      "name": "Sergio Busquets",
+      "club": "BAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javier-mascherano-19981",
+      "name": "Javier Mascherano",
+      "club": "BAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jonathan-dos-santos-60445",
+      "name": "Jonathan dos Santos",
+      "club": "BAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andres-iniesta-7600",
+      "name": "Andrés Iniesta",
+      "club": "BAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€65.00m",
+      "rawRating": 91,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cesc-fabregas-8806",
+      "name": "Cesc Fàbregas",
+      "club": "BAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€55.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "xavi-7607",
+      "name": "Xavi",
+      "club": "BAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thiago-alcantara-60444",
+      "name": "Thiago Alcántara",
+      "club": "BAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "seydou-keita-5486",
+      "name": "Seydou Keita",
+      "club": "BAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergi-roberto-85370",
+      "name": "Sergi Roberto",
+      "club": "BAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marti-riverola-143863",
+      "name": "Martí Riverola",
+      "club": "BAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ibrahim-afellay-15760",
+      "name": "Ibrahim Afellay",
+      "club": "BAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rafinha-129473",
+      "name": "Rafinha",
+      "club": "BAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cristian-tello-141834",
+      "name": "Cristian Tello",
+      "club": "BAR",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 37,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pedro-65278",
+      "name": "Pedro",
+      "club": "BAR",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alexis-sanchez-40433",
+      "name": "Alexis Sánchez",
+      "club": "BAR",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-villa-7980",
+      "name": "David Villa",
+      "club": "BAR",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    }
+  ]
+}

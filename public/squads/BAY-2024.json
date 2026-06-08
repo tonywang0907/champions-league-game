@@ -1,0 +1,519 @@
+{
+  "club": "BAY",
+  "season": 2024,
+  "name": "Bayern Munich",
+  "squad": [
+    {
+      "playerId": "daniel-peretz-468539",
+      "name": "Daniel Peretz",
+      "club": "BAY",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sven-ulreich-40680",
+      "name": "Sven Ulreich",
+      "club": "BAY",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "max-schmitt-937713",
+      "name": "Max Schmitt",
+      "club": "BAY",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 55,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tom-ritzy-hulsmann-639582",
+      "name": "Tom Ritzy Hülsmann",
+      "club": "BAY",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 43,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "benjamin-pavard-353366",
+      "name": "Benjamin Pavard",
+      "club": "BAY",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dayot-upamecano-344695",
+      "name": "Dayot Upamecano",
+      "club": "BAY",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "min-jae-kim-503482",
+      "name": "Min-jae Kim",
+      "club": "BAY",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eric-dier-175722",
+      "name": "Eric Dier",
+      "club": "BAY",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tarek-buchmann-744729",
+      "name": "Tarek Buchmann",
+      "club": "BAY",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raphael-guerreiro-170986",
+      "name": "Raphaël Guerreiro",
+      "club": "BAY",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 7.28,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "frans-kratzig-604320",
+      "name": "Frans Krätzig",
+      "club": "BAY",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 41,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "adam-aznou-938146",
+      "name": "Adam Aznou",
+      "club": "BAY",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matteo-perez-vinlof-920283",
+      "name": "Matteo Pérez Vinlöf",
+      "club": "BAY",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "konrad-laimer-223967",
+      "name": "Konrad Laimer",
+      "club": "BAY",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "noussair-mazraoui-340456",
+      "name": "Noussair Mazraoui",
+      "club": "BAY",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 40,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sacha-boey-475413",
+      "name": "Sacha Boey",
+      "club": "BAY",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bouna-sarr-190685",
+      "name": "Bouna Sarr",
+      "club": "BAY",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "max-scholze-707350",
+      "name": "Max Scholze",
+      "club": "BAY",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joshua-kimmich-161056",
+      "name": "Joshua Kimmich",
+      "club": "BAY",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€50.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ryan-gravenberch-478573",
+      "name": "Ryan Gravenberch",
+      "club": "BAY",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandar-pavlovic-792380",
+      "name": "Aleksandar Pavlovic",
+      "club": "BAY",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 45,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "noel-aseko-904974",
+      "name": "Noel Aseko",
+      "club": "BAY",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leon-goretzka-153084",
+      "name": "Leon Goretzka",
+      "club": "BAY",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "taichi-fukui-868622",
+      "name": "Taichi Fukui",
+      "club": "BAY",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jamal-musiala-580195",
+      "name": "Jamal Musiala",
+      "club": "BAY",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 42,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€120.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lovro-zvonarek-892973",
+      "name": "Lovro Zvonarek",
+      "club": "BAY",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jonathan-asp-jensen-856274",
+      "name": "Jonathan Asp Jensen",
+      "club": "BAY",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.30m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kingsley-coman-243714",
+      "name": "Kingsley Coman",
+      "club": "BAY",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leroy-sane-192565",
+      "name": "Leroy Sané",
+      "club": "BAY",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 7.82,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "thomas-muller-58358",
+      "name": "Thomas Müller",
+      "club": "BAY",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "harry-kane-132098",
+      "name": "Harry Kane",
+      "club": "BAY",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€100.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mathys-tel-801734",
+      "name": "Mathys Tel",
+      "club": "BAY",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    }
+  ]
+}

@@ -1,0 +1,481 @@
+{
+  "club": "SCP",
+  "season": 2009,
+  "name": "Sporting CP",
+  "squad": [
+    {
+      "playerId": "rui-patricio-45026",
+      "name": "Rui Patrício",
+      "club": "SCP",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tiago-ferreira-14512",
+      "name": "Tiago Ferreira",
+      "club": "SCP",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ricardo-batista-24846",
+      "name": "Ricardo Batista",
+      "club": "SCP",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 19,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "anderson-polga-13882",
+      "name": "Ânderson Polga",
+      "club": "SCP",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tonel-13972",
+      "name": "Tonel",
+      "club": "SCP",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-caneira-6242",
+      "name": "Marco Caneira",
+      "club": "SCP",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€3.20m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniel-carrico-37712",
+      "name": "Daniel Carriço",
+      "club": "SCP",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pedro-mendes-72857",
+      "name": "Pedro Mendes",
+      "club": "SCP",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 38,
+      "force": 72,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leandro-grimi-45317",
+      "name": "Leandro Grimi",
+      "club": "SCP",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "abel-ferreira-13138",
+      "name": "Abel Ferreira",
+      "club": "SCP",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 78,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pedro-silva-34408",
+      "name": "Pedro Silva",
+      "club": "SCP",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 5,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cedric-soares-112988",
+      "name": "Cédric Soares",
+      "club": "SCP",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 41,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "miguel-veloso-43848",
+      "name": "Miguel Veloso",
+      "club": "SCP",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€10.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "renato-neto-112990",
+      "name": "Renato Neto",
+      "club": "SCP",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 46,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diogo-amado-72835",
+      "name": "Diogo Amado",
+      "club": "SCP",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 50,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-moutinho-29364",
+      "name": "João Moutinho",
+      "club": "SCP",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€14.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabio-rochemback-7606",
+      "name": "Fábio Rochemback",
+      "club": "SCP",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrien-silva-56810",
+      "name": "Adrien Silva",
+      "club": "SCP",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marat-izmailov-9645",
+      "name": "Marat Izmailov",
+      "club": "SCP",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "leandro-romagnoli-15694",
+      "name": "Leandro Romagnoli",
+      "club": "SCP",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€2.70m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ronny-43847",
+      "name": "Ronny",
+      "club": "SCP",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diogo-rosado-61760",
+      "name": "Diogo Rosado",
+      "club": "SCP",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yannick-djalo-43845",
+      "name": "Yannick Djaló",
+      "club": "SCP",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wilson-eduardo-60799",
+      "name": "Wilson Eduardo",
+      "club": "SCP",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 39,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "simon-vukcevic-27239",
+      "name": "Simon Vukcevic",
+      "club": "SCP",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pereirinha-45889",
+      "name": "Pereirinha",
+      "club": "SCP",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 25,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.70m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "liedson-13952",
+      "name": "Liedson",
+      "club": "SCP",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€10.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "helder-postiga-5169",
+      "name": "Hélder Postiga",
+      "club": "SCP",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "derlei-9809",
+      "name": "Derlei",
+      "club": "SCP",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rodrigo-tiui-29249",
+      "name": "Rodrigo Tiuí",
+      "club": "SCP",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    }
+  ]
+}

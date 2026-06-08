@@ -1,0 +1,652 @@
+{
+  "club": "SPA",
+  "season": 1996,
+  "name": "Spartak Moscow",
+  "squad": [
+    {
+      "playerId": "ruslan-nigmatullin-9652",
+      "name": "Ruslan Nigmatullin",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleksandr-filimonov-25651",
+      "name": "Aleksandr Filimonov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 67,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "valeriy-chizhov-38678",
+      "name": "Valeriy Chizhov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 67,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stanislav-cherchesov-87842",
+      "name": "Stanislav Cherchesov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 67,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dmitriy-epifanov-107631",
+      "name": "Dmitriy Epifanov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 67,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dmitriy-tyapushkin-155420",
+      "name": "Dmitriy Tyapushkin",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 67,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aristid-panaiotidi-524118",
+      "name": "Aristid Panaiotidi",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "GOL"
+      ],
+      "number": 7,
+      "force": 67,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "renat-alimov-521025",
+      "name": "Renat Alimov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "viktor-onopko-15298",
+      "name": "Viktor Onopko",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vasiliy-kulkov-67114",
+      "name": "Vasiliy Kulkov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yuriy-nikiforov-4492",
+      "name": "Yuriy Nikiforov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergey-gorlukovich-21657",
+      "name": "Sergey Gorlukovich",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleksandr-lipko-24148",
+      "name": "Aleksandr Lipko",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dmitriy-ananko-67091",
+      "name": "Dmitriy Ananko",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrey-ivanov-101017",
+      "name": "Andrey Ivanov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergey-chudin-120721",
+      "name": "Sergey Chudin",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ramiz-mamedov-67117",
+      "name": "Ramiz Mamedov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vadim-evseev-9641",
+      "name": "Vadim Evseev",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dmitriy-khlestov-67110",
+      "name": "Dmitriy Khlestov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleksandr-burov-91242",
+      "name": "Aleksandr Burov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vladyslav-duyun-88001",
+      "name": "Vladyslav Duyun",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrey-pyatnitskiy-102595",
+      "name": "Andrey Pyatnitskiy",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrey-afanasjev-267524",
+      "name": "Andrey Afanasjev",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "evgeniy-toloknov-518483",
+      "name": "Evgeniy Toloknov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ilya-tsymbalar-90149",
+      "name": "Ilya Tsymbalar",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dmitriy-alenichev-9804",
+      "name": "Dmitriy Alenichev",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "konstantin-golovskoy-15254",
+      "name": "Konstantin Golovskoy",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrey-konovalov-15866",
+      "name": "Andrey Konovalov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergiy-nagornyak-136144",
+      "name": "Sergiy Nagornyak",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleksandr-pavlenko-183876",
+      "name": "Aleksandr Pavlenko",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "egor-titov-15082",
+      "name": "Egor Titov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "valeriy-shmarov-17278",
+      "name": "Valeriy Shmarov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrey-tikhonov-25044",
+      "name": "Andrey Tikhonov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "artem-bezrodnyi-15060",
+      "name": "Artem Bezrodnyi",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "PE"
+      ],
+      "number": 34,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vladimir-dzhubanov-92391",
+      "name": "Vladimir Dzhubanov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "PE"
+      ],
+      "number": 35,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleksey-meleshin-25655",
+      "name": "Aleksey Meleshin",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "PD"
+      ],
+      "number": 36,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "valeriy-kechinov-25801",
+      "name": "Valeriy Kechinov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mukhsin-mukhamadiev-42794",
+      "name": "Mukhsin Mukhamadiev",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleksandr-shirko-15113",
+      "name": "Aleksandr Shirko",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrey-movsesyan-25670",
+      "name": "Andrey Movsesyan",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "CA"
+      ],
+      "number": 40,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergey-yuran-85424",
+      "name": "Sergey Yuran",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "CA"
+      ],
+      "number": 41,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergey-rodionov-88146",
+      "name": "Sergey Rodionov",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "CA"
+      ],
+      "number": 42,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "konstantin-kovalenko-90178",
+      "name": "Konstantin Kovalenko",
+      "club": "SPA",
+      "season": 1996,
+      "positions": [
+        "CA"
+      ],
+      "number": 43,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

@@ -1,0 +1,899 @@
+{
+  "club": "ROM",
+  "season": 2019,
+  "name": "Roma",
+  "squad": [
+    {
+      "playerId": "robin-olsen-75458",
+      "name": "Robin Olsen",
+      "club": "ROM",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-mirante-22141",
+      "name": "Antonio Mirante",
+      "club": "ROM",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 83,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lorenzo-crisanto-340430",
+      "name": "Lorenzo Crisanto",
+      "club": "ROM",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-fuzato-438682",
+      "name": "Daniel Fuzato",
+      "club": "ROM",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 63,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefano-greco-319177",
+      "name": "Stefano Greco",
+      "club": "ROM",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 77,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrea-romagnoli-391406",
+      "name": "Andrea Romagnoli",
+      "club": "ROM",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€25k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "matteo-cardinali-421764",
+      "name": "Matteo Cardinali",
+      "club": "ROM",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 45,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "konstantinos-manolas-104752",
+      "name": "Konstantinos Manolas",
+      "club": "ROM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 44,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juan-jesus-121985",
+      "name": "Juan Jesus",
+      "club": "ROM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "federico-fazio-45314",
+      "name": "Federico Fazio",
+      "club": "ROM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivan-marcano-57723",
+      "name": "Iván Marcano",
+      "club": "ROM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "elio-capradossi-238947",
+      "name": "Elio Capradossi",
+      "club": "ROM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "william-bianda-427197",
+      "name": "William Bianda",
+      "club": "ROM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matias-nani-486597",
+      "name": "Matías Nani",
+      "club": "ROM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "riccardo-cargnelutti-392444",
+      "name": "Riccardo Cargnelutti",
+      "club": "ROM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 58,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€125k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrea-paolelli-340437",
+      "name": "Andrea Paolelli",
+      "club": "ROM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleksandar-kolarov-46156",
+      "name": "Aleksandar Kolarov",
+      "club": "ROM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luca-pellegrini-346567",
+      "name": "Luca Pellegrini",
+      "club": "ROM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "davide-santon-84344",
+      "name": "Davide Santon",
+      "club": "ROM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "moustapha-seck-268179",
+      "name": "Moustapha Seck",
+      "club": "ROM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lorenzo-valeau-357178",
+      "name": "Lorenzo Valeau",
+      "club": "ROM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 50,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francesco-semeraro-460757",
+      "name": "Francesco Semeraro",
+      "club": "ROM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 57,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-florenzi-130365",
+      "name": "Alessandro Florenzi",
+      "club": "ROM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rick-karsdorp-205006",
+      "name": "Rick Karsdorp",
+      "club": "ROM",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "steven-nzonzi-73734",
+      "name": "Steven Nzonzi",
+      "club": "ROM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 42,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€23.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maxime-gonalons-60542",
+      "name": "Maxime Gonalons",
+      "club": "ROM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniele-de-rossi-5947",
+      "name": "Daniele De Rossi",
+      "club": "ROM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrea-marcucci-319180",
+      "name": "Andrea Marcucci",
+      "club": "ROM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 52,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "salvatore-pezzella-421871",
+      "name": "Salvatore Pezzella",
+      "club": "ROM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 55,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kevin-strootman-68864",
+      "name": "Kevin Strootman",
+      "club": "ROM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gerson-341705",
+      "name": "Gerson",
+      "club": "ROM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessandro-bordin-315844",
+      "name": "Alessandro Bordin",
+      "club": "ROM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emanuele-spinozzi-340447",
+      "name": "Emanuele Spinozzi",
+      "club": "ROM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessio-riccardi-421765",
+      "name": "Alessio Riccardi",
+      "club": "ROM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 53,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lorenzo-pellegrini-286297",
+      "name": "Lorenzo Pellegrini",
+      "club": "ROM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "justin-kluivert-330659",
+      "name": "Justin Kluivert",
+      "club": "ROM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javier-pastore-55215",
+      "name": "Javier Pastore",
+      "club": "ROM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ante-coric-96630",
+      "name": "Ante Coric",
+      "club": "ROM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mirko-antonucci-315852",
+      "name": "Mirko Antonucci",
+      "club": "ROM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-d-urso-340444",
+      "name": "Christian D'Urso",
+      "club": "ROM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 40,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€450k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lorenzo-di-livio-315568",
+      "name": "Lorenzo Di Livio",
+      "club": "ROM",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stephan-el-shaarawy-94529",
+      "name": "Stephan El Shaarawy",
+      "club": "ROM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 92,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-perotti-54984",
+      "name": "Diego Perotti",
+      "club": "ROM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 8,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "keba-coly-415454",
+      "name": "Keba Coly",
+      "club": "ROM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 44,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gianmarco-cangiano-496270",
+      "name": "Gianmarco Cangiano",
+      "club": "ROM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 54,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cengiz-under-341647",
+      "name": "Cengiz Ünder",
+      "club": "ROM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniele-verde-256361",
+      "name": "Daniele Verde",
+      "club": "ROM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 47,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolo-zaniolo-392085",
+      "name": "Nicolò Zaniolo",
+      "club": "ROM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ludovico-d-orazio-370435",
+      "name": "Ludovico D'Orazio",
+      "club": "ROM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 56,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "patrik-schick-242086",
+      "name": "Patrik Schick",
+      "club": "ROM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "edin-dzeko-28396",
+      "name": "Edin Dzeko",
+      "club": "ROM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gregoire-defrel-163222",
+      "name": "Grégoire Defrel",
+      "club": "ROM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 52,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ezequiel-ponce-296783",
+      "name": "Ezequiel Ponce",
+      "club": "ROM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 53,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "umar-sadiq-337715",
+      "name": "Umar Sadiq",
+      "club": "ROM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 54,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.40m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "zan-celar-340427",
+      "name": "Zan Celar",
+      "club": "ROM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 60,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edoardo-soleri-321065",
+      "name": "Edoardo Soleri",
+      "club": "ROM",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 56,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

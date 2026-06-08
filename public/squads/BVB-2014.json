@@ -1,0 +1,503 @@
+{
+  "club": "BVB",
+  "season": 2014,
+  "name": "Borussia Dortmund",
+  "squad": [
+    {
+      "playerId": "roman-weidenfeller-26",
+      "name": "Roman Weidenfeller",
+      "club": "BVB",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mitchell-langerak-49347",
+      "name": "Mitchell Langerak",
+      "club": "BVB",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "zlatan-alomerovic-47594",
+      "name": "Zlatan Alomerovic",
+      "club": "BVB",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hendrik-bonmann-104220",
+      "name": "Hendrik Bonmann",
+      "club": "BVB",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 55,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mats-hummels-39728",
+      "name": "Mats Hummels",
+      "club": "BVB",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€26.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "neven-subotic-40995",
+      "name": "Neven Subotic",
+      "club": "BVB",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sokratis-papastathopoulos-34322",
+      "name": "Sokratis Papastathopoulos",
+      "club": "BVB",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "koray-gunter-115763",
+      "name": "Koray Günter",
+      "club": "BVB",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marian-sarr-148208",
+      "name": "Marian Sarr",
+      "club": "BVB",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manuel-friedrich-1073",
+      "name": "Manuel Friedrich",
+      "club": "BVB",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcel-schmelzer-35208",
+      "name": "Marcel Schmelzer",
+      "club": "BVB",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 29,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jannik-bandowski-189691",
+      "name": "Jannik Bandowski",
+      "club": "BVB",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 35,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 53,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lukasz-piszczek-25727",
+      "name": "Lukasz Piszczek",
+      "club": "BVB",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kevin-gro-kreutz-44521",
+      "name": "Kevin Großkreutz",
+      "club": "BVB",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "erik-durm-93922",
+      "name": "Erik Durm",
+      "club": "BVB",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 37,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sven-bender-29993",
+      "name": "Sven Bender",
+      "club": "BVB",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nuri-sahin-31095",
+      "name": "Nuri Şahin",
+      "club": "BVB",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sebastian-kehl-410",
+      "name": "Sebastian Kehl",
+      "club": "BVB",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oliver-kirch-2150",
+      "name": "Oliver Kirch",
+      "club": "BVB",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ilkay-gundogan-53622",
+      "name": "İlkay Gündoğan",
+      "club": "BVB",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€27.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "henrikh-mkhitaryan-55735",
+      "name": "Henrikh Mkhitaryan",
+      "club": "BVB",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€26.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "milos-jojic-160285",
+      "name": "Milos Jojic",
+      "club": "BVB",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mustafa-amini-138091",
+      "name": "Mustafa Amini",
+      "club": "BVB",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-reus-35207",
+      "name": "Marco Reus",
+      "club": "BVB",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jonas-hofmann-7161",
+      "name": "Jonas Hofmann",
+      "club": "BVB",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jakub-blaszczykowski-29835",
+      "name": "Jakub Blaszczykowski",
+      "club": "BVB",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 16,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tammo-harder-105577",
+      "name": "Tammo Harder",
+      "club": "BVB",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robert-lewandowski-38253",
+      "name": "Robert Lewandowski",
+      "club": "BVB",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€50.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pierre-emerick-aubameyang-58864",
+      "name": "Pierre-Emerick Aubameyang",
+      "club": "BVB",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-schieber-58124",
+      "name": "Julian Schieber",
+      "club": "BVB",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marvin-ducksch-125103",
+      "name": "Marvin Ducksch",
+      "club": "BVB",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    }
+  ]
+}

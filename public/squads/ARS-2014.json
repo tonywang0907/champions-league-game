@@ -1,0 +1,595 @@
+{
+  "club": "ARS",
+  "season": 2014,
+  "name": "Arsenal",
+  "squad": [
+    {
+      "playerId": "wojciech-szczesny-44058",
+      "name": "Wojciech Szczesny",
+      "club": "ARS",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emiliano-viviano-24316",
+      "name": "Emiliano Viviano",
+      "club": "ARS",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "per-mertesacker-6710",
+      "name": "Per Mertesacker",
+      "club": "ARS",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "laurent-koscielny-76277",
+      "name": "Laurent Koscielny",
+      "club": "ARS",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-vermaelen-15904",
+      "name": "Thomas Vermaelen",
+      "club": "ARS",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "johan-djourou-34561",
+      "name": "Johan Djourou",
+      "club": "ARS",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kieran-gibbs-44792",
+      "name": "Kieran Gibbs",
+      "club": "ARS",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 28,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nacho-monreal-43003",
+      "name": "Nacho Monreal",
+      "club": "ARS",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bacary-sagna-26764",
+      "name": "Bacary Sagna",
+      "club": "ARS",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carl-jenkinson-126321",
+      "name": "Carl Jenkinson",
+      "club": "ARS",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 25,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hector-bellerin-191217",
+      "name": "Héctor Bellerín",
+      "club": "ARS",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 11,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 56,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mathieu-flamini-17396",
+      "name": "Mathieu Flamini",
+      "club": "ARS",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francis-coquelin-74869",
+      "name": "Francis Coquelin",
+      "club": "ARS",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emmanuel-frimpong-93056",
+      "name": "Emmanuel Frimpong",
+      "club": "ARS",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "isaac-hayden-206225",
+      "name": "Isaac Hayden",
+      "club": "ARS",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 64,
+      "legend": false,
+      "rawRating": 53,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gedion-zelalem-228370",
+      "name": "Gedion Zelalem",
+      "club": "ARS",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 64,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jack-wilshere-74223",
+      "name": "Jack Wilshere",
+      "club": "ARS",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€33.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "santi-cazorla-15799",
+      "name": "Santi Cazorla",
+      "club": "ARS",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aaron-ramsey-50057",
+      "name": "Aaron Ramsey",
+      "club": "ARS",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mikel-arteta-7451",
+      "name": "Mikel Arteta",
+      "club": "ARS",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kim-kallstrom-3730",
+      "name": "Kim Källström",
+      "club": "ARS",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "abou-diaby-26763",
+      "name": "Abou Diaby",
+      "club": "ARS",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-eisfeld-86643",
+      "name": "Thomas Eisfeld",
+      "club": "ARS",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kristoffer-olsson-193592",
+      "name": "Kristoffer Olsson",
+      "club": "ARS",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mesut-ozil-35664",
+      "name": "Mesut Özil",
+      "club": "ARS",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€50.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tomas-rosicky-132",
+      "name": "Tomas Rosicky",
+      "club": "ARS",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-iwobi-242631",
+      "name": "Alex Iwobi",
+      "club": "ARS",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 27,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "theo-walcott-33713",
+      "name": "Theo Walcott",
+      "club": "ARS",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ryo-miyaichi-129688",
+      "name": "Ryo Miyaichi",
+      "club": "ARS",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 31,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wellington-silva-121990",
+      "name": "Wellington Silva",
+      "club": "ARS",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 30,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joel-campbell-131248",
+      "name": "Joel Campbell",
+      "club": "ARS",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lukas-podolski-15185",
+      "name": "Lukas Podolski",
+      "club": "ARS",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€23.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "olivier-giroud-82442",
+      "name": "Olivier Giroud",
+      "club": "ARS",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 12,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicklas-bendtner-34557",
+      "name": "Nicklas Bendtner",
+      "club": "ARS",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yaya-sanogo-127194",
+      "name": "Yaya Sanogo",
+      "club": "ARS",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "chu-young-park-30982",
+      "name": "Chu-young Park",
+      "club": "ARS",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "chuba-akpom-197642",
+      "name": "Chuba Akpom",
+      "club": "ARS",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "club": "SEV",
+  "season": 2008,
+  "name": "Sevilla",
+  "squad": [
+    {
+      "playerId": "andres-palop-7563",
+      "name": "Andrés Palop",
+      "club": "SEV",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "morgan-de-sanctis-5880",
+      "name": "Morgan De Sanctis",
+      "club": "SEV",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€4.80m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pablo-vargas-38240",
+      "name": "Pablo Vargas",
+      "club": "SEV",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aquivaldo-mosquera-52619",
+      "name": "Aquivaldo Mosquera",
+      "club": "SEV",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julien-escude-3573",
+      "name": "Julien Escudé",
+      "club": "SEV",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "khalid-boulahrouz-4489",
+      "name": "Khalid Boulahrouz",
+      "club": "SEV",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivica-dragutinovic-13453",
+      "name": "Ivica Dragutinovic",
+      "club": "SEV",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "federico-fazio-45314",
+      "name": "Federico Fazio",
+      "club": "SEV",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jose-crespo-37397",
+      "name": "José Crespo",
+      "club": "SEV",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.40m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javi-navarro-7696",
+      "name": "Javi Navarro",
+      "club": "SEV",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-prieto-35569",
+      "name": "David Prieto",
+      "club": "SEV",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "adriano-34495",
+      "name": "Adriano",
+      "club": "SEV",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 6,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jose-manuel-casado-58774",
+      "name": "José Manuel Casado",
+      "club": "SEV",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 32,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-puerta-23295",
+      "name": "Antonio Puerta",
+      "club": "SEV",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 68,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dani-alves-15951",
+      "name": "Dani Alves",
+      "club": "SEV",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 4,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andreas-hinkel-599",
+      "name": "Andreas Hinkel",
+      "club": "SEV",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dani-salas-66888",
+      "name": "Dani Salas",
+      "club": "SEV",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-poulsen-1443",
+      "name": "Christian Poulsen",
+      "club": "SEV",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "josep-lluis-marti-15955",
+      "name": "Josep Lluís Martí",
+      "club": "SEV",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.60m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lolo-ortiz-58789",
+      "name": "Lolo Ortiz",
+      "club": "SEV",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "renato-15445",
+      "name": "Renato",
+      "club": "SEV",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "seydou-keita-5486",
+      "name": "Seydou Keita",
+      "club": "SEV",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "enzo-maresca-16651",
+      "name": "Enzo Maresca",
+      "club": "SEV",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€3.40m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jesus-navas-15956",
+      "name": "Jesús Navas",
+      "club": "SEV",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 7,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tom-de-mul-15893",
+      "name": "Tom De Mul",
+      "club": "SEV",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 20,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.40m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-capel-27471",
+      "name": "Diego Capel",
+      "club": "SEV",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 17,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "duda-7782",
+      "name": "Duda",
+      "club": "SEV",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 5,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.40m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alejandro-alfaro-39783",
+      "name": "Alejandro Alfaro",
+      "club": "SEV",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 27,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "frederic-kanoute-3700",
+      "name": "Frédéric Kanouté",
+      "club": "SEV",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 12,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luis-fabiano-19082",
+      "name": "Luís Fabiano",
+      "club": "SEV",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandr-kerzhakov-15381",
+      "name": "Aleksandr Kerzhakov",
+      "club": "SEV",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arouna-kone-8552",
+      "name": "Arouna Koné",
+      "club": "SEV",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javier-chevanton-6420",
+      "name": "Javier Chevantón",
+      "club": "SEV",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€3.60m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juanjo-exposito-35534",
+      "name": "Juanjo Expósito",
+      "club": "SEV",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-moreno-58786",
+      "name": "Antonio Moreno",
+      "club": "SEV",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    }
+  ]
+}

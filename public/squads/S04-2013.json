@@ -1,0 +1,518 @@
+{
+  "club": "S04",
+  "season": 2013,
+  "name": "Schalke 04",
+  "squad": [
+    {
+      "playerId": "timo-hildebrand-598",
+      "name": "Timo Hildebrand",
+      "club": "S04",
+      "season": 2013,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 34,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ralf-fahrmann-39015",
+      "name": "Ralf Fährmann",
+      "club": "S04",
+      "season": 2013,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "benedikt-howedes-39020",
+      "name": "Benedikt Höwedes",
+      "club": "S04",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kyriakos-papadopoulos-58489",
+      "name": "Kyriakos Papadopoulos",
+      "club": "S04",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joel-matip-82105",
+      "name": "Joël Matip",
+      "club": "S04",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roman-neustadter-40478",
+      "name": "Roman Neustädter",
+      "club": "S04",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sead-kolasinac-94005",
+      "name": "Sead Kolasinac",
+      "club": "S04",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 35,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€2.75m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christoph-metzelder-123",
+      "name": "Christoph Metzelder",
+      "club": "S04",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vasilios-pliatsikas-34186",
+      "name": "Vasilios Pliatsikas",
+      "club": "S04",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dennis-erdmann-195954",
+      "name": "Dennis Erdmann",
+      "club": "S04",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€125k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-fuchs-6636",
+      "name": "Christian Fuchs",
+      "club": "S04",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-escudero-93935",
+      "name": "Sergio Escudero",
+      "club": "S04",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "atsuto-uchida-27800",
+      "name": "Atsuto Uchida",
+      "club": "S04",
+      "season": 2013,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-hoger-55510",
+      "name": "Marco Höger",
+      "club": "S04",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jermaine-jones-1321",
+      "name": "Jermaine Jones",
+      "club": "S04",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€3.75m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "anthony-annan-29122",
+      "name": "Anthony Annan",
+      "club": "S04",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kaan-ayhan-119031",
+      "name": "Kaan Ayhan",
+      "club": "S04",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lewis-holtby-55508",
+      "name": "Lewis Holtby",
+      "club": "S04",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christoph-moritz-55519",
+      "name": "Christoph Moritz",
+      "club": "S04",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rene-klingenburg-120427",
+      "name": "René Klingenburg",
+      "club": "S04",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michel-bastos-12142",
+      "name": "Michel Bastos",
+      "club": "S04",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 9,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ibrahim-afellay-15760",
+      "name": "Ibrahim Afellay",
+      "club": "S04",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tranquillo-barnetta-6645",
+      "name": "Tranquillo Barnetta",
+      "club": "S04",
+      "season": 2013,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-draxler-85148",
+      "name": "Julian Draxler",
+      "club": "S04",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 31,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jefferson-farfan-16649",
+      "name": "Jefferson Farfán",
+      "club": "S04",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manuel-torres-160376",
+      "name": "Manuel Torres",
+      "club": "S04",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 26,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€175k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raffael-19819",
+      "name": "Raffael",
+      "club": "S04",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "klaas-jan-huntelaar-4357",
+      "name": "Klaas-Jan Huntelaar",
+      "club": "S04",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "teemu-pukki-46972",
+      "name": "Teemu Pukki",
+      "club": "S04",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ciprian-marica-16833",
+      "name": "Ciprian Marica",
+      "club": "S04",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "edu-9543",
+      "name": "Edú",
+      "club": "S04",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "chinedu-obasi-41663",
+      "name": "Chinedu Obasi",
+      "club": "S04",
+      "season": 2013,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    }
+  ]
+}

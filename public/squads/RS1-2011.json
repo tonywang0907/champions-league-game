@@ -1,0 +1,742 @@
+{
+  "club": "RS1",
+  "season": 2011,
+  "name": "Rabotnicki Skopje",
+  "squad": [
+    {
+      "playerId": "martin-bogatinov-26303",
+      "name": "Martin Bogatinov",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "igor-stefanovic-46991",
+      "name": "Igor Stefanović",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "kristijan-naumovski-87296",
+      "name": "Kristijan Naumovski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "tigran-kandikjan-133158",
+      "name": "Tigran Kandikjan",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "stole-dimitrievski-165467",
+      "name": "Stole Dimitrievski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "damjan-siskovski-193217",
+      "name": "Damjan Siskovski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "martin-siljanoski-210355",
+      "name": "Martin Siljanoski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nafi-osmani-248750",
+      "name": "Nafi Osmani",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "radenko-bojovic-50227",
+      "name": "Radenko Bojovic",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "boban-dzangarovski-25578",
+      "name": "Boban Dzangarovski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "goce-todorovski-66272",
+      "name": "Goce Todorovski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "zvonimir-stankovic-66199",
+      "name": "Zvonimir Stankovic",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "pance-kumbev-24554",
+      "name": "Pance Kumbev",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 72,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "filip-misevski-79012",
+      "name": "Filip Misevski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "igor-stojanov-66200",
+      "name": "Igor Stojanov",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "risto-mitrevski-136556",
+      "name": "Risto Mitrevski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "fernando-lopes-133159",
+      "name": "Fernando Lopes",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vladimir-neloski-168459",
+      "name": "Vladimir Neloski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "egzon-belica-99044",
+      "name": "Egzon Belica",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "emir-adem-140959",
+      "name": "Emir Adem",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vladimir-sekuloski-54543",
+      "name": "Vladimir Sekuloski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "blagoja-todorovski-26321",
+      "name": "Blagoja Todorovski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "goran-dimovski-66607",
+      "name": "Goran Dimovski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandar-radovic-52300",
+      "name": "Aleksandar Radovic",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "filip-gligorov-193214",
+      "name": "Filip Gligorov",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 25,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nikola-gligorov-26979",
+      "name": "Nikola Gligorov",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "milovan-petrovikj-130455",
+      "name": "Milovan Petrovikj",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "vladimir-tuneski-65904",
+      "name": "Vladimir Tuneski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "roberto-dinamite-69354",
+      "name": "Roberto Dinamite",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "darko-micevski-130619",
+      "name": "Darko Micevski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "stephan-vujcic-33353",
+      "name": "Stephan Vujcic",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "kristijan-sinkovic-100066",
+      "name": "Kristijan Sinkovic",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mario-nastevski-208492",
+      "name": "Mario Nastevski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "bojan-ivanovski-255015",
+      "name": "Bojan Ivanovski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "gjorgji-mojsov-54536",
+      "name": "Gjorgji Mojsov",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "kristijan-panev-208539",
+      "name": "Kristijan Panev",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "muarem-muarem-79014",
+      "name": "Muarem Muarem",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "toni-brnjarcevski-66606",
+      "name": "Toni Brnjarcevski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "daniel-avramovski-193289",
+      "name": "Daniel Avramovski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ze-carlos-65872",
+      "name": "Zé Carlos",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 40,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "wandeir-14224",
+      "name": "Wandeir",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "krste-velkoski-25007",
+      "name": "Krste Velkoski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 42,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "fabinho-70931",
+      "name": "Fabinho",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 43,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "edin-skenderovic-170902",
+      "name": "Edin Skenderovic",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 44,
+      "force": 78,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "borce-manevski-38119",
+      "name": "Borce Manevski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "filip-petkovski-87298",
+      "name": "Filip Petkovski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marjan-andonov-68877",
+      "name": "Marjan Andonov",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 47,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marcio-121928",
+      "name": "Márcio",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 48,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "saso-veljanovski-104469",
+      "name": "Saso Veljanovski",
+      "club": "RS1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 49,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    }
+  ]
+}

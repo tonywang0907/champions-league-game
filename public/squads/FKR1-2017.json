@@ -1,0 +1,592 @@
+{
+  "club": "FKR1",
+  "season": 2017,
+  "name": "FK Rostov",
+  "squad": [
+    {
+      "playerId": "soslan-dzhanaev-59209",
+      "name": "Soslan Dzhanaev",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 78,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "nikita-medvedev-296513",
+      "name": "Nikita Medvedev",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "GOL"
+      ],
+      "number": 77,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "evgeniy-goshev-363010",
+      "name": "Evgeniy Goshev",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "ivan-komissarov-52472",
+      "name": "Ivan Komissarov",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "miha-mevlja-100160",
+      "name": "Miha Mevlja",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ivan-novoseltsev-231873",
+      "name": "Ivan Novoseltsev",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 66,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marko-simic-102284",
+      "name": "Marko Simic",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vladimir-granat-31068",
+      "name": "Vladimir Granat",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 70,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "cesar-navas-29056",
+      "name": "César Navas",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 44,
+      "force": 83,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dmitriy-khristis-398827",
+      "name": "Dmitriy Khristis",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nikita-kovalev-398845",
+      "name": "Nikita Kovalev",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "papa-gueye-59414",
+      "name": "Papa Gueye",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 68,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "fedor-kudryashov-48634",
+      "name": "Fedor Kudryashov",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "LE"
+      ],
+      "number": 30,
+      "force": 69,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dmitriy-skopintsev-281917",
+      "name": "Dmitriy Skopintsev",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "denis-terentjev-144583",
+      "name": "Denis Terentjev",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "LD"
+      ],
+      "number": 5,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "artem-sobol-392210",
+      "name": "Artem Sobol",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "saeed-ezatolahi-249271",
+      "name": "Saeed Ezatolahi",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "alexandru-gatcan-5245",
+      "name": "Alexandru Gatcan",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 84,
+      "force": 76,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmitriy-veber-392678",
+      "name": "Dmitriy Veber",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "andrey-sorokin-214265",
+      "name": "Andrey Sorokin",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "pavel-mogilevets-176618",
+      "name": "Pavel Mogilevets",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "andrei-prepelita-37933",
+      "name": "Andrei Prepeliță",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 66,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ilya-zakharov-392680",
+      "name": "Ilya Zakharov",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "filipp-kondryukov-398844",
+      "name": "Filipp Kondryukov",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "igor-kireev-104605",
+      "name": "Igor Kireev",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "MD"
+      ],
+      "number": 8,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "timofey-kalachev-44318",
+      "name": "Timofey Kalachev",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "MD"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "andrey-sidenko-398837",
+      "name": "Andrey Sidenko",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "MD"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ruslan-shapovalov-398843",
+      "name": "Ruslan Shapovalov",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "MD"
+      ],
+      "number": 28,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandr-erokhin-84483",
+      "name": "Aleksandr Erokhin",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 89,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "khoren-bayramyan-189715",
+      "name": "Khoren Bayramyan",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 64,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmitriy-poloz-98539",
+      "name": "Dmitriy Poloz",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 72,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "moussa-doumbia-316137",
+      "name": "Moussa Doumbia",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "PE"
+      ],
+      "number": 32,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "roman-khodunov-394198",
+      "name": "Roman Khodunov",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "PE"
+      ],
+      "number": 33,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "valeri-yaroshenko-280027",
+      "name": "Valeri Yaroshenko",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "PD"
+      ],
+      "number": 34,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "sardar-azmoun-180337",
+      "name": "Sardar Azmoun",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "aleksandr-bukharov-45491",
+      "name": "Aleksandr Bukharov",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "maksim-grigorjev-49251",
+      "name": "Maksim Grigorjev",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nika-kacharava-251028",
+      "name": "Nika Kacharava",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marko-devic-59411",
+      "name": "Marko Devic",
+      "club": "FKR1",
+      "season": 2017,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 81,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

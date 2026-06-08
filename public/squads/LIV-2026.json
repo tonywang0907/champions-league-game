@@ -1,0 +1,417 @@
+{
+  "club": "LIV",
+  "season": 2026,
+  "name": "Liverpool",
+  "squad": [
+    {
+      "playerId": "m-salah-209331",
+      "name": "M. Salah",
+      "club": "LIV",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "MD",
+        "PD"
+      ],
+      "number": 11,
+      "force": 91,
+      "legend": true,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "v-van-dijk-203376",
+      "name": "V. van Dijk",
+      "club": "LIV",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 90,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "f-wirtz-256630",
+      "name": "F. Wirtz",
+      "club": "LIV",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI",
+        "CA"
+      ],
+      "number": 7,
+      "force": 89,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "alisson-212831",
+      "name": "Alisson",
+      "club": "LIV",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 89,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "a-isak-233731",
+      "name": "A. Isak",
+      "club": "LIV",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 88,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "a-mac-allister-239837",
+      "name": "A. Mac Allister",
+      "club": "LIV",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 87,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "i-konate-237678",
+      "name": "I. Konaté",
+      "club": "LIV",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 86,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "r-gravenberch-246104",
+      "name": "R. Gravenberch",
+      "club": "LIV",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 85,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "c-gakpo-242516",
+      "name": "C. Gakpo",
+      "club": "LIV",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "ME",
+        "PE"
+      ],
+      "number": 18,
+      "force": 84,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "g-mamardashvili-262621",
+      "name": "G. Mamardashvili",
+      "club": "LIV",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 84,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "d-szoboszlai-236772",
+      "name": "D. Szoboszlai",
+      "club": "LIV",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "j-frimpong-253149",
+      "name": "J. Frimpong",
+      "club": "LIV",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LD",
+        "MD",
+        "PD"
+      ],
+      "number": 30,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "h-ekitike-257289",
+      "name": "H. Ekitiké",
+      "club": "LIV",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA",
+        "MEI"
+      ],
+      "number": 22,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-kerkez-260908",
+      "name": "M. Kerkez",
+      "club": "LIV",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LE",
+        "ME"
+      ],
+      "number": 6,
+      "force": 82,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "a-robertson-216267",
+      "name": "A. Robertson",
+      "club": "LIV",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LE",
+        "ME"
+      ],
+      "number": 26,
+      "force": 82,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "f-chiesa-235805",
+      "name": "F. Chiesa",
+      "club": "LIV",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "MD",
+        "ME",
+        "CA",
+        "PD"
+      ],
+      "number": 14,
+      "force": 81,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "c-jones-242434",
+      "name": "C. Jones",
+      "club": "LIV",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 80,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "w-endo-232487",
+      "name": "W. Endo",
+      "club": "LIV",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "j-gomez-225100",
+      "name": "J. Gomez",
+      "club": "LIV",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG",
+        "LD",
+        "LE",
+        "MD"
+      ],
+      "number": 2,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "c-bradley-264298",
+      "name": "C. Bradley",
+      "club": "LIV",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LD",
+        "MD"
+      ],
+      "number": 12,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "stefan-bajcetic-271975",
+      "name": "Stefan Bajcetic",
+      "club": "LIV",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI",
+        "ZAG"
+      ],
+      "number": 43,
+      "force": 73,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "f-woodman-222514",
+      "name": "F. Woodman",
+      "club": "LIV",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 28,
+      "force": 71,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "g-leoni-70824",
+      "name": "G. Leoni",
+      "club": "LIV",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "r-ngumoha-80376",
+      "name": "R. Ngumoha",
+      "club": "LIV",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "ME",
+        "PE"
+      ],
+      "number": 73,
+      "force": 68,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "c-ramsay-252897",
+      "name": "C. Ramsay",
+      "club": "LIV",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LD",
+        "MD"
+      ],
+      "number": 47,
+      "force": 65,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "t-nyoni-279128",
+      "name": "T. Nyoni",
+      "club": "LIV",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 42,
+      "force": 64,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "a-pecsi-79922",
+      "name": "Á. Pécsi",
+      "club": "LIV",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 41,
+      "force": 64,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "r-williams-247601",
+      "name": "R. Williams",
+      "club": "LIV",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 46,
+      "force": 61,
+      "legend": false,
+      "ratingSource": "fifa26"
+    }
+  ]
+}

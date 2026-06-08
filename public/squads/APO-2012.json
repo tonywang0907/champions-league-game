@@ -1,0 +1,500 @@
+{
+  "club": "APO",
+  "season": 2012,
+  "name": "APOEL",
+  "squad": [
+    {
+      "playerId": "urko-pardo-9941",
+      "name": "Urko Pardo",
+      "club": "APO",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 78,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dionysis-chiotis-9848",
+      "name": "Dionysis Chiotis",
+      "club": "APO",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "anastasios-kissas-34486",
+      "name": "Anastasios Kissas",
+      "club": "APO",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 88,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "panos-konstantinou-112652",
+      "name": "Panos Konstantinou",
+      "club": "APO",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sanel-jahic-28719",
+      "name": "Sanel Jahic",
+      "club": "APO",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.40m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zuela-34206",
+      "name": "Zuela",
+      "club": "APO",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcelo-oliveira-42976",
+      "name": "Marcelo Oliveira",
+      "club": "APO",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kaka-41234",
+      "name": "Kaká",
+      "club": "APO",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paulo-jorge-13976",
+      "name": "Paulo Jorge",
+      "club": "APO",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christos-kontis-12868",
+      "name": "Christos Kontis",
+      "club": "APO",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andreas-christofidis-195684",
+      "name": "Andreas Christofidis",
+      "club": "APO",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "william-boaventura-52914",
+      "name": "William Boaventura",
+      "club": "APO",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marios-antoniadis-130763",
+      "name": "Marios Antoniadis",
+      "club": "APO",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "athos-solomou-44251",
+      "name": "Athos Solomou",
+      "club": "APO",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 77,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "savvas-poursaitidis-29014",
+      "name": "Savvas Poursaitidis",
+      "club": "APO",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 7,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marios-ilia-20806",
+      "name": "Marios Ilia",
+      "club": "APO",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "evgenios-antoniou-533203",
+      "name": "Evgenios Antoniou",
+      "club": "APO",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nuno-morais-17350",
+      "name": "Nuno Morais",
+      "club": "APO",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marinos-satsias-20810",
+      "name": "Marinos Satsias",
+      "club": "APO",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "helio-pinto-17142",
+      "name": "Hélio Pinto",
+      "club": "APO",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcinho-20057",
+      "name": "Marcinho",
+      "club": "APO",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 81,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tijani-belaid-45566",
+      "name": "Tijani Belaid",
+      "club": "APO",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "helder-sousa-24951",
+      "name": "Hélder Sousa",
+      "club": "APO",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 51,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gustavo-manduca-14329",
+      "name": "Gustavo Manduca",
+      "club": "APO",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 21,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.10m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stathis-aloneftis-27240",
+      "name": "Stathis Aloneftis",
+      "club": "APO",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 25,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nektarios-alexandrou-20816",
+      "name": "Nektarios Alexandrou",
+      "club": "APO",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€450k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "konstantinos-charalampidis-20811",
+      "name": "Konstantinos Charalampidis",
+      "club": "APO",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivan-trickovski-22753",
+      "name": "Ivan Trickovski",
+      "club": "APO",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ailton-32860",
+      "name": "Aílton",
+      "club": "APO",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.60m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "esteban-solari-20905",
+      "name": "Esteban Solari",
+      "club": "APO",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aldo-adorno-112640",
+      "name": "Aldo Adorno",
+      "club": "APO",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

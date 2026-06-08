@@ -1,0 +1,565 @@
+{
+  "club": "OLY",
+  "season": 2010,
+  "name": "Olympiacos",
+  "squad": [
+    {
+      "playerId": "antonis-nikopolidis-9843",
+      "name": "Antonis Nikopolidis",
+      "club": "OLY",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 71,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "urko-pardo-9941",
+      "name": "Urko Pardo",
+      "club": "OLY",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 78,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pavel-kovac-21051",
+      "name": "Pavel Kovac",
+      "club": "OLY",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 50,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leonidas-panagopoulos-36303",
+      "name": "Leonidas Panagopoulos",
+      "club": "OLY",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "olof-mellberg-3098",
+      "name": "Olof Mellberg",
+      "club": "OLY",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "avraam-papadopoulos-12979",
+      "name": "Avraam Papadopoulos",
+      "club": "OLY",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raul-bravo-3771",
+      "name": "Raúl Bravo",
+      "club": "OLY",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "micha-zew-akow-9613",
+      "name": "Michał Żewłakow",
+      "club": "OLY",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kyriakos-papadopoulos-58489",
+      "name": "Kyriakos Papadopoulos",
+      "club": "OLY",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leonardo-jesus-65252",
+      "name": "Leonardo Jesus",
+      "club": "OLY",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "didier-domi-3965",
+      "name": "Didier Domi",
+      "club": "OLY",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aristidis-soiledis-63490",
+      "name": "Aristidis Soiledis",
+      "club": "OLY",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 31,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "georgios-valerianos-129212",
+      "name": "Georgios Valerianos",
+      "club": "OLY",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 81,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vasilios-torosidis-24977",
+      "name": "Vasilios Torosidis",
+      "club": "OLY",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 35,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "georgios-galitsios-29894",
+      "name": "Georgios Galitsios",
+      "club": "OLY",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 5,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "anastasios-pantos-9737",
+      "name": "Anastasios Pantos",
+      "club": "OLY",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 30,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ieroklis-stoltidis-9754",
+      "name": "Ieroklis Stoltidis",
+      "club": "OLY",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "georgios-katsikogiannis-63488",
+      "name": "Georgios Katsikogiannis",
+      "club": "OLY",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 88,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dudu-cearense-22943",
+      "name": "Dudu Cearense",
+      "club": "OLY",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "enzo-maresca-16651",
+      "name": "Enzo Maresca",
+      "club": "OLY",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristian-ledesma-1717",
+      "name": "Cristian Ledesma",
+      "club": "OLY",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giannis-papadopoulos-46064",
+      "name": "Giannis Papadopoulos",
+      "club": "OLY",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "panagiotis-stamogiannos-77519",
+      "name": "Panagiotis Stamogiannos",
+      "club": "OLY",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "konstantinos-kotsaridis-77471",
+      "name": "Konstantinos Kotsaridis",
+      "club": "OLY",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jaouad-zairi-5413",
+      "name": "Jaouad Zairi",
+      "club": "OLY",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.75m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jesus-datolo-30759",
+      "name": "Jesús Dátolo",
+      "club": "OLY",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 19,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oscar-gonzalez-7818",
+      "name": "Óscar González",
+      "club": "OLY",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "georgios-niklitsiotis-77484",
+      "name": "Georgios Niklitsiotis",
+      "club": "OLY",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luciano-galletti-7978",
+      "name": "Luciano Galletti",
+      "club": "OLY",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€9.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andreas-vasilogiannis-63491",
+      "name": "Andreas Vasilogiannis",
+      "club": "OLY",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giannis-fetfatzidis-128931",
+      "name": "Giannis Fetfatzidis",
+      "club": "OLY",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 18,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diogo-68711",
+      "name": "Diogo",
+      "club": "OLY",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matt-derbyshire-15175",
+      "name": "Matt Derbyshire",
+      "club": "OLY",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "konstantinos-mitroglou-34944",
+      "name": "Konstantinos Mitroglou",
+      "club": "OLY",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lomana-lualua-3458",
+      "name": "Lomana LuaLua",
+      "club": "OLY",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    }
+  ]
+}

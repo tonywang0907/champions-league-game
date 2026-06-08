@@ -1,0 +1,550 @@
+{
+  "club": "LYO",
+  "season": 2007,
+  "name": "Lyon",
+  "squad": [
+    {
+      "playerId": "gregory-coupet-3910",
+      "name": "Grégory Coupet",
+      "club": "LYO",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€7.00m",
+      "rawRating": 92,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "remy-vercoutre-5338",
+      "name": "Rémy Vercoutre",
+      "club": "LYO",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "remy-riou-18940",
+      "name": "Rémy Riou",
+      "club": "LYO",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joan-hartock-18673",
+      "name": "Joan Hartock",
+      "club": "LYO",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexandre-bouchard-60516",
+      "name": "Alexandre Bouchard",
+      "club": "LYO",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cris-3165",
+      "name": "Cris",
+      "club": "LYO",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastien-squillaci-5293",
+      "name": "Sébastien Squillaci",
+      "club": "LYO",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "patrick-muller-5347",
+      "name": "Patrick Müller",
+      "club": "LYO",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "claudio-cacapa-5340",
+      "name": "Cláudio Caçapa",
+      "club": "LYO",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lamine-diatta-3907",
+      "name": "Lamine Diatta",
+      "club": "LYO",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eric-abidal-5283",
+      "name": "Éric Abidal",
+      "club": "LYO",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€13.50m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jeremy-berthod-12133",
+      "name": "Jérémy Berthod",
+      "club": "LYO",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "anthony-reveillere-5668",
+      "name": "Anthony Réveillère",
+      "club": "LYO",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francois-clerc-12134",
+      "name": "François Clerc",
+      "club": "LYO",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mourad-benhamida-10832",
+      "name": "Mourad Benhamida",
+      "club": "LYO",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 38,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mahamadou-diarra-5352",
+      "name": "Mahamadou Diarra",
+      "club": "LYO",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€26.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jeremy-toulalan-5513",
+      "name": "Jérémy Toulalan",
+      "club": "LYO",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alou-diarra-1327",
+      "name": "Alou Diarra",
+      "club": "LYO",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "benoit-pedretti-5406",
+      "name": "Benoît Pedretti",
+      "club": "LYO",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabio-santos-25121",
+      "name": "Fábio Santos",
+      "club": "LYO",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "romain-beynie-36354",
+      "name": "Romain Beynié",
+      "club": "LYO",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tiago-mendes-8538",
+      "name": "Tiago Mendes",
+      "club": "LYO",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kim-kallstrom-3730",
+      "name": "Kim Källström",
+      "club": "LYO",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juninho-pernambucano-5354",
+      "name": "Juninho Pernambucano",
+      "club": "LYO",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€16.50m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hatem-ben-arfa-18900",
+      "name": "Hatem Ben Arfa",
+      "club": "LYO",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.30m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "florent-malouda-5461",
+      "name": "Florent Malouda",
+      "club": "LYO",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sylvain-idangar-18904",
+      "name": "Sylvain Idangar",
+      "club": "LYO",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 36,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sidney-govou-5357",
+      "name": "Sidney Govou",
+      "club": "LYO",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sylvain-wiltord-3188",
+      "name": "Sylvain Wiltord",
+      "club": "LYO",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fred-31005",
+      "name": "Fred",
+      "club": "LYO",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "john-carew-3570",
+      "name": "John Carew",
+      "club": "LYO",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€7.10m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "milan-baros-3216",
+      "name": "Milan Baros",
+      "club": "LYO",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "loic-remy-45121",
+      "name": "Loïc Rémy",
+      "club": "LYO",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gregory-bettiol-44727",
+      "name": "Grégory Bettiol",
+      "club": "LYO",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

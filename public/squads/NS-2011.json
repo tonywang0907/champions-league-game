@@ -1,0 +1,397 @@
+{
+  "club": "NS",
+  "season": 2011,
+  "name": "The New Saints",
+  "squad": [
+    {
+      "playerId": "paul-harrison-22229",
+      "name": "Paul Harrison",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "simon-williams-73924",
+      "name": "Simon Williams",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "steve-evans-46074",
+      "name": "Steve Evans",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "phil-baker-86984",
+      "name": "Phil Baker",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tommy-holmes-86986",
+      "name": "Tommy Holmes",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "connell-rawlinson-155742",
+      "name": "Connell Rawlinson",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "grant-butler-178717",
+      "name": "Grant Butler",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "chris-marriott-104685",
+      "name": "Chris Marriott",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "rawRating": 52,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "danny-holmes-66520",
+      "name": "Danny Holmes",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "barry-hogan-16007",
+      "name": "Barry Hogan",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 70,
+      "legend": false,
+      "rawRating": 43,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "john-mckenna-98843",
+      "name": "John McKenna",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "tom-allen-231592",
+      "name": "Tom Allen",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 76,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "aeron-edwards-139051",
+      "name": "Aeron Edwards",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "richie-partridge-3606",
+      "name": "Richie Partridge",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "marcus-giglio-174691",
+      "name": "Marcus Giglio",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "alex-darlington-67410",
+      "name": "Alex Darlington",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "scott-ruscoe-86988",
+      "name": "Scott Ruscoe",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "christian-seargeant-97621",
+      "name": "Christian Seargeant",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "craig-williams-87128",
+      "name": "Craig Williams",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 19,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "craig-jones-98290",
+      "name": "Craig Jones",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "matthew-williams-32427",
+      "name": "Matthew Williams",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "matthew-berkeley-43281",
+      "name": "Matthew Berkeley",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jamie-wood-86992",
+      "name": "Jamie Wood",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "chris-sharp-104016",
+      "name": "Chris Sharp",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 80,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "charlie-proctor-139061",
+      "name": "Charlie Proctor",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "barry-haralambous-1406625",
+      "name": "Barry Haralambous",
+      "club": "NS",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    }
+  ]
+}

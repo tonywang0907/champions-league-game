@@ -1,0 +1,485 @@
+{
+  "club": "BAY",
+  "season": 2007,
+  "name": "Bayern Munich",
+  "squad": [
+    {
+      "playerId": "oliver-kahn-206",
+      "name": "Oliver Kahn",
+      "club": "BAY",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€4.50m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michael-rensing-2421",
+      "name": "Michael Rensing",
+      "club": "BAY",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-kraft-39732",
+      "name": "Thomas Kraft",
+      "club": "BAY",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bernd-dreher-196",
+      "name": "Bernd Dreher",
+      "club": "BAY",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 29,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucio-77",
+      "name": "Lúcio",
+      "club": "BAY",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€16.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniel-van-buyten-4740",
+      "name": "Daniel Van Buyten",
+      "club": "BAY",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "valerien-ismael-3574",
+      "name": "Valérien Ismaël",
+      "club": "BAY",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "martin-demichelis-2963",
+      "name": "Martín Demichelis",
+      "club": "BAY",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mats-hummels-39728",
+      "name": "Mats Hummels",
+      "club": "BAY",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 56,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-saba-2450",
+      "name": "Christian Saba",
+      "club": "BAY",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 37,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "willy-sagnol-213",
+      "name": "Willy Sagnol",
+      "club": "BAY",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "philipp-lahm-2219",
+      "name": "Philipp Lahm",
+      "club": "BAY",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andreas-gorlitz-1742",
+      "name": "Andreas Görlitz",
+      "club": "BAY",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-lell-2233",
+      "name": "Christian Lell",
+      "club": "BAY",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 30,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "owen-hargreaves-201",
+      "name": "Owen Hargreaves",
+      "club": "BAY",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andreas-ottl-14856",
+      "name": "Andreas Ottl",
+      "club": "BAY",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stephan-furstner-35493",
+      "name": "Stephan Fürstner",
+      "club": "BAY",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 55,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mark-van-bommel-3515",
+      "name": "Mark van Bommel",
+      "club": "BAY",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bastian-schweinsteiger-2514",
+      "name": "Bastian Schweinsteiger",
+      "club": "BAY",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julio-dos-santos-28944",
+      "name": "Julio dos Santos",
+      "club": "BAY",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hasan-salihamidzic-214",
+      "name": "Hasan Salihamidzic",
+      "club": "BAY",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€7.25m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastian-deisler-337",
+      "name": "Sebastian Deisler",
+      "club": "BAY",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 26,
+      "force": 82,
+      "legend": false,
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ali-karimi-15412",
+      "name": "Ali Karimi",
+      "club": "BAY",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mehmet-scholl-217",
+      "name": "Mehmet Scholl",
+      "club": "BAY",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lukas-podolski-15185",
+      "name": "Lukas Podolski",
+      "club": "BAY",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roy-makaay-3994",
+      "name": "Roy Makaay",
+      "club": "BAY",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€11.50m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "claudio-pizarro-532",
+      "name": "Claudio Pizarro",
+      "club": "BAY",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€9.50m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roque-santa-cruz-215",
+      "name": "Roque Santa Cruz",
+      "club": "BAY",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefan-maierhofer-32660",
+      "name": "Stefan Maierhofer",
+      "club": "BAY",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "louis-ngwat-mahop-32065",
+      "name": "Louis Ngwat-Mahop",
+      "club": "BAY",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€125k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

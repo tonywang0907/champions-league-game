@@ -1,0 +1,530 @@
+{
+  "club": "BAR",
+  "season": 2006,
+  "name": "Barcelona",
+  "squad": [
+    {
+      "playerId": "victor-valdes-7589",
+      "name": "Víctor Valdés",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "albert-jorquera-7915",
+      "name": "Albert Jorquera",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carles-puyol-7594",
+      "name": "Carles Puyol",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€27.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rafa-marquez-2904",
+      "name": "Rafa Márquez",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oleguer-7916",
+      "name": "Oleguer",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rodri-8163",
+      "name": "Rodri",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javi-martos-8733",
+      "name": "Javi Martos",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 40,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ramon-maso-40441",
+      "name": "Ramón Masó",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 45,
+      "force": 73,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jesus-olmo-39058",
+      "name": "Jesús Olmo",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 43,
+      "force": 73,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giovanni-van-bronckhorst-3191",
+      "name": "Giovanni van Bronckhorst",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sylvinho-3359",
+      "name": "Sylvinho",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.25m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlos-pena-8746",
+      "name": "Carlos Peña",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 31,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juliano-belletti-7829",
+      "name": "Juliano Belletti",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "damia-abella-28002",
+      "name": "Damià Abella",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 32,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thiago-motta-7602",
+      "name": "Thiago Motta",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edmilson-5343",
+      "name": "Edmílson",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gabri-7598",
+      "name": "Gabri",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "xavi-7607",
+      "name": "Xavi",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mark-van-bommel-3515",
+      "name": "Mark van Bommel",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andres-iniesta-7600",
+      "name": "Andrés Iniesta",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pitu-8171",
+      "name": "Pitu",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jordi-gomez-39010",
+      "name": "Jordi Gómez",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ludovic-sylvestre-43248",
+      "name": "Ludovic Sylvestre",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 74,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrea-orlandi-29117",
+      "name": "Andrea Orlandi",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 44,
+      "force": 74,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "deco-8564",
+      "name": "Deco",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€24.25m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ronaldinho-3373",
+      "name": "Ronaldinho",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cristian-hidalgo-8155",
+      "name": "Cristian Hidalgo",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "PE"
+      ],
+      "number": 35,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paco-montanes-40442",
+      "name": "Paco Montañés",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "PE"
+      ],
+      "number": 42,
+      "force": 75,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ludovic-giuly-5299",
+      "name": "Ludovic Giuly",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "PD"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "samuel-eto-o-4257",
+      "name": "Samuel Eto'o",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€36.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "maxi-lopez-26263",
+      "name": "Maxi López",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "santiago-ezquerro-7639",
+      "name": "Santiago Ezquerro",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "henrik-larsson-3514",
+      "name": "Henrik Larsson",
+      "club": "BAR",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

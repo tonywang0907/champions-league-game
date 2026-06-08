@@ -1,0 +1,471 @@
+{
+  "club": "WER",
+  "season": 2005,
+  "name": "Werder Bremen",
+  "squad": [
+    {
+      "playerId": "andreas-reinke-361",
+      "name": "Andreas Reinke",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexander-walke-1271",
+      "name": "Alexander Walke",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pascal-borel-522",
+      "name": "Pascal Borel",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "valerien-ismael-3574",
+      "name": "Valérien Ismaël",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "petri-pasanen-4316",
+      "name": "Petri Pasanen",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frank-fahrenhorst-626",
+      "name": "Frank Fahrenhorst",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-schulz-1586",
+      "name": "Christian Schulz",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "francis-banecki-15827",
+      "name": "Francis Banecki",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "florian-mohr-3432",
+      "name": "Florian Mohr",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€125k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-paul-3679",
+      "name": "Robert Paul",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gustavo-nery-16629",
+      "name": "Gustavo Nery",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ludovic-magnin-1427",
+      "name": "Ludovic Magnin",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-stalteri-536",
+      "name": "Paul Stalteri",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 7,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabian-ernst-299",
+      "name": "Fabian Ernst",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frank-baumann-519",
+      "name": "Frank Baumann",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.75m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pekka-lagerblom-15451",
+      "name": "Pekka Lagerblom",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefan-beckert-1820",
+      "name": "Stefan Beckert",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tim-borowski-692",
+      "name": "Tim Borowski",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-jensen-4403",
+      "name": "Daniel Jensen",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "umit-davala-3381",
+      "name": "Ümit Davala",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "MD"
+      ],
+      "number": 5,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "johan-micoud-2713",
+      "name": "Johan Micoud",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "krisztian-lisztes-604",
+      "name": "Krisztián Lisztes",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aaron-hunt-4687",
+      "name": "Aaron Hunt",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-stier-1401",
+      "name": "Marco Stier",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "PE"
+      ],
+      "number": 35,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mohamed-zidan-17275",
+      "name": "Mohamed Zidan",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "miroslav-klose-10",
+      "name": "Miroslav Klose",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivan-klasnic-690",
+      "name": "Ivan Klasnic",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nelson-valdez-2050",
+      "name": "Nelson Valdez",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "angelos-charisteas-1519",
+      "name": "Angelos Charisteas",
+      "club": "WER",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

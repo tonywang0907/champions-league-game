@@ -1,0 +1,532 @@
+{
+  "club": "JUV",
+  "season": 1996,
+  "name": "Juventus",
+  "squad": [
+    {
+      "playerId": "angelo-peruzzi-5826",
+      "name": "Angelo Peruzzi",
+      "club": "JUV",
+      "season": 1996,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michelangelo-rampulla-11808",
+      "name": "Michelangelo Rampulla",
+      "club": "JUV",
+      "season": 1996,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicola-visentin-259584",
+      "name": "Nicola Visentin",
+      "club": "JUV",
+      "season": 1996,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ciro-ferrara-5749",
+      "name": "Ciro Ferrara",
+      "club": "JUV",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "massimo-carrera-23348",
+      "name": "Massimo Carrera",
+      "club": "JUV",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paolo-montero-5747",
+      "name": "Paolo Montero",
+      "club": "JUV",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mark-iuliano-5750",
+      "name": "Mark Iuliano",
+      "club": "JUV",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pietro-vierchowod-116750",
+      "name": "Pietro Vierchowod",
+      "club": "JUV",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "simone-loria-20741",
+      "name": "Simone Loria",
+      "club": "JUV",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gianluca-pessotto-5751",
+      "name": "Gianluca Pessotto",
+      "club": "JUV",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-pablo-sorin-7925",
+      "name": "Juan Pablo Sorín",
+      "club": "JUV",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "moreno-torricelli-15769",
+      "name": "Moreno Torricelli",
+      "club": "JUV",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergio-porrini-106220",
+      "name": "Sergio Porrini",
+      "club": "JUV",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dario-baccin-15453",
+      "name": "Dario Baccin",
+      "club": "JUV",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulo-sousa-1536",
+      "name": "Paulo Sousa",
+      "club": "JUV",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "didier-deschamps-75553",
+      "name": "Didier Deschamps",
+      "club": "JUV",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessio-tacchinardi-5748",
+      "name": "Alessio Tacchinardi",
+      "club": "JUV",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luca-fusi-118253",
+      "name": "Luca Fusi",
+      "club": "JUV",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-conte-5759",
+      "name": "Antonio Conte",
+      "club": "JUV",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luigi-consonni-30627",
+      "name": "Luigi Consonni",
+      "club": "JUV",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giancarlo-marocchi-173739",
+      "name": "Giancarlo Marocchi",
+      "club": "JUV",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vladimir-jugovic-5297",
+      "name": "Vladimir Jugovic",
+      "club": "JUV",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "angelo-di-livio-21148",
+      "name": "Angelo Di Livio",
+      "club": "JUV",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raffaele-ametrano-20896",
+      "name": "Raffaele Ametrano",
+      "club": "JUV",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivano-trotta-30665",
+      "name": "Ivano Trotta",
+      "club": "JUV",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zinedine-zidane-3111",
+      "name": "Zinédine Zidane",
+      "club": "JUV",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luigi-giandomenico-15642",
+      "name": "Luigi Giandomenico",
+      "club": "JUV",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "attilio-lombardo-154311",
+      "name": "Attilio Lombardo",
+      "club": "JUV",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-del-piero-4289",
+      "name": "Alessandro Del Piero",
+      "club": "JUV",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gianluca-vialli-16036",
+      "name": "Gianluca Vialli",
+      "club": "JUV",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alen-boksic-3571",
+      "name": "Alen Bokšić",
+      "club": "JUV",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-vieri-5797",
+      "name": "Christian Vieri",
+      "club": "JUV",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabrizio-ravanelli-4226",
+      "name": "Fabrizio Ravanelli",
+      "club": "JUV",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tommaso-rocchi-6026",
+      "name": "Tommaso Rocchi",
+      "club": "JUV",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michele-padovano-158112",
+      "name": "Michele Padovano",
+      "club": "JUV",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

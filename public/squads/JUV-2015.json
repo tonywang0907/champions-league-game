@@ -1,0 +1,550 @@
+{
+  "club": "JUV",
+  "season": 2015,
+  "name": "Juventus",
+  "squad": [
+    {
+      "playerId": "gianluigi-buffon-5023",
+      "name": "Gianluigi Buffon",
+      "club": "JUV",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-storari-19136",
+      "name": "Marco Storari",
+      "club": "JUV",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emil-audero-256339",
+      "name": "Emil Audero",
+      "club": "JUV",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 77,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€175k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rubinho-37598",
+      "name": "Rubinho",
+      "club": "JUV",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 34,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giacomo-volpe-340265",
+      "name": "Giacomo Volpe",
+      "club": "JUV",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€25k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mattia-del-favero-265079",
+      "name": "Mattia Del Favero",
+      "club": "JUV",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 42,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "leonardo-bonucci-39983",
+      "name": "Leonardo Bonucci",
+      "club": "JUV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giorgio-chiellini-29260",
+      "name": "Giorgio Chiellini",
+      "club": "JUV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€16.50m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "angelo-ogbonna-48002",
+      "name": "Angelo Ogbonna",
+      "club": "JUV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "martin-caceres-54935",
+      "name": "Martín Cáceres",
+      "club": "JUV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luca-marrone-124769",
+      "name": "Luca Marrone",
+      "club": "JUV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 39,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrea-barzagli-7109",
+      "name": "Andrea Barzagli",
+      "club": "JUV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "patrice-evra-5285",
+      "name": "Patrice Evra",
+      "club": "JUV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 33,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paolo-de-ceglie-44709",
+      "name": "Paolo De Ceglie",
+      "club": "JUV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stephan-lichtsteiner-2865",
+      "name": "Stephan Lichtsteiner",
+      "club": "JUV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-motta-30333",
+      "name": "Marco Motta",
+      "club": "JUV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "federico-mattiello-200194",
+      "name": "Federico Mattiello",
+      "club": "JUV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 38,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrea-pirlo-5817",
+      "name": "Andrea Pirlo",
+      "club": "JUV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paul-pogba-122153",
+      "name": "Paul Pogba",
+      "club": "JUV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arturo-vidal-37666",
+      "name": "Arturo Vidal",
+      "club": "JUV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 93,
+      "legend": true,
+      "marketValue": "€42.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "claudio-marchisio-44716",
+      "name": "Claudio Marchisio",
+      "club": "JUV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€27.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roberto-pereyra-112302",
+      "name": "Roberto Pereyra",
+      "club": "JUV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "romulo-121756",
+      "name": "Rômulo",
+      "club": "JUV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefano-sturaro-167859",
+      "name": "Stefano Sturaro",
+      "club": "JUV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simone-padoin-56703",
+      "name": "Simone Padoin",
+      "club": "JUV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mattia-vitale-291432",
+      "name": "Mattia Vitale",
+      "club": "JUV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kwadwo-asamoah-63531",
+      "name": "Kwadwo Asamoah",
+      "club": "JUV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 22,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€20.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kingsley-coman-243714",
+      "name": "Kingsley Coman",
+      "club": "JUV",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simone-pepe-17249",
+      "name": "Simone Pepe",
+      "club": "JUV",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastian-giovinco-52312",
+      "name": "Sebastian Giovinco",
+      "club": "JUV",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 12,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carlos-tevez-4276",
+      "name": "Carlos Tévez",
+      "club": "JUV",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€23.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-morata-128223",
+      "name": "Álvaro Morata",
+      "club": "JUV",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fernando-llorente-35564",
+      "name": "Fernando Llorente",
+      "club": "JUV",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessandro-matri-40660",
+      "name": "Alessandro Matri",
+      "club": "JUV",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    }
+  ]
+}

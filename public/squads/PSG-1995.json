@@ -1,0 +1,412 @@
+{
+  "club": "PSG",
+  "season": 1995,
+  "name": "Paris SG",
+  "squad": [
+    {
+      "playerId": "luc-borrelli-172017",
+      "name": "Luc Borrelli",
+      "club": "PSG",
+      "season": 1995,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bernard-lama-3736",
+      "name": "Bernard Lama",
+      "club": "PSG",
+      "season": 1995,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ricardo-gomes-34014",
+      "name": "Ricardo Gomes",
+      "club": "PSG",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "didier-angan-3052",
+      "name": "Didier Angan",
+      "club": "PSG",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oumar-dieng-6923",
+      "name": "Oumar Dieng",
+      "club": "PSG",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antoine-kombouare-176024",
+      "name": "Antoine Kombouaré",
+      "club": "PSG",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alain-roche-5372",
+      "name": "Alain Roche",
+      "club": "PSG",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-cobos-5529",
+      "name": "José Cobos",
+      "club": "PSG",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "didier-domi-3965",
+      "name": "Didier Domi",
+      "club": "PSG",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrick-colleter-107065",
+      "name": "Patrick Colleter",
+      "club": "PSG",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "francis-llacer-5556",
+      "name": "Francis Llacer",
+      "club": "PSG",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-tavares-39172",
+      "name": "Antonio Tavares",
+      "club": "PSG",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pierre-ducrocq-23919",
+      "name": "Pierre Ducrocq",
+      "club": "PSG",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christophe-soliveres-111753",
+      "name": "Christophe Soliveres",
+      "club": "PSG",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-le-guen-172440",
+      "name": "Paul Le Guen",
+      "club": "PSG",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jean-philippe-sechet-7257",
+      "name": "Jean-Philippe Séchet",
+      "club": "PSG",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-bravo-106846",
+      "name": "Daniel Bravo",
+      "club": "PSG",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vincent-guerin-104064",
+      "name": "Vincent Guérin",
+      "club": "PSG",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edvin-murati-15424",
+      "name": "Edvin Murati",
+      "club": "PSG",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jerome-leroy-5563",
+      "name": "Jérôme Leroy",
+      "club": "PSG",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "valdo-117635",
+      "name": "Valdo",
+      "club": "PSG",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rai-102583",
+      "name": "Raí",
+      "club": "PSG",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-ginola-104897",
+      "name": "David Ginola",
+      "club": "PSG",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bernard-allou-140391",
+      "name": "Bernard Allou",
+      "club": "PSG",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pascal-nouma-5333",
+      "name": "Pascal Nouma",
+      "club": "PSG",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "george-weah-8542",
+      "name": "George Weah",
+      "club": "PSG",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrick-mboma-26415",
+      "name": "Patrick Mboma",
+      "club": "PSG",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

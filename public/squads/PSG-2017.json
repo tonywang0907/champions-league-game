@@ -1,0 +1,548 @@
+{
+  "club": "PSG",
+  "season": 2017,
+  "name": "Paris SG",
+  "squad": [
+    {
+      "playerId": "kevin-trapp-45672",
+      "name": "Kevin Trapp",
+      "club": "PSG",
+      "season": 2017,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alphonse-areola-120629",
+      "name": "Alphonse Areola",
+      "club": "PSG",
+      "season": 2017,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "salvatore-sirigu-25508",
+      "name": "Salvatore Sirigu",
+      "club": "PSG",
+      "season": 2017,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "remy-descamps-282028",
+      "name": "Rémy Descamps",
+      "club": "PSG",
+      "season": 2017,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-luiz-46741",
+      "name": "David Luiz",
+      "club": "PSG",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thiago-silva-29241",
+      "name": "Thiago Silva",
+      "club": "PSG",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€12.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "presnel-kimpembe-282041",
+      "name": "Presnel Kimpembe",
+      "club": "PSG",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "layvin-kurzawa-126710",
+      "name": "Layvin Kurzawa",
+      "club": "PSG",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maxwell-4317",
+      "name": "Maxwell",
+      "club": "PSG",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fode-ballo-toure-296422",
+      "name": "Fodé Ballo-Touré",
+      "club": "PSG",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 65,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-meunier-100986",
+      "name": "Thomas Meunier",
+      "club": "PSG",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "youssouf-sabaly-135492",
+      "name": "Youssouf Sabaly",
+      "club": "PSG",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alec-georgen-324800",
+      "name": "Alec Georgen",
+      "club": "PSG",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "grzegorz-krychowiak-45184",
+      "name": "Grzegorz Krychowiak",
+      "club": "PSG",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "benjamin-stambouli-127160",
+      "name": "Benjamin Stambouli",
+      "club": "PSG",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thiago-motta-7602",
+      "name": "Thiago Motta",
+      "club": "PSG",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lorenzo-callegari-362344",
+      "name": "Lorenzo Callegari",
+      "club": "PSG",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 65,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "blaise-matuidi-33923",
+      "name": "Blaise Matuidi",
+      "club": "PSG",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrien-rabiot-182913",
+      "name": "Adrien Rabiot",
+      "club": "PSG",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gustavo-hebling-288502",
+      "name": "Gustavo Hebling",
+      "club": "PSG",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javier-pastore-55215",
+      "name": "Javier Pastore",
+      "club": "PSG",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hatem-ben-arfa-18900",
+      "name": "Hatem Ben Arfa",
+      "club": "PSG",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giovani-lo-celso-348795",
+      "name": "Giovani Lo Celso",
+      "club": "PSG",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-draxler-85148",
+      "name": "Julian Draxler",
+      "club": "PSG",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "goncalo-guedes-225122",
+      "name": "Gonçalo Guedes",
+      "club": "PSG",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jese-134936",
+      "name": "Jesé",
+      "club": "PSG",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 26,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gaetan-robail-495489",
+      "name": "Gaëtan Robail",
+      "club": "PSG",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 27,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "angel-di-maria-45320",
+      "name": "Ángel Di María",
+      "club": "PSG",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€40.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jonathan-ikone-324690",
+      "name": "Jonathan Ikoné",
+      "club": "PSG",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 29,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "romain-habran-203503",
+      "name": "Romain Habran",
+      "club": "PSG",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 30,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christopher-nkunku-344381",
+      "name": "Christopher Nkunku",
+      "club": "PSG",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jean-kevin-augustin-264956",
+      "name": "Jean-Kévin Augustin",
+      "club": "PSG",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jean-christophe-bahebeck-164897",
+      "name": "Jean-Christophe Bahebeck",
+      "club": "PSG",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "odsonne-edouard-344152",
+      "name": "Odsonne Édouard",
+      "club": "PSG",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    }
+  ]
+}

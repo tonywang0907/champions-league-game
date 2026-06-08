@@ -1,0 +1,502 @@
+{
+  "club": "KAL",
+  "season": 2011,
+  "name": "Kalmar FF",
+  "squad": [
+    {
+      "playerId": "petter-wasta-30417",
+      "name": "Petter Wastå",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 63,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "zlatan-azinovic-30385",
+      "name": "Zlatan Azinovic",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 45,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "etrit-berisha-77825",
+      "name": "Etrit Berisha",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 99,
+      "force": 73,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "sebastian-feddersen-155102",
+      "name": "Sebastian Feddersen",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 62,
+      "legend": false,
+      "rawRating": 50,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "marcus-lindberg-36301",
+      "name": "Marcus Lindberg",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "paulus-arajuuri-47772",
+      "name": "Paulus Arajuuri",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "joachim-lantz-30401",
+      "name": "Joachim Lantz",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 65,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stefan-alander-30360",
+      "name": "Stefan Ålander",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 65,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marcus-thorbjornsson-36405",
+      "name": "Marcus Thorbjörnsson",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ludvig-ohman-silwerfeldt-77841",
+      "name": "Ludvig Öhman Silwerfeldt",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 30,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "joakim-karlsson-140718",
+      "name": "Joakim Karlsson",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 62,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "rasmus-sjostedt-170243",
+      "name": "Rasmus Sjöstedt",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 62,
+      "legend": false,
+      "rawRating": 49,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alban-dragusha-54621",
+      "name": "Alban Dragusha",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stefan-larsson-36565",
+      "name": "Stefan Larsson",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "liridon-leci-56536",
+      "name": "Liridon Leci",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 62,
+      "legend": false,
+      "rawRating": 52,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "hampus-bohman-140716",
+      "name": "Hampus Bohman",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 29,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "emin-nouri-35727",
+      "name": "Emin Nouri",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 68,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mattias-johansson-132014",
+      "name": "Mattias Johansson",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "henrik-rydstrom-30411",
+      "name": "Henrik Rydström",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "kristoffer-fagercrantz-33173",
+      "name": "Kristoffer Fagercrantz",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "erik-israelsson-76085",
+      "name": "Erik Israelsson",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 67,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "tobias-eriksson-30366",
+      "name": "Tobias Eriksson",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 25,
+      "force": 71,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jimmie-augustsson-35863",
+      "name": "Jimmie Augustsson",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 23,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "daniel-sobralense-54979",
+      "name": "Daniel Sobralense",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 79,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "daryl-smylie-40885",
+      "name": "Daryl Smylie",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "johan-bertilsson-49133",
+      "name": "Johan Bertilsson",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "daniel-mendes-37450",
+      "name": "Daniel Mendes",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 66,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "abiola-dauda-69651",
+      "name": "Abiola Dauda",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 64,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ricardo-santos-51323",
+      "name": "Ricardo Santos",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "pedro-henrique-61390",
+      "name": "Pedro Henrique",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marcel-sacramento-74092",
+      "name": "Marcel Sacramento",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "besnik-rustemaj-173595",
+      "name": "Besnik Rustemaj",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mans-soderqvist-138424",
+      "name": "Måns Söderqvist",
+      "club": "KAL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 62,
+      "legend": false,
+      "rawRating": 53,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

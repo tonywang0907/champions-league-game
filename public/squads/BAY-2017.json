@@ -1,0 +1,470 @@
+{
+  "club": "BAY",
+  "season": 2017,
+  "name": "Bayern Munich",
+  "squad": [
+    {
+      "playerId": "sven-ulreich-40680",
+      "name": "Sven Ulreich",
+      "club": "BAY",
+      "season": 2017,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tom-starke-80",
+      "name": "Tom Starke",
+      "club": "BAY",
+      "season": 2017,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leo-weinkauf-196427",
+      "name": "Leo Weinkauf",
+      "club": "BAY",
+      "season": 2017,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 37,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 53,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mats-hummels-39728",
+      "name": "Mats Hummels",
+      "club": "BAY",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€40.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jerome-boateng-26485",
+      "name": "Jérôme Boateng",
+      "club": "BAY",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€38.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-alaba-59016",
+      "name": "David Alaba",
+      "club": "BAY",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€38.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javi-martinez-44017",
+      "name": "Javi Martínez",
+      "club": "BAY",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "medhi-benatia-45124",
+      "name": "Medhi Benatia",
+      "club": "BAY",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "holger-badstuber-54659",
+      "name": "Holger Badstuber",
+      "club": "BAY",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-friedl-156990",
+      "name": "Marco Friedl",
+      "club": "BAY",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 64,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juan-bernat-126719",
+      "name": "Juan Bernat",
+      "club": "BAY",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "philipp-lahm-2219",
+      "name": "Philipp Lahm",
+      "club": "BAY",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rafinha-33947",
+      "name": "Rafinha",
+      "club": "BAY",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joshua-kimmich-161056",
+      "name": "Joshua Kimmich",
+      "club": "BAY",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "xabi-alonso-7476",
+      "name": "Xabi Alonso",
+      "club": "BAY",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolas-feldhahn-31741",
+      "name": "Nicolas Feldhahn",
+      "club": "BAY",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "niklas-dorsch-251302",
+      "name": "Niklas Dorsch",
+      "club": "BAY",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thiago-alcantara-60444",
+      "name": "Thiago Alcántara",
+      "club": "BAY",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arturo-vidal-37666",
+      "name": "Arturo Vidal",
+      "club": "BAY",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "renato-sanches-258027",
+      "name": "Renato Sanches",
+      "club": "BAY",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-green-161204",
+      "name": "Julian Green",
+      "club": "BAY",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "erdal-ozturk-170521",
+      "name": "Erdal Öztürk",
+      "club": "BAY",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kingsley-coman-243714",
+      "name": "Kingsley Coman",
+      "club": "BAY",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "franck-ribery-22068",
+      "name": "Franck Ribéry",
+      "club": "BAY",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabian-benko-337027",
+      "name": "Fabian Benko",
+      "club": "BAY",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 40,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "douglas-costa-75615",
+      "name": "Douglas Costa",
+      "club": "BAY",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arjen-robben-4360",
+      "name": "Arjen Robben",
+      "club": "BAY",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-muller-58358",
+      "name": "Thomas Müller",
+      "club": "BAY",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robert-lewandowski-38253",
+      "name": "Robert Lewandowski",
+      "club": "BAY",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "club": "LAZ",
+  "season": 2024,
+  "name": "Lazio",
+  "squad": [
+    {
+      "playerId": "christos-mandas-481675",
+      "name": "Christos Mandas",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luigi-sepe-99254",
+      "name": "Luigi Sepe",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "federico-magro-818898",
+      "name": "Federico Magro",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marius-adamonis-300137",
+      "name": "Marius Adamonis",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessio-furlanetto-538079",
+      "name": "Alessio Furlanetto",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "davide-renzetti-918957",
+      "name": "Davide Renzetti",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 52,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessio-romagnoli-197747",
+      "name": "Alessio Romagnoli",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolo-casale-389837",
+      "name": "Nicolò Casale",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-gila-618341",
+      "name": "Mario Gila",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "patric-126729",
+      "name": "Patric",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabio-andrea-ruggeri-748720",
+      "name": "Fabio Andrea Ruggeri",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matteo-dutu-883055",
+      "name": "Matteo Duțu",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luca-pellegrini-346567",
+      "name": "Luca Pellegrini",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dimitrije-kamenovic-465565",
+      "name": "Dimitrije Kamenovic",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "adam-marusic-239802",
+      "name": "Adam Marusic",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 77,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "manuel-lazzari-331401",
+      "name": "Manuel Lazzari",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 29,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "elseid-hysaj-200056",
+      "name": "Elseid Hysaj",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolo-rovella-525704",
+      "name": "Nicolò Rovella",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 65,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matteo-guendouzi-465830",
+      "name": "Mattéo Guendouzi",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "toma-basic-334835",
+      "name": "Toma Bašić",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.80m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "matias-vecino-143812",
+      "name": "Matías Vecino",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "larsson-coulibaly-867545",
+      "name": "Larsson Coulibaly",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daichi-kamada-356141",
+      "name": "Daichi Kamada",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luis-alberto-128220",
+      "name": "Luis Alberto",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andre-anderson-601577",
+      "name": "André Anderson",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luca-napolitano-745446",
+      "name": "Luca Napolitano",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "felipe-anderson-159372",
+      "name": "Felipe Anderson",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sana-fernandes-1026255",
+      "name": "Saná Fernandes",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 70,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gustav-isaksen-462823",
+      "name": "Gustav Isaksen",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pedro-65278",
+      "name": "Pedro",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-gonzalez-873981",
+      "name": "Diego González",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cristiano-lombardi-240349",
+      "name": "Cristiano Lombardi",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 87,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "taty-castellanos-522784",
+      "name": "Taty Castellanos",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ciro-immobile-105521",
+      "name": "Ciro Immobile",
+      "club": "LAZ",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    }
+  ]
+}

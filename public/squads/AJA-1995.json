@@ -1,0 +1,397 @@
+{
+  "club": "AJA",
+  "season": 1995,
+  "name": "Ajax",
+  "squad": [
+    {
+      "playerId": "edwin-van-der-sar-3516",
+      "name": "Edwin van der Sar",
+      "club": "AJA",
+      "season": 1995,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fred-grim-147727",
+      "name": "Fred Grim",
+      "club": "AJA",
+      "season": 1995,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "danny-blind-101044",
+      "name": "Danny Blind",
+      "club": "AJA",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "winston-bogarde-3155",
+      "name": "Winston Bogarde",
+      "club": "AJA",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frank-de-boer-3518",
+      "name": "Frank de Boer",
+      "club": "AJA",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michel-kreek-9858",
+      "name": "Michel Kreek",
+      "club": "AJA",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-reiziger-4375",
+      "name": "Michael Reiziger",
+      "club": "AJA",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 7,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sonny-silooy-14834",
+      "name": "Sonny Silooy",
+      "club": "AJA",
+      "season": 1995,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frank-rijkaard-70667",
+      "name": "Frank Rijkaard",
+      "club": "AJA",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 9,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rob-alflen-149247",
+      "name": "Rob Alflen",
+      "club": "AJA",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "clarence-seedorf-4168",
+      "name": "Clarence Seedorf",
+      "club": "AJA",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edgar-davids-5758",
+      "name": "Edgar Davids",
+      "club": "AJA",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ronald-de-boer-3519",
+      "name": "Ronald de Boer",
+      "club": "AJA",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tarik-oulida-138314",
+      "name": "Tarik Oulida",
+      "club": "AJA",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jari-litmanen-4675",
+      "name": "Jari Litmanen",
+      "club": "AJA",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martijn-reuser-13356",
+      "name": "Martijn Reuser",
+      "club": "AJA",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrey-demchenko-24487",
+      "name": "Andrey Demchenko",
+      "club": "AJA",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-van-den-brom-148378",
+      "name": "John van den Brom",
+      "club": "AJA",
+      "season": 1995,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marc-overmars-3513",
+      "name": "Marc Overmars",
+      "club": "AJA",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kiki-musampa-7787",
+      "name": "Kiki Musampa",
+      "club": "AJA",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "peter-van-vossen-101759",
+      "name": "Peter van Vossen",
+      "club": "AJA",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nordin-wooter-12090",
+      "name": "Nordin Wooter",
+      "club": "AJA",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "finidi-george-13241",
+      "name": "Finidi George",
+      "club": "AJA",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 23,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nwankwo-kanu-3133",
+      "name": "Nwankwo Kanu",
+      "club": "AJA",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrick-kluivert-4385",
+      "name": "Patrick Kluivert",
+      "club": "AJA",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "clyde-wijnhard-14387",
+      "name": "Clyde Wijnhard",
+      "club": "AJA",
+      "season": 1995,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

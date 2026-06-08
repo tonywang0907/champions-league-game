@@ -1,0 +1,695 @@
+{
+  "club": "JUV",
+  "season": 2021,
+  "name": "Juventus",
+  "squad": [
+    {
+      "playerId": "wojciech-szczesny-44058",
+      "name": "Wojciech Szczesny",
+      "club": "JUV",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€25.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gianluigi-buffon-5023",
+      "name": "Gianluigi Buffon",
+      "club": "JUV",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 77,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "franco-israel-492319",
+      "name": "Franco Israel",
+      "club": "JUV",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 45,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlo-pinsoglio-75411",
+      "name": "Carlo Pinsoglio",
+      "club": "JUV",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giovanni-garofani-564792",
+      "name": "Giovanni Garofani",
+      "club": "JUV",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "merih-demiral-340879",
+      "name": "Merih Demiral",
+      "club": "JUV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "danilo-145707",
+      "name": "Danilo",
+      "club": "JUV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leonardo-bonucci-39983",
+      "name": "Leonardo Bonucci",
+      "club": "JUV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniele-rugani-162959",
+      "name": "Daniele Rugani",
+      "club": "JUV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 36,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "radu-dragusin-568559",
+      "name": "Radu Drăgușin",
+      "club": "JUV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 37,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giorgio-chiellini-29260",
+      "name": "Giorgio Chiellini",
+      "club": "JUV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "koni-de-winter-490384",
+      "name": "Koni De Winter",
+      "club": "JUV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-riccio-487835",
+      "name": "Alessandro Riccio",
+      "club": "JUV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "riccardo-capellini-406842",
+      "name": "Riccardo Capellini",
+      "club": "JUV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "davide-de-marino-459535",
+      "name": "Davide De Marino",
+      "club": "JUV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 59,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€175k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alex-sandro-79960",
+      "name": "Alex Sandro",
+      "club": "JUV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gianluca-frabotta-386755",
+      "name": "Gianluca Frabotta",
+      "club": "JUV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 38,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mattia-de-sciglio-88682",
+      "name": "Mattia De Sciglio",
+      "club": "JUV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wesley-gasolina-371967",
+      "name": "Wesley Gasolina",
+      "club": "JUV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 52,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessandro-di-pardo-457674",
+      "name": "Alessandro Di Pardo",
+      "club": "JUV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 36,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€225k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rodrigo-bentancur-354362",
+      "name": "Rodrigo Bentancur",
+      "club": "JUV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hans-nicolussi-caviglia-430280",
+      "name": "Hans Nicolussi Caviglia",
+      "club": "JUV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daouda-peeters-365451",
+      "name": "Daouda Peeters",
+      "club": "JUV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arthur-melo-362842",
+      "name": "Arthur Melo",
+      "club": "JUV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrien-rabiot-182913",
+      "name": "Adrien Rabiot",
+      "club": "JUV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "weston-mckennie-332697",
+      "name": "Weston McKennie",
+      "club": "JUV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aaron-ramsey-50057",
+      "name": "Aaron Ramsey",
+      "club": "JUV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolo-fagioli-432090",
+      "name": "Nicolò Fagioli",
+      "club": "JUV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "filippo-ranocchia-489611",
+      "name": "Filippo Ranocchia",
+      "club": "JUV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hamza-rafia-418571",
+      "name": "Hamza Rafia",
+      "club": "JUV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 50,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juan-cuadrado-91970",
+      "name": "Juan Cuadrado",
+      "club": "JUV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manolo-portanova-394304",
+      "name": "Manolo Portanova",
+      "club": "JUV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marley-ake-682032",
+      "name": "Marley Aké",
+      "club": "JUV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 38,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "felix-correia-479648",
+      "name": "Félix Correia",
+      "club": "JUV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 53,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "federico-chiesa-341092",
+      "name": "Federico Chiesa",
+      "club": "JUV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "federico-bernardeschi-197300",
+      "name": "Federico Bernardeschi",
+      "club": "JUV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 33,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "douglas-costa-75615",
+      "name": "Douglas Costa",
+      "club": "JUV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paulo-dybala-206050",
+      "name": "Paulo Dybala",
+      "club": "JUV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristiano-ronaldo-8198",
+      "name": "Cristiano Ronaldo",
+      "club": "JUV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€45.00m",
+      "rawRating": 92,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-morata-128223",
+      "name": "Álvaro Morata",
+      "club": "JUV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 7.08,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "cosimo-da-graca-564795",
+      "name": "Cosimo da Graça",
+      "club": "JUV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.10m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alejandro-marques-525602",
+      "name": "Alejandro Marqués",
+      "club": "JUV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 42,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giacomo-vrioni-363178",
+      "name": "Giacomo Vrioni",
+      "club": "JUV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 40,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

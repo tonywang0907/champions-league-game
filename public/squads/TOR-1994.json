@@ -1,0 +1,457 @@
+{
+  "club": "TOR",
+  "season": 1994,
+  "name": "Torino",
+  "squad": [
+    {
+      "playerId": "john-lukic-28241",
+      "name": "John Lukic",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mark-beeney-107177",
+      "name": "Mark Beeney",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 66,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-pettinger-105905",
+      "name": "Paul Pettinger",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 66,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "chris-fairclough-175866",
+      "name": "Chris Fairclough",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-o-leary-104109",
+      "name": "David O'Leary",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-pemberton-223245",
+      "name": "John Pemberton",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jon-newsome-107093",
+      "name": "Jon Newsome",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-wetherall-13615",
+      "name": "David Wetherall",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tony-dorigo-101324",
+      "name": "Tony Dorigo",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kevin-sharp-45489",
+      "name": "Kevin Sharp",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mel-sterland-223252",
+      "name": "Mel Sterland",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ray-wallace-223257",
+      "name": "Ray Wallace",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gary-kelly-3631",
+      "name": "Gary Kelly",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rob-bowman-176008",
+      "name": "Rob Bowman",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "LD"
+      ],
+      "number": 28,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-batty-3295",
+      "name": "David Batty",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gary-mcallister-10032",
+      "name": "Gary McAllister",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gary-speed-3459",
+      "name": "Gary Speed",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steve-hodge-101390",
+      "name": "Steve Hodge",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mark-tinkler-55427",
+      "name": "Mark Tinkler",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andy-couzens-176011",
+      "name": "Andy Couzens",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mark-ford-176013",
+      "name": "Mark Ford",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gordon-strachan-116156",
+      "name": "Gordon Strachan",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "MD"
+      ],
+      "number": 7,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-rocastle-175583",
+      "name": "David Rocastle",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-white-177060",
+      "name": "David White",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "PD"
+      ],
+      "number": 4,
+      "force": 70,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jamie-forrester-67378",
+      "name": "Jamie Forrester",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rod-wallace-13803",
+      "name": "Rod Wallace",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "brian-deane-8058",
+      "name": "Brian Deane",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 70,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frank-strandli-172184",
+      "name": "Frank Strandli",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "noel-whelan-3315",
+      "name": "Noel Whelan",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carl-shutt-175889",
+      "name": "Carl Shutt",
+      "club": "TOR",
+      "season": 1994,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 70,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

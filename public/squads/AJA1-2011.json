@@ -1,0 +1,592 @@
+{
+  "club": "AJA1",
+  "season": 2011,
+  "name": "AJ Auxerre",
+  "squad": [
+    {
+      "playerId": "olivier-sorin-28348",
+      "name": "Olivier Sorin",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 72,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "remy-riou-18940",
+      "name": "Rémy Riou",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "willy-maeyens-122536",
+      "name": "Willy Maeyens",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 62,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "simon-pontdeme-45106",
+      "name": "Simon Pontdemé",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 62,
+      "legend": false,
+      "rawRating": 50,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "adama-coulibaly-3886",
+      "name": "Adama Coulibaly",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 73,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jean-pascal-mignot-12275",
+      "name": "Jean-Pascal Mignot",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 79,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stephane-grichting-5419",
+      "name": "Stéphane Grichting",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 83,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "onanga-itoua-56786",
+      "name": "Onanga Itoua",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 62,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "amara-kalle-122539",
+      "name": "Amara Kallé",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "johnson-soumahoro-154009",
+      "name": "Johnson Soumahoro",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 31,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jessie-londas-170912",
+      "name": "Jessie Londas",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jeremy-berthod-12133",
+      "name": "Jérémy Berthod",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "amadou-sidibe-65670",
+      "name": "Amadou Sidibé",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "cedric-hengbart-22632",
+      "name": "Cédric Hengbart",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 77,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vincent-acapandie-134349",
+      "name": "Vincent Acapandié",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 34,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "benoit-pedretti-5406",
+      "name": "Benoît Pedretti",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 81,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "delvin-n-dinga-77835",
+      "name": "Delvin N'Dinga",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dariusz-dudka-24502",
+      "name": "Dariusz Dudka",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "christopher-missilou-111052",
+      "name": "Christopher Missilou",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "thomas-monconduit-127182",
+      "name": "Thomas Monconduit",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "anicet-122517",
+      "name": "Anicet",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "loic-puyo-170916",
+      "name": "Loïc Puyo",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "prince-segbefia-170919",
+      "name": "Prince Segbefia",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "valter-birsa-26105",
+      "name": "Valter Birsa",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "kamel-chafni-5399",
+      "name": "Kamel Chafni",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 67,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "alain-traore-43242",
+      "name": "Alain Traoré",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "steeven-langil-52209",
+      "name": "Steeven Langil",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 21,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "frederic-sammaritano-80173",
+      "name": "Frédéric Sammaritano",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 15,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "maxime-bourgeois-130925",
+      "name": "Maxime Bourgeois",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 25,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "paul-georges-ntep-148955",
+      "name": "Paul-Georges Ntep",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 33,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dennis-oliech-35748",
+      "name": "Dennis Oliech",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "roy-contout-28987",
+      "name": "Roy Contout",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 18,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ireneusz-jelen-16951",
+      "name": "Ireneusz Jeleń",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "anthony-le-tallec-4217",
+      "name": "Anthony Le Tallec",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 71,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "julien-quercia-36294",
+      "name": "Julien Quercia",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jo-gook-jeong-90748",
+      "name": "Jo-gook Jeong",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "alexandre-licata-37810",
+      "name": "Alexandre Licata",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "yaya-sanogo-127194",
+      "name": "Yaya Sanogo",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mateusz-szczepaniak-77315",
+      "name": "Mateusz Szczepaniak",
+      "club": "AJA1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "club": "SR8",
+  "season": 2011,
+  "name": "Skonto Riga",
+  "squad": [
+    {
+      "playerId": "janis-skabardis-162369",
+      "name": "Janis Skabardis",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "kaspars-ikstens-84969",
+      "name": "Kaspars Ikstens",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "vitalijs-smirnovs-60963",
+      "name": "Vitalijs Smirnovs",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vitalijs-maksimenko-122152",
+      "name": "Vitalijs Maksimenko",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ivane-kandelaki-175994",
+      "name": "Ivane Kandelaki",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "renars-rode-80317",
+      "name": "Renars Rode",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "kaspars-dubra-85506",
+      "name": "Kaspars Dubra",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "elvis-stuglis-150232",
+      "name": "Elvis Stuglis",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "kirils-sevelovs-141039",
+      "name": "Kirils Sevelovs",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "igors-tarasovs-84985",
+      "name": "Igors Tarasovs",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alans-sinelnikovs-85503",
+      "name": "Alans Sinelnikovs",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "deniss-kacanovs-24021",
+      "name": "Deniss Kacanovs",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vadims-gailus-60924",
+      "name": "Vadims Gailus",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "armands-petersons-141040",
+      "name": "Armands Petersons",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 25,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "juris-laizans-15394",
+      "name": "Juris Laizans",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandrs-cauna-51164",
+      "name": "Aleksandrs Cauna",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 73,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "vitalijs-astafjevs-6697",
+      "name": "Vitalijs Astafjevs",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandrs-fertovs-84980",
+      "name": "Aleksandrs Fertovs",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "fabinho-53232",
+      "name": "Fabinho",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "anton-volkov-117820",
+      "name": "Anton Volkov",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 78,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "andrejs-pereplotkins-49106",
+      "name": "Andrejs Pereplotkins",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandr-perepechko-84984",
+      "name": "Aleksandr Perepechko",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "vladimirs-kolesnicenko-15392",
+      "name": "Vladimirs Kolesnicenko",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "bally-smart-49679",
+      "name": "Bally Smart",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "minori-sato-155454",
+      "name": "Minori Sato",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "andrejs-sinicins-150230",
+      "name": "Andrejs Sinicins",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ruslan-mingazov-107817",
+      "name": "Ruslan Mingazov",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 6,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "kristaps-blanks-56276",
+      "name": "Kristaps Blanks",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "david-janelidze-150206",
+      "name": "David Janelidze",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "andrey-nikolaev-25671",
+      "name": "Andrey Nikolaev",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 13,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "daniils-turkovs-85505",
+      "name": "Daniils Turkovs",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nathan-junior-84970",
+      "name": "Nathan Júnior",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "arturs-karasausks-149698",
+      "name": "Arturs Karasausks",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "valerijs-sabala-151533",
+      "name": "Valerijs Sabala",
+      "club": "SR8",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

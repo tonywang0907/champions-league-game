@@ -1,0 +1,502 @@
+{
+  "club": "RG",
+  "season": 2011,
+  "name": "Racing Genk",
+  "squad": [
+    {
+      "playerId": "thibaut-courtois-108390",
+      "name": "Thibaut Courtois",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 28,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "laszlo-koteles-57188",
+      "name": "László Köteles",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 69,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "koen-casteels-108880",
+      "name": "Koen Casteels",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "gilles-lentz-169504",
+      "name": "Gilles Lentz",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "joao-carlos-15018",
+      "name": "João Carlos",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "torben-joneleit-42989",
+      "name": "Torben Joneleit",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "eric-matoukou-13028",
+      "name": "Eric Matoukou",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 67,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "chris-mavinga-93732",
+      "name": "Chris Mavinga",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 66,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nadson-19108",
+      "name": "Nadson",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "daniel-pudil-35583",
+      "name": "Daniel Pudil",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 33,
+      "force": 72,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "leroy-labylle-163665",
+      "name": "Leroy Labylle",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "anele-ngcongca-63846",
+      "name": "Anele Ngcongca",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 65,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "anthony-vanden-borre-15844",
+      "name": "Anthony Vanden Borre",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dimitri-daeseleire-44364",
+      "name": "Dimitri Daeseleire",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "timothy-durwael-102195",
+      "name": "Timothy Durwael",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "david-hubert-52811",
+      "name": "David Hubert",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "balazs-toth-29402",
+      "name": "Balázs Tóth",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 65,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "daniel-tozser-15888",
+      "name": "Dániel Tőzsér",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "kennedy-nwanganga-101088",
+      "name": "Kennedy Nwanganga",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "seppe-brulmans-129578",
+      "name": "Seppe Brulmans",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "umberto-carvalho-dos-santos-138664",
+      "name": "Umberto Carvalho dos Santos",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "kevin-de-bruyne-88755",
+      "name": "Kevin De Bruyne",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 74,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "fabien-camus-22377",
+      "name": "Fabien Camus",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "anthony-limbombe-140803",
+      "name": "Anthony Limbombe",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 35,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "maurizio-aquino-42707",
+      "name": "Maurizio Aquino",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 22,
+      "force": 62,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "thomas-buffel-4377",
+      "name": "Thomas Buffel",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 19,
+      "force": 81,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dugary-ndabashinze-65681",
+      "name": "Dugary Ndabashinze",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jelle-vossen-42748",
+      "name": "Jelle Vossen",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marvin-ogunjimi-33870",
+      "name": "Marvin Ogunjimi",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 64,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "elyaniv-barda-24458",
+      "name": "Elyaniv Barda",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 79,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "samuel-yeboah-85091",
+      "name": "Samuel Yeboah",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "stein-huysegems-15007",
+      "name": "Stein Huysegems",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 68,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "moussa-koita-51839",
+      "name": "Moussa Koita",
+      "club": "RG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

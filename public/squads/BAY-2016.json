@@ -1,0 +1,519 @@
+{
+  "club": "BAY",
+  "season": 2016,
+  "name": "Bayern Munich",
+  "squad": [
+    {
+      "playerId": "sven-ulreich-40680",
+      "name": "Sven Ulreich",
+      "club": "BAY",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tom-starke-80",
+      "name": "Tom Starke",
+      "club": "BAY",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivan-lucic-164145",
+      "name": "Ivan Lucic",
+      "club": "BAY",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 55,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-alaba-59016",
+      "name": "David Alaba",
+      "club": "BAY",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jerome-boateng-26485",
+      "name": "Jérôme Boateng",
+      "club": "BAY",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€40.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javi-martinez-44017",
+      "name": "Javi Martínez",
+      "club": "BAY",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "medhi-benatia-45124",
+      "name": "Medhi Benatia",
+      "club": "BAY",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "serdar-tasc-34593",
+      "name": "Serdar Taşçı",
+      "club": "BAY",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dante-16136",
+      "name": "Dante",
+      "club": "BAY",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "holger-badstuber-54659",
+      "name": "Holger Badstuber",
+      "club": "BAY",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juan-bernat-126719",
+      "name": "Juan Bernat",
+      "club": "BAY",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "phillipp-steinhart-82008",
+      "name": "Phillipp Steinhart",
+      "club": "BAY",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "philipp-lahm-2219",
+      "name": "Philipp Lahm",
+      "club": "BAY",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rafinha-33947",
+      "name": "Rafinha",
+      "club": "BAY",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joshua-kimmich-161056",
+      "name": "Joshua Kimmich",
+      "club": "BAY",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pierre-emile-h-jbjerg-167799",
+      "name": "Pierre-Emile Højbjerg",
+      "club": "BAY",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "xabi-alonso-7476",
+      "name": "Xabi Alonso",
+      "club": "BAY",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jan-kirchhoff-49734",
+      "name": "Jan Kirchhoff",
+      "club": "BAY",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arturo-vidal-37666",
+      "name": "Arturo Vidal",
+      "club": "BAY",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€37.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thiago-alcantara-60444",
+      "name": "Thiago Alcántara",
+      "club": "BAY",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastian-rode-44466",
+      "name": "Sebastian Rode",
+      "club": "BAY",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-green-161204",
+      "name": "Julian Green",
+      "club": "BAY",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-gotze-74842",
+      "name": "Mario Götze",
+      "club": "BAY",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "patrick-weihrauch-125105",
+      "name": "Patrick Weihrauch",
+      "club": "BAY",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "milos-pantovic-232144",
+      "name": "Milos Pantovic",
+      "club": "BAY",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kingsley-coman-243714",
+      "name": "Kingsley Coman",
+      "club": "BAY",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "franck-ribery-22068",
+      "name": "Franck Ribéry",
+      "club": "BAY",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabian-benko-337027",
+      "name": "Fabian Benko",
+      "club": "BAY",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 28,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "douglas-costa-75615",
+      "name": "Douglas Costa",
+      "club": "BAY",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arjen-robben-4360",
+      "name": "Arjen Robben",
+      "club": "BAY",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€20.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-muller-58358",
+      "name": "Thomas Müller",
+      "club": "BAY",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€75.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robert-lewandowski-38253",
+      "name": "Robert Lewandowski",
+      "club": "BAY",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€75.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    }
+  ]
+}

@@ -1,0 +1,760 @@
+{
+  "club": "LIV",
+  "season": 2020,
+  "name": "Liverpool",
+  "squad": [
+    {
+      "playerId": "alisson-105470",
+      "name": "Alisson",
+      "club": "LIV",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€72.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simon-mignolet-50219",
+      "name": "Simon Mignolet",
+      "club": "LIV",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrian-san-miguel-71271",
+      "name": "Adrián San Miguel",
+      "club": "LIV",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "loris-karius-85864",
+      "name": "Loris Karius",
+      "club": "LIV",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€3.20m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "caoimhin-kelleher-340918",
+      "name": "Caoimhín Kelleher",
+      "club": "LIV",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 62,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andy-lonergan-14044",
+      "name": "Andy Lonergan",
+      "club": "LIV",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ben-winterbottom-505046",
+      "name": "Ben Winterbottom",
+      "club": "LIV",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joe-gomez-256178",
+      "name": "Joe Gomez",
+      "club": "LIV",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€33.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joel-matip-82105",
+      "name": "Joël Matip",
+      "club": "LIV",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dejan-lovren-37838",
+      "name": "Dejan Lovren",
+      "club": "LIV",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sepp-van-den-berg-541231",
+      "name": "Sepp van den Berg",
+      "club": "LIV",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nat-phillips-371814",
+      "name": "Nat Phillips",
+      "club": "LIV",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tom-clayton-546194",
+      "name": "Tom Clayton",
+      "club": "LIV",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "morgan-boyes-554250",
+      "name": "Morgan Boyes",
+      "club": "LIV",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "billy-koumetio-696324",
+      "name": "Billy Koumetio",
+      "club": "LIV",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrew-robertson-234803",
+      "name": "Andrew Robertson",
+      "club": "LIV",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 26,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€64.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yasser-larouci-554251",
+      "name": "Yasser Larouci",
+      "club": "LIV",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tony-gallacher-344579",
+      "name": "Tony Gallacher",
+      "club": "LIV",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "adam-lewis-347481",
+      "name": "Adam Lewis",
+      "club": "LIV",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "neco-williams-503680",
+      "name": "Neco Williams",
+      "club": "LIV",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "james-norris-618495",
+      "name": "James Norris",
+      "club": "LIV",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "trent-alexander-arnold-314353",
+      "name": "Trent Alexander-Arnold",
+      "club": "LIV",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 66,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€99.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nathaniel-clyne-85177",
+      "name": "Nathaniel Clyne",
+      "club": "LIV",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ki-jana-hoever-485583",
+      "name": "Ki-Jana Hoever",
+      "club": "LIV",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.60m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jordan-henderson-61651",
+      "name": "Jordan Henderson",
+      "club": "LIV",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pedro-chirivella-242273",
+      "name": "Pedro Chirivella",
+      "club": "LIV",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€650k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "georginio-wijnaldum-49499",
+      "name": "Georginio Wijnaldum",
+      "club": "LIV",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "naby-keita-302215",
+      "name": "Naby Keïta",
+      "club": "LIV",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€33.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "james-milner-3333",
+      "name": "James Milner",
+      "club": "LIV",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "curtis-jones-433188",
+      "name": "Curtis Jones",
+      "club": "LIV",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 48,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "elijah-dixon-bonner-433180",
+      "name": "Elijah Dixon-Bonner",
+      "club": "LIV",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "leighton-clarkson-470606",
+      "name": "Leighton Clarkson",
+      "club": "LIV",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jake-cain-565420",
+      "name": "Jake Cain",
+      "club": "LIV",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tom-hill-655990",
+      "name": "Tom Hill",
+      "club": "LIV",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 64,
+      "legend": false,
+      "rawRating": 52,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jack-bearne-565419",
+      "name": "Jack Bearne",
+      "club": "LIV",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 35,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "xherdan-shaqiri-86792",
+      "name": "Xherdan Shaqiri",
+      "club": "LIV",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adam-lallana-43530",
+      "name": "Adam Lallana",
+      "club": "LIV",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€9.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ben-woodburn-344015",
+      "name": "Ben Woodburn",
+      "club": "LIV",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "harvey-elliott-565822",
+      "name": "Harvey Elliott",
+      "club": "LIV",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.60m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "isaac-christie-davies-264660",
+      "name": "Isaac Christie-Davies",
+      "club": "LIV",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 40,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sadio-mane-200512",
+      "name": "Sadio Mané",
+      "club": "LIV",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€120.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "liam-millar-487417",
+      "name": "Liam Millar",
+      "club": "LIV",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 42,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mohamed-salah-148455",
+      "name": "Mohamed Salah",
+      "club": "LIV",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€120.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sheyi-ojo-236510",
+      "name": "Sheyi Ojo",
+      "club": "LIV",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 44,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.60m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luis-longstaff-433182",
+      "name": "Luis Longstaff",
+      "club": "LIV",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 45,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-firmino-131789",
+      "name": "Roberto Firmino",
+      "club": "LIV",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€72.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "divock-origi-148368",
+      "name": "Divock Origi",
+      "club": "LIV",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joe-hardy-382555",
+      "name": "Joe Hardy",
+      "club": "LIV",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 48,
+      "force": 64,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "club": "DEP",
+  "season": 2001,
+  "name": "Deportivo La Coruña",
+  "squad": [
+    {
+      "playerId": "petr-kouba-9520",
+      "name": "Petr Kouba",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 69,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jacques-songo-o-102615",
+      "name": "Jacques Songo'o",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-francisco-molina-7485",
+      "name": "José Francisco Molina",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dani-mallo-7483",
+      "name": "Dani Mallo",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 69,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "noureddine-naybet-7493",
+      "name": "Noureddine Naybet",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cesar-martin-7487",
+      "name": "César Martín",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luis-miguel-ramis-154986",
+      "name": "Luis Miguel Ramis",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "helder-cristovao-13214",
+      "name": "Hélder Cristóvão",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "enrique-romero-7494",
+      "name": "Enrique Romero",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joan-capdevila-7486",
+      "name": "Joan Capdevila",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "manuel-pablo-7492",
+      "name": "Manuel Pablo",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lionel-scaloni-7499",
+      "name": "Lionel Scaloni",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mauro-silva-15476",
+      "name": "Mauro Silva",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emerson-8754",
+      "name": "Emerson",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cesar-sampaio-103560",
+      "name": "César Sampaio",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "donato-7489",
+      "name": "Donato",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aldo-duscher-3954",
+      "name": "Aldo Duscher",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "slavisa-jokanovic-79065",
+      "name": "Slavisa Jokanovic",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-2757",
+      "name": "Fernando",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "ME"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fran-7498",
+      "name": "Fran",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "ME"
+      ],
+      "number": 10,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "djalminha-2960",
+      "name": "Djalminha",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-carlos-valeron-7501",
+      "name": "Juan Carlos Valerón",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "victor-sanchez-7502",
+      "name": "Víctor Sánchez",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "PD"
+      ],
+      "number": 18,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "turu-flores-26383",
+      "name": "Turu Flores",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pauleta-3623",
+      "name": "Pauleta",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "renaldo-253469",
+      "name": "Renaldo",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roy-makaay-3994",
+      "name": "Roy Makaay",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-tristan-7504",
+      "name": "Diego Tristán",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "walter-pandiani-7691",
+      "name": "Walter Pandiani",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "salaheddine-bassir-103655",
+      "name": "Salaheddine Bassir",
+      "club": "DEP",
+      "season": 2001,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

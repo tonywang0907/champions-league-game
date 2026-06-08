@@ -1,0 +1,532 @@
+{
+  "club": "LOK",
+  "season": 2004,
+  "name": "Lokomotiv Moscow",
+  "squad": [
+    {
+      "playerId": "zaur-khapov-9634",
+      "name": "Zaur Khapov",
+      "club": "LOK",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergey-ovchinnikov-9654",
+      "name": "Sergey Ovchinnikov",
+      "club": "LOK",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ruslan-nigmatullin-9652",
+      "name": "Ruslan Nigmatullin",
+      "club": "LOK",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 9,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergey-ignashevich-9644",
+      "name": "Sergey Ignashevich",
+      "club": "LOK",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gennadiy-nizhegorodov-9653",
+      "name": "Gennadiy Nizhegorodov",
+      "club": "LOK",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "campira-16088",
+      "name": "Campira",
+      "club": "LOK",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oleg-pashinin-9656",
+      "name": "Oleg Pashinin",
+      "club": "LOK",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dmitriy-sennikov-9661",
+      "name": "Dmitriy Sennikov",
+      "club": "LOK",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "malkhaz-asatiani-9624",
+      "name": "Malkhaz Asatiani",
+      "club": "LOK",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 30,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pavel-plaskonnyi-51599",
+      "name": "Pavel Plaskonnyi",
+      "club": "LOK",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 61,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vladislav-khatazhenkov-49012",
+      "name": "Vladislav Khatazhenkov",
+      "club": "LOK",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jacob-lekgetho-9642",
+      "name": "Jacob Lekgetho",
+      "club": "LOK",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "denis-evsikov-15364",
+      "name": "Denis Evsikov",
+      "club": "LOK",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vadim-evseev-9641",
+      "name": "Vadim Evseev",
+      "club": "LOK",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "deividas-cesnauskis-16009",
+      "name": "Deividas Česnauskis",
+      "club": "LOK",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleksey-aravin-51877",
+      "name": "Aleksey Aravin",
+      "club": "LOK",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 36,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergey-gurenko-9627",
+      "name": "Sergey Gurenko",
+      "club": "LOK",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 41,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "grigoriy-chirkin-51885",
+      "name": "Grigoriy Chirkin",
+      "club": "LOK",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 47,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "artem-voronkin-49635",
+      "name": "Artem Voronkin",
+      "club": "LOK",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 54,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "francisco-lima-5953",
+      "name": "Francisco Lima",
+      "club": "LOK",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vladimir-maminov-9648",
+      "name": "Vladimir Maminov",
+      "club": "LOK",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dmitriy-khokhlov-9637",
+      "name": "Dmitriy Khokhlov",
+      "club": "LOK",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "narvik-sirkhayev-9662",
+      "name": "Narvik Sirkhayev",
+      "club": "LOK",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marat-izmailov-9645",
+      "name": "Marat Izmailov",
+      "club": "LOK",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dmitriy-loskov-9646",
+      "name": "Dmitriy Loskov",
+      "club": "LOK",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diniyar-bilyaletdinov-16690",
+      "name": "Diniyar Bilyaletdinov",
+      "club": "LOK",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 63,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "milan-jovanovic-14933",
+      "name": "Milan Jovanovic",
+      "club": "LOK",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 27,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jorge-wagner-9630",
+      "name": "Jorge Wagner",
+      "club": "LOK",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 99,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dmitriy-sychev-3989",
+      "name": "Dmitriy Sychev",
+      "club": "LOK",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "maksim-buznikin-9629",
+      "name": "Maksim Buznikin",
+      "club": "LOK",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ruslan-pimenov-9657",
+      "name": "Ruslan Pimenov",
+      "club": "LOK",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mikhail-ashvetia-9625",
+      "name": "Mikhail Ashvetia",
+      "club": "LOK",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "james-obiorah-2823",
+      "name": "James Obiorah",
+      "club": "LOK",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 50,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "winston-parks-9655",
+      "name": "Winston Parks",
+      "club": "LOK",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 52,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "leandro-9626",
+      "name": "Leandro",
+      "club": "LOK",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 77,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

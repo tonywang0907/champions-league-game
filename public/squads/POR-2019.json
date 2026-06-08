@@ -1,0 +1,503 @@
+{
+  "club": "POR",
+  "season": 2019,
+  "name": "Porto",
+  "squad": [
+    {
+      "playerId": "iker-casillas-3979",
+      "name": "Iker Casillas",
+      "club": "POR",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vana-alves-212198",
+      "name": "Vaná Alves",
+      "club": "POR",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabiano-52848",
+      "name": "Fabiano",
+      "club": "POR",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "danilo-pereira-141050",
+      "name": "Danilo Pereira",
+      "club": "POR",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "felipe-156501",
+      "name": "Felipe",
+      "club": "POR",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diogo-leite-357156",
+      "name": "Diogo Leite",
+      "club": "POR",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "chidozie-awaziem-358143",
+      "name": "Chidozie Awaziem",
+      "club": "POR",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "chancel-mbemba-203348",
+      "name": "Chancel Mbemba",
+      "club": "POR",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "riechedly-bazoer-216443",
+      "name": "Riechedly Bazoer",
+      "club": "POR",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pepe-14132",
+      "name": "Pepe",
+      "club": "POR",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-telles-255755",
+      "name": "Alex Telles",
+      "club": "POR",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jorge-345084",
+      "name": "Jorge",
+      "club": "POR",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wilson-manafa-257388",
+      "name": "Wilson Manafá",
+      "club": "POR",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-pedro-342024",
+      "name": "João Pedro",
+      "club": "POR",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maxi-pereira-57834",
+      "name": "Maxi Pereira",
+      "club": "POR",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mamadou-loum-364237",
+      "name": "Mamadou Loum",
+      "club": "POR",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hector-herrera-122043",
+      "name": "Héctor Herrera",
+      "club": "POR",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oliver-torres-214775",
+      "name": "Óliver Torres",
+      "club": "POR",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-oliveira-112465",
+      "name": "Sérgio Oliveira",
+      "club": "POR",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bruno-costa-344519",
+      "name": "Bruno Costa",
+      "club": "POR",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "otavio-231289",
+      "name": "Otávio",
+      "club": "POR",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yacine-brahimi-60517",
+      "name": "Yacine Brahimi",
+      "club": "POR",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 8,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€21.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fernando-andrade-236537",
+      "name": "Fernando Andrade",
+      "club": "POR",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 37,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hernani-172142",
+      "name": "Hernâni",
+      "club": "POR",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jesus-corona-125165",
+      "name": "Jesús Corona",
+      "club": "POR",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "moussa-marega-283130",
+      "name": "Moussa Marega",
+      "club": "POR",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vincent-aboubakar-147487",
+      "name": "Vincent Aboubakar",
+      "club": "POR",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tiquinho-soares-103381",
+      "name": "Tiquinho Soares",
+      "club": "POR",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrian-lopez-45383",
+      "name": "Adrián López",
+      "club": "POR",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andre-pereira-358177",
+      "name": "André Pereira",
+      "club": "POR",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marius-mouandilmadji-598399",
+      "name": "Marius Mouandilmadji",
+      "club": "POR",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    }
+  ]
+}

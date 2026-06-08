@@ -1,0 +1,442 @@
+{
+  "club": "DEP",
+  "season": 2002,
+  "name": "Deportivo La Coruña",
+  "squad": [
+    {
+      "playerId": "jose-francisco-molina-7485",
+      "name": "José Francisco Molina",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nuno-espirito-santo-9827",
+      "name": "Nuno Espírito Santo",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dani-mallo-7483",
+      "name": "Dani Mallo",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 69,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-lopez-254365",
+      "name": "Antonio López",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javi-angeriz-513038",
+      "name": "Javi Angeriz",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "noureddine-naybet-7493",
+      "name": "Noureddine Naybet",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cesar-martin-7487",
+      "name": "César Martín",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "goran-djorovic-7488",
+      "name": "Goran Djorovic",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "helder-cristovao-13214",
+      "name": "Hélder Cristóvão",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "enrique-romero-7494",
+      "name": "Enrique Romero",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joan-capdevila-7486",
+      "name": "Joan Capdevila",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "manuel-pablo-7492",
+      "name": "Manuel Pablo",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lionel-scaloni-7499",
+      "name": "Lionel Scaloni",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hector-berenguel-7490",
+      "name": "Héctor Berenguel",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mauro-silva-15476",
+      "name": "Mauro Silva",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emerson-8754",
+      "name": "Emerson",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "donato-7489",
+      "name": "Donato",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aldo-duscher-3954",
+      "name": "Aldo Duscher",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergio-gonzalez-7500",
+      "name": "Sergio González",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-manuel-2759",
+      "name": "José Manuel",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "MD"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fran-7498",
+      "name": "Fran",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "ME"
+      ],
+      "number": 10,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-amavisca-7496",
+      "name": "José Amavisca",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "djalminha-2960",
+      "name": "Djalminha",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-carlos-valeron-7501",
+      "name": "Juan Carlos Valerón",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "victor-sanchez-7502",
+      "name": "Víctor Sánchez",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "PD"
+      ],
+      "number": 18,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "changui-7503",
+      "name": "Changui",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roy-makaay-3994",
+      "name": "Roy Makaay",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-tristan-7504",
+      "name": "Diego Tristán",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "walter-pandiani-7691",
+      "name": "Walter Pandiani",
+      "club": "DEP",
+      "season": 2002,
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

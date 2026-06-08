@@ -1,0 +1,533 @@
+{
+  "club": "CHE",
+  "season": 2021,
+  "name": "Chelsea",
+  "squad": [
+    {
+      "playerId": "edouard-mendy-442531",
+      "name": "Edouard Mendy",
+      "club": "CHE",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 6.63,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "kepa-arrizabalaga-192279",
+      "name": "Kepa Arrizabalaga",
+      "club": "CHE",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jamal-blackman-128898",
+      "name": "Jamal Blackman",
+      "club": "CHE",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nathan-baxter-342050",
+      "name": "Nathan Baxter",
+      "club": "CHE",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "willy-caballero-19948",
+      "name": "Willy Caballero",
+      "club": "CHE",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "karlo-ziger-526258",
+      "name": "Karlo Ziger",
+      "club": "CHE",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kurt-zouma-157509",
+      "name": "Kurt Zouma",
+      "club": "CHE",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andreas-christensen-196948",
+      "name": "Andreas Christensen",
+      "club": "CHE",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-rudiger-86202",
+      "name": "Antonio Rüdiger",
+      "club": "CHE",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fikayo-tomori-303254",
+      "name": "Fikayo Tomori",
+      "club": "CHE",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cesar-azpilicueta-57500",
+      "name": "César Azpilicueta",
+      "club": "CHE",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcos-alonso-112515",
+      "name": "Marcos Alonso",
+      "club": "CHE",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thiago-silva-29241",
+      "name": "Thiago Silva",
+      "club": "CHE",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€3.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ben-chilwell-316125",
+      "name": "Ben Chilwell",
+      "club": "CHE",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emerson-181778",
+      "name": "Emerson",
+      "club": "CHE",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 33,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tino-livramento-503981",
+      "name": "Tino Livramento",
+      "club": "CHE",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 57,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "n-golo-kante-225083",
+      "name": "N'Golo Kanté",
+      "club": "CHE",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€55.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ethan-ampadu-392771",
+      "name": "Ethan Ampadu",
+      "club": "CHE",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mateo-kovacic-51471",
+      "name": "Mateo Kovacic",
+      "club": "CHE",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ross-barkley-131978",
+      "name": "Ross Barkley",
+      "club": "CHE",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruben-loftus-cheek-202886",
+      "name": "Ruben Loftus-Cheek",
+      "club": "CHE",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "conor-gallagher-488362",
+      "name": "Conor Gallagher",
+      "club": "CHE",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lewis-bate-587003",
+      "name": "Lewis Bate",
+      "club": "CHE",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 54,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mason-mount-346483",
+      "name": "Mason Mount",
+      "club": "CHE",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€75.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tino-anjorin-433181",
+      "name": "Tino Anjorin",
+      "club": "CHE",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 55,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.30m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "izzy-brown-245805",
+      "name": "Izzy Brown",
+      "club": "CHE",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 26,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.60m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "charly-musonda-jr-177862",
+      "name": "Charly Musonda Jr.",
+      "club": "CHE",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 27,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-pulisic-315779",
+      "name": "Christian Pulisic",
+      "club": "CHE",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hakim-ziyech-217111",
+      "name": "Hakim Ziyech",
+      "club": "CHE",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€38.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kai-havertz-309400",
+      "name": "Kai Havertz",
+      "club": "CHE",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tammy-abraham-331726",
+      "name": "Tammy Abraham",
+      "club": "CHE",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€38.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michy-batshuayi-179184",
+      "name": "Michy Batshuayi",
+      "club": "CHE",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "olivier-giroud-82442",
+      "name": "Olivier Giroud",
+      "club": "CHE",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    }
+  ]
+}

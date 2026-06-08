@@ -1,0 +1,673 @@
+{
+  "club": "ARS",
+  "season": 2012,
+  "name": "Arsenal",
+  "squad": [
+    {
+      "playerId": "wojciech-szczesny-44058",
+      "name": "Wojciech Szczesny",
+      "club": "ARS",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vito-mannone-33781",
+      "name": "Vito Mannone",
+      "club": "ARS",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manuel-almunia-16621",
+      "name": "Manuel Almunia",
+      "club": "ARS",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emiliano-martinez-111873",
+      "name": "Emiliano Martínez",
+      "club": "ARS",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-vermaelen-15904",
+      "name": "Thomas Vermaelen",
+      "club": "ARS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€18.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "laurent-koscielny-76277",
+      "name": "Laurent Koscielny",
+      "club": "ARS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "per-mertesacker-6710",
+      "name": "Per Mertesacker",
+      "club": "ARS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "johan-djourou-34561",
+      "name": "Johan Djourou",
+      "club": "ARS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastien-squillaci-5293",
+      "name": "Sébastien Squillaci",
+      "club": "ARS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ignasi-miquel-70245",
+      "name": "Ignasi Miquel",
+      "club": "ARS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 65,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniel-boateng-122696",
+      "name": "Daniel Boateng",
+      "club": "ARS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 64,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andre-santos-54275",
+      "name": "André Santos",
+      "club": "ARS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kieran-gibbs-44792",
+      "name": "Kieran Gibbs",
+      "club": "ARS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 28,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "armand-traore-33783",
+      "name": "Armand Traoré",
+      "club": "ARS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jernade-meade-126195",
+      "name": "Jernade Meade",
+      "club": "ARS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bacary-sagna-26764",
+      "name": "Bacary Sagna",
+      "club": "ARS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€19.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carl-jenkinson-126321",
+      "name": "Carl Jenkinson",
+      "club": "ARS",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 25,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-song-27394",
+      "name": "Alex Song",
+      "club": "ARS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€28.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francis-coquelin-74869",
+      "name": "Francis Coquelin",
+      "club": "ARS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emmanuel-frimpong-93056",
+      "name": "Emmanuel Frimpong",
+      "club": "ARS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jack-wilshere-74223",
+      "name": "Jack Wilshere",
+      "club": "ARS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mikel-arteta-7451",
+      "name": "Mikel Arteta",
+      "club": "ARS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€14.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aaron-ramsey-50057",
+      "name": "Aaron Ramsey",
+      "club": "ARS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€11.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "abou-diaby-26763",
+      "name": "Abou Diaby",
+      "club": "ARS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "henri-lansbury-44794",
+      "name": "Henri Lansbury",
+      "club": "ARS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 46,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "craig-eastmond-67426",
+      "name": "Craig Eastmond",
+      "club": "ARS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oguzhan-ozyakup-77966",
+      "name": "Oğuzhan Özyakup",
+      "club": "ARS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€175k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "samir-nasri-18935",
+      "name": "Samir Nasri",
+      "club": "ARS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€25.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tomas-rosicky-132",
+      "name": "Tomas Rosicky",
+      "club": "ARS",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gervinho-33481",
+      "name": "Gervinho",
+      "club": "ARS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 27,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrey-arshavin-15378",
+      "name": "Andrey Arshavin",
+      "club": "ARS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sanchez-watt-67430",
+      "name": "Sanchez Watt",
+      "club": "ARS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 32,
+      "force": 66,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "theo-walcott-33713",
+      "name": "Theo Walcott",
+      "club": "ARS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€19.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yossi-benayoun-7858",
+      "name": "Yossi Benayoun",
+      "club": "ARS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 34,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ryo-miyaichi-129688",
+      "name": "Ryo Miyaichi",
+      "club": "ARS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 30,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gilles-sunu-54933",
+      "name": "Gilles Sunu",
+      "club": "ARS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 36,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robin-van-persie-4380",
+      "name": "Robin van Persie",
+      "club": "ARS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€47.50m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicklas-bendtner-34557",
+      "name": "Nicklas Bendtner",
+      "club": "ARS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 52,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marouane-chamakh-19085",
+      "name": "Marouane Chamakh",
+      "club": "ARS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "chu-young-park-30982",
+      "name": "Chu-young Park",
+      "club": "ARS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thierry-henry-3207",
+      "name": "Thierry Henry",
+      "club": "ARS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 41,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "chuks-aneke-122694",
+      "name": "Chuks Aneke",
+      "club": "ARS",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 42,
+      "force": 64,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    }
+  ]
+}

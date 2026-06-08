@@ -1,0 +1,487 @@
+{
+  "club": "BAR",
+  "season": 2003,
+  "name": "Barcelona",
+  "squad": [
+    {
+      "playerId": "roberto-bonano-7587",
+      "name": "Roberto Bonano",
+      "club": "BAR",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-enke-2995",
+      "name": "Robert Enke",
+      "club": "BAR",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "victor-valdes-7589",
+      "name": "Víctor Valdés",
+      "club": "BAR",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrik-andersson-191",
+      "name": "Patrik Andersson",
+      "club": "BAR",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frank-de-boer-3518",
+      "name": "Frank de Boer",
+      "club": "BAR",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carles-puyol-7594",
+      "name": "Carles Puyol",
+      "club": "BAR",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "philippe-christanval-6741",
+      "name": "Philippe Christanval",
+      "club": "BAR",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oleguer-7916",
+      "name": "Oleguer",
+      "club": "BAR",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dani-tortolero-7596",
+      "name": "Dani Tortolero",
+      "club": "BAR",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-pablo-sorin-7925",
+      "name": "Juan Pablo Sorín",
+      "club": "BAR",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlos-pena-8746",
+      "name": "Carlos Peña",
+      "club": "BAR",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 29,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-navarro-7593",
+      "name": "Fernando Navarro",
+      "club": "BAR",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 35,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nano-7901",
+      "name": "Nano",
+      "club": "BAR",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 38,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-reiziger-4375",
+      "name": "Michael Reiziger",
+      "club": "BAR",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oscar-lopez-7921",
+      "name": "Óscar López",
+      "club": "BAR",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 40,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "phillip-cocu-5198",
+      "name": "Phillip Cocu",
+      "club": "BAR",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gabri-7598",
+      "name": "Gabri",
+      "club": "BAR",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thiago-motta-7602",
+      "name": "Thiago Motta",
+      "club": "BAR",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "xavi-7607",
+      "name": "Xavi",
+      "club": "BAR",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gerard-lopez-7599",
+      "name": "Gerard López",
+      "club": "BAR",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabio-rochemback-7606",
+      "name": "Fábio Rochemback",
+      "club": "BAR",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andres-iniesta-7600",
+      "name": "Andrés Iniesta",
+      "club": "BAR",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-sanchez-58147",
+      "name": "David Sánchez",
+      "club": "BAR",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gaizka-mendieta-7603",
+      "name": "Gaizka Mendieta",
+      "club": "BAR",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 17,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luis-enrique-7601",
+      "name": "Luis Enrique",
+      "club": "BAR",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-roman-riquelme-3854",
+      "name": "Juan Román Riquelme",
+      "club": "BAR",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "geovanni-7609",
+      "name": "Geovanni",
+      "club": "BAR",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marc-overmars-3513",
+      "name": "Marc Overmars",
+      "club": "BAR",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javier-saviola-7611",
+      "name": "Javier Saviola",
+      "club": "BAR",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrick-kluivert-4385",
+      "name": "Patrick Kluivert",
+      "club": "BAR",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dani-garcia-7608",
+      "name": "Dani García",
+      "club": "BAR",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergio-garcia-7922",
+      "name": "Sergio García",
+      "club": "BAR",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

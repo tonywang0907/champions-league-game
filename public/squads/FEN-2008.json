@@ -1,0 +1,516 @@
+{
+  "club": "FEN",
+  "season": 2008,
+  "name": "Fenerbahçe",
+  "squad": [
+    {
+      "playerId": "volkan-demirel-7079",
+      "name": "Volkan Demirel",
+      "club": "FEN",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "serdar-kulbilge-7311",
+      "name": "Serdar Kulbilge",
+      "club": "FEN",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "volkan-babacan-52261",
+      "name": "Volkan Babacan",
+      "club": "FEN",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 88,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "necati-y-lmaz-51944",
+      "name": "Necati Yılmaz",
+      "club": "FEN",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 90,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mert-gunok-51894",
+      "name": "Mert Günok",
+      "club": "FEN",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 89,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-lugano-13829",
+      "name": "Diego Lugano",
+      "club": "FEN",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "edu-dracena-15419",
+      "name": "Edú Dracena",
+      "club": "FEN",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 36,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "onder-turac-13492",
+      "name": "Önder Turacı",
+      "club": "FEN",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "deniz-bar-s-755",
+      "name": "Deniz Barış",
+      "club": "FEN",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yasin-cakmak-37943",
+      "name": "Yasin Çakmak",
+      "club": "FEN",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "can-arat-7445",
+      "name": "Can Arat",
+      "club": "FEN",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ugur-kuru-144447",
+      "name": "Uğur Kuru",
+      "club": "FEN",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 85,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roberto-carlos-7518",
+      "name": "Roberto Carlos",
+      "club": "FEN",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wederson-21480",
+      "name": "Wederson",
+      "club": "FEN",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 6,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ibrahim-yay-51941",
+      "name": "İbrahim Yay",
+      "club": "FEN",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 86,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gokhan-gonul-33793",
+      "name": "Gökhan Gönül",
+      "club": "FEN",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 77,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€2.40m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stephen-appiah-5975",
+      "name": "Stephen Appiah",
+      "club": "FEN",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mehmet-aurelio-7421",
+      "name": "Mehmet Aurélio",
+      "club": "FEN",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€7.30m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "claudio-maldonado-20385",
+      "name": "Claudio Maldonado",
+      "club": "FEN",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "selcuk-sahin-7025",
+      "name": "Selçuk Şahin",
+      "club": "FEN",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.10m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ali-bilgin-1841",
+      "name": "Ali Bilgin",
+      "club": "FEN",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kemal-aslan-7033",
+      "name": "Kemal Aslan",
+      "club": "FEN",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ugur-boral-7346",
+      "name": "Uğur Boral",
+      "club": "FEN",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 25,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.20m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gurhan-gursoy-6953",
+      "name": "Gürhan Gürsoy",
+      "club": "FEN",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 32,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alex-18537",
+      "name": "Alex",
+      "club": "FEN",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tumer-metin-6879",
+      "name": "Tümer Metin",
+      "club": "FEN",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "guven-guneri-52268",
+      "name": "Güven Güneri",
+      "club": "FEN",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 87,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mateja-kezman-4358",
+      "name": "Mateja Kežman",
+      "club": "FEN",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "deivid-6800",
+      "name": "Deivid",
+      "club": "FEN",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 99,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€4.70m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "semih-senturk-7043",
+      "name": "Semih Şentürk",
+      "club": "FEN",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "colin-kaz-m-richards-36802",
+      "name": "Colin Kazım-Richards",
+      "club": "FEN",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€2.20m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ilhan-parlak-37091",
+      "name": "İlhan Parlak",
+      "club": "FEN",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    }
+  ]
+}

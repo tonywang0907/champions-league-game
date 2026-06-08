@@ -1,0 +1,396 @@
+{
+  "club": "MCI",
+  "season": 2026,
+  "name": "Man City",
+  "squad": [
+    {
+      "playerId": "rodri-231866",
+      "name": "Rodri",
+      "club": "MCI",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 90,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "e-haaland-239085",
+      "name": "E. Haaland",
+      "club": "MCI",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 90,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "g-donnarumma-230621",
+      "name": "G. Donnarumma",
+      "club": "MCI",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 89,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "t-reijnders-240638",
+      "name": "T. Reijnders",
+      "club": "MCI",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 86,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "ruben-dias-239818",
+      "name": "Rúben Dias",
+      "club": "MCI",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 86,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "p-foden-237692",
+      "name": "P. Foden",
+      "club": "MCI",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "PD",
+        "MEI",
+        "PE",
+        "MD"
+      ],
+      "number": 47,
+      "force": 85,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "bernardo-silva-218667",
+      "name": "Bernardo Silva",
+      "club": "MCI",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI",
+        "MD"
+      ],
+      "number": 20,
+      "force": 84,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "j-gvardiol-251517",
+      "name": "J. Gvardiol",
+      "club": "MCI",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LE",
+        "ZAG",
+        "ME"
+      ],
+      "number": 24,
+      "force": 84,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "o-marmoush-256675",
+      "name": "O. Marmoush",
+      "club": "MCI",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA",
+        "MEI",
+        "PE"
+      ],
+      "number": 7,
+      "force": 84,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-kovacic-207410",
+      "name": "M. Kovačić",
+      "club": "MCI",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "n-ake-208920",
+      "name": "N. Aké",
+      "club": "MCI",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG",
+        "LE",
+        "ME"
+      ],
+      "number": 6,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "j-stones-203574",
+      "name": "J. Stones",
+      "club": "MCI",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG",
+        "LD"
+      ],
+      "number": 5,
+      "force": 82,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "savinho-270409",
+      "name": "Savinho",
+      "club": "MCI",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "PD",
+        "PE",
+        "MD"
+      ],
+      "number": 26,
+      "force": 82,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "r-ait-nouri-242641",
+      "name": "R. Aït-Nouri",
+      "club": "MCI",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LE",
+        "ME"
+      ],
+      "number": 21,
+      "force": 81,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "r-cherki-251570",
+      "name": "R. Cherki",
+      "club": "MCI",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "PD",
+        "MD",
+        "MEI"
+      ],
+      "number": 10,
+      "force": 81,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "j-doku-246420",
+      "name": "J. Doku",
+      "club": "MCI",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "PE",
+        "PD",
+        "ME"
+      ],
+      "number": 11,
+      "force": 80,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "matheus-nunes-253124",
+      "name": "Matheus Nunes",
+      "club": "MCI",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LD",
+        "MEI",
+        "MD"
+      ],
+      "number": 27,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "nico-gonzalez-255069",
+      "name": "Nico González",
+      "club": "MCI",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "s-ortega-200159",
+      "name": "S. Ortega",
+      "club": "MCI",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 18,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "r-lewis-271574",
+      "name": "R. Lewis",
+      "club": "MCI",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LD",
+        "LE",
+        "MEI"
+      ],
+      "number": 82,
+      "force": 77,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "a-khusanov-277031",
+      "name": "A. Khusanov",
+      "club": "MCI",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 45,
+      "force": 77,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "j-trafford-263063",
+      "name": "J. Trafford",
+      "club": "MCI",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 76,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "k-phillips-224081",
+      "name": "K. Phillips",
+      "club": "MCI",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 44,
+      "force": 74,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "n-o-reilly-277427",
+      "name": "N. O'Reilly",
+      "club": "MCI",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LE",
+        "MEI"
+      ],
+      "number": 33,
+      "force": 73,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "o-bobb-277295",
+      "name": "O. Bobb",
+      "club": "MCI",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "PD",
+        "PE",
+        "MD"
+      ],
+      "number": 52,
+      "force": 72,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-bettinelli-204246",
+      "name": "M. Bettinelli",
+      "club": "MCI",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "ratingSource": "fifa26"
+    }
+  ]
+}

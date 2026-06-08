@@ -1,0 +1,517 @@
+{
+  "club": "SR10",
+  "season": 2021,
+  "name": "Stade Rennais",
+  "squad": [
+    {
+      "playerId": "edouard-mendy-442531",
+      "name": "Edouard Mendy",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "alfred-gomis-163568",
+      "name": "Alfred Gomis",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "romain-salin-23974",
+      "name": "Romain Salin",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "pepe-bonet-685086",
+      "name": "Pépé Bonet",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "nayef-aguerd-361914",
+      "name": "Nayef Aguerd",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 64,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "daniele-rugani-162959",
+      "name": "Daniele Rugani",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 82,
+      "legend": false,
+      "rawRating": 80,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gerzino-nyamsi-378953",
+      "name": "Gerzino Nyamsi",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "lilian-brassier-485960",
+      "name": "Lilian Brassier",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "damien-da-silva-57370",
+      "name": "Damien Da Silva",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 74,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "warmed-omari-711996",
+      "name": "Warmed Omari",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "faitout-maouassa-357072",
+      "name": "Faitout Maouassa",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 73,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "adrien-truffert-654539",
+      "name": "Adrien Truffert",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 31,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dalbert-312862",
+      "name": "Dalbert",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "hamari-traore-297070",
+      "name": "Hamari Traoré",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sacha-boey-475413",
+      "name": "Sacha Boey",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "steven-nzonzi-73734",
+      "name": "Steven Nzonzi",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 79,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jonas-martin-127142",
+      "name": "Jonas Martin",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "lesley-ugochukwu-711999",
+      "name": "Lesley Ugochukwu",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "eduardo-camavinga-640428",
+      "name": "Eduardo Camavinga",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "benjamin-bourigeaud-266359",
+      "name": "Benjamin Bourigeaud",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "flavien-tait-202278",
+      "name": "Flavien Tait",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "clement-grenier-72479",
+      "name": "Clément Grenier",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "james-lea-siliki-346291",
+      "name": "James Léa Siliki",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 68,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "andy-diouf-711976",
+      "name": "Andy Diouf",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "brandon-soppy-546880",
+      "name": "Brandon Soppy",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "MD"
+      ],
+      "number": 34,
+      "force": 64,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "raphinha-411295",
+      "name": "Raphinha",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 26,
+      "force": 84,
+      "legend": false,
+      "rawRating": 81,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jeremy-doku-486049",
+      "name": "Jérémy Doku",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 18,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "yann-gboho-463613",
+      "name": "Yann Gboho",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 19,
+      "force": 64,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "romain-del-castillo-353399",
+      "name": "Romain Del Castillo",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 68,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "serhou-guirassy-270541",
+      "name": "Serhou Guirassy",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "adrien-hunou-203507",
+      "name": "Adrien Hunou",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 72,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "m-baye-niang-157501",
+      "name": "M'Baye Niang",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 76,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "georginio-rutter-538977",
+      "name": "Georginio Rutter",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "matthis-abline-659543",
+      "name": "Matthis Abline",
+      "club": "SR10",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

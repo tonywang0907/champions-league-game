@@ -1,0 +1,518 @@
+{
+  "club": "LEV",
+  "season": 2005,
+  "name": "Bayer Leverkusen",
+  "squad": [
+    {
+      "playerId": "hans-jorg-butt-294",
+      "name": "Hans Jörg Butt",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rene-adler-1784",
+      "name": "René Adler",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tom-starke-80",
+      "name": "Tom Starke",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 20,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jens-nowotny-82",
+      "name": "Jens Nowotny",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-1599",
+      "name": "Juan",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roque-junior-5807",
+      "name": "Roque Júnior",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "teddy-lucic-3734",
+      "name": "Teddy Lucic",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jan-ingwer-callsen-bracker-3851",
+      "name": "Jan-Ingwer Callsen-Bracker",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-hubener-3858",
+      "name": "Thomas Hübener",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 44,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marius-schultens-32164",
+      "name": "Marius Schultens",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 31,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-placente-76",
+      "name": "Diego Placente",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 35,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "clemens-fritz-1277",
+      "name": "Clemens Fritz",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hanno-balitsch-823",
+      "name": "Hanno Balitsch",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carsten-ramelow-86",
+      "name": "Carsten Ramelow",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jermaine-jones-1321",
+      "name": "Jermaine Jones",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "radoslaw-kaluzny-1274",
+      "name": "Radoslaw Kaluzny",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gonzalo-castro-28947",
+      "name": "Gonzalo Castro",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-freier-627",
+      "name": "Paul Freier",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "MD"
+      ],
+      "number": 10,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bernd-schneider-90",
+      "name": "Bernd Schneider",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "MD"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jacek-krzynowek-765",
+      "name": "Jacek Krzynowek",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "ME"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marko-babic-62",
+      "name": "Marko Babic",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "ME"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-bierofka-543",
+      "name": "Daniel Bierofka",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "ME"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sascha-dum-20551",
+      "name": "Sascha Dum",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "ME"
+      ],
+      "number": 26,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robson-ponte-85",
+      "name": "Robson Ponté",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.80m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sezer-ozturk-8689",
+      "name": "Sezer Öztürk",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "domenico-cozza-1916",
+      "name": "Domenico Cozza",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andriy-voronin-1075",
+      "name": "Andriy Voronin",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dimitar-berbatov-65",
+      "name": "Dimitar Berbatov",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "franca-1515",
+      "name": "França",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "landon-donovan-68",
+      "name": "Landon Donovan",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kenan-sahin-8690",
+      "name": "Kenan Sahin",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€125k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "timo-rottger-19040",
+      "name": "Timo Röttger",
+      "club": "LEV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 40,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

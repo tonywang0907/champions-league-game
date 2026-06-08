@@ -1,0 +1,579 @@
+{
+  "club": "LIV",
+  "season": 2021,
+  "name": "Liverpool",
+  "squad": [
+    {
+      "playerId": "alisson-105470",
+      "name": "Alisson",
+      "club": "LIV",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€60.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "caoimhin-kelleher-340918",
+      "name": "Caoimhín Kelleher",
+      "club": "LIV",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 62,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrian-san-miguel-71271",
+      "name": "Adrián San Miguel",
+      "club": "LIV",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "harvey-davies-706815",
+      "name": "Harvey Davies",
+      "club": "LIV",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 53,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jakub-ojrzynski-540630",
+      "name": "Jakub Ojrzynski",
+      "club": "LIV",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 75,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "liam-hughes-494284",
+      "name": "Liam Hughes",
+      "club": "LIV",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 98,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joe-gomez-256178",
+      "name": "Joe Gomez",
+      "club": "LIV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ozan-kabak-361260",
+      "name": "Ozan Kabak",
+      "club": "LIV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joel-matip-82105",
+      "name": "Joël Matip",
+      "club": "LIV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nat-phillips-371814",
+      "name": "Nat Phillips",
+      "club": "LIV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 47,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rhys-williams-503679",
+      "name": "Rhys Williams",
+      "club": "LIV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 46,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ben-davies-257097",
+      "name": "Ben Davies",
+      "club": "LIV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sepp-van-den-berg-541231",
+      "name": "Sepp van den Berg",
+      "club": "LIV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 72,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "billy-koumetio-696324",
+      "name": "Billy Koumetio",
+      "club": "LIV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 89,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrew-robertson-234803",
+      "name": "Andrew Robertson",
+      "club": "LIV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 26,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€65.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "konstantinos-tsimikas-338070",
+      "name": "Konstantinos Tsimikas",
+      "club": "LIV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "neco-williams-503680",
+      "name": "Neco Williams",
+      "club": "LIV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 76,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "trent-alexander-arnold-314353",
+      "name": "Trent Alexander-Arnold",
+      "club": "LIV",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 66,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€75.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jordan-henderson-61651",
+      "name": "Jordan Henderson",
+      "club": "LIV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "naby-keita-302215",
+      "name": "Naby Keïta",
+      "club": "LIV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "georginio-wijnaldum-49499",
+      "name": "Georginio Wijnaldum",
+      "club": "LIV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thiago-alcantara-60444",
+      "name": "Thiago Alcántara",
+      "club": "LIV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "curtis-jones-433188",
+      "name": "Curtis Jones",
+      "club": "LIV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "james-milner-3333",
+      "name": "James Milner",
+      "club": "LIV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leighton-clarkson-470606",
+      "name": "Leighton Clarkson",
+      "club": "LIV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 65,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jake-cain-565420",
+      "name": "Jake Cain",
+      "club": "LIV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 64,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "harvey-elliott-565822",
+      "name": "Harvey Elliott",
+      "club": "LIV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 67,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "xherdan-shaqiri-86792",
+      "name": "Xherdan Shaqiri",
+      "club": "LIV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ben-woodburn-344015",
+      "name": "Ben Woodburn",
+      "club": "LIV",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 58,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sadio-mane-200512",
+      "name": "Sadio Mané",
+      "club": "LIV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 93,
+      "legend": true,
+      "marketValue": "€85.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diogo-jota-340950",
+      "name": "Diogo Jota",
+      "club": "LIV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mohamed-salah-148455",
+      "name": "Mohamed Salah",
+      "club": "LIV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€100.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "harry-wilson-279455",
+      "name": "Harry Wilson",
+      "club": "LIV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 59,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sheyi-ojo-236510",
+      "name": "Sheyi Ojo",
+      "club": "LIV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 34,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-firmino-131789",
+      "name": "Roberto Firmino",
+      "club": "LIV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "divock-origi-148368",
+      "name": "Divock Origi",
+      "club": "LIV",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    }
+  ]
+}

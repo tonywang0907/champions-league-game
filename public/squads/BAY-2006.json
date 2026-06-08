@@ -1,0 +1,455 @@
+{
+  "club": "BAY",
+  "season": 2006,
+  "name": "Bayern Munich",
+  "squad": [
+    {
+      "playerId": "oliver-kahn-206",
+      "name": "Oliver Kahn",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-rensing-2421",
+      "name": "Michael Rensing",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jan-schlosser-2482",
+      "name": "Jan Schlösser",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bernd-dreher-196",
+      "name": "Bernd Dreher",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 29,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€25k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lucio-77",
+      "name": "Lúcio",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€21.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martin-demichelis-2963",
+      "name": "Martín Demichelis",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "valerien-ismael-3574",
+      "name": "Valérien Ismaël",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jan-mauersberger-16721",
+      "name": "Jan Mauersberger",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bixente-lizarazu-210",
+      "name": "Bixente Lizarazu",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 69,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "willy-sagnol-213",
+      "name": "Willy Sagnol",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€13.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "philipp-lahm-2219",
+      "name": "Philipp Lahm",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andreas-gorlitz-1742",
+      "name": "Andreas Görlitz",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "owen-hargreaves-201",
+      "name": "Owen Hargreaves",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jens-jeremies-204",
+      "name": "Jens Jeremies",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andreas-ottl-14856",
+      "name": "Andreas Ottl",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thorsten-fink-199",
+      "name": "Thorsten Fink",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-ballack-63",
+      "name": "Michael Ballack",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bastian-schweinsteiger-2514",
+      "name": "Bastian Schweinsteiger",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "julio-dos-santos-28944",
+      "name": "Julio dos Santos",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hasan-salihamidzic-214",
+      "name": "Hasan Salihamidzic",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "MD"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sebastian-deisler-337",
+      "name": "Sebastian Deisler",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "MD"
+      ],
+      "number": 26,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ze-roberto-89",
+      "name": "Zé Roberto",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ali-karimi-15412",
+      "name": "Ali Karimi",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mehmet-scholl-217",
+      "name": "Mehmet Scholl",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roy-makaay-3994",
+      "name": "Roy Makaay",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claudio-pizarro-532",
+      "name": "Claudio Pizarro",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paolo-guerrero-2989",
+      "name": "Paolo Guerrero",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roque-santa-cruz-215",
+      "name": "Roque Santa Cruz",
+      "club": "BAY",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

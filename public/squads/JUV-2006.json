@@ -1,0 +1,576 @@
+{
+  "club": "JUV",
+  "season": 2006,
+  "name": "Juventus",
+  "squad": [
+    {
+      "playerId": "gianluigi-buffon-5023",
+      "name": "Gianluigi Buffon",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-abbiati-3507",
+      "name": "Christian Abbiati",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-chimenti-5745",
+      "name": "Antonio Chimenti",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "landry-bonnefoi-19119",
+      "name": "Landry Bonnefoi",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alan-zattin-104749",
+      "name": "Alan Zattin",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 42,
+      "force": 71,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claudio-scarzanella-83385",
+      "name": "Claudio Scarzanella",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 43,
+      "force": 71,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrea-pozzato-138824",
+      "name": "Andrea Pozzato",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 52,
+      "force": 71,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabio-cannavaro-5775",
+      "name": "Fabio Cannavaro",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giorgio-chiellini-29260",
+      "name": "Giorgio Chiellini",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jonathan-zebina-5942",
+      "name": "Jonathan Zebina",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lilian-thuram-3521",
+      "name": "Lilian Thuram",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "igor-tudor-5752",
+      "name": "Igor Tudor",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-kovac-75",
+      "name": "Robert Kovac",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gladstone-20386",
+      "name": "Gladstone",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "federico-balzaretti-21876",
+      "name": "Federico Balzaretti",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gianluca-pessotto-5751",
+      "name": "Gianluca Pessotto",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 7,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "domenico-criscito-44136",
+      "name": "Domenico Criscito",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 73,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gianluca-zambrotta-5757",
+      "name": "Gianluca Zambrotta",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€26.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-birindelli-5753",
+      "name": "Alessandro Birindelli",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrick-vieira-3183",
+      "name": "Patrick Vieira",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emerson-70",
+      "name": "Emerson",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€26.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giuliano-giannichedda-5844",
+      "name": "Giuliano Giannichedda",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessio-tacchinardi-5748",
+      "name": "Alessio Tacchinardi",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "manuele-blasi-6090",
+      "name": "Manuele Blasi",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ruben-olivera-5768",
+      "name": "Rubén Olivera",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claudio-marchisio-44716",
+      "name": "Claudio Marchisio",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 60,
+      "force": 74,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mauro-camoranesi-5762",
+      "name": "Mauro Camoranesi",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "MD"
+      ],
+      "number": 16,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pavel-nedved-3603",
+      "name": "Pavel Nedved",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "adrian-mutu-5879",
+      "name": "Adrian Mutu",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "PE"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-del-piero-4289",
+      "name": "Alessandro Del Piero",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "samon-reider-rodriguez-138827",
+      "name": "Samon Reider Rodríguez",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 50,
+      "force": 75,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-trezeguet-4146",
+      "name": "David Trezeguet",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zlatan-ibrahimovic-3455",
+      "name": "Zlatan Ibrahimović",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabrizio-miccoli-6097",
+      "name": "Fabrizio Miccoli",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 13,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€7.75m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcelo-zalayeta-5767",
+      "name": "Marcelo Zalayeta",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michele-paolucci-41311",
+      "name": "Michele Paolucci",
+      "club": "JUV",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 44,
+      "force": 75,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

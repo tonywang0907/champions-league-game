@@ -1,0 +1,423 @@
+{
+  "club": "RMA",
+  "season": 2008,
+  "name": "Real Madrid",
+  "squad": [
+    {
+      "playerId": "iker-casillas-3979",
+      "name": "Iker Casillas",
+      "club": "RMA",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€28.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jerzy-dudek-3209",
+      "name": "Jerzy Dudek",
+      "club": "RMA",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jordi-codina-35462",
+      "name": "Jordi Codina",
+      "club": "RMA",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergio-ramos-25557",
+      "name": "Sergio Ramos",
+      "club": "RMA",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€30.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pepe-14132",
+      "name": "Pepe",
+      "club": "RMA",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabio-cannavaro-5775",
+      "name": "Fabio Cannavaro",
+      "club": "RMA",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gabriel-heinze-5555",
+      "name": "Gabriel Heinze",
+      "club": "RMA",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christoph-metzelder-123",
+      "name": "Christoph Metzelder",
+      "club": "RMA",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcelo-44501",
+      "name": "Marcelo",
+      "club": "RMA",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "miguel-torres-45305",
+      "name": "Miguel Torres",
+      "club": "RMA",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michel-salgado-7515",
+      "name": "Míchel Salgado",
+      "club": "RMA",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mahamadou-diarra-5352",
+      "name": "Mahamadou Diarra",
+      "club": "RMA",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fernando-gago-38954",
+      "name": "Fernando Gago",
+      "club": "RMA",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "guti-7530",
+      "name": "Guti",
+      "club": "RMA",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruben-de-la-red-35522",
+      "name": "Rubén de la Red",
+      "club": "RMA",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "royston-drenthe-35631",
+      "name": "Royston Drenthe",
+      "club": "RMA",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wesley-sneijder-4673",
+      "name": "Wesley Sneijder",
+      "club": "RMA",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€24.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julio-baptista-15952",
+      "name": "Júlio Baptista",
+      "club": "RMA",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robinho-15511",
+      "name": "Robinho",
+      "club": "RMA",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arjen-robben-4360",
+      "name": "Arjen Robben",
+      "club": "RMA",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€24.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javier-balboa-35640",
+      "name": "Javier Balboa",
+      "club": "RMA",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 24,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.60m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raul-7349",
+      "name": "Raúl",
+      "club": "RMA",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€26.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javier-saviola-7611",
+      "name": "Javier Saviola",
+      "club": "RMA",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruud-van-nistelrooy-3407",
+      "name": "Ruud van Nistelrooy",
+      "club": "RMA",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gonzalo-higuain-39153",
+      "name": "Gonzalo Higuaín",
+      "club": "RMA",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roberto-soldado-34870",
+      "name": "Roberto Soldado",
+      "club": "RMA",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    }
+  ]
+}

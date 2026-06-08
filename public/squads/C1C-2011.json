@@ -1,0 +1,622 @@
+{
+  "club": "C1C",
+  "season": 2011,
+  "name": "CFR 1907 Cluj",
+  "squad": [
+    {
+      "playerId": "nuno-claro-14344",
+      "name": "Nuno Claro",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "mihai-minca-35431",
+      "name": "Mihai Mincă",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "eduard-stancioiu-48659",
+      "name": "Eduard Stăncioiu",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 44,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "boris-peskovic-27269",
+      "name": "Boris Peskovic",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "calin-tiut-161038",
+      "name": "Calin Tiut",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "remo-amadio-42836",
+      "name": "Remo Amadio",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 60,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "cadu-14274",
+      "name": "Cadú",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vasile-maftei-34505",
+      "name": "Vasile Maftei",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "felice-piccolo-28029",
+      "name": "Felice Piccolo",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 64,
+      "legend": false,
+      "rawRating": 53,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ionut-rada-34506",
+      "name": "Ionut Rada",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 74,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "hugo-alcantara-17362",
+      "name": "Hugo Alcântara",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nuno-diogo-22551",
+      "name": "Nuno Diogo",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 55,
+      "force": 76,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "paul-mocan-186030",
+      "name": "Paul Mocan",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "edimar-74314",
+      "name": "Edimar",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "leo-veloso-64360",
+      "name": "Léo Veloso",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "cristian-panin-43350",
+      "name": "Cristian Panin",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 4,
+      "force": 65,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "anthony-da-silva-18878",
+      "name": "Anthony da Silva",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gabriel-muresan-46602",
+      "name": "Gabriel Mureșan",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dani-soares-34706",
+      "name": "Dani Soares",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "tomas-costa-55164",
+      "name": "Tomás Costa",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "emil-dica-34509",
+      "name": "Emil Dica",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dominique-kivuvu-41300",
+      "name": "Dominique Kivuvu",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "emmanuel-culio-30846",
+      "name": "Emmanuel Culio",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 67,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "bakary-bouba-sare-45465",
+      "name": "Bakary Bouba Saré",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "sixto-peralta-55962",
+      "name": "Sixto Peralta",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "emmanuel-kone-39190",
+      "name": "Emmanuel Koné",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "viorel-nicoara-157022",
+      "name": "Viorel Nicoara",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "roberto-de-zerbi-23194",
+      "name": "Roberto De Zerbi",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "rafael-bastos-30946",
+      "name": "Rafael Bastos",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sergiu-negrut-161022",
+      "name": "Sergiu Negruț",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ciprian-deac-43300",
+      "name": "Ciprian Deac",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 31,
+      "force": 82,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "lacina-traore-69006",
+      "name": "Lacina Traoré",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "pantelis-kapetanos-15432",
+      "name": "Pantelis Kapetanos",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "yssouf-kone-37765",
+      "name": "Yssouf Koné",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 80,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "sasa-bjelanovic-22187",
+      "name": "Sasa Bjelanovic",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 68,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ioan-hora-54528",
+      "name": "Ioan Hora",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 63,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "cristian-bud-104211",
+      "name": "Cristian Bud",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 85,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ferdinando-sforzini-33349",
+      "name": "Ferdinando Sforzini",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 69,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "paul-batin-121151",
+      "name": "Paul Batin",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "anselmo-ramon-118007",
+      "name": "Anselmo Ramon",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 40,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "sergiu-bus-123671",
+      "name": "Sergiu Buș",
+      "club": "C1C",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

@@ -1,0 +1,597 @@
+{
+  "club": "BAS",
+  "season": 2018,
+  "name": "Basel",
+  "squad": [
+    {
+      "playerId": "tomas-vaclik-64000",
+      "name": "Tomáš Vaclík",
+      "club": "BAS",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mirko-salvi-147027",
+      "name": "Mirko Salvi",
+      "club": "BAS",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€650k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "signori-antonio-147029",
+      "name": "Signori Antonio",
+      "club": "BAS",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gion-chande-290013",
+      "name": "Gion Chande",
+      "club": "BAS",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 51,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "germano-vailati-20104",
+      "name": "Germano Vailati",
+      "club": "BAS",
+      "season": 2018,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 18,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manuel-akanji-284730",
+      "name": "Manuel Akanji",
+      "club": "BAS",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leo-lacroix-149652",
+      "name": "Léo Lacroix",
+      "club": "BAS",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pedro-pacheco-290508",
+      "name": "Pedro Pacheco",
+      "club": "BAS",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 56,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yves-kaiser-294595",
+      "name": "Yves Kaiser",
+      "club": "BAS",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 43,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 52,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raoul-petretta-243878",
+      "name": "Raoul Petretta",
+      "club": "BAS",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 28,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dominik-schmid-359409",
+      "name": "Dominik Schmid",
+      "club": "BAS",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michael-lang-51346",
+      "name": "Michael Lang",
+      "club": "BAS",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 5,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€5.75m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "omar-gaber-144340",
+      "name": "Omar Gaber",
+      "club": "BAS",
+      "season": 2018,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eder-balanta-265127",
+      "name": "Éder Balanta",
+      "club": "BAS",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "taulant-xhaka-113125",
+      "name": "Taulant Xhaka",
+      "club": "BAS",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabian-frei-52595",
+      "name": "Fabian Frei",
+      "club": "BAS",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€2.25m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "geoffroy-serey-die-77708",
+      "name": "Geoffroy Serey Dié",
+      "club": "BAS",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luca-zuffi-59246",
+      "name": "Luca Zuffi",
+      "club": "BAS",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alexander-fransson-238056",
+      "name": "Alexander Fransson",
+      "club": "BAS",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robin-adamczyk-243869",
+      "name": "Robin Adamczyk",
+      "club": "BAS",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 52,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yannick-marchand-346882",
+      "name": "Yannick Marchand",
+      "club": "BAS",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 97,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "davide-calla-4774",
+      "name": "Davide Callà",
+      "club": "BAS",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 39,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "martin-liechti-290021",
+      "name": "Martin Liechti",
+      "club": "BAS",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 23,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "samuele-campo-183446",
+      "name": "Samuele Campo",
+      "club": "BAS",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 54,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matias-delgado-8886",
+      "name": "Matías Delgado",
+      "club": "BAS",
+      "season": 2018,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kevin-bua-252080",
+      "name": "Kevin Bua",
+      "club": "BAS",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 33,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "valentin-stocker-45178",
+      "name": "Valentin Stocker",
+      "club": "BAS",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dereck-kutesa-237669",
+      "name": "Dereck Kutesa",
+      "club": "BAS",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 28,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "noah-okafor-346890",
+      "name": "Noah Okafor",
+      "club": "BAS",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 55,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "renato-steffen-194638",
+      "name": "Renato Steffen",
+      "club": "BAS",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mohamed-elyounoussi-186644",
+      "name": "Mohamed Elyounoussi",
+      "club": "BAS",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dimitri-oberlin-212718",
+      "name": "Dimitri Oberlin",
+      "club": "BAS",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ricky-van-wolfswinkel-41355",
+      "name": "Ricky van Wolfswinkel",
+      "club": "BAS",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€3.25m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "albian-ajeti-195906",
+      "name": "Albian Ajeti",
+      "club": "BAS",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€3.25m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cedric-itten-243856",
+      "name": "Cedric Itten",
+      "club": "BAS",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "neftali-manzambi-211453",
+      "name": "Neftali Manzambi",
+      "club": "BAS",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "afimico-pululu-410649",
+      "name": "Afimico Pululu",
+      "club": "BAS",
+      "season": 2018,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    }
+  ]
+}

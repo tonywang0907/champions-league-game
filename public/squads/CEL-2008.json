@@ -1,0 +1,659 @@
+{
+  "club": "CEL",
+  "season": 2008,
+  "name": "Celtic",
+  "squad": [
+    {
+      "playerId": "artur-boruc-15220",
+      "name": "Artur Boruc",
+      "club": "CEL",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mark-brown-14690",
+      "name": "Mark Brown",
+      "club": "CEL",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 21,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michael-mcgovern-29391",
+      "name": "Michael McGovern",
+      "club": "CEL",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 47,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stephen-mcmanus-21334",
+      "name": "Stephen McManus",
+      "club": "CEL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 44,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jiri-jarosik-15581",
+      "name": "Jiri Jarosik",
+      "club": "CEL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.25m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gary-caldwell-3791",
+      "name": "Gary Caldwell",
+      "club": "CEL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adam-virgo-33061",
+      "name": "Adam Virgo",
+      "club": "CEL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "john-kennedy-9510",
+      "name": "John Kennedy",
+      "club": "CEL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 41,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "steven-pressley-12604",
+      "name": "Steven Pressley",
+      "club": "CEL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bobo-balde-9488",
+      "name": "Bobo Baldé",
+      "club": "CEL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€850k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "darren-o-dea-37430",
+      "name": "Darren O'Dea",
+      "club": "CEL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 48,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "scott-cuthbert-21330",
+      "name": "Scott Cuthbert",
+      "club": "CEL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 49,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€125k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lee-naylor-4238",
+      "name": "Lee Naylor",
+      "club": "CEL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andreas-hinkel-599",
+      "name": "Andreas Hinkel",
+      "club": "CEL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mark-wilson-12570",
+      "name": "Mark Wilson",
+      "club": "CEL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jean-joel-perrier-doumbe-5423",
+      "name": "Jean-Joël Perrier-Doumbé",
+      "club": "CEL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paul-caddis-60908",
+      "name": "Paul Caddis",
+      "club": "CEL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 52,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "massimo-donati-5870",
+      "name": "Massimo Donati",
+      "club": "CEL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "evander-sno-34382",
+      "name": "Evander Sno",
+      "club": "CEL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "scott-brown-12688",
+      "name": "Scott Brown",
+      "club": "CEL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€6.60m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paul-hartley-12591",
+      "name": "Paul Hartley",
+      "club": "CEL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paul-mcgowan-43734",
+      "name": "Paul McGowan",
+      "club": "CEL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 55,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jim-o-brien-48477",
+      "name": "Jim O'Brien",
+      "club": "CEL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simon-ferry-42609",
+      "name": "Simon Ferry",
+      "club": "CEL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 53,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "elmar-bjarnason-29390",
+      "name": "Elmar Bjarnason",
+      "club": "CEL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "barry-robson-12804",
+      "name": "Barry Robson",
+      "club": "CEL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michael-mcglinchey-37426",
+      "name": "Michael McGlinchey",
+      "club": "CEL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 42,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicky-riley-142122",
+      "name": "Nicky Riley",
+      "club": "CEL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 51,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ryan-conroy-60912",
+      "name": "Ryan Conroy",
+      "club": "CEL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 54,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "shunsuke-nakamura-6069",
+      "name": "Shunsuke Nakamura",
+      "club": "CEL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "koki-mizuno-49349",
+      "name": "Koki Mizuno",
+      "club": "CEL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "georgios-samaras-6855",
+      "name": "Georgios Samaras",
+      "club": "CEL",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aiden-mcgeady-21333",
+      "name": "Aiden McGeady",
+      "club": "CEL",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 46,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jan-vennegoor-of-hesselink-4362",
+      "name": "Jan Vennegoor of Hesselink",
+      "club": "CEL",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kenny-miller-4750",
+      "name": "Kenny Miller",
+      "club": "CEL",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€4.75m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maciej-zurawski-14922",
+      "name": "Maciej Zurawski",
+      "club": "CEL",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "derek-riordan-12702",
+      "name": "Derek Riordan",
+      "club": "CEL",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "scott-mcdonald-13799",
+      "name": "Scott McDonald",
+      "club": "CEL",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "chris-killen-37766",
+      "name": "Chris Killen",
+      "club": "CEL",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ben-hutchinson-38072",
+      "name": "Ben Hutchinson",
+      "club": "CEL",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cillian-sheridan-14641",
+      "name": "Cillian Sheridan",
+      "club": "CEL",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 62,
+      "legend": false,
+      "rawRating": 41,
+      "ratingSource": "fifa"
+    }
+  ]
+}

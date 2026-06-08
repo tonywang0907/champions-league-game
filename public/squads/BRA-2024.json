@@ -1,0 +1,547 @@
+{
+  "club": "BRA",
+  "season": 2024,
+  "name": "Braga",
+  "squad": [
+    {
+      "playerId": "franco-israel-492319",
+      "name": "Franco Israel",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "diego-callai-848875",
+      "name": "Diego Callai",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "GOL"
+      ],
+      "number": 41,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "antonio-adan-44062",
+      "name": "Antonio Adán",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "diogo-pinto-670711",
+      "name": "Diogo Pinto",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "GOL"
+      ],
+      "number": 51,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "francisco-silva-741492",
+      "name": "Francisco Silva",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "GOL"
+      ],
+      "number": 99,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "goncalo-inacio-549006",
+      "name": "Gonçalo Inácio",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ousmane-diomande-974982",
+      "name": "Ousmane Diomande",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 73,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "eduardo-quaresma-504073",
+      "name": "Eduardo Quaresma",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 72,
+      "force": 68,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sebastian-coates-102427",
+      "name": "Sebastián Coates",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "rafael-pontelo-974506",
+      "name": "Rafael Pontelo",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 45,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "joao-muniz-984439",
+      "name": "João Muniz",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 43,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "chico-lamba-744186",
+      "name": "Chico Lamba",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 73,
+      "force": 64,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "luis-neto-56036",
+      "name": "Luís Neto",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nuno-santos-290391",
+      "name": "Nuno Santos",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 82,
+      "legend": false,
+      "rawRating": 80,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "matheus-reis-379249",
+      "name": "Matheus Reis",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "LE"
+      ],
+      "number": 2,
+      "force": 79,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ricardo-esgaio-139395",
+      "name": "Ricardo Esgaio",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "LD"
+      ],
+      "number": 47,
+      "force": 72,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "diogo-travassos-478317",
+      "name": "Diogo Travassos",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "LD"
+      ],
+      "number": 97,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dario-essugo-670717",
+      "name": "Dário Essugo",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "hidemasa-morita-524315",
+      "name": "Hidemasa Morita",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 77,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "daniel-braganca-461943",
+      "name": "Daniel Bragança",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 67,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mateus-fernandes-880245",
+      "name": "Mateus Fernandes",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "MEI"
+      ],
+      "number": 82,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "koba-koindredi-569375",
+      "name": "Koba Koindredi",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "MEI"
+      ],
+      "number": 80,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "miguel-menino-808574",
+      "name": "Miguel Menino",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "MEI"
+      ],
+      "number": 93,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "francisco-trincao-412669",
+      "name": "Francisco Trincão",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "pedro-goncalves-426620",
+      "name": "Pedro Gonçalves",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "PE"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jovane-cabral-448466",
+      "name": "Jovane Cabral",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "PE"
+      ],
+      "number": 77,
+      "force": 71,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "afonso-moreira-952282",
+      "name": "Afonso Moreira",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "PE"
+      ],
+      "number": 90,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marcus-edwards-314367",
+      "name": "Marcus Edwards",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 84,
+      "legend": false,
+      "rawRating": 81,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "geny-catamo-701979",
+      "name": "Geny Catamo",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "rafael-camacho-400831",
+      "name": "Rafael Camacho",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "PD"
+      ],
+      "number": 83,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "geovany-quenda-1138758",
+      "name": "Geovany Quenda",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "PD"
+      ],
+      "number": 57,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mamede-506150",
+      "name": "Mamede",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "PD"
+      ],
+      "number": 88,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "viktor-gyokeres-325443",
+      "name": "Viktor Gyökeres",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "paulinho-211072",
+      "name": "Paulinho",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "rodrigo-ribeiro-726701",
+      "name": "Rodrigo Ribeiro",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "CA"
+      ],
+      "number": 91,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "rafael-nel-1057523",
+      "name": "Rafael Nel",
+      "club": "BRA",
+      "season": 2024,
+      "positions": [
+        "CA"
+      ],
+      "number": 86,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

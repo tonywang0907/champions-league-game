@@ -1,0 +1,532 @@
+{
+  "club": "ZAL1",
+  "season": 2011,
+  "name": "Zalaegerszegi TE",
+  "squad": [
+    {
+      "playerId": "geza-vlaszak-22710",
+      "name": "Géza Vlaszák",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "krisztian-pogacsics-43354",
+      "name": "Krisztián Pogacsics",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "gabor-sipos-95290",
+      "name": "Gábor Sipos",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "aleksandar-novakovic-179305",
+      "name": "Aleksandar Novakovic",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "adam-szabo-160219",
+      "name": "Ádám Szabó",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "djordje-kamber-17197",
+      "name": "Djordje Kamber",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "rawRating": 52,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "matej-miljatovic-37479",
+      "name": "Matej Miljatovic",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "milan-bogunovic-24663",
+      "name": "Milan Bogunovic",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "robert-varga-69107",
+      "name": "Róbert Varga",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gergo-kovacs-95288",
+      "name": "Gergő Kovács",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "balazs-nanasi-108071",
+      "name": "Balázs Nánási",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "adrian-kocsis-129904",
+      "name": "Adrián Kocsis",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stefan-cebara-161607",
+      "name": "Stefan Cebara",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gergely-kocsardi-43326",
+      "name": "Gergely Kocsárdi",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tamas-turcsik-152668",
+      "name": "Tamás Turcsik",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gabor-simonfalvi-74395",
+      "name": "Gábor Simonfalvi",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 29,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "peter-mate-74392",
+      "name": "Péter Máté",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "tamas-szalai-110753",
+      "name": "Tamás Szalai",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 79,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "zsolt-barna-127868",
+      "name": "Zsolt Barna",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "marko-milosavljevic-177506",
+      "name": "Marko Milosavljevic",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "andras-horvath-43748",
+      "name": "András Horváth",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "gellert-ivancsics-55050",
+      "name": "Gellért Ivancsics",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mark-petnehazi-95292",
+      "name": "Márk Petneházi",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "gyula-illes-103359",
+      "name": "Gyula Illés",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "leon-panikvar-28409",
+      "name": "Leon Panikvar",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ahmet-delic-41605",
+      "name": "Ahmet Delic",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ivan-delic-37285",
+      "name": "Ivan Delic",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jozsef-magasfoldi-35582",
+      "name": "József Magasföldi",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 28,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "adam-vittman-152670",
+      "name": "Ádám Vittman",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 26,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "artjoms-rudnevs-103547",
+      "name": "Artjoms Rudnevs",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 75,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "darko-pavicevic-61304",
+      "name": "Darko Pavicevic",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 5,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "daniils-turkovs-85505",
+      "name": "Daniils Turkovs",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "zsolt-balazs-74384",
+      "name": "Zsolt Balázs",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "prince-rajcomar-18013",
+      "name": "Prince Rajcomar",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "attila-simon-57210",
+      "name": "Attila Simon",
+      "club": "ZAL1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

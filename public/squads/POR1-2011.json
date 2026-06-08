@@ -1,0 +1,487 @@
+{
+  "club": "POR1",
+  "season": 2011,
+  "name": "Portadown",
+  "squad": [
+    {
+      "playerId": "neill-armstrong-117521",
+      "name": "Neill Armstrong",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "david-miskelly-117530",
+      "name": "David Miskelly",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "aaron-hogg-120318",
+      "name": "Aaron Hogg",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "matthew-paget-148556",
+      "name": "Matthew Paget",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "henry-mcstay-25381",
+      "name": "Henry McStay",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "garry-breen-61620",
+      "name": "Garry Breen",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 70,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "darren-kelly-43704",
+      "name": "Darren Kelly",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "peter-wright-117539",
+      "name": "Peter Wright",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "brian-gartland-176851",
+      "name": "Brian Gartland",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "keith-o-hara-117532",
+      "name": "Keith O'Hara",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 80,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ross-redman-117534",
+      "name": "Ross Redman",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "chris-coleman-117523",
+      "name": "Chris Coleman",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gareth-porter-117533",
+      "name": "Gareth Porter",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "chris-ramsey-130151",
+      "name": "Chris Ramsey",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 82,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "shane-mckinney-186141",
+      "name": "Shane McKinney",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "wesley-boyle-107186",
+      "name": "Wesley Boyle",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ally-teggart-117547",
+      "name": "Ally Teggart",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "matty-brown-146882",
+      "name": "Matty Brown",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "philip-craig-165826",
+      "name": "Philip Craig",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sean-mackle-54263",
+      "name": "Sean Mackle",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "neil-mccafferty-12139",
+      "name": "Neil McCafferty",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "alan-cawley-24582",
+      "name": "Alan Cawley",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 68,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "richard-clarke-40965",
+      "name": "Richard Clarke",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "chris-curran-73485",
+      "name": "Chris Curran",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "shane-mccabe-84865",
+      "name": "Shane McCabe",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 67,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "david-mccullough-117528",
+      "name": "David McCullough",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "tim-mouncey-117531",
+      "name": "Tim Mouncey",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "matthew-tipton-105258",
+      "name": "Matthew Tipton",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 66,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "kevin-braniff-13555",
+      "name": "Kevin Braniff",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jordan-baker-117522",
+      "name": "Jordan Baker",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "aaron-haire-117525",
+      "name": "Aaron Haire",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "richard-lecky-117526",
+      "name": "Richard Lecky",
+      "club": "POR1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

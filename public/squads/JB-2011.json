@@ -1,0 +1,517 @@
+{
+  "club": "JB",
+  "season": 2011,
+  "name": "Jagiellonia Bialystok",
+  "squad": [
+    {
+      "playerId": "grzegorz-sandomierski-55263",
+      "name": "Grzegorz Sandomierski",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 64,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "jakub-slowik-154530",
+      "name": "Jakub Slowik",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "tomasz-ptak-175262",
+      "name": "Tomasz Ptak",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 29,
+      "force": 74,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "thiago-cionek-79510",
+      "name": "Thiago Cionek",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 63,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andrius-skerla-12641",
+      "name": "Andrius Skerla",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tadas-kijanskas-42642",
+      "name": "Tadas Kijanskas",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "igor-lewczuk-63265",
+      "name": "Igor Lewczuk",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 63,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "robert-arzumanyan-44084",
+      "name": "Robert Arzumanyan",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 66,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mido-134864",
+      "name": "Mido",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mariusz-gogol-108954",
+      "name": "Mariusz Gogol",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 62,
+      "legend": false,
+      "rawRating": 52,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "adam-radecki-181133",
+      "name": "Adam Radecki",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "lukasz-boguslawski-157871",
+      "name": "Lukasz Boguslawski",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "luka-pejovic-49056",
+      "name": "Luka Pejovic",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alexis-norambuena-69686",
+      "name": "Alexis Norambuena",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ermin-seratlic-170341",
+      "name": "Ermin Seratlic",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 31,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "krzysztof-hus-113646",
+      "name": "Krzysztof Hus",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "rawRating": 52,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "rafal-grzyb-54648",
+      "name": "Rafal Grzyb",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mladen-kascelan-2138",
+      "name": "Mladen Kascelan",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "marcin-burkhardt-24500",
+      "name": "Marcin Burkhardt",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "hermes-32267",
+      "name": "Hermes",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 66,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jaroslaw-lato-27174",
+      "name": "Jaroslaw Lato",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 13,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "michal-stec-135796",
+      "name": "Michal Stec",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "franck-essomba-88813",
+      "name": "Franck Essomba",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "bart-omiej-paw-owski-153667",
+      "name": "Bartłomiej Pawłowski",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 62,
+      "legend": false,
+      "rawRating": 47,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "kamil-grosicki-37920",
+      "name": "Kamil Grosicki",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 65,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "tomasz-kupisz-45185",
+      "name": "Tomasz Kupisz",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 8,
+      "force": 68,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "maciej-makuszewski-153033",
+      "name": "Maciej Makuszewski",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 20,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "tomasz-frankowski-14911",
+      "name": "Tomasz Frankowski",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 79,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vuk-sotirovic-33206",
+      "name": "Vuk Sotirovic",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 99,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "bartlomiej-grzelak-32155",
+      "name": "Bartlomiej Grzelak",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "maycon-calijuri-85524",
+      "name": "Maycon Calijuri",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "przemyslaw-trytko-43441",
+      "name": "Przemyslaw Trytko",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ndabenkulu-ncube-119078",
+      "name": "Ndabenkulu Ncube",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jan-pawlowski-133306",
+      "name": "Jan Pawlowski",
+      "club": "JB",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 16,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

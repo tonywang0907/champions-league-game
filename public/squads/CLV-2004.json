@@ -1,0 +1,487 @@
+{
+  "club": "CLV",
+  "season": 2004,
+  "name": "Celta Vigo",
+  "squad": [
+    {
+      "playerId": "jose-juan-figueras-15499",
+      "name": "José Juan Figueras",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dani-gimenez-71801",
+      "name": "Dani Giménez",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pablo-cavallero-7536",
+      "name": "Pablo Cavallero",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-manuel-pinto-7537",
+      "name": "José Manuel Pinto",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-velasco-7546",
+      "name": "Juan Velasco",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-caceres-7540",
+      "name": "Fernando Cáceres",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eduardo-berizzo-7539",
+      "name": "Eduardo Berizzo",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pablo-contreras-14520",
+      "name": "Pablo Contreras",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sebastian-mendez-7543",
+      "name": "Sebastián Méndez",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergio-fernandez-7544",
+      "name": "Sergio Fernández",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "iago-bouzon-14535",
+      "name": "Iago Bouzón",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 31,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "israel-delgado-29093",
+      "name": "Israel Delgado",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "LE"
+      ],
+      "number": 36,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sylvinho-3359",
+      "name": "Sylvinho",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "manolo-sanchez-57907",
+      "name": "Manolo Sánchez",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juanfran-7542",
+      "name": "Juanfran",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "angel-lopez-15500",
+      "name": "Ángel López",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "LD"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vagner-7557",
+      "name": "Vágner",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-ignacio-7554",
+      "name": "José Ignacio",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "peter-luccin-7555",
+      "name": "Peter Luccin",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "borja-oubina-15715",
+      "name": "Borja Oubiña",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jonathan-aspas-14534",
+      "name": "Jonathan Aspas",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "everton-giovanella-7551",
+      "name": "Everton Giovanella",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sasa-ilic-10298",
+      "name": "Sasa Ilic",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleksandr-mostovoy-7556",
+      "name": "Aleksandr Mostovoy",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jesuli-7560",
+      "name": "Jesuli",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jandro-castro-7553",
+      "name": "Jandro Castro",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gustavo-lopez-7552",
+      "name": "Gustavo López",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edu-7550",
+      "name": "Edú",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 74,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nacho-franco-15713",
+      "name": "Nacho Franco",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 73,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "savo-milosevic-7896",
+      "name": "Savo Milosevic",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mauricio-pinilla-6160",
+      "name": "Mauricio Pinilla",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 74,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "catanha-7559",
+      "name": "Catanha",
+      "club": "CLV",
+      "season": 2004,
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 74,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "club": "SB3",
+  "season": 2011,
+  "name": "Siroki Brijeg",
+  "squad": [
+    {
+      "playerId": "dejan-bandovic-28382",
+      "name": "Dejan Bandovic",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "boris-bacak-46199",
+      "name": "Boris Bacak",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "nikola-maric-38498",
+      "name": "Nikola Maric",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 81,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "josip-barisic-28383",
+      "name": "Josip Barisic",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "josip-cutuk-25746",
+      "name": "Josip Cutuk",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "renato-34778",
+      "name": "Renato",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "josip-topic-28476",
+      "name": "Josip Topic",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "toni-markic-108581",
+      "name": "Toni Markic",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ivica-dzidic-38490",
+      "name": "Ivica Dzidic",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "slavko-brekalo-109684",
+      "name": "Slavko Brekalo",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mateo-bertosa-50156",
+      "name": "Mateo Bertosa",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vlado-hrkac-46222",
+      "name": "Vlado Hrkac",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 25,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "diogo-104021",
+      "name": "Diogo",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mario-ljubic-117661",
+      "name": "Mario Ljubic",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dino-coric-138187",
+      "name": "Dino Coric",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marciano-39949",
+      "name": "Marciano",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "danijel-kozul-45019",
+      "name": "Danijel Kozul",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ante-serdarusic-28617",
+      "name": "Ante Serdarusic",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "wagner-lago-28663",
+      "name": "Wagner Lago",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "dalibor-silic-28470",
+      "name": "Dalibor Silic",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jure-ivankovic-28411",
+      "name": "Jure Ivankovic",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ivor-weitzer-50695",
+      "name": "Ivor Weitzer",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mario-kvesic-166173",
+      "name": "Mario Kvesic",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "goran-zakaric-153078",
+      "name": "Goran Zakaric",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jure-glavina-124217",
+      "name": "Jure Glavina",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "rawRating": 51,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "juan-manuel-varea-53526",
+      "name": "Juan Manuel Varea",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mateo-roskam-46790",
+      "name": "Mateo Roskam",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "hrvoje-misic-47444",
+      "name": "Hrvoje Misic",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "bosko-peraica-20420",
+      "name": "Bosko Peraica",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ante-pinjuh-112531",
+      "name": "Ante Pinjuh",
+      "club": "SB3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "club": "TOT",
+  "season": 2023,
+  "name": "Tottenham",
+  "squad": [
+    {
+      "playerId": "hugo-lloris-17965",
+      "name": "Hugo Lloris",
+      "club": "TOT",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fraser-forster-52570",
+      "name": "Fraser Forster",
+      "club": "TOT",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 20,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alfie-whiteman-282823",
+      "name": "Alfie Whiteman",
+      "club": "TOT",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 41,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "brandon-austin-428016",
+      "name": "Brandon Austin",
+      "club": "TOT",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eric-dier-175722",
+      "name": "Eric Dier",
+      "club": "TOT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "davinson-sanchez-341429",
+      "name": "Davinson Sánchez",
+      "club": "TOT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ben-davies-192765",
+      "name": "Ben Davies",
+      "club": "TOT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "clement-lenglet-182904",
+      "name": "Clément Lenglet",
+      "club": "TOT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "japhet-tanganga-346478",
+      "name": "Japhet Tanganga",
+      "club": "TOT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ryan-sessegnon-392775",
+      "name": "Ryan Sessegnon",
+      "club": "TOT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "djed-spence-483348",
+      "name": "Djed Spence",
+      "club": "TOT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pedro-porro-553875",
+      "name": "Pedro Porro",
+      "club": "TOT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emerson-royal-476344",
+      "name": "Emerson Royal",
+      "club": "TOT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matt-doherty-171679",
+      "name": "Matt Doherty",
+      "club": "TOT",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pierre-emile-h-jbjerg-167799",
+      "name": "Pierre-Emile Højbjerg",
+      "club": "TOT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rodrigo-bentancur-354362",
+      "name": "Rodrigo Bentancur",
+      "club": "TOT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yves-bissouma-410425",
+      "name": "Yves Bissouma",
+      "club": "TOT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oliver-skipp-406638",
+      "name": "Oliver Skipp",
+      "club": "TOT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "harvey-white-581598",
+      "name": "Harvey White",
+      "club": "TOT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matthew-craig-633659",
+      "name": "Matthew Craig",
+      "club": "TOT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "george-abbott-907215",
+      "name": "George Abbott",
+      "club": "TOT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pape-matar-sarr-568693",
+      "name": "Pape Matar Sarr",
+      "club": "TOT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alfie-devine-728734",
+      "name": "Alfie Devine",
+      "club": "TOT",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "heung-min-son-91845",
+      "name": "Heung-min Son",
+      "club": "TOT",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 7.16,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "arnaut-danjuma-355861",
+      "name": "Arnaut Danjuma",
+      "club": "TOT",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 16,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bryan-gil-537382",
+      "name": "Bryan Gil",
+      "club": "TOT",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 26,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivan-perisic-42460",
+      "name": "Ivan Perišić",
+      "club": "TOT",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 14,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yago-santiago-706947",
+      "name": "Yago Santiago",
+      "club": "TOT",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 28,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "harry-kane-132098",
+      "name": "Harry Kane",
+      "club": "TOT",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€90.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "richarlison-378710",
+      "name": "Richarlison",
+      "club": "TOT",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€48.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    }
+  ]
+}

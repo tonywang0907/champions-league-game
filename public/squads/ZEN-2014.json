@@ -1,0 +1,695 @@
+{
+  "club": "ZEN",
+  "season": 2014,
+  "name": "Zenit",
+  "squad": [
+    {
+      "playerId": "yuriy-lodygin-126360",
+      "name": "Yuriy Lodygin",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vyacheslav-malafeev-15368",
+      "name": "Vyacheslav Malafeev",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "egor-baburin-146918",
+      "name": "Egor Baburin",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 71,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandr-vasyutin-215213",
+      "name": "Aleksandr Vasyutin",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 55,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maksim-rudakov-235347",
+      "name": "Maksim Rudakov",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€25k",
+      "rawRating": 52,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mikhail-mzhelskiy-262723",
+      "name": "Mikhail Mzhelskiy",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€25k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicolas-lombaerts-20587",
+      "name": "Nicolas Lombaerts",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tomas-hubocan-63252",
+      "name": "Tomas Hubocan",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luis-neto-56036",
+      "name": "Luís Neto",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandar-lukovic-19712",
+      "name": "Aleksandar Lukovic",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dzhamaldin-khodzhaniyazov-262718",
+      "name": "Dzhamaldin Khodzhaniyazov",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stepan-rebenko-170606",
+      "name": "Stepan Rebenko",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 53,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ilya-zuev-181190",
+      "name": "Ilya Zuev",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maksim-karpov-279152",
+      "name": "Maksim Karpov",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€25k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "domenico-criscito-44136",
+      "name": "Domenico Criscito",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 4,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristian-ansaldi-55854",
+      "name": "Cristian Ansaldi",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "milan-rodic-68978",
+      "name": "Milan Rodic",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "igor-smolnikov-46635",
+      "name": "Igor Smolnikov",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandr-anyukov-17749",
+      "name": "Aleksandr Anyukov",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kirill-kostin-166735",
+      "name": "Kirill Kostin",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "axel-witsel-35047",
+      "name": "Axel Witsel",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "anatoliy-tymoshchuk-14944",
+      "name": "Anatoliy Tymoshchuk",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 44,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vyacheslav-zinkov-176623",
+      "name": "Vyacheslav Zinkov",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€25k",
+      "rawRating": 54,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "viktor-fayzulin-40254",
+      "name": "Viktor Fayzulin",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandr-ryazantsev-7252",
+      "name": "Aleksandr Ryazantsev",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roman-shirokov-48550",
+      "name": "Roman Shirokov",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "konstantin-zyryanov-15117",
+      "name": "Konstantin Zyryanov",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pavel-mogilevets-176618",
+      "name": "Pavel Mogilevets",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "danny-14119",
+      "name": "Danny",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oleg-shatov-59187",
+      "name": "Oleg Shatov",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "artem-simonyan-235349",
+      "name": "Artem Simonyan",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€25k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrey-arshavin-15378",
+      "name": "Andrey Arshavin",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivan-solovyov-144702",
+      "name": "Ivan Solovyov",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 99,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "danila-yashchuk-214273",
+      "name": "Danila Yashchuk",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 34,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pavel-kireenko-217026",
+      "name": "Pavel Kireenko",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 35,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€25k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vladimir-bystrov-15647",
+      "name": "Vladimir Bystrov",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 36,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hulk-80562",
+      "name": "Hulk",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€48.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "salomon-rondon-80197",
+      "name": "Salomón Rondón",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandr-kerzhakov-15381",
+      "name": "Aleksandr Kerzhakov",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandr-bukharov-45491",
+      "name": "Aleksandr Bukharov",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 40,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luka-djordjevic-188338",
+      "name": "Luka Djordjevic",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 77,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksey-gasilin-235341",
+      "name": "Aleksey Gasilin",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 42,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€125k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pavel-dolgov-262713",
+      "name": "Pavel Dolgov",
+      "club": "ZEN",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 43,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€25k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

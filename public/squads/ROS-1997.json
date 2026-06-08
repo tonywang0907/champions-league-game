@@ -1,0 +1,487 @@
+{
+  "club": "ROS",
+  "season": 1997,
+  "name": "Rosenborg",
+  "squad": [
+    {
+      "playerId": "thomas-andre-degaard-41826",
+      "name": "Thomas André Ødegaard",
+      "club": "ROS",
+      "season": 1997,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ola-by-rise-102504",
+      "name": "Ola By Rise",
+      "club": "ROS",
+      "season": 1997,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "j-rn-jamtfall-152299",
+      "name": "Jørn Jamtfall",
+      "club": "ROS",
+      "season": 1997,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steinar-s-rlie-212163",
+      "name": "Steinar Sørlie",
+      "club": "ROS",
+      "season": 1997,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bj-rn-otto-bragstad-3834",
+      "name": "Bjørn Otto Bragstad",
+      "club": "ROS",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bj-rn-tore-kvarme-7463",
+      "name": "Bjørn Tore Kvarme",
+      "club": "ROS",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andre-bergdolmo-4312",
+      "name": "André Bergdölmo",
+      "club": "ROS",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "erik-hoftun-12370",
+      "name": "Erik Hoftun",
+      "club": "ROS",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "erland-johnsen-95371",
+      "name": "Erland Johnsen",
+      "club": "ROS",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jon-olav-hjelde-22225",
+      "name": "Jon Olav Hjelde",
+      "club": "ROS",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-steen-27651",
+      "name": "Christian Steen",
+      "club": "ROS",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stale-stensaas-12381",
+      "name": "Ståle Stensaas",
+      "club": "ROS",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kalle-l-ken-102508",
+      "name": "Kalle Løken",
+      "club": "ROS",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kristian-s-rli-26759",
+      "name": "Kristian Sørli",
+      "club": "ROS",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vegard-heggem-3596",
+      "name": "Vegard Heggem",
+      "club": "ROS",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "borge-hernes-172092",
+      "name": "Börge Hernes",
+      "club": "ROS",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tom-kare-staurvik-104875",
+      "name": "Tom Kare Staurvik",
+      "club": "ROS",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bent-skammelsrud-96618",
+      "name": "Bent Skammelsrud",
+      "club": "ROS",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kare-ingebrigtsen-173071",
+      "name": "Kåre Ingebrigtsen",
+      "club": "ROS",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steinar-lein-245933",
+      "name": "Steinar Lein",
+      "club": "ROS",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roar-strand-12383",
+      "name": "Roar Strand",
+      "club": "ROS",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "runar-berg-24072",
+      "name": "Runar Berg",
+      "club": "ROS",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andreas-mayer-4748",
+      "name": "Andreas Mayer",
+      "club": "ROS",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "karl-oskar-fj-rtoft-23623",
+      "name": "Karl Oskar Fjørtoft",
+      "club": "ROS",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fredrik-winsnes-12385",
+      "name": "Fredrik Winsnes",
+      "club": "ROS",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "trond-soltvedt-109482",
+      "name": "Trond Soltvedt",
+      "club": "ROS",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mini-jakobsen-102507",
+      "name": "Mini Jakobsen",
+      "club": "ROS",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steffen-iversen-3478",
+      "name": "Steffen Iversen",
+      "club": "ROS",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sigurd-rushfeldt-2959",
+      "name": "Sigurd Rushfeldt",
+      "club": "ROS",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "harald-brattbakk-12367",
+      "name": "Harald Brattbakk",
+      "club": "ROS",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-boateng-156897",
+      "name": "Robert Boateng",
+      "club": "ROS",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tore-andre-dahlum-133465",
+      "name": "Tore André Dahlum",
+      "club": "ROS",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

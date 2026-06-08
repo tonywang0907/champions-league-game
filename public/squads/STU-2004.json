@@ -1,0 +1,472 @@
+{
+  "club": "STU",
+  "season": 2004,
+  "name": "VfB Stuttgart",
+  "squad": [
+    {
+      "playerId": "adnan-masic-6709",
+      "name": "Adnan Masic",
+      "club": "STU",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "timo-hildebrand-598",
+      "name": "Timo Hildebrand",
+      "club": "STU",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dirk-heinen-440",
+      "name": "Dirk Heinen",
+      "club": "STU",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-benaglio-1667",
+      "name": "Diego Benaglio",
+      "club": "STU",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "timo-wenzel-616",
+      "name": "Timo Wenzel",
+      "club": "STU",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rui-marques-605",
+      "name": "Rui Marques",
+      "club": "STU",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcelo-bordon-586",
+      "name": "Marcelo Bordon",
+      "club": "STU",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-meira-1432",
+      "name": "Fernando Meira",
+      "club": "STU",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steffen-dangelmayr-590",
+      "name": "Steffen Dangelmayr",
+      "club": "STU",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "markus-husterer-2105",
+      "name": "Markus Husterer",
+      "club": "STU",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 35,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "heiko-gerber-596",
+      "name": "Heiko Gerber",
+      "club": "STU",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andreas-hinkel-599",
+      "name": "Andreas Hinkel",
+      "club": "STU",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "boris-zivkovic-94",
+      "name": "Boris Zivkovic",
+      "club": "STU",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "philipp-lahm-2219",
+      "name": "Philipp Lahm",
+      "club": "STU",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "serge-branco-732",
+      "name": "Serge Branco",
+      "club": "STU",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 33,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "silvio-mei-ner-150",
+      "name": "Silvio Meißner",
+      "club": "STU",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jurica-vranjes-92",
+      "name": "Jurica Vranjes",
+      "club": "STU",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zvonimir-soldo-610",
+      "name": "Zvonimir Soldo",
+      "club": "STU",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-mutzel-446",
+      "name": "Michael Mutzel",
+      "club": "STU",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-tiffert-613",
+      "name": "Christian Tiffert",
+      "club": "STU",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emanuel-centurion-6431",
+      "name": "Emanuel Centurión",
+      "club": "STU",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 14,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hakan-yakin-1054",
+      "name": "Hakan Yakin",
+      "club": "STU",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleksandr-hleb-597",
+      "name": "Aleksandr Hleb",
+      "club": "STU",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "horst-heldt-441",
+      "name": "Horst Heldt",
+      "club": "STU",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivan-stoyanov-7325",
+      "name": "Ivan Stoyanov",
+      "club": "STU",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 37,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "imre-szabics-3074",
+      "name": "Imre Szabics",
+      "club": "STU",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-streller-4879",
+      "name": "Marco Streller",
+      "club": "STU",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giannis-amanatidis-583",
+      "name": "Giannis Amanatidis",
+      "club": "STU",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cacau-1426",
+      "name": "Cacau",
+      "club": "STU",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kevin-kuranyi-1331",
+      "name": "Kevin Kuranyi",
+      "club": "STU",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mario-gomez-6288",
+      "name": "Mario Gómez",
+      "club": "STU",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 45,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

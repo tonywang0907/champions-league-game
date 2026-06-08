@@ -1,0 +1,510 @@
+{
+  "club": "RMA",
+  "season": 2012,
+  "name": "Real Madrid",
+  "squad": [
+    {
+      "playerId": "iker-casillas-3979",
+      "name": "Iker Casillas",
+      "club": "RMA",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€35.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-adan-44062",
+      "name": "Antonio Adán",
+      "club": "RMA",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jesus-fernandez-91885",
+      "name": "Jesús Fernández",
+      "club": "RMA",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-pacheco-172015",
+      "name": "Fernando Pacheco",
+      "club": "RMA",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 67,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tomas-mejias-62947",
+      "name": "Tomás Mejías",
+      "club": "RMA",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 52,
+      "force": 65,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-ramos-25557",
+      "name": "Sergio Ramos",
+      "club": "RMA",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€34.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pepe-14132",
+      "name": "Pepe",
+      "club": "RMA",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raul-albiol-15452",
+      "name": "Raúl Albiol",
+      "club": "RMA",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raphael-varane-164770",
+      "name": "Raphaël Varane",
+      "club": "RMA",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ricardo-carvalho-9828",
+      "name": "Ricardo Carvalho",
+      "club": "RMA",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pedro-mendes-72857",
+      "name": "Pedro Mendes",
+      "club": "RMA",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nacho-fernandez-58884",
+      "name": "Nacho Fernández",
+      "club": "RMA",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jorge-casado-161251",
+      "name": "Jorge Casado",
+      "club": "RMA",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 38,
+      "force": 64,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcelo-44501",
+      "name": "Marcelo",
+      "club": "RMA",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabio-coentrao-33648",
+      "name": "Fábio Coentrão",
+      "club": "RMA",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€24.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-arbeloa-28260",
+      "name": "Álvaro Arbeloa",
+      "club": "RMA",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "xabi-alonso-7476",
+      "name": "Xabi Alonso",
+      "club": "RMA",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nuri-sahin-31095",
+      "name": "Nuri Şahin",
+      "club": "RMA",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lassana-diarra-23914",
+      "name": "Lassana Diarra",
+      "club": "RMA",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sami-khedira-29401",
+      "name": "Sami Khedira",
+      "club": "RMA",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "esteban-granero-44065",
+      "name": "Esteban Granero",
+      "club": "RMA",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andy-rodriguez-252686",
+      "name": "Andy Rodríguez",
+      "club": "RMA",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hamit-alt-ntop-1792",
+      "name": "Hamit Altıntop",
+      "club": "RMA",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mesut-ozil-35664",
+      "name": "Mesut Özil",
+      "club": "RMA",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kaka-3366",
+      "name": "Kaká",
+      "club": "RMA",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jese-134936",
+      "name": "Jesé",
+      "club": "RMA",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 28,
+      "force": 66,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "angel-di-maria-45320",
+      "name": "Ángel Di María",
+      "club": "RMA",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jose-callejon-61253",
+      "name": "José Callejón",
+      "club": "RMA",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cristiano-ronaldo-8198",
+      "name": "Cristiano Ronaldo",
+      "club": "RMA",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€90.00m",
+      "rawRating": 92,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gonzalo-higuain-39153",
+      "name": "Gonzalo Higuaín",
+      "club": "RMA",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joselu-81999",
+      "name": "Joselu",
+      "club": "RMA",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alvaro-morata-128223",
+      "name": "Álvaro Morata",
+      "club": "RMA",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 67,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    }
+  ]
+}

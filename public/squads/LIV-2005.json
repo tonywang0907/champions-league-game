@@ -1,0 +1,615 @@
+{
+  "club": "LIV",
+  "season": 2005,
+  "name": "Liverpool",
+  "squad": [
+    {
+      "playerId": "jerzy-dudek-3209",
+      "name": "Jerzy Dudek",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "chris-kirkland-3219",
+      "name": "Chris Kirkland",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "scott-carson-14555",
+      "name": "Scott Carson",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 20,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-harrison-22229",
+      "name": "Paul Harrison",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€125k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrice-luzi-3595",
+      "name": "Patrice Luzi",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 29,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jamie-carragher-3597",
+      "name": "Jamie Carragher",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sami-hyypia-3470",
+      "name": "Sami Hyypiä",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€6.75m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stephane-henchoz-3210",
+      "name": "Stéphane Henchoz",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.25m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "josemi-7776",
+      "name": "Josemi",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.25m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mauricio-pellegrino-7573",
+      "name": "Mauricio Pellegrino",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "djimi-traore-3598",
+      "name": "Djimi Traoré",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zak-whitbread-22230",
+      "name": "Zak Whitbread",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 37,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-arne-riise-3220",
+      "name": "John Arne Riise",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stephen-warnock-3308",
+      "name": "Stephen Warnock",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 28,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steve-finnan-4038",
+      "name": "Steve Finnan",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-raven-27980",
+      "name": "David Raven",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 31,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "xabi-alonso-7476",
+      "name": "Xabi Alonso",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dietmar-hamann-919",
+      "name": "Dietmar Hamann",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "salif-diao-3600",
+      "name": "Salif Diao",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "igor-biscan-3601",
+      "name": "Igor Biscan",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steven-gerrard-3109",
+      "name": "Steven Gerrard",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-welsh-3313",
+      "name": "John Welsh",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "darren-potter-22231",
+      "name": "Darren Potter",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "richie-partridge-3606",
+      "name": "Richie Partridge",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "MD"
+      ],
+      "number": 26,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vladimir-smicer-3217",
+      "name": "Vladimir Smicer",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "harry-kewell-3241",
+      "name": "Harry Kewell",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mark-smyth-28946",
+      "name": "Mark Smyth",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "PE"
+      ],
+      "number": 41,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robbie-foy-28945",
+      "name": "Robbie Foy",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "PE"
+      ],
+      "number": 42,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luis-garcia-7920",
+      "name": "Luis García",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.75m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-nunez-15466",
+      "name": "Antonio Núñez",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "PD"
+      ],
+      "number": 18,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.30m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "florent-sinama-pongolle-4216",
+      "name": "Florent Sinama-Pongolle",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-owen-1397",
+      "name": "Michael Owen",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "djibril-cisse-3966",
+      "name": "Djibril Cissé",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "milan-baros-3216",
+      "name": "Milan Baros",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 5,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€17.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-morientes-7531",
+      "name": "Fernando Morientes",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "peter-crouch-4072",
+      "name": "Peter Crouch",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.85m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "neil-mellor-3605",
+      "name": "Neil Mellor",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "anthony-le-tallec-4217",
+      "name": "Anthony Le Tallec",
+      "club": "LIV",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 13,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

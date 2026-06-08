@@ -1,0 +1,695 @@
+{
+  "club": "ZEN",
+  "season": 2016,
+  "name": "Zenit",
+  "squad": [
+    {
+      "playerId": "yuriy-lodygin-126360",
+      "name": "Yuriy Lodygin",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mikhail-kerzhakov-27706",
+      "name": "Mikhail Kerzhakov",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 41,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maksim-rudakov-235347",
+      "name": "Maksim Rudakov",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 53,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandr-vasyutin-215213",
+      "name": "Aleksandr Vasyutin",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vyacheslav-malafeev-15368",
+      "name": "Vyacheslav Malafeev",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "igor-obukhov-235344",
+      "name": "Igor Obukhov",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ezequiel-garay-35939",
+      "name": "Ezequiel Garay",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolas-lombaerts-20587",
+      "name": "Nicolas Lombaerts",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luis-neto-56036",
+      "name": "Luís Neto",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vukasin-jovanovic-264140",
+      "name": "Vukasin Jovanovic",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ilya-zuev-181190",
+      "name": "Ilya Zuev",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "artem-vyatkin-279052",
+      "name": "Artem Vyatkin",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cristian-ansaldi-55854",
+      "name": "Cristian Ansaldi",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "domenico-criscito-44136",
+      "name": "Domenico Criscito",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 4,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrey-ivanov-217024",
+      "name": "Andrey Ivanov",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "artem-popov-144542",
+      "name": "Artem Popov",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "igor-smolnikov-46635",
+      "name": "Igor Smolnikov",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandr-anyukov-17749",
+      "name": "Aleksandr Anyukov",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dmitriy-bogaev-217016",
+      "name": "Dmitriy Bogaev",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "axel-witsel-35047",
+      "name": "Axel Witsel",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€23.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javi-garcia-36350",
+      "name": "Javi García",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mauricio-53286",
+      "name": "Maurício",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vyacheslav-zinkov-176623",
+      "name": "Vyacheslav Zinkov",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 56,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "konstantin-troyanov-262731",
+      "name": "Konstantin Troyanov",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": 56,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "artur-yusupov-97541",
+      "name": "Artur Yusupov",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandr-ryazantsev-7252",
+      "name": "Aleksandr Ryazantsev",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.80m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "viktor-fayzulin-40254",
+      "name": "Viktor Fayzulin",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksey-evseev-194947",
+      "name": "Aleksey Evseev",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yuriy-bavin-212258",
+      "name": "Yuriy Bavin",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nikita-salamatov-209315",
+      "name": "Nikita Salamatov",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yuriy-zhirkov-16760",
+      "name": "Yuriy Zhirkov",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 81,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "denis-tkachuk-73854",
+      "name": "Denis Tkachuk",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 32,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oleg-shatov-59187",
+      "name": "Oleg Shatov",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "danny-14119",
+      "name": "Danny",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maksim-palienko-271497",
+      "name": "Maksim Palienko",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nikita-andreev-334449",
+      "name": "Nikita Andreev",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "valeri-yaroshenko-280027",
+      "name": "Valeri Yaroshenko",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 37,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€125k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandr-kokorin-89086",
+      "name": "Aleksandr Kokorin",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hulk-80562",
+      "name": "Hulk",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "salomon-rondon-80197",
+      "name": "Salomón Rondón",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 40,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "artem-dzyuba-48067",
+      "name": "Artem Dzyuba",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ramil-sheydayev-263956",
+      "name": "Ramil Sheydayev",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 42,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pavel-dolgov-262713",
+      "name": "Pavel Dolgov",
+      "club": "ZEN",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 43,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    }
+  ]
+}

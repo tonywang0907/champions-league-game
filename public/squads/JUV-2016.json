@@ -1,0 +1,583 @@
+{
+  "club": "JUV",
+  "season": 2016,
+  "name": "Juventus",
+  "squad": [
+    {
+      "playerId": "gianluigi-buffon-5023",
+      "name": "Gianluigi Buffon",
+      "club": "JUV",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emil-audero-256339",
+      "name": "Emil Audero",
+      "club": "JUV",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 38,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rubinho-37598",
+      "name": "Rubinho",
+      "club": "JUV",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 34,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leonardo-bonucci-39983",
+      "name": "Leonardo Bonucci",
+      "club": "JUV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giorgio-chiellini-29260",
+      "name": "Giorgio Chiellini",
+      "club": "JUV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€13.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniele-rugani-162959",
+      "name": "Daniele Rugani",
+      "club": "JUV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "martin-caceres-54935",
+      "name": "Martín Cáceres",
+      "club": "JUV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrea-barzagli-7109",
+      "name": "Andrea Barzagli",
+      "club": "JUV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giulio-parodi-340267",
+      "name": "Giulio Parodi",
+      "club": "JUV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 42,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-sandro-79960",
+      "name": "Alex Sandro",
+      "club": "JUV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€26.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "patrice-evra-5285",
+      "name": "Patrice Evra",
+      "club": "JUV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 33,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mauricio-isla-43722",
+      "name": "Mauricio Isla",
+      "club": "JUV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stephan-lichtsteiner-2865",
+      "name": "Stephan Lichtsteiner",
+      "club": "JUV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-lemina-170934",
+      "name": "Mario Lemina",
+      "club": "JUV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefano-pellini-340066",
+      "name": "Stefano Pellini",
+      "club": "JUV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-pogba-122153",
+      "name": "Paul Pogba",
+      "club": "JUV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€70.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "claudio-marchisio-44716",
+      "name": "Claudio Marchisio",
+      "club": "JUV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sami-khedira-29401",
+      "name": "Sami Khedira",
+      "club": "JUV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roberto-pereyra-112302",
+      "name": "Roberto Pereyra",
+      "club": "JUV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefano-sturaro-167859",
+      "name": "Stefano Sturaro",
+      "club": "JUV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simone-padoin-56703",
+      "name": "Simone Padoin",
+      "club": "JUV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andres-tello-331389",
+      "name": "Andrés Tello",
+      "club": "JUV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mattia-vitale-291432",
+      "name": "Mattia Vitale",
+      "club": "JUV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 40,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francesco-cassata-301236",
+      "name": "Francesco Cassata",
+      "club": "JUV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-cuadrado-91970",
+      "name": "Juan Cuadrado",
+      "club": "JUV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 16,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kwadwo-asamoah-63531",
+      "name": "Kwadwo Asamoah",
+      "club": "JUV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 22,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hernanes-52897",
+      "name": "Hernanes",
+      "club": "JUV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "guido-vadala-343504",
+      "name": "Guido Vadalá",
+      "club": "JUV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 45,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kingsley-coman-243714",
+      "name": "Kingsley Coman",
+      "club": "JUV",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paulo-dybala-206050",
+      "name": "Paulo Dybala",
+      "club": "JUV",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabio-morselli-347885",
+      "name": "Fabio Morselli",
+      "club": "JUV",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-morata-128223",
+      "name": "Álvaro Morata",
+      "club": "JUV",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-mandzukic-34572",
+      "name": "Mario Mandžukić",
+      "club": "JUV",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€19.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simone-zaza-96828",
+      "name": "Simone Zaza",
+      "club": "JUV",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fernando-llorente-35564",
+      "name": "Fernando Llorente",
+      "club": "JUV",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrea-favilli-340151",
+      "name": "Andrea Favilli",
+      "club": "JUV",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 53,
+      "ratingSource": "fifa"
+    }
+  ]
+}

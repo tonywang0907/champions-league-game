@@ -1,0 +1,469 @@
+{
+  "club": "BAY",
+  "season": 2005,
+  "name": "Bayern Munich",
+  "squad": [
+    {
+      "playerId": "oliver-kahn-206",
+      "name": "Oliver Kahn",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-rensing-2421",
+      "name": "Michael Rensing",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jan-schlosser-2482",
+      "name": "Jan Schlösser",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 36,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bernd-dreher-196",
+      "name": "Bernd Dreher",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 29,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lucio-77",
+      "name": "Lúcio",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "samuel-kuffour-208",
+      "name": "Samuel Kuffour",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martin-demichelis-2963",
+      "name": "Martín Demichelis",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-kovac-75",
+      "name": "Robert Kovac",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-linke-209",
+      "name": "Thomas Linke",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tobias-rau-1261",
+      "name": "Tobias Rau",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bixente-lizarazu-210",
+      "name": "Bixente Lizarazu",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 69,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "willy-sagnol-213",
+      "name": "Willy Sagnol",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andreas-gorlitz-1742",
+      "name": "Andreas Görlitz",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "torsten-frings-528",
+      "name": "Torsten Frings",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "owen-hargreaves-201",
+      "name": "Owen Hargreaves",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jens-jeremies-204",
+      "name": "Jens Jeremies",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-ballack-63",
+      "name": "Michael Ballack",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bastian-schweinsteiger-2514",
+      "name": "Bastian Schweinsteiger",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sebastian-deisler-337",
+      "name": "Sebastian Deisler",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "MD"
+      ],
+      "number": 26,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hasan-salihamidzic-214",
+      "name": "Hasan Salihamidzic",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "MD"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ze-roberto-89",
+      "name": "Zé Roberto",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mehmet-scholl-217",
+      "name": "Mehmet Scholl",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "piotr-trochowski-2623",
+      "name": "Piotr Trochowski",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roy-makaay-3994",
+      "name": "Roy Makaay",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claudio-pizarro-532",
+      "name": "Claudio Pizarro",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€9.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roque-santa-cruz-215",
+      "name": "Roque Santa Cruz",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vahid-hashemian-305",
+      "name": "Vahid Hashemian",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paolo-guerrero-2989",
+      "name": "Paolo Guerrero",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexander-zickler-227",
+      "name": "Alexander Zickler",
+      "club": "BAY",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

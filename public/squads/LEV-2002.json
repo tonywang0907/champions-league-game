@@ -1,0 +1,472 @@
+{
+  "club": "LEV",
+  "season": 2002,
+  "name": "Bayer Leverkusen",
+  "squad": [
+    {
+      "playerId": "hans-jorg-butt-294",
+      "name": "Hans Jörg Butt",
+      "club": "LEV",
+      "season": 2002,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frank-juric-73",
+      "name": "Frank Juric",
+      "club": "LEV",
+      "season": 2002,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 20,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tom-starke-80",
+      "name": "Tom Starke",
+      "club": "LEV",
+      "season": 2002,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jens-nowotny-82",
+      "name": "Jens Nowotny",
+      "club": "LEV",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-zepek-985",
+      "name": "Michael Zepek",
+      "club": "LEV",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lucio-77",
+      "name": "Lúcio",
+      "club": "LEV",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emanuel-pogatetz-1094",
+      "name": "Emanuel Pogatetz",
+      "club": "LEV",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mile-bozic-1371",
+      "name": "Mile Bozic",
+      "club": "LEV",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 46,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-kleine-1116",
+      "name": "Thomas Kleine",
+      "club": "LEV",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 47,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-placente-76",
+      "name": "Diego Placente",
+      "club": "LEV",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 35,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "boris-zivkovic-94",
+      "name": "Boris Zivkovic",
+      "club": "LEV",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frankie-hejduk-72",
+      "name": "Frankie Hejduk",
+      "club": "LEV",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zoltan-sebescen-673",
+      "name": "Zoltan Sebescen",
+      "club": "LEV",
+      "season": 2002,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jurica-vranjes-92",
+      "name": "Jurica Vranjes",
+      "club": "LEV",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pascal-ojigwe-83",
+      "name": "Pascal Ojigwe",
+      "club": "LEV",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carsten-ramelow-86",
+      "name": "Carsten Ramelow",
+      "club": "LEV",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-ballack-63",
+      "name": "Michael Ballack",
+      "club": "LEV",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thorsten-burkhardt-1372",
+      "name": "Thorsten Burkhardt",
+      "club": "LEV",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 40,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bernd-schneider-90",
+      "name": "Bernd Schneider",
+      "club": "LEV",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marko-babic-62",
+      "name": "Marko Babic",
+      "club": "LEV",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ze-roberto-89",
+      "name": "Zé Roberto",
+      "club": "LEV",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "y-ld-ray-basturk-618",
+      "name": "Yıldıray Baştürk",
+      "club": "LEV",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marquinhos-97",
+      "name": "Marquinhos",
+      "club": "LEV",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "anel-dzaka-69",
+      "name": "Anel Dzaka",
+      "club": "LEV",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "huzeyfe-dogan-1373",
+      "name": "Hüzeyfe Doğan",
+      "club": "LEV",
+      "season": 2002,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ulf-kirsten-74",
+      "name": "Ulf Kirsten",
+      "club": "LEV",
+      "season": 2002,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulo-rink-88",
+      "name": "Paulo Rink",
+      "club": "LEV",
+      "season": 2002,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dimitar-berbatov-65",
+      "name": "Dimitar Berbatov",
+      "club": "LEV",
+      "season": 2002,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-brdaric-66",
+      "name": "Thomas Brdaric",
+      "club": "LEV",
+      "season": 2002,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oliver-neuville-81",
+      "name": "Oliver Neuville",
+      "club": "LEV",
+      "season": 2002,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "markus-daun-67",
+      "name": "Markus Daun",
+      "club": "LEV",
+      "season": 2002,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

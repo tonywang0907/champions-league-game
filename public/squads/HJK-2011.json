@@ -1,0 +1,622 @@
+{
+  "club": "HJK",
+  "season": 2011,
+  "name": "HJK Helsinki",
+  "squad": [
+    {
+      "playerId": "ville-wallen-37348",
+      "name": "Ville Wallén",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "jani-viander-6247",
+      "name": "Jani Viander",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "eetu-myllyveraja-146939",
+      "name": "Eetu Myllyveräjä",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "tomas-karike-106286",
+      "name": "Tomas Karike",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "saku-pekka-sahlgren-106693",
+      "name": "Saku-Pekka Sahlgren",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "pyry-karkkainen-46942",
+      "name": "Pyry Kärkkäinen",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "rami-hakanpaa-26220",
+      "name": "Rami Hakanpää",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "rafinha-47931",
+      "name": "Rafinha",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "juhani-ojala-88257",
+      "name": "Juhani Ojala",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "peter-magnusson-77734",
+      "name": "Peter Magnusson",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 79,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mathias-lindstrom-46907",
+      "name": "Mathias Lindström",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "timi-lahti-88250",
+      "name": "Timi Lahti",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "valtteri-moren-123595",
+      "name": "Valtteri Moren",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tuomas-kansikas-17337",
+      "name": "Tuomas Kansikas",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mikko-sumusalo-54802",
+      "name": "Mikko Sumusalo",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sebastian-sorsa-37331",
+      "name": "Sebastian Sorsa",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mikko-hauhia-25360",
+      "name": "Mikko Hauhia",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nikolai-alho-131745",
+      "name": "Nikolai Alho",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "o-brian-woodbine-77885",
+      "name": "O'Brian Woodbine",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 30,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "medo-47777",
+      "name": "Medo",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "cheyne-fowler-25143",
+      "name": "Cheyne Fowler",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aki-riihilahti-14062",
+      "name": "Aki Riihilahti",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "william-de-mattia-31587",
+      "name": "William de Mattia",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "santeri-ahola-146266",
+      "name": "Santeri Ahola",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sebastian-mannstrom-47680",
+      "name": "Sebastian Mannström",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "joel-perovuo-47970",
+      "name": "Joel Perovuo",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "emerik-gronroos-188273",
+      "name": "Emerik Grönroos",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "robin-lod-173573",
+      "name": "Robin Lod",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jari-litmanen-4675",
+      "name": "Jari Litmanen",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dominic-yobe-32948",
+      "name": "Dominic Yobe",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dawda-bah-49270",
+      "name": "Dawda Bah",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 17,
+      "force": 78,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "erfan-zeneli-37351",
+      "name": "Erfan Zeneli",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 24,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jarno-parikka-37319",
+      "name": "Jarno Parikka",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 16,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "teemu-pukki-46972",
+      "name": "Teemu Pukki",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "juho-makela-26223",
+      "name": "Juho Mäkelä",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 70,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "berat-sadik-48898",
+      "name": "Berat Sadik",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "akseli-pelvas-47784",
+      "name": "Akseli Pelvas",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "danny-hoesen-81163",
+      "name": "Danny Hoesen",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 67,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "johannes-westo-100044",
+      "name": "Johannes Westö",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "joel-pohjanpalo-173491",
+      "name": "Joel Pohjanpalo",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "kastriot-kastrati-158813",
+      "name": "Kastriot Kastrati",
+      "club": "HJK",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 68,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

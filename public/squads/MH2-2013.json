@@ -1,0 +1,547 @@
+{
+  "club": "MH2",
+  "season": 2013,
+  "name": "Montpellier HSC",
+  "squad": [
+    {
+      "playerId": "geoffrey-jourdren-23938",
+      "name": "Geoffrey Jourdren",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "laurent-pionnier-5686",
+      "name": "Laurent Pionnier",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "jonathan-ligali-127140",
+      "name": "Jonathan Ligali",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "baptiste-valette-170509",
+      "name": "Baptiste Valette",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "mapou-yanga-mbiwa-57480",
+      "name": "Mapou Yanga-Mbiwa",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "daniel-congre-22386",
+      "name": "Daniel Congré",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 75,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "abdelhamid-el-kaoutari-74615",
+      "name": "Abdelhamid El Kaoutari",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "hilton-4811",
+      "name": "Hilton",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 79,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "teddy-mezague-127143",
+      "name": "Teddy Mezague",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 31,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vincent-di-stefano-205402",
+      "name": "Vincent Di Stefano",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "henri-bedimo-6803",
+      "name": "Henri Bedimo",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 74,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "garry-bocaly-38473",
+      "name": "Garry Bocaly",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mathieu-deplagne-127128",
+      "name": "Mathieu Deplagne",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "LD"
+      ],
+      "number": 25,
+      "force": 62,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "benjamin-stambouli-127160",
+      "name": "Benjamin Stambouli",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jamel-saihi-57449",
+      "name": "Jamel Saihi",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "marco-estrada-60885",
+      "name": "Marco Estrada",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 72,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jonas-martin-127142",
+      "name": "Jonas Martin",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "romain-pitau-5539",
+      "name": "Romain Pitau",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 68,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "cyril-jeunechamp-5592",
+      "name": "Cyril Jeunechamp",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mohamed-hamzaoui-205415",
+      "name": "Mohamed Hamzaoui",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 62,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "bryan-dabo-149446",
+      "name": "Bryan Dabo",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "joris-marveaux-23955",
+      "name": "Joris Marveaux",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 67,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "guillaume-legras-127139",
+      "name": "Guillaume Legras",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "alexandre-cropanese-205398",
+      "name": "Alexandre Cropanese",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "ME"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "younes-belhanda-118022",
+      "name": "Younès Belhanda",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 84,
+      "legend": false,
+      "rawRating": 82,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "remy-cabella-113707",
+      "name": "Rémy Cabella",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "adrien-coulomb-127126",
+      "name": "Adrien Coulomb",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "anthony-mounier-57110",
+      "name": "Anthony Mounier",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "PE"
+      ],
+      "number": 8,
+      "force": 81,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "john-utaka-5495",
+      "name": "John Utaka",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "karim-ait-fana-57337",
+      "name": "Karim Aït-Fana",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "PE"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "souleymane-camara-5303",
+      "name": "Souleymane Camara",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "PD"
+      ],
+      "number": 19,
+      "force": 67,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "gaetan-charbonnier-93678",
+      "name": "Gaëtan Charbonnier",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "emanuel-herrera-139955",
+      "name": "Emanuel Herrera",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jonathan-tinhan-120760",
+      "name": "Jonathan Tinhan",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "fode-koita-79110",
+      "name": "Fodé Koita",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "abdoul-karim-sylla-170511",
+      "name": "Abdoul Karim Sylla",
+      "club": "MH2",
+      "season": 2013,
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

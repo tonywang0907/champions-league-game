@@ -1,0 +1,457 @@
+{
+  "club": "RMA",
+  "season": 1996,
+  "name": "Real Madrid",
+  "squad": [
+    {
+      "playerId": "paco-buyo-118352",
+      "name": "Paco Buyo",
+      "club": "RMA",
+      "season": 1996,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "santiago-canizares-7562",
+      "name": "Santiago Cañizares",
+      "club": "RMA",
+      "season": 1996,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pedro-contreras-7771",
+      "name": "Pedro Contreras",
+      "club": "RMA",
+      "season": 1996,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-hierro-7513",
+      "name": "Fernando Hierro",
+      "club": "RMA",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "manolo-sanchis-120627",
+      "name": "Manolo Sanchís",
+      "club": "RMA",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nando-173941",
+      "name": "Nando",
+      "club": "RMA",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rafael-alkorta-101566",
+      "name": "Rafael Alkorta",
+      "club": "RMA",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-garcia-calvo-10006",
+      "name": "José García Calvo",
+      "club": "RMA",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-sanz-7774",
+      "name": "Fernando Sanz",
+      "club": "RMA",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mikel-lasa-154617",
+      "name": "Mikel Lasa",
+      "club": "RMA",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "miquel-soler-7675",
+      "name": "Miquel Soler",
+      "club": "RMA",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "chendo-117606",
+      "name": "Chendo",
+      "club": "RMA",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "quique-sanchez-flores-173942",
+      "name": "Quique Sánchez Flores",
+      "club": "RMA",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-redondo-5811",
+      "name": "Fernando Redondo",
+      "club": "RMA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-gomez-259494",
+      "name": "Antonio Gómez",
+      "club": "RMA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "freddy-rincon-102163",
+      "name": "Freddy Rincón",
+      "club": "RMA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luis-milla-147796",
+      "name": "Luis Milla",
+      "club": "RMA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sandro-7790",
+      "name": "Sandro",
+      "club": "RMA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "guti-7530",
+      "name": "Guti",
+      "club": "RMA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michel-117613",
+      "name": "Míchel",
+      "club": "RMA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luis-enrique-7601",
+      "name": "Luis Enrique",
+      "club": "RMA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-amavisca-7496",
+      "name": "José Amavisca",
+      "club": "RMA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alvaro-benito-187796",
+      "name": "Álvaro Benito",
+      "club": "RMA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-laudrup-8023",
+      "name": "Michael Laudrup",
+      "club": "RMA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dejan-petkovic-54056",
+      "name": "Dejan Petkovic",
+      "club": "RMA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "victor-sanchez-7502",
+      "name": "Víctor Sánchez",
+      "club": "RMA",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 31,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raul-7349",
+      "name": "Raúl",
+      "club": "RMA",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-esnaider-3856",
+      "name": "Juan Esnáider",
+      "club": "RMA",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivan-zamorano-129083",
+      "name": "Iván Zamorano",
+      "club": "RMA",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivan-perez-7505",
+      "name": "Iván Pérez",
+      "club": "RMA",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

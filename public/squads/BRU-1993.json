@@ -1,0 +1,367 @@
+{
+  "club": "BRU",
+  "season": 1993,
+  "name": "Club Brugge",
+  "squad": [
+    {
+      "playerId": "dany-verlinden-9668",
+      "name": "Dany Verlinden",
+      "club": "BRU",
+      "season": 1993,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hans-galje-148942",
+      "name": "Hans Galjé",
+      "club": "BRU",
+      "season": 1993,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jurgen-belpaire-293393",
+      "name": "Jurgen Belpaire",
+      "club": "BRU",
+      "season": 1993,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alex-querter-120331",
+      "name": "Alex Querter",
+      "club": "BRU",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "laszlo-disztl-117407",
+      "name": "László Disztl",
+      "club": "BRU",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rudy-cossey-120313",
+      "name": "Rudy Cossey",
+      "club": "BRU",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pascal-plovie-120330",
+      "name": "Pascal Plovie",
+      "club": "BRU",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jannes-tant-515922",
+      "name": "Jannes Tant",
+      "club": "BRU",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vital-borkelmans-13039",
+      "name": "Vital Borkelmans",
+      "club": "BRU",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pascal-renier-28711",
+      "name": "Pascal Renier",
+      "club": "BRU",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dominique-vanmaele-120335",
+      "name": "Dominique Vanmaele",
+      "club": "BRU",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 11,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lorenzo-staelens-15549",
+      "name": "Lorenzo Staelens",
+      "club": "BRU",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-okon-4092",
+      "name": "Paul Okon",
+      "club": "BRU",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "franky-van-der-elst-15637",
+      "name": "Franky Van der Elst",
+      "club": "BRU",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lorenz-kindtner-133924",
+      "name": "Lorenz Kindtner",
+      "club": "BRU",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marc-schaessens-13119",
+      "name": "Marc Schaessens",
+      "club": "BRU",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "peter-creve-120314",
+      "name": "Peter Crève",
+      "club": "BRU",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 17,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claude-verspaille-120336",
+      "name": "Claude Verspaille",
+      "club": "BRU",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stephan-van-der-heyden-101753",
+      "name": "Stephan Van Der Heyden",
+      "club": "BRU",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gert-verheyen-9672",
+      "name": "Gert Verheyen",
+      "club": "BRU",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-amokachi-92287",
+      "name": "Daniel Amokachi",
+      "club": "BRU",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "foeke-booy-120310",
+      "name": "Foeke Booy",
+      "club": "BRU",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tomasz-dziubinski-133919",
+      "name": "Tomasz Dziubinski",
+      "club": "BRU",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kurt-vantorre-945121",
+      "name": "Kurt Vantorre",
+      "club": "BRU",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

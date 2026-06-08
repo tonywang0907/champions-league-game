@@ -1,0 +1,653 @@
+{
+  "club": "MIL",
+  "season": 2008,
+  "name": "AC Milan",
+  "squad": [
+    {
+      "playerId": "dida-5800",
+      "name": "Dida",
+      "club": "MIL",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-storari-19136",
+      "name": "Marco Storari",
+      "club": "MIL",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.30m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "zeljko-kalac-6079",
+      "name": "Zeljko Kalac",
+      "club": "MIL",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "valerio-fiori-5799",
+      "name": "Valerio Fiori",
+      "club": "MIL",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 29,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-offredi-56625",
+      "name": "Daniel Offredi",
+      "club": "MIL",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 64,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessandro-nesta-4171",
+      "name": "Alessandro Nesta",
+      "club": "MIL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€28.00m",
+      "rawRating": 91,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kakhaber-kaladze-3430",
+      "name": "Kakhaber Kaladze",
+      "club": "MIL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniele-bonera-5856",
+      "name": "Daniele Bonera",
+      "club": "MIL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dario-simic-2540",
+      "name": "Dario Simic",
+      "club": "MIL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "william-fils-aubameyang-54896",
+      "name": "William-Fils Aubameyang",
+      "club": "MIL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 94,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "digao-44365",
+      "name": "Digão",
+      "club": "MIL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 31,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giorgio-gianola-88692",
+      "name": "Giorgio Gianola",
+      "club": "MIL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 35,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "simone-romagnoli-88706",
+      "name": "Simone Romagnoli",
+      "club": "MIL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 46,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marek-jankulovski-3532",
+      "name": "Marek Jankulovski",
+      "club": "MIL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paolo-maldini-5803",
+      "name": "Paolo Maldini",
+      "club": "MIL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "serginho-5819",
+      "name": "Serginho",
+      "club": "MIL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 27,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giuseppe-favalli-5832",
+      "name": "Giuseppe Favalli",
+      "club": "MIL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "massimo-oddo-5837",
+      "name": "Massimo Oddo",
+      "club": "MIL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 44,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€11.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cafu-5937",
+      "name": "Cafu",
+      "club": "MIL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matteo-darmian-54906",
+      "name": "Matteo Darmian",
+      "club": "MIL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 36,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "matteo-bruscagin-56618",
+      "name": "Matteo Bruscagin",
+      "club": "MIL",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 38,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrea-pirlo-5817",
+      "name": "Andrea Pirlo",
+      "club": "MIL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€36.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emerson-70",
+      "name": "Emerson",
+      "club": "MIL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "riccardo-caraglia-56620",
+      "name": "Riccardo Caraglia",
+      "club": "MIL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gennaro-gattuso-5813",
+      "name": "Gennaro Gattuso",
+      "club": "MIL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "clarence-seedorf-4168",
+      "name": "Clarence Seedorf",
+      "club": "MIL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "massimo-ambrosini-5818",
+      "name": "Massimo Ambrosini",
+      "club": "MIL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristian-brocchi-5812",
+      "name": "Cristian Brocchi",
+      "club": "MIL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "davide-ancelotti-56687",
+      "name": "Davide Ancelotti",
+      "club": "MIL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 67,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-guerci-56623",
+      "name": "Alex Guerci",
+      "club": "MIL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 40,
+      "force": 66,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ibrahim-ba-5815",
+      "name": "Ibrahim Bá",
+      "club": "MIL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 34,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessandro-ruggeri-88707",
+      "name": "Alessandro Ruggeri",
+      "club": "MIL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 45,
+      "force": 68,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kaka-3366",
+      "name": "Kaká",
+      "club": "MIL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 93,
+      "legend": true,
+      "marketValue": "€55.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yoann-gourcuff-18912",
+      "name": "Yoann Gourcuff",
+      "club": "MIL",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kingsley-umunegbu-56634",
+      "name": "Kingsley Umunegbu",
+      "club": "MIL",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 42,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alberto-gilardino-5878",
+      "name": "Alberto Gilardino",
+      "club": "MIL",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ronaldo-3140",
+      "name": "Ronaldo",
+      "club": "MIL",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 99,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alexandre-pato-37579",
+      "name": "Alexandre Pato",
+      "club": "MIL",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "filippo-inzaghi-5821",
+      "name": "Filippo Inzaghi",
+      "club": "MIL",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alberto-paloschi-68306",
+      "name": "Alberto Paloschi",
+      "club": "MIL",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 43,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pierre-emerick-aubameyang-58864",
+      "name": "Pierre-Emerick Aubameyang",
+      "club": "MIL",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 41,
+      "force": 67,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "club": "AJA",
+  "season": 1996,
+  "name": "Ajax",
+  "squad": [
+    {
+      "playerId": "fred-grim-147727",
+      "name": "Fred Grim",
+      "club": "AJA",
+      "season": 1996,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edwin-van-der-sar-3516",
+      "name": "Edwin van der Sar",
+      "club": "AJA",
+      "season": 1996,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "danny-blind-101044",
+      "name": "Danny Blind",
+      "club": "AJA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcio-santos-16326",
+      "name": "Márcio Santos",
+      "club": "AJA",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frank-de-boer-3518",
+      "name": "Frank de Boer",
+      "club": "AJA",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "winston-bogarde-3155",
+      "name": "Winston Bogarde",
+      "club": "AJA",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sonny-silooy-14834",
+      "name": "Sonny Silooy",
+      "club": "AJA",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 7,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-reiziger-4375",
+      "name": "Michael Reiziger",
+      "club": "AJA",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "arnold-scholten-107139",
+      "name": "Arnold Scholten",
+      "club": "AJA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 9,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-gehring-184516",
+      "name": "Robert Gehring",
+      "club": "AJA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "denny-landzaat-4570",
+      "name": "Denny Landzaat",
+      "club": "AJA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dennis-schulp-14870",
+      "name": "Dennis Schulp",
+      "club": "AJA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edgar-davids-5758",
+      "name": "Edgar Davids",
+      "club": "AJA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ronald-de-boer-3519",
+      "name": "Ronald de Boer",
+      "club": "AJA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 6,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dave-van-den-bergh-4479",
+      "name": "Dave van den Bergh",
+      "club": "AJA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martijn-reuser-13356",
+      "name": "Martijn Reuser",
+      "club": "AJA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrey-demchenko-24487",
+      "name": "Andrey Demchenko",
+      "club": "AJA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jari-litmanen-4675",
+      "name": "Jari Litmanen",
+      "club": "AJA",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ignacio-tuhuteru-4651",
+      "name": "Ignacio Tuhuteru",
+      "club": "AJA",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kiki-musampa-7787",
+      "name": "Kiki Musampa",
+      "club": "AJA",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "peter-hoekstra-13584",
+      "name": "Peter Hoekstra",
+      "club": "AJA",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marc-overmars-3513",
+      "name": "Marc Overmars",
+      "club": "AJA",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nordin-wooter-12090",
+      "name": "Nordin Wooter",
+      "club": "AJA",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 23,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "finidi-george-13241",
+      "name": "Finidi George",
+      "club": "AJA",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrick-kluivert-4385",
+      "name": "Patrick Kluivert",
+      "club": "AJA",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nwankwo-kanu-3133",
+      "name": "Nwankwo Kanu",
+      "club": "AJA",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

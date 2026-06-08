@@ -1,0 +1,451 @@
+{
+  "club": "TOT",
+  "season": 2019,
+  "name": "Tottenham",
+  "squad": [
+    {
+      "playerId": "hugo-lloris-17965",
+      "name": "Hugo Lloris",
+      "club": "TOT",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paulo-gazzaniga-195488",
+      "name": "Paulo Gazzaniga",
+      "club": "TOT",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michel-vorm-26276",
+      "name": "Michel Vorm",
+      "club": "TOT",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alfie-whiteman-282823",
+      "name": "Alfie Whiteman",
+      "club": "TOT",
+      "season": 2019,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 41,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "davinson-sanchez-341429",
+      "name": "Davinson Sánchez",
+      "club": "TOT",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€55.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "toby-alderweireld-42710",
+      "name": "Toby Alderweireld",
+      "club": "TOT",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eric-dier-175722",
+      "name": "Eric Dier",
+      "club": "TOT",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jan-vertonghen-43250",
+      "name": "Jan Vertonghen",
+      "club": "TOT",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ben-davies-192765",
+      "name": "Ben Davies",
+      "club": "TOT",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "timothy-eyoma-406559",
+      "name": "Timothy Eyoma",
+      "club": "TOT",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 53,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "danny-rose-50174",
+      "name": "Danny Rose",
+      "club": "TOT",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kieran-trippier-95810",
+      "name": "Kieran Trippier",
+      "club": "TOT",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kyle-walker-peters-341051",
+      "name": "Kyle Walker-Peters",
+      "club": "TOT",
+      "season": 2019,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "harry-winks-249126",
+      "name": "Harry Winks",
+      "club": "TOT",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "victor-wanyama-77760",
+      "name": "Victor Wanyama",
+      "club": "TOT",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oliver-skipp-406638",
+      "name": "Oliver Skipp",
+      "club": "TOT",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 52,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "george-marsh-431424",
+      "name": "George Marsh",
+      "club": "TOT",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 47,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mousa-dembele-19368",
+      "name": "Mousa Dembélé",
+      "club": "TOT",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "josh-onomah-243589",
+      "name": "Josh Onomah",
+      "club": "TOT",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-eriksen-69633",
+      "name": "Christian Eriksen",
+      "club": "TOT",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€100.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dele-alli-207929",
+      "name": "Dele Alli",
+      "club": "TOT",
+      "season": 2019,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€90.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "heung-min-son-91845",
+      "name": "Heung-min Son",
+      "club": "TOT",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "georges-kevin-n-koudou-215679",
+      "name": "Georges-Kevin N'Koudou",
+      "club": "TOT",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 14,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "erik-lamela-111630",
+      "name": "Erik Lamela",
+      "club": "TOT",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "harry-kane-132098",
+      "name": "Harry Kane",
+      "club": "TOT",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€150.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vincent-janssen-207015",
+      "name": "Vincent Janssen",
+      "club": "TOT",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fernando-llorente-35564",
+      "name": "Fernando Llorente",
+      "club": "TOT",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kazaiah-sterling-357397",
+      "name": "Kazaiah Sterling",
+      "club": "TOT",
+      "season": 2019,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 50,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    }
+  ]
+}

@@ -1,0 +1,824 @@
+{
+  "club": "INT",
+  "season": 2006,
+  "name": "Inter",
+  "squad": [
+    {
+      "playerId": "julio-cesar-22412",
+      "name": "Júlio César",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "francesco-toldo-5769",
+      "name": "Francesco Toldo",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabian-carini-13444",
+      "name": "Fabián Carini",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 79,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€900k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alex-cordaz-16633",
+      "name": "Alex Cordaz",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 71,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paolo-orlandoni-21797",
+      "name": "Paolo Orlandoni",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paolo-tornaghi-45583",
+      "name": "Paolo Tornaghi",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 71,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giacomo-bindi-45568",
+      "name": "Giacomo Bindi",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 87,
+      "force": 71,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mattia-barni-649501",
+      "name": "Mattia Barni",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 47,
+      "force": 74,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "walter-samuel-5938",
+      "name": "Walter Samuel",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivan-cordoba-5772",
+      "name": "Iván Córdoba",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicolas-burdisso-3417",
+      "name": "Nicolás Burdisso",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-materazzi-5778",
+      "name": "Marco Materazzi",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-andreolli-36356",
+      "name": "Marco Andreolli",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 49,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "leonardo-bonucci-39983",
+      "name": "Leonardo Bonucci",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 51,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sinisa-mihajlovic-5834",
+      "name": "Sinisa Mihajlovic",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicolas-giani-84742",
+      "name": "Nicolas Giani",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 37,
+      "force": 73,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dennis-esposito-84565",
+      "name": "Dennis Esposito",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 46,
+      "force": 73,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pierre-wome-3329",
+      "name": "Pierre Womé",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 33,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "francesco-coco-3508",
+      "name": "Francesco Coco",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 77,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.60m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giuseppe-favalli-5832",
+      "name": "Giuseppe Favalli",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "simone-fautario-45575",
+      "name": "Simone Fautario",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 36,
+      "force": 73,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "guilherme-siqueira-44373",
+      "name": "Guilherme Siqueira",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 86,
+      "force": 73,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javier-zanetti-1161",
+      "name": "Javier Zanetti",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ze-maria-6081",
+      "name": "Zé Maria",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-semenzato-85894",
+      "name": "Daniel Semenzato",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 38,
+      "force": 73,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "esteban-cambiasso-7520",
+      "name": "Esteban Cambiasso",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€19.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cristiano-zanetti-5783",
+      "name": "Cristiano Zanetti",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-maa-boumsong-36358",
+      "name": "Daniel Maa Boumsong",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 55,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "basty-kyeremateng-139533",
+      "name": "Basty Kyeremateng",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 43,
+      "force": 74,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dejan-stankovic-3428",
+      "name": "Dejan Stanković",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-pizarro-5896",
+      "name": "David Pizarro",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "georgios-karagounis-6106",
+      "name": "Georgios Karagounis",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-sebastian-veron-3143",
+      "name": "Juan Sebastián Verón",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "santiago-solari-7527",
+      "name": "Santiago Solari",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "ME"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kily-gonzalez-7438",
+      "name": "Kily González",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "ME"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cesar-5839",
+      "name": "César",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "ME"
+      ],
+      "number": 31,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "matteo-lombardo-83404",
+      "name": "Matteo Lombardo",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "ME"
+      ],
+      "number": 39,
+      "force": 74,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "abdoulaye-diarra-45573",
+      "name": "Abdoulaye Diarra",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "ME"
+      ],
+      "number": 40,
+      "force": 74,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tijani-belaid-45566",
+      "name": "Tijani Belaid",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 52,
+      "force": 74,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luis-figo-3446",
+      "name": "Luís Figo",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andy-van-der-meyde-3772",
+      "name": "Andy van der Meyde",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "PD"
+      ],
+      "number": 15,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ilario-aloe-39981",
+      "name": "Ilario Aloe",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "PD"
+      ],
+      "number": 86,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alvaro-recoba-5796",
+      "name": "Álvaro Recoba",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "adriano-5876",
+      "name": "Adriano",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "obafemi-martins-5794",
+      "name": "Obafemi Martins",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "julio-cruz-6006",
+      "name": "Julio Cruz",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lampros-choutos-9682",
+      "name": "Lampros Choutos",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 99,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "matteo-momente-36359",
+      "name": "Matteo Momentè",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 44,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "domenico-germinale-39984",
+      "name": "Domenico Germinale",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 42,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "goran-slavkovski-39809",
+      "name": "Goran Slavkovski",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 89,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jacopo-ravasi-45582",
+      "name": "Jacopo Ravasi",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 41,
+      "force": 75,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "loic-lumbilla-kandja-61484",
+      "name": "Loic Lumbilla Kandja",
+      "club": "INT",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 50,
+      "force": 75,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

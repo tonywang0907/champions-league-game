@@ -1,0 +1,610 @@
+{
+  "club": "MUN",
+  "season": 2007,
+  "name": "Man United",
+  "squad": [
+    {
+      "playerId": "edwin-van-der-sar-3516",
+      "name": "Edwin van der Sar",
+      "club": "MUN",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€5.40m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tomasz-kuszczak-1320",
+      "name": "Tomasz Kuszczak",
+      "club": "MUN",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 29,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.40m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tom-heaton-34130",
+      "name": "Tom Heaton",
+      "club": "MUN",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 38,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rio-ferdinand-3235",
+      "name": "Rio Ferdinand",
+      "club": "MUN",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€27.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nemanja-vidic-19726",
+      "name": "Nemanja Vidic‎",
+      "club": "MUN",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€14.20m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gabriel-heinze-5555",
+      "name": "Gabriel Heinze",
+      "club": "MUN",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€13.10m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "john-o-shea-3540",
+      "name": "John O'Shea",
+      "club": "MUN",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€5.20m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wes-brown-3405",
+      "name": "Wes Brown",
+      "club": "MUN",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jonny-evans-42412",
+      "name": "Jonny Evans",
+      "club": "MUN",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 42,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "craig-cathcart-59606",
+      "name": "Craig Cathcart",
+      "club": "MUN",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ryan-shawcross-45861",
+      "name": "Ryan Shawcross",
+      "club": "MUN",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrice-evra-5285",
+      "name": "Patrice Evra",
+      "club": "MUN",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kieran-richardson-3548",
+      "name": "Kieran Richardson",
+      "club": "MUN",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mikael-silvestre-3393",
+      "name": "Mikaël Silvestre",
+      "club": "MUN",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 27,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€4.90m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adam-eckersley-37138",
+      "name": "Adam Eckersley",
+      "club": "MUN",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 40,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gary-neville-3403",
+      "name": "Gary Neville",
+      "club": "MUN",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "danny-simpson-37442",
+      "name": "Danny Simpson",
+      "club": "MUN",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 25,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-gray-37678",
+      "name": "David Gray",
+      "club": "MUN",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 36,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-carrick-3878",
+      "name": "Michael Carrick",
+      "club": "MUN",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€26.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "floribert-n-galula-4218",
+      "name": "Floribert N'Galula",
+      "club": "MUN",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kieran-lee-50439",
+      "name": "Kieran Lee",
+      "club": "MUN",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-scholes-3397",
+      "name": "Paul Scholes",
+      "club": "MUN",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "darren-fletcher-3547",
+      "name": "Darren Fletcher",
+      "club": "MUN",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alan-smith-3768",
+      "name": "Alan Smith",
+      "club": "MUN",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€5.40m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-jones-24634",
+      "name": "David Jones",
+      "club": "MUN",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ritchie-jones-37140",
+      "name": "Ritchie Jones",
+      "club": "MUN",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 49,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€175k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ryan-giggs-3406",
+      "name": "Ryan Giggs",
+      "club": "MUN",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michael-barnes-67250",
+      "name": "Michael Barnes",
+      "club": "MUN",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 42,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ji-sung-park-4592",
+      "name": "Ji-sung Park",
+      "club": "MUN",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lee-martin-15449",
+      "name": "Lee Martin",
+      "club": "MUN",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "chris-eagles-24635",
+      "name": "Chris Eagles",
+      "club": "MUN",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 33,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wayne-rooney-3332",
+      "name": "Wayne Rooney",
+      "club": "MUN",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€36.00m",
+      "rawRating": 93,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristiano-ronaldo-8198",
+      "name": "Cristiano Ronaldo",
+      "club": "MUN",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€34.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "louis-saha-4015",
+      "name": "Louis Saha",
+      "club": "MUN",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "henrik-larsson-3514",
+      "name": "Henrik Larsson",
+      "club": "MUN",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ole-gunnar-solskjaer-3394",
+      "name": "Ole Gunnar Solskjaer",
+      "club": "MUN",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.10m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fangzhuo-dong-15832",
+      "name": "Fangzhuo Dong",
+      "club": "MUN",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "phil-marsh-59175",
+      "name": "Phil Marsh",
+      "club": "MUN",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 41,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

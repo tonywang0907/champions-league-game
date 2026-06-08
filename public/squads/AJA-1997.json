@@ -1,0 +1,457 @@
+{
+  "club": "AJA",
+  "season": 1997,
+  "name": "Ajax",
+  "squad": [
+    {
+      "playerId": "edwin-van-der-sar-3516",
+      "name": "Edwin van der Sar",
+      "club": "AJA",
+      "season": 1997,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fred-grim-147727",
+      "name": "Fred Grim",
+      "club": "AJA",
+      "season": 1997,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "danny-blind-101044",
+      "name": "Danny Blind",
+      "club": "AJA",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-veldman-103736",
+      "name": "John Veldman",
+      "club": "AJA",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frank-de-boer-3518",
+      "name": "Frank de Boer",
+      "club": "AJA",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "winston-bogarde-3155",
+      "name": "Winston Bogarde",
+      "club": "AJA",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mariano-juan-149510",
+      "name": "Mariano Juan",
+      "club": "AJA",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcio-santos-16326",
+      "name": "Márcio Santos",
+      "club": "AJA",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "menno-willems-19400",
+      "name": "Menno Willems",
+      "club": "AJA",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 30,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kofi-mensah-4444",
+      "name": "Kofi Mensah",
+      "club": "AJA",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "milan-berck-beelenkamp-12145",
+      "name": "Milan Berck Beelenkamp",
+      "club": "AJA",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mario-melchiot-3158",
+      "name": "Mario Melchiot",
+      "club": "AJA",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 29,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "arno-splinter-74787",
+      "name": "Arno Splinter",
+      "club": "AJA",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 32,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "elijah-louhenapessy-108137",
+      "name": "Elijah Louhenapessy",
+      "club": "AJA",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "arnold-scholten-107139",
+      "name": "Arnold Scholten",
+      "club": "AJA",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "richard-witschge-4325",
+      "name": "Richard Witschge",
+      "club": "AJA",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dennis-schulp-14870",
+      "name": "Dennis Schulp",
+      "club": "AJA",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ronald-de-boer-3519",
+      "name": "Ronald de Boer",
+      "club": "AJA",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 6,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dave-van-den-bergh-4479",
+      "name": "Dave van den Bergh",
+      "club": "AJA",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rody-turpijn-148375",
+      "name": "Rody Turpijn",
+      "club": "AJA",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 28,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jari-litmanen-4675",
+      "name": "Jari Litmanen",
+      "club": "AJA",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martijn-reuser-13356",
+      "name": "Martijn Reuser",
+      "club": "AJA",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "peter-hoekstra-13584",
+      "name": "Peter Hoekstra",
+      "club": "AJA",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marc-overmars-3513",
+      "name": "Marc Overmars",
+      "club": "AJA",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kiki-musampa-7787",
+      "name": "Kiki Musampa",
+      "club": "AJA",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dani-60067",
+      "name": "Dani",
+      "club": "AJA",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tijani-babangida-4831",
+      "name": "Tijani Babangida",
+      "club": "AJA",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nordin-wooter-12090",
+      "name": "Nordin Wooter",
+      "club": "AJA",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivan-gabrich-149508",
+      "name": "Iván Gabrich",
+      "club": "AJA",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrick-kluivert-4385",
+      "name": "Patrick Kluivert",
+      "club": "AJA",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

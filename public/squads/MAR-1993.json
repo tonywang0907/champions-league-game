@@ -1,0 +1,337 @@
+{
+  "club": "MAR",
+  "season": 1993,
+  "name": "Marseille",
+  "squad": [
+    {
+      "playerId": "fabien-barthez-3289",
+      "name": "Fabien Barthez",
+      "club": "MAR",
+      "season": 1993,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pascal-olmeta-173707",
+      "name": "Pascal Olmeta",
+      "club": "MAR",
+      "season": 1993,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "basile-boli-101109",
+      "name": "Basile Boli",
+      "club": "MAR",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcel-desailly-3154",
+      "name": "Marcel Desailly",
+      "club": "MAR",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bernard-casoni-101110",
+      "name": "Bernard Casoni",
+      "club": "MAR",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eric-di-meco-104060",
+      "name": "Éric Di Meco",
+      "club": "MAR",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jean-christophe-marquet-156975",
+      "name": "Jean-Christophe Marquet",
+      "club": "MAR",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "manuel-amoros-101108",
+      "name": "Manuel Amoros",
+      "club": "MAR",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jocelyn-angloma-51776",
+      "name": "Jocelyn Angloma",
+      "club": "MAR",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "didier-deschamps-75553",
+      "name": "Didier Deschamps",
+      "club": "MAR",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jean-christophe-thomas-174458",
+      "name": "Jean-Christophe Thomas",
+      "club": "MAR",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jean-jacques-eydelie-173685",
+      "name": "Jean-Jacques Eydelie",
+      "club": "MAR",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "franck-sauzee-101119",
+      "name": "Franck Sauzée",
+      "club": "MAR",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jean-philippe-durand-101113",
+      "name": "Jean-Philippe Durand",
+      "club": "MAR",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rafa-martin-vazquez-79567",
+      "name": "Rafa Martín Vázquez",
+      "club": "MAR",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dragan-stojkovic-102704",
+      "name": "Dragan Stojkovic",
+      "club": "MAR",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "abedi-pele-6657",
+      "name": "Abédi Pelé",
+      "club": "MAR",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jean-marc-ferreri-117491",
+      "name": "Jean-Marc Ferreri",
+      "club": "MAR",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "igor-dobrovolskiy-69814",
+      "name": "Igor Dobrovolskiy",
+      "club": "MAR",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "francois-omam-biyik-102614",
+      "name": "François Omam-Biyik",
+      "club": "MAR",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alen-boksic-3571",
+      "name": "Alen Bokšić",
+      "club": "MAR",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rudi-voller-13775",
+      "name": "Rudi Völler",
+      "club": "MAR",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

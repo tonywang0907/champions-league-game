@@ -1,0 +1,550 @@
+{
+  "club": "DYN",
+  "season": 2016,
+  "name": "Dynamo Kyiv",
+  "squad": [
+    {
+      "playerId": "oleksandr-rybka-19619",
+      "name": "Oleksandr Rybka",
+      "club": "DYN",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 23,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "maksym-koval-120211",
+      "name": "Maksym Koval",
+      "club": "DYN",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "artur-rudko-129646",
+      "name": "Artur Rudko",
+      "club": "DYN",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 72,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oleksandr-shovkovskyi-9775",
+      "name": "Oleksandr Shovkovskyi",
+      "club": "DYN",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "georgiy-bushchan-206888",
+      "name": "Georgiy Bushchan",
+      "club": "DYN",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 52,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleksandar-dragovic-59032",
+      "name": "Aleksandar Dragovic",
+      "club": "DYN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yevgen-khacheridi-69004",
+      "name": "Yevgen Khacheridi",
+      "club": "DYN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "domagoj-vida-46083",
+      "name": "Domagoj Vida",
+      "club": "DYN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "radosav-petrovic-75296",
+      "name": "Radosav Petrovic",
+      "club": "DYN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 56,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mykyta-burda-213865",
+      "name": "Mykyta Burda",
+      "club": "DYN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "valeriy-boldenkov-332129",
+      "name": "Valeriy Boldenkov",
+      "club": "DYN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 44,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€25k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antunes-44699",
+      "name": "Antunes",
+      "club": "DYN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "danilo-silva-61952",
+      "name": "Danilo Silva",
+      "club": "DYN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mykola-morozyuk-59389",
+      "name": "Mykola Morozyuk",
+      "club": "DYN",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "miguel-veloso-43848",
+      "name": "Miguel Veloso",
+      "club": "DYN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergiy-sydorchuk-124182",
+      "name": "Sergiy Sydorchuk",
+      "club": "DYN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergiy-rybalka-81649",
+      "name": "Sergiy Rybalka",
+      "club": "DYN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yevgen-makarenko-96455",
+      "name": "Yevgen Makarenko",
+      "club": "DYN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nikita-korzun-244165",
+      "name": "Nikita Korzun",
+      "club": "DYN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "valeriy-fedorchuk-82599",
+      "name": "Valeriy Fedorchuk",
+      "club": "DYN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pavlo-orikhovskyi-248936",
+      "name": "Pavlo Orikhovskyi",
+      "club": "DYN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 48,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oleg-gusev-9794",
+      "name": "Oleg Gusev",
+      "club": "DYN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 20,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "younes-belhanda-118022",
+      "name": "Younès Belhanda",
+      "club": "DYN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 90,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "denys-garmash-70754",
+      "name": "Denys Garmash",
+      "club": "DYN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "niko-kranjcar-16746",
+      "name": "Niko Kranjcar",
+      "club": "DYN",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergiy-myakushko-193158",
+      "name": "Sergiy Myakushko",
+      "club": "DYN",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 88,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oleksandr-yakovenko-31776",
+      "name": "Oleksandr Yakovenko",
+      "club": "DYN",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andriy-yarmolenko-69015",
+      "name": "Andriy Yarmolenko",
+      "club": "DYN",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "derlis-gonzalez-182577",
+      "name": "Derlis González",
+      "club": "DYN",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "artem-kravets-58405",
+      "name": "Artem Kravets",
+      "club": "DYN",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lukasz-teodorczyk-157849",
+      "name": "Lukasz Teodorczyk",
+      "club": "DYN",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 91,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "junior-moraes-52915",
+      "name": "Júnior Moraes",
+      "club": "DYN",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "artem-besedin-305415",
+      "name": "Artem Besedin",
+      "club": "DYN",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roman-yaremchuk-221958",
+      "name": "Roman Yaremchuk",
+      "club": "DYN",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 41,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

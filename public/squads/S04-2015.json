@@ -1,0 +1,518 @@
+{
+  "club": "S04",
+  "season": 2015,
+  "name": "Schalke 04",
+  "squad": [
+    {
+      "playerId": "ralf-fahrmann-39015",
+      "name": "Ralf Fährmann",
+      "club": "S04",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabian-giefer-53408",
+      "name": "Fabian Giefer",
+      "club": "S04",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 34,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "timon-wellenreuther-196829",
+      "name": "Timon Wellenreuther",
+      "club": "S04",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-wetklo-1363",
+      "name": "Christian Wetklo",
+      "club": "S04",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 28,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "benedikt-howedes-39020",
+      "name": "Benedikt Höwedes",
+      "club": "S04",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joel-matip-82105",
+      "name": "Joël Matip",
+      "club": "S04",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roman-neustadter-40478",
+      "name": "Roman Neustädter",
+      "club": "S04",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sead-kolasinac-94005",
+      "name": "Sead Kolasinac",
+      "club": "S04",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "felipe-santana-54312",
+      "name": "Felipe Santana",
+      "club": "S04",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€2.25m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marvin-friedrich-196231",
+      "name": "Marvin Friedrich",
+      "club": "S04",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thilo-kehrer-228948",
+      "name": "Thilo Kehrer",
+      "club": "S04",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dennis-aogo-19354",
+      "name": "Dennis Aogo",
+      "club": "S04",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-fuchs-6636",
+      "name": "Christian Fuchs",
+      "club": "S04",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "atsuto-uchida-27800",
+      "name": "Atsuto Uchida",
+      "club": "S04",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pascal-itter-161544",
+      "name": "Pascal Itter",
+      "club": "S04",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 37,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-hoger-55510",
+      "name": "Marco Höger",
+      "club": "S04",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kaan-ayhan-119031",
+      "name": "Kaan Ayhan",
+      "club": "S04",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jan-kirchhoff-49734",
+      "name": "Jan Kirchhoff",
+      "club": "S04",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcel-sobottka-119044",
+      "name": "Marcel Sobottka",
+      "club": "S04",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leon-goretzka-153084",
+      "name": "Leon Goretzka",
+      "club": "S04",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "axel-borgmann-119032",
+      "name": "Axel Borgmann",
+      "club": "S04",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kevin-prince-boateng-16922",
+      "name": "Kevin-Prince Boateng",
+      "club": "S04",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 9,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tranquillo-barnetta-6645",
+      "name": "Tranquillo Barnetta",
+      "club": "S04",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-draxler-85148",
+      "name": "Julian Draxler",
+      "club": "S04",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "donis-avdijaj-196227",
+      "name": "Donis Avdijaj",
+      "club": "S04",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 25,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jefferson-farfan-16649",
+      "name": "Jefferson Farfán",
+      "club": "S04",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sidney-sam-39102",
+      "name": "Sidney Sam",
+      "club": "S04",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 18,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-clemens-44713",
+      "name": "Christian Clemens",
+      "club": "S04",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 28,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leroy-sane-192565",
+      "name": "Leroy Sané",
+      "club": "S04",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 29,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "klaas-jan-huntelaar-4357",
+      "name": "Klaas-Jan Huntelaar",
+      "club": "S04",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "chinedu-obasi-41663",
+      "name": "Chinedu Obasi",
+      "club": "S04",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "felix-platte-195782",
+      "name": "Felix Platte",
+      "club": "S04",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    }
+  ]
+}

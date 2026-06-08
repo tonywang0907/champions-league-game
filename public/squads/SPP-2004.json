@@ -1,0 +1,502 @@
+{
+  "club": "SPP",
+  "season": 2004,
+  "name": "Sparta Prague",
+  "squad": [
+    {
+      "playerId": "petr-kouba-9520",
+      "name": "Petr Kouba",
+      "club": "SPP",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jaromir-blazek-9674",
+      "name": "Jaromir Blazek",
+      "club": "SPP",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michal-spit-9740",
+      "name": "Michal Spit",
+      "club": "SPP",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tomas-grigar-18913",
+      "name": "Tomas Grigar",
+      "club": "SPP",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-bicik-26934",
+      "name": "David Bicik",
+      "club": "SPP",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jiri-homola-9680",
+      "name": "Jiri Homola",
+      "club": "SPP",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pavel-krmas-9697",
+      "name": "Pavel Krmas",
+      "club": "SPP",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "radoslav-kovac-9702",
+      "name": "Radoslav Kovac",
+      "club": "SPP",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "petr-johana-9709",
+      "name": "Petr Johana",
+      "club": "SPP",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pavel-pergl-9769",
+      "name": "Pavel Pergl",
+      "club": "SPP",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "petr-vorisek-16019",
+      "name": "Petr Vorisek",
+      "club": "SPP",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tomas-sivok-26936",
+      "name": "Tomas Sivok",
+      "club": "SPP",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrice-abanda-150585",
+      "name": "Patrice Abanda",
+      "club": "SPP",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vladimir-labant-5013",
+      "name": "Vladimír Labant",
+      "club": "SPP",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mirko-poledica-9731",
+      "name": "Mirko Poledica",
+      "club": "SPP",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martin-zboncak-9763",
+      "name": "Martin Zboncak",
+      "club": "SPP",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jan-flachbart-9675",
+      "name": "Jan Flachbart",
+      "club": "SPP",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martin-petras-9764",
+      "name": "Martin Petras",
+      "club": "SPP",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jiri-nemec-274",
+      "name": "Jiri Nemec",
+      "club": "SPP",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tomas-hubschman-9688",
+      "name": "Tomas Hübschman",
+      "club": "SPP",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrik-jezek-2813",
+      "name": "Patrik Jezek",
+      "club": "SPP",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rastislav-michalik-9712",
+      "name": "Rastislav Michalík",
+      "club": "SPP",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "miroslav-baranek-32",
+      "name": "Miroslav Baranek",
+      "club": "SPP",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lukas-zelenka-9673",
+      "name": "Lukas Zelenka",
+      "club": "SPP",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ladislav-volesak-26916",
+      "name": "Ladislav Volesak",
+      "club": "SPP",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "karel-poborsky-3420",
+      "name": "Karel Poborský",
+      "club": "SPP",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 26,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "libor-sionko-9770",
+      "name": "Libor Sionko",
+      "club": "SPP",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 27,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jiri-stajner-1557",
+      "name": "Jiri Stajner",
+      "club": "SPP",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tomas-jun-9692",
+      "name": "Tomas Jun",
+      "club": "SPP",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jan-rezek-15890",
+      "name": "Jan Rezek",
+      "club": "SPP",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "igor-gluscevic-4482",
+      "name": "Igor Gluscevic",
+      "club": "SPP",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marek-kincl-9693",
+      "name": "Marek Kincl",
+      "club": "SPP",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vladimir-gluscevic-35996",
+      "name": "Vladimir Gluscevic",
+      "club": "SPP",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

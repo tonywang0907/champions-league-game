@@ -1,0 +1,556 @@
+{
+  "club": "RMA",
+  "season": 2015,
+  "name": "Real Madrid",
+  "squad": [
+    {
+      "playerId": "iker-casillas-3979",
+      "name": "Iker Casillas",
+      "club": "RMA",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "keylor-navas-79422",
+      "name": "Keylor Navas",
+      "club": "RMA",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fernando-pacheco-172015",
+      "name": "Fernando Pacheco",
+      "club": "RMA",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruben-yanez-246335",
+      "name": "Rubén Yáñez",
+      "club": "RMA",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 65,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-ramos-25557",
+      "name": "Sergio Ramos",
+      "club": "RMA",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€45.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raphael-varane-164770",
+      "name": "Raphaël Varane",
+      "club": "RMA",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pepe-14132",
+      "name": "Pepe",
+      "club": "RMA",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nacho-fernandez-58884",
+      "name": "Nacho Fernández",
+      "club": "RMA",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jaime-sanchez-212863",
+      "name": "Jaime Sánchez",
+      "club": "RMA",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 31,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-llorente-246291",
+      "name": "Diego Llorente",
+      "club": "RMA",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "derik-osede-129483",
+      "name": "Derik Osede",
+      "club": "RMA",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 42,
+      "force": 66,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcelo-44501",
+      "name": "Marcelo",
+      "club": "RMA",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabio-coentrao-33648",
+      "name": "Fábio Coentrão",
+      "club": "RMA",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-arbeloa-28260",
+      "name": "Álvaro Arbeloa",
+      "club": "RMA",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcos-llorente-282411",
+      "name": "Marcos Llorente",
+      "club": "RMA",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 36,
+      "force": 64,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "asier-illarramendi-59344",
+      "name": "Asier Illarramendi",
+      "club": "RMA",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-silva-218118",
+      "name": "Lucas Silva",
+      "club": "RMA",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "xabi-alonso-7476",
+      "name": "Xabi Alonso",
+      "club": "RMA",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-torro-213670",
+      "name": "Lucas Torró",
+      "club": "RMA",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 65,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luka-modric-27992",
+      "name": "Luka Modrić",
+      "club": "RMA",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€55.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "toni-kroos-31909",
+      "name": "Toni Kroos",
+      "club": "RMA",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sami-khedira-29401",
+      "name": "Sami Khedira",
+      "club": "RMA",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-medran-253839",
+      "name": "Álvaro Medrán",
+      "club": "RMA",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 65,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-aguza-246244",
+      "name": "Sergio Aguza",
+      "club": "RMA",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 65,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javi-munoz-282421",
+      "name": "Javi Muñoz",
+      "club": "RMA",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "james-rodriguez-88103",
+      "name": "James Rodríguez",
+      "club": "RMA",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "isco-85288",
+      "name": "Isco",
+      "club": "RMA",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "martin-degaard-316264",
+      "name": "Martin Ødegaard",
+      "club": "RMA",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jese-134936",
+      "name": "Jesé",
+      "club": "RMA",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gareth-bale-39381",
+      "name": "Gareth Bale",
+      "club": "RMA",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "angel-di-maria-45320",
+      "name": "Ángel Di María",
+      "club": "RMA",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€65.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristiano-ronaldo-8198",
+      "name": "Cristiano Ronaldo",
+      "club": "RMA",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€120.00m",
+      "rawRating": 92,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "chicharito-50935",
+      "name": "Chicharito",
+      "club": "RMA",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eero-markkanen-225078",
+      "name": "Eero Markkanen",
+      "club": "RMA",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 66,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "borja-mayoral-298976",
+      "name": "Borja Mayoral",
+      "club": "RMA",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 43,
+      "force": 64,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    }
+  ]
+}

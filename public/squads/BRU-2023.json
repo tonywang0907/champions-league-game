@@ -1,0 +1,615 @@
+{
+  "club": "BRU",
+  "season": 2023,
+  "name": "Club Brugge",
+  "squad": [
+    {
+      "playerId": "simon-mignolet-50219",
+      "name": "Simon Mignolet",
+      "club": "BRU",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€3.20m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "josef-bursik-491737",
+      "name": "Josef Bursik",
+      "club": "BRU",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 21,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "senne-lammens-503883",
+      "name": "Senne Lammens",
+      "club": "BRU",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 91,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nick-shinton-409533",
+      "name": "Nick Shinton",
+      "club": "BRU",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "abakar-sylla-962555",
+      "name": "Abakar Sylla",
+      "club": "BRU",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 94,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stanley-nsoki-371141",
+      "name": "Stanley Nsoki",
+      "club": "BRU",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "brandon-mechele-236168",
+      "name": "Brandon Mechele",
+      "club": "BRU",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 44,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "clinton-mata-187718",
+      "name": "Clinton Mata",
+      "club": "BRU",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 77,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jack-hendry-363223",
+      "name": "Jack Hendry",
+      "club": "BRU",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jorne-spileers-743381",
+      "name": "Jorne Spileers",
+      "club": "BRU",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 58,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joel-ordonez-893661",
+      "name": "Joel Ordóñez",
+      "club": "BRU",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dedryck-boyata-88262",
+      "name": "Dedryck Boyata",
+      "club": "BRU",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "denis-odoi-59641",
+      "name": "Denis Odoi",
+      "club": "BRU",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bjorn-meijer-594227",
+      "name": "Bjorn Meijer",
+      "club": "BRU",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eduard-sobol-206717",
+      "name": "Eduard Sobol",
+      "club": "BRU",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joaquin-seys-981196",
+      "name": "Joaquin Seys",
+      "club": "BRU",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kyriani-sabbe-743122",
+      "name": "Kyriani Sabbe",
+      "club": "BRU",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 64,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raphael-onyedika-699783",
+      "name": "Raphael Onyedika",
+      "club": "BRU",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mats-rits-92164",
+      "name": "Mats Rits",
+      "club": "BRU",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eder-balanta-265127",
+      "name": "Éder Balanta",
+      "club": "BRU",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lynnt-audoor-623095",
+      "name": "Lynnt Audoor",
+      "club": "BRU",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 89,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€550k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "owen-otasowie-511815",
+      "name": "Owen Otasowie",
+      "club": "BRU",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "casper-nielsen-148365",
+      "name": "Casper Nielsen",
+      "club": "BRU",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "noah-mbamba-743395",
+      "name": "Noah Mbamba",
+      "club": "BRU",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kamal-sowah-564489",
+      "name": "Kamal Sowah",
+      "club": "BRU",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruud-vormer-45864",
+      "name": "Ruud Vormer",
+      "club": "BRU",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "shion-homma-509802",
+      "name": "Shion Homma",
+      "club": "BRU",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 27,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "charles-de-ketelaere-435772",
+      "name": "Charles De Ketelaere",
+      "club": "BRU",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cisse-sandra-632088",
+      "name": "Cisse Sandra",
+      "club": "BRU",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 98,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "noa-lang-339332",
+      "name": "Noa Lang",
+      "club": "BRU",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-nusa-894914",
+      "name": "Antonio Nusa",
+      "club": "BRU",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 32,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andreas-skov-olsen-432982",
+      "name": "Andreas Skov Olsen",
+      "club": "BRU",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ferran-jutgla-599231",
+      "name": "Ferran Jutglà",
+      "club": "BRU",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 9,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tajon-buchanan-638793",
+      "name": "Tajon Buchanan",
+      "club": "BRU",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "chemsdine-talbi-743384",
+      "name": "Chemsdine Talbi",
+      "club": "BRU",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 68,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cyle-larin-343463",
+      "name": "Cyle Larin",
+      "club": "BRU",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roman-yaremchuk-221958",
+      "name": "Roman Yaremchuk",
+      "club": "BRU",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 70,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "romeo-vermant-708454",
+      "name": "Romeo Vermant",
+      "club": "BRU",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 76,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "club": "LIV",
+  "season": 2007,
+  "name": "Liverpool",
+  "squad": [
+    {
+      "playerId": "pepe-reina-7825",
+      "name": "Pepe Reina",
+      "club": "LIV",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€11.70m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jerzy-dudek-3209",
+      "name": "Jerzy Dudek",
+      "club": "LIV",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€1.96m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniele-padelli-27807",
+      "name": "Daniele Padelli",
+      "club": "LIV",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 54,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-martin-15930",
+      "name": "David Martin",
+      "club": "LIV",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jamie-carragher-3597",
+      "name": "Jamie Carragher",
+      "club": "LIV",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€15.75m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniel-agger-22832",
+      "name": "Daniel Agger",
+      "club": "LIV",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€8.30m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sami-hyypia-3470",
+      "name": "Sami Hyypiä",
+      "club": "LIV",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gabriel-paletta-30767",
+      "name": "Gabriel Paletta",
+      "club": "LIV",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.30m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "miki-roque-33823",
+      "name": "Miki Roqué",
+      "club": "LIV",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-arne-riise-3220",
+      "name": "John Arne Riise",
+      "club": "LIV",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 6,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€13.80m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabio-aurelio-7570",
+      "name": "Fábio Aurélio",
+      "club": "LIV",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€6.90m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stephen-warnock-3308",
+      "name": "Stephen Warnock",
+      "club": "LIV",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 28,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emiliano-insua-45599",
+      "name": "Emiliano Insúa",
+      "club": "LIV",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 48,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€140k",
+      "rawRating": 50,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "steve-finnan-4038",
+      "name": "Steve Finnan",
+      "club": "LIV",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€5.80m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jan-kromkamp-4549",
+      "name": "Jan Kromkamp",
+      "club": "LIV",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€4.70m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-arbeloa-28260",
+      "name": "Álvaro Arbeloa",
+      "club": "LIV",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.80m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stephen-darby-29933",
+      "name": "Stephen Darby",
+      "club": "LIV",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 39,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€70k",
+      "rawRating": 56,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "james-smith-38096",
+      "name": "James Smith",
+      "club": "LIV",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lee-peltier-38094",
+      "name": "Lee Peltier",
+      "club": "LIV",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 37,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "xabi-alonso-7476",
+      "name": "Xabi Alonso",
+      "club": "LIV",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€22.30m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javier-mascherano-19981",
+      "name": "Javier Mascherano",
+      "club": "LIV",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€11.80m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mohamed-sissoko-6119",
+      "name": "Mohamed Sissoko",
+      "club": "LIV",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€8.80m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "steven-gerrard-3109",
+      "name": "Steven Gerrard",
+      "club": "LIV",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€34.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francis-duran-47094",
+      "name": "Francis Durán",
+      "club": "LIV",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€85k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "danny-guthrie-16716",
+      "name": "Danny Guthrie",
+      "club": "LIV",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-anderson-37393",
+      "name": "Paul Anderson",
+      "club": "LIV",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 26,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 53,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "craig-bellamy-3297",
+      "name": "Craig Bellamy",
+      "club": "LIV",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 17,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€9.90m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "harry-kewell-3241",
+      "name": "Harry Kewell",
+      "club": "LIV",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€4.60m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "boudewijn-zenden-3173",
+      "name": "Boudewijn Zenden",
+      "club": "LIV",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 32,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€3.80m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mark-gonzalez-21750",
+      "name": "Mark González",
+      "club": "LIV",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dirk-kuyt-4010",
+      "name": "Dirk Kuyt",
+      "club": "LIV",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 18,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jermaine-pennant-3195",
+      "name": "Jermaine Pennant",
+      "club": "LIV",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€10.30m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luis-garcia-7920",
+      "name": "Luis García",
+      "club": "LIV",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€9.40m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nabil-el-zhar-37917",
+      "name": "Nabil El Zhar",
+      "club": "LIV",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 42,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€285k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "craig-lindfield-45229",
+      "name": "Craig Lindfield",
+      "club": "LIV",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 38,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "florent-sinama-pongolle-4216",
+      "name": "Florent Sinama-Pongolle",
+      "club": "LIV",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "peter-crouch-4072",
+      "name": "Peter Crouch",
+      "club": "LIV",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€10.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robbie-fowler-3225",
+      "name": "Robbie Fowler",
+      "club": "LIV",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    }
+  ]
+}

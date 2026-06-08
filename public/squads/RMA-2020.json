@@ -1,0 +1,437 @@
+{
+  "club": "RMA",
+  "season": 2020,
+  "name": "Real Madrid",
+  "squad": [
+    {
+      "playerId": "thibaut-courtois-108390",
+      "name": "Thibaut Courtois",
+      "club": "RMA",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€48.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alphonse-areola-120629",
+      "name": "Alphonse Areola",
+      "club": "RMA",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "keylor-navas-79422",
+      "name": "Keylor Navas",
+      "club": "RMA",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-altube-549069",
+      "name": "Diego Altube",
+      "club": "RMA",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luis-lopez-623525",
+      "name": "Luis López",
+      "club": "RMA",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 46,
+      "force": 66,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raphael-varane-164770",
+      "name": "Raphaël Varane",
+      "club": "RMA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€64.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-ramos-25557",
+      "name": "Sergio Ramos",
+      "club": "RMA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€14.50m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nacho-fernandez-58884",
+      "name": "Nacho Fernández",
+      "club": "RMA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrian-dela-341263",
+      "name": "Adrián Dela",
+      "club": "RMA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 35,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcelo-44501",
+      "name": "Marcelo",
+      "club": "RMA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javi-hernandez-422466",
+      "name": "Javi Hernández",
+      "club": "RMA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 39,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "miguel-gutierrez-525299",
+      "name": "Miguel Gutiérrez",
+      "club": "RMA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 47,
+      "force": 66,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-vazquez-221316",
+      "name": "Lucas Vázquez",
+      "club": "RMA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "casemiro-16306",
+      "name": "Casemiro",
+      "club": "RMA",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€64.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "federico-valverde-369081",
+      "name": "Federico Valverde",
+      "club": "RMA",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€54.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "toni-kroos-31909",
+      "name": "Toni Kroos",
+      "club": "RMA",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€48.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luka-modric-27992",
+      "name": "Luka Modrić",
+      "club": "RMA",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 93,
+      "legend": true,
+      "marketValue": "€12.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "isco-85288",
+      "name": "Isco",
+      "club": "RMA",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "james-rodriguez-88103",
+      "name": "James Rodríguez",
+      "club": "RMA",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-asensio-296622",
+      "name": "Marco Asensio",
+      "club": "RMA",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "reinier-627226",
+      "name": "Reinier",
+      "club": "RMA",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€22.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eden-hazard-50202",
+      "name": "Eden Hazard",
+      "club": "RMA",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€80.00m",
+      "rawRating": 91,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vinicius-junior-371998",
+      "name": "Vinicius Junior",
+      "club": "RMA",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 25,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 6.68,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "gareth-bale-39381",
+      "name": "Gareth Bale",
+      "club": "RMA",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "brahim-diaz-314678",
+      "name": "Brahim Díaz",
+      "club": "RMA",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€13.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luka-jovic-257462",
+      "name": "Luka Jović",
+      "club": "RMA",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mariano-diaz-225020",
+      "name": "Mariano Díaz",
+      "club": "RMA",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

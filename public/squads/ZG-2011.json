@@ -1,0 +1,397 @@
+{
+  "club": "ZG",
+  "season": 2011,
+  "name": "Zeta Golubovci",
+  "squad": [
+    {
+      "playerId": "sasa-ivanovic-36108",
+      "name": "Sasa Ivanovic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "davor-brnovic-98011",
+      "name": "Davor Brnovic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "milos-bulatovic-97950",
+      "name": "Milos Bulatovic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 27,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "nenad-matic-61293",
+      "name": "Nenad Matic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nemanja-kljajevic-61064",
+      "name": "Nemanja Kljajevic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "miroslav-kaludjerovic-36111",
+      "name": "Miroslav Kaludjerovic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gavrilo-petrovic-njegos-39967",
+      "name": "Gavrilo Petrovic-Njegoš",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ivan-novovic-98024",
+      "name": "Ivan Novovic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vladimir-obradovic-182360",
+      "name": "Vladimir Obradovic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "milos-b-radulovic-98016",
+      "name": "Milos B. Radulovic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vladimir-boljevic-55693",
+      "name": "Vladimir Boljevic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "zarija-pelicic-61306",
+      "name": "Zarija Pelicic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "kristijan-krstovic-61116",
+      "name": "Kristijan Krstovic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "miroslav-zlaticanin-139603",
+      "name": "Miroslav Zlaticanin",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "marko-djuretic-61274",
+      "name": "Marko Djuretic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "momcilo-kalezic-139588",
+      "name": "Momcilo Kalezic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jovan-simovic-98457",
+      "name": "Jovan Simovic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "goran-burzanovic-37281",
+      "name": "Goran Burzanovic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "damir-kojasevic-61110",
+      "name": "Damir Kojasevic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "boris-dosljak-98017",
+      "name": "Boris Dosljak",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "djordjije-cetkovic-37415",
+      "name": "Djordjije Cetkovic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ivan-knezevic-36161",
+      "name": "Ivan Knezevic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marjan-jugovic-46306",
+      "name": "Marjan Jugovic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "igor-lambulic-98079",
+      "name": "Igor Lambulic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "petar-skuletic-58295",
+      "name": "Petar Skuletic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "aleksa-ladjic-98021",
+      "name": "Aleksa Ladjic",
+      "club": "ZG",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 9,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    }
+  ]
+}

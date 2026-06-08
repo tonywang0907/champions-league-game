@@ -1,0 +1,517 @@
+{
+  "club": "AJA",
+  "season": 2003,
+  "name": "Ajax",
+  "squad": [
+    {
+      "playerId": "fred-grim-147727",
+      "name": "Fred Grim",
+      "club": "AJA",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bogdan-lobont-4310",
+      "name": "Bogdan Lobonț",
+      "club": "AJA",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joey-didulica-4309",
+      "name": "Joey Didulica",
+      "club": "AJA",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "maarten-stekelenburg-4311",
+      "name": "Maarten Stekelenburg",
+      "club": "AJA",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "henk-timmer-4537",
+      "name": "Henk Timmer",
+      "club": "AJA",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-zwinkels-33671",
+      "name": "Robert Zwinkels",
+      "club": "AJA",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andre-bergdolmo-4312",
+      "name": "André Bergdölmo",
+      "club": "AJA",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cristian-chivu-4314",
+      "name": "Cristian Chivu",
+      "club": "AJA",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-heitinga-4315",
+      "name": "John Heitinga",
+      "club": "AJA",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "petri-pasanen-4316",
+      "name": "Petri Pasanen",
+      "club": "AJA",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jelle-van-damme-4323",
+      "name": "Jelle Van Damme",
+      "club": "AJA",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "maxwell-4317",
+      "name": "Maxwell",
+      "club": "AJA",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hatem-trabelsi-4318",
+      "name": "Hatem Trabelsi",
+      "club": "AJA",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tomas-galasek-4319",
+      "name": "Tomas Galasek",
+      "club": "AJA",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jan-van-halst-4320",
+      "name": "Jan van Halst",
+      "club": "AJA",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-o-brien-4313",
+      "name": "John O'Brien",
+      "club": "AJA",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "abubakari-yakubu-4326",
+      "name": "Abubakari Yakubu",
+      "club": "AJA",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-mendes-da-silva-16913",
+      "name": "David Mendes da Silva",
+      "club": "AJA",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nigel-de-jong-4672",
+      "name": "Nigel de Jong",
+      "club": "AJA",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aron-winter-4324",
+      "name": "Aron Winter",
+      "club": "AJA",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "richard-witschge-4325",
+      "name": "Richard Witschge",
+      "club": "AJA",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefano-seedorf-4674",
+      "name": "Stefano Seedorf",
+      "club": "AJA",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steven-pienaar-4321",
+      "name": "Steven Pienaar",
+      "club": "AJA",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "wesley-sneijder-4673",
+      "name": "Wesley Sneijder",
+      "club": "AJA",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jari-litmanen-4675",
+      "name": "Jari Litmanen",
+      "club": "AJA",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rafael-van-der-vaart-4192",
+      "name": "Rafael van der Vaart",
+      "club": "AJA",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nourdin-boukhari-4327",
+      "name": "Nourdin Boukhari",
+      "club": "AJA",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andy-van-der-meyde-3772",
+      "name": "Andy van der Meyde",
+      "club": "AJA",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "wamberto-4328",
+      "name": "Wamberto",
+      "club": "AJA",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "victor-sikora-4333",
+      "name": "Victor Sikora",
+      "club": "AJA",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 27,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jamal-akachar-12114",
+      "name": "Jamal Akachar",
+      "club": "AJA",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zlatan-ibrahimovic-3455",
+      "name": "Zlatan Ibrahimović",
+      "club": "AJA",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mido-4329",
+      "name": "Mido",
+      "club": "AJA",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nikolaos-machlas-3853",
+      "name": "Nikolaos Machlas",
+      "club": "AJA",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

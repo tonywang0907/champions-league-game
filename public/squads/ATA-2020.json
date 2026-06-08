@@ -1,0 +1,550 @@
+{
+  "club": "ATA",
+  "season": 2020,
+  "name": "Atalanta",
+  "squad": [
+    {
+      "playerId": "pierluigi-gollini-244192",
+      "name": "Pierluigi Gollini",
+      "club": "ATA",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 95,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-sportiello-199976",
+      "name": "Marco Sportiello",
+      "club": "ATA",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 57,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "khadim-ndiaye-623851",
+      "name": "Khadim Ndiaye",
+      "club": "ATA",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "francesco-rossi-126634",
+      "name": "Francesco Rossi",
+      "club": "ATA",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ludovico-gelmi-421766",
+      "name": "Ludovico Gelmi",
+      "club": "ATA",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rafael-toloi-72441",
+      "name": "Rafael Tolói",
+      "club": "ATA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "berat-djimsiti-165513",
+      "name": "Berat Djimsiti",
+      "club": "ATA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mattia-caldara-197470",
+      "name": "Mattia Caldara",
+      "club": "ATA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jose-luis-palomino-125020",
+      "name": "José Luis Palomino",
+      "club": "ATA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 6.83,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "simon-kjaer-48859",
+      "name": "Simon Kjaer",
+      "club": "ATA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.20m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bosko-sutalo-431698",
+      "name": "Bosko Sutalo",
+      "club": "ATA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.20m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roger-ibanez-524481",
+      "name": "Roger Ibañez",
+      "club": "ATA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrea-masiello-34198",
+      "name": "Andrea Masiello",
+      "club": "ATA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "martin-skrtel-24180",
+      "name": "Martin Skrtel",
+      "club": "ATA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "caleb-okoli-461833",
+      "name": "Caleb Okoli",
+      "club": "ATA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rodrigo-guth-492313",
+      "name": "Rodrigo Guth",
+      "club": "ATA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robin-gosens-273132",
+      "name": "Robin Gosens",
+      "club": "ATA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "guilherme-arana-346766",
+      "name": "Guilherme Arana",
+      "club": "ATA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.20m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "timothy-castagne-262226",
+      "name": "Timothy Castagne",
+      "club": "ATA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hans-hateboer-275303",
+      "name": "Hans Hateboer",
+      "club": "ATA",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 33,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrien-tameze-157507",
+      "name": "Adrien Tamèze",
+      "club": "ATA",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€4.80m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "remo-freuler-148252",
+      "name": "Remo Freuler",
+      "club": "ATA",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-pasalic-205938",
+      "name": "Mario Pašalić",
+      "club": "ATA",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 88,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruslan-malinovskyi-207877",
+      "name": "Ruslan Malinovskyi",
+      "club": "ATA",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jacopo-da-riva-430503",
+      "name": "Jacopo Da Riva",
+      "club": "ATA",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raoul-bellanova-357992",
+      "name": "Raoul Bellanova",
+      "club": "ATA",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lennart-czyborra-309393",
+      "name": "Lennart Czyborra",
+      "club": "ATA",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 7,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€3.20m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "josip-ilicic-80351",
+      "name": "Josip Ilicic",
+      "club": "ATA",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 72,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€17.50m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "musa-barrow-486624",
+      "name": "Musa Barrow",
+      "club": "ATA",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ebrima-colley-567217",
+      "name": "Ebrima Colley",
+      "club": "ATA",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 90,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "amad-diallo-536835",
+      "name": "Amad Diallo",
+      "club": "ATA",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 31,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "duvan-zapata-73794",
+      "name": "Duván Zapata",
+      "club": "ATA",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 91,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€36.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luis-muriel-119228",
+      "name": "Luis Muriel",
+      "club": "ATA",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roberto-piccoli-432092",
+      "name": "Roberto Piccoli",
+      "club": "ATA",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    }
+  ]
+}

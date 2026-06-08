@@ -1,0 +1,546 @@
+{
+  "club": "JUV",
+  "season": 2009,
+  "name": "Juventus",
+  "squad": [
+    {
+      "playerId": "gianluigi-buffon-5023",
+      "name": "Gianluigi Buffon",
+      "club": "JUV",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€32.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alexander-manninger-5278",
+      "name": "Alexander Manninger",
+      "club": "JUV",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-chimenti-5745",
+      "name": "Antonio Chimenti",
+      "club": "JUV",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giorgio-chiellini-29260",
+      "name": "Giorgio Chiellini",
+      "club": "JUV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "olof-mellberg-3098",
+      "name": "Olof Mellberg",
+      "club": "JUV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicola-legrottaglie-5925",
+      "name": "Nicola Legrottaglie",
+      "club": "JUV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dario-knezevic-27875",
+      "name": "Dario Knezevic",
+      "club": "JUV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.20m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jonathan-zebina-5942",
+      "name": "Jonathan Zebina",
+      "club": "JUV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lorenzo-ariaudo-84921",
+      "name": "Lorenzo Ariaudo",
+      "club": "JUV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 65,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristian-molinaro-21972",
+      "name": "Cristian Molinaro",
+      "club": "JUV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 28,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paolo-de-ceglie-44709",
+      "name": "Paolo De Ceglie",
+      "club": "JUV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 29,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "zdenek-grygera-6833",
+      "name": "Zdenek Grygera",
+      "club": "JUV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mohamed-sissoko-6119",
+      "name": "Mohamed Sissoko",
+      "club": "JUV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€14.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-poulsen-1443",
+      "name": "Christian Poulsen",
+      "club": "JUV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€10.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristiano-zanetti-5783",
+      "name": "Cristiano Zanetti",
+      "club": "JUV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "albin-ekdal-49275",
+      "name": "Albin Ekdal",
+      "club": "JUV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tiago-mendes-8538",
+      "name": "Tiago Mendes",
+      "club": "JUV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claudio-marchisio-44716",
+      "name": "Claudio Marchisio",
+      "club": "JUV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fausto-rossi-81743",
+      "name": "Fausto Rossi",
+      "club": "JUV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luca-castiglia-62358",
+      "name": "Luca Castiglia",
+      "club": "JUV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 65,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mauro-camoranesi-5762",
+      "name": "Mauro Camoranesi",
+      "club": "JUV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 16,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-marchionni-5873",
+      "name": "Marco Marchionni",
+      "club": "JUV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 32,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hasan-salihamidzic-214",
+      "name": "Hasan Salihamidzic",
+      "club": "JUV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 7,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pavel-nedved-3603",
+      "name": "Pavel Nedved",
+      "club": "JUV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "iago-falque-59340",
+      "name": "Iago Falque",
+      "club": "JUV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 25,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simone-esposito-62367",
+      "name": "Simone Esposito",
+      "club": "JUV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 26,
+      "force": 64,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessandro-del-piero-4289",
+      "name": "Alessandro Del Piero",
+      "club": "JUV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€15.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastian-giovinco-52312",
+      "name": "Sebastian Giovinco",
+      "club": "JUV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristian-pasquato-62379",
+      "name": "Cristian Pasquato",
+      "club": "JUV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ayub-daud-75405",
+      "name": "Ayub Daud",
+      "club": "JUV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-trezeguet-4146",
+      "name": "David Trezeguet",
+      "club": "JUV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€21.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "amauri-6234",
+      "name": "Amauri",
+      "club": "JUV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vincenzo-iaquinta-5904",
+      "name": "Vincenzo Iaquinta",
+      "club": "JUV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ciro-immobile-105521",
+      "name": "Ciro Immobile",
+      "club": "JUV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 64,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa"
+    }
+  ]
+}

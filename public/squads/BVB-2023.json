@@ -1,0 +1,535 @@
+{
+  "club": "BVB",
+  "season": 2023,
+  "name": "Borussia Dortmund",
+  "squad": [
+    {
+      "playerId": "gregor-kobel-257814",
+      "name": "Gregor Kobel",
+      "club": "BVB",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcel-lotka-453737",
+      "name": "Marcel Lotka",
+      "club": "BVB",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alexander-meyer-76158",
+      "name": "Alexander Meyer",
+      "club": "BVB",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luca-unbehaun-388815",
+      "name": "Luca Unbehaun",
+      "club": "BVB",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 38,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€650k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "silas-ostrzinski-684116",
+      "name": "Silas Ostrzinski",
+      "club": "BVB",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nico-schlotterbeck-388198",
+      "name": "Nico Schlotterbeck",
+      "club": "BVB",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "niklas-sule-166601",
+      "name": "Niklas Süle",
+      "club": "BVB",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 93,
+      "legend": true,
+      "marketValue": "€35.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mats-hummels-39728",
+      "name": "Mats Hummels",
+      "club": "BVB",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonios-papadopoulos-482573",
+      "name": "Antonios Papadopoulos",
+      "club": "BVB",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 47,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raphael-guerreiro-170986",
+      "name": "Raphaël Guerreiro",
+      "club": "BVB",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tom-rothe-798043",
+      "name": "Tom Rothe",
+      "club": "BVB",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 36,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nico-schulz-85867",
+      "name": "Nico Schulz",
+      "club": "BVB",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-ryerson-370789",
+      "name": "Julian Ryerson",
+      "club": "BVB",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marius-wolf-193900",
+      "name": "Marius Wolf",
+      "club": "BVB",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-meunier-100986",
+      "name": "Thomas Meunier",
+      "club": "BVB",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "felix-passlack-274461",
+      "name": "Felix Passlack",
+      "club": "BVB",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 30,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mateu-morey-388513",
+      "name": "Mateu Morey",
+      "club": "BVB",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "salih-ozcan-244940",
+      "name": "Salih Özcan",
+      "club": "BVB",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mahmoud-dahoud-191422",
+      "name": "Mahmoud Dahoud",
+      "club": "BVB",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jude-bellingham-581678",
+      "name": "Jude Bellingham",
+      "club": "BVB",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€120.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-brandt-187492",
+      "name": "Julian Brandt",
+      "club": "BVB",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giovanni-reyna-504215",
+      "name": "Giovanni Reyna",
+      "club": "BVB",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thorgan-hazard-102226",
+      "name": "Thorgan Hazard",
+      "club": "BVB",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-reus-35207",
+      "name": "Marco Reus",
+      "club": "BVB",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€7.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "goktan-gurpuz-655912",
+      "name": "Göktan Gürpüz",
+      "club": "BVB",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 42,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julien-duranville-819215",
+      "name": "Julien Duranville",
+      "club": "BVB",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 16,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "karim-adeyemi-496094",
+      "name": "Karim Adeyemi",
+      "club": "BVB",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 27,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "justin-njinmah-596153",
+      "name": "Justin Njinmah",
+      "club": "BVB",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 49,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-pasalic-395928",
+      "name": "Marco Pašalić",
+      "club": "BVB",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 46,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastien-haller-181375",
+      "name": "Sébastien Haller",
+      "club": "BVB",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "youssoufa-moukoko-467720",
+      "name": "Youssoufa Moukoko",
+      "club": "BVB",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "donyell-malen-326029",
+      "name": "Donyell Malen",
+      "club": "BVB",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "anthony-modeste-50512",
+      "name": "Anthony Modeste",
+      "club": "BVB",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    }
+  ]
+}

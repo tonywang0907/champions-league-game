@@ -1,0 +1,501 @@
+{
+  "club": "KOB",
+  "season": 2024,
+  "name": "FC Copenhagen",
+  "squad": [
+    {
+      "playerId": "kamil-grabara-346551",
+      "name": "Kamil Grabara",
+      "club": "KOB",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "theo-sander-799899",
+      "name": "Theo Sander",
+      "club": "KOB",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 21,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "runar-alex-runarsson-205657",
+      "name": "Rúnar Alex Rúnarsson",
+      "club": "KOB",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andreas-dithmer-802540",
+      "name": "Andreas Dithmer",
+      "club": "KOB",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 41,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oscar-buur-1059483",
+      "name": "Oscar Buur",
+      "club": "KOB",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 61,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "scott-mckenna-255906",
+      "name": "Scott McKenna",
+      "club": "KOB",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kevin-diks-335209",
+      "name": "Kevin Diks",
+      "club": "KOB",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "denis-vavro-239962",
+      "name": "Denis Vavro",
+      "club": "KOB",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "valdemar-lund-610440",
+      "name": "Valdemar Lund",
+      "club": "KOB",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.40m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "davit-khocholava-165825",
+      "name": "Davit Khocholava",
+      "club": "KOB",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "birger-meling-282250",
+      "name": "Birger Meling",
+      "club": "KOB",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-s-rensen-104918",
+      "name": "Christian Sørensen",
+      "club": "KOB",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 6,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolai-boilesen-69642",
+      "name": "Nicolai Boilesen",
+      "club": "KOB",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "elias-jelert-646478",
+      "name": "Elias Jelert",
+      "club": "KOB",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "peter-ankersen-146889",
+      "name": "Peter Ankersen",
+      "club": "KOB",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mateo-tanlongo-851804",
+      "name": "Mateo Tanlongo",
+      "club": "KOB",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "william-clem-805054",
+      "name": "William Clem",
+      "club": "KOB",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "isak-johannesson-579565",
+      "name": "Ísak Jóhannesson",
+      "club": "KOB",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rasmus-falk-89200",
+      "name": "Rasmus Falk",
+      "club": "KOB",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€850k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "victor-froholdt-926993",
+      "name": "Victor Froholdt",
+      "club": "KOB",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 47,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 54,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oliver-h-jer-1042884",
+      "name": "Oliver Højer",
+      "club": "KOB",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 71,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diogo-goncalves-258015",
+      "name": "Diogo Gonçalves",
+      "club": "KOB",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 9,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 7.14,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "elias-achouri-645589",
+      "name": "Elias Achouri",
+      "club": "KOB",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 30,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "noah-sahsah-802516",
+      "name": "Noah Sahsah",
+      "club": "KOB",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 46,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roony-bardghji-792331",
+      "name": "Roony Bardghji",
+      "club": "KOB",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 40,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jordan-larsson-308552",
+      "name": "Jordan Larsson",
+      "club": "KOB",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paul-mukairu-667914",
+      "name": "Paul Mukairu",
+      "club": "KOB",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mohamed-elyounoussi-186644",
+      "name": "Mohamed Elyounoussi",
+      "club": "KOB",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "orri-oskarsson-660438",
+      "name": "Orri Óskarsson",
+      "club": "KOB",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 7,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "mamoudou-karamoko-646782",
+      "name": "Mamoudou Karamoko",
+      "club": "KOB",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 56,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "khouma-babacar-124902",
+      "name": "Khouma Babacar",
+      "club": "KOB",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "club": "BAY",
+  "season": 2011,
+  "name": "Bayern Munich",
+  "squad": [
+    {
+      "playerId": "thomas-kraft-39732",
+      "name": "Thomas Kraft",
+      "club": "BAY",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hans-jorg-butt-294",
+      "name": "Hans Jörg Butt",
+      "club": "BAY",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rouven-sattelmaier-40109",
+      "name": "Rouven Sattelmaier",
+      "club": "BAY",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maximilian-riedmuller-52093",
+      "name": "Maximilian Riedmüller",
+      "club": "BAY",
+      "season": 2011,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "holger-badstuber-54659",
+      "name": "Holger Badstuber",
+      "club": "BAY",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "breno-52947",
+      "name": "Breno",
+      "club": "BAY",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "martin-demichelis-2963",
+      "name": "Martín Demichelis",
+      "club": "BAY",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-alaba-59016",
+      "name": "David Alaba",
+      "club": "BAY",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniel-van-buyten-4740",
+      "name": "Daniel Van Buyten",
+      "club": "BAY",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "danijel-pranjic-25617",
+      "name": "Danijel Pranjic",
+      "club": "BAY",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-contento-39717",
+      "name": "Diego Contento",
+      "club": "BAY",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 26,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "edson-braafheid-16731",
+      "name": "Edson Braafheid",
+      "club": "BAY",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 4,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "philipp-lahm-2219",
+      "name": "Philipp Lahm",
+      "club": "BAY",
+      "season": 2011,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€28.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "anatoliy-tymoshchuk-14944",
+      "name": "Anatoliy Tymoshchuk",
+      "club": "BAY",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 44,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andreas-ottl-14856",
+      "name": "Andreas Ottl",
+      "club": "BAY",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bastian-schweinsteiger-2514",
+      "name": "Bastian Schweinsteiger",
+      "club": "BAY",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "toni-kroos-31909",
+      "name": "Toni Kroos",
+      "club": "BAY",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mark-van-bommel-3515",
+      "name": "Mark van Bommel",
+      "club": "BAY",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christoph-knasmullner-59068",
+      "name": "Christoph Knasmüllner",
+      "club": "BAY",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolas-jullich-80799",
+      "name": "Nicolas Jüllich",
+      "club": "BAY",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hamit-alt-ntop-1792",
+      "name": "Hamit Altıntop",
+      "club": "BAY",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-sosa-20137",
+      "name": "José Sosa",
+      "club": "BAY",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "boy-deul-59636",
+      "name": "Boy Deul",
+      "club": "BAY",
+      "season": 2011,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "franck-ribery-22068",
+      "name": "Franck Ribéry",
+      "club": "BAY",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€38.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicola-sansone-82048",
+      "name": "Nicola Sansone",
+      "club": "BAY",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 37,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€125k",
+      "rawRating": 54,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arjen-robben-4360",
+      "name": "Arjen Robben",
+      "club": "BAY",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€40.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-muller-58358",
+      "name": "Thomas Müller",
+      "club": "BAY",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-gomez-6288",
+      "name": "Mario Gómez",
+      "club": "BAY",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivica-olic-7427",
+      "name": "Ivica Olic",
+      "club": "BAY",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "miroslav-klose-10",
+      "name": "Miroslav Klose",
+      "club": "BAY",
+      "season": 2011,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    }
+  ]
+}

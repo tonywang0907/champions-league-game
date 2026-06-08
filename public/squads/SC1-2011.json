@@ -1,0 +1,382 @@
+{
+  "club": "SC1",
+  "season": 2011,
+  "name": "UE Santa Coloma",
+  "squad": [
+    {
+      "playerId": "albert-bulet-155896",
+      "name": "Albert Bulet",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "joan-alvarez-155906",
+      "name": "Joan Alvarez",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "josep-rivas-155910",
+      "name": "Josep Rivas",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "joao-jourdan-133625",
+      "name": "Joao Jourdan",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "alex-blazquez-155895",
+      "name": "Alex Blazquez",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "pedro-da-silva-155900",
+      "name": "Pedro da Silva",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 78,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jose-nieto-156028",
+      "name": "Jose Nieto",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "cristian-orosa-133616",
+      "name": "Cristian Orosa",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alexandre-gutierrez-151701",
+      "name": "Alexandre Gutiérrez",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jordi-rubio-44951",
+      "name": "Jordi Rubio",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dani-gasulla-155902",
+      "name": "Dani Gasulla",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "daniel-ballesteros-155904",
+      "name": "Daniel Ballesteros",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aitor-pereira-155907",
+      "name": "Aitor Pereira",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "albert-ramirez-155908",
+      "name": "Albert Ramírez",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "albert-ribera-155909",
+      "name": "Albert Ribera",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "leonel-alves-155892",
+      "name": "Leonel Alves",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 85,
+      "legend": false,
+      "rawRating": 84,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "carles-jimenez-133622",
+      "name": "Carles Jimenez",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "victor-rodriguez-84239",
+      "name": "Víctor Rodríguez",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "xavier-prat-155911",
+      "name": "Xavier Prat",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "gerard-aloy-155891",
+      "name": "Gerard Aloy",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "luis-teixeira-155913",
+      "name": "Luís Teixeira",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "victor-bernat-155894",
+      "name": "Víctor Bernat",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "cristian-cachafeiro-155897",
+      "name": "Cristian Cachafeiro",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "boris-anton-155898",
+      "name": "Boris Antón",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "joel-garcia-huete-155901",
+      "name": "Joel Garcia Huete",
+      "club": "SC1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    }
+  ]
+}

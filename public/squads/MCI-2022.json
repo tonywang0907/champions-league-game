@@ -1,0 +1,563 @@
+{
+  "club": "MCI",
+  "season": 2022,
+  "name": "Man City",
+  "squad": [
+    {
+      "playerId": "ederson-238223",
+      "name": "Ederson",
+      "club": "MCI",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€45.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "scott-carson-14555",
+      "name": "Scott Carson",
+      "club": "MCI",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cieran-slicker-621997",
+      "name": "Cieran Slicker",
+      "club": "MCI",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 84,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ruben-dias-258004",
+      "name": "Rúben Dias",
+      "club": "MCI",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€75.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aymeric-laporte-176553",
+      "name": "Aymeric Laporte",
+      "club": "MCI",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "john-stones-186590",
+      "name": "John Stones",
+      "club": "MCI",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nathan-ake-177476",
+      "name": "Nathan Aké",
+      "club": "MCI",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "philippe-sandler-340460",
+      "name": "Philippe Sandler",
+      "club": "MCI",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luke-mbete-609883",
+      "name": "Luke Mbete",
+      "club": "MCI",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 79,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "finley-burns-581681",
+      "name": "Finley Burns",
+      "club": "MCI",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 94,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "josh-wilson-esbrand-576121",
+      "name": "Josh Wilson-Esbrand",
+      "club": "MCI",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 97,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "benjamin-mendy-157495",
+      "name": "Benjamin Mendy",
+      "club": "MCI",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 72,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-cancelo-182712",
+      "name": "João Cancelo",
+      "club": "MCI",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€65.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kyle-walker-95424",
+      "name": "Kyle Walker",
+      "club": "MCI",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rodri-357565",
+      "name": "Rodri",
+      "club": "MCI",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "romeo-lavia-628451",
+      "name": "Roméo Lavia",
+      "club": "MCI",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 90,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fernandinho-26267",
+      "name": "Fernandinho",
+      "club": "MCI",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "claudio-gomes-395239",
+      "name": "Claudio Gomes",
+      "club": "MCI",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 81,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ilkay-gundogan-53622",
+      "name": "İlkay Gündoğan",
+      "club": "MCI",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tommy-doyle-433183",
+      "name": "Tommy Doyle",
+      "club": "MCI",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 69,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yan-couto-627228",
+      "name": "Yan Couto",
+      "club": "MCI",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 98,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "phil-foden-406635",
+      "name": "Phil Foden",
+      "club": "MCI",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 47,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€90.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kevin-de-bruyne-88755",
+      "name": "Kevin De Bruyne",
+      "club": "MCI",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€85.00m",
+      "rawRating": 91,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cole-palmer-568177",
+      "name": "Cole Palmer",
+      "club": "MCI",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 80,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "james-mcatee-583199",
+      "name": "James McAtee",
+      "club": "MCI",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 87,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ben-knight-568007",
+      "name": "Ben Knight",
+      "club": "MCI",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 96,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jack-grealish-203460",
+      "name": "Jack Grealish",
+      "club": "MCI",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "samuel-edozie-680806",
+      "name": "Samuel Edozie",
+      "club": "MCI",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 53,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raheem-sterling-134425",
+      "name": "Raheem Sterling",
+      "club": "MCI",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "riyad-mahrez-171424",
+      "name": "Riyad Mahrez",
+      "club": "MCI",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 26,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kayky-668265",
+      "name": "Kayky",
+      "club": "MCI",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 37,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oscar-bobb-661207",
+      "name": "Oscar Bobb",
+      "club": "MCI",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 52,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gabriel-jesus-363205",
+      "name": "Gabriel Jesus",
+      "club": "MCI",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ferran-torres-398184",
+      "name": "Ferran Torres",
+      "club": "MCI",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "liam-delap-610849",
+      "name": "Liam Delap",
+      "club": "MCI",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 48,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    }
+  ]
+}

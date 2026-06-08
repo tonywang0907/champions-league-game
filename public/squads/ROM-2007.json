@@ -1,0 +1,641 @@
+{
+  "club": "ROM",
+  "season": 2007,
+  "name": "Roma",
+  "squad": [
+    {
+      "playerId": "doni-20392",
+      "name": "Doni",
+      "club": "ROM",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gianluca-curci-24001",
+      "name": "Gianluca Curci",
+      "club": "ROM",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carlo-zotti-16865",
+      "name": "Carlo Zotti",
+      "club": "ROM",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pietro-pipolo-26817",
+      "name": "Pietro Pipolo",
+      "club": "ROM",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "julio-sergio-20052",
+      "name": "Júlio Sérgio",
+      "club": "ROM",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 27,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "philippe-mexes-5422",
+      "name": "Philippe Mexès",
+      "club": "ROM",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€15.50m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristian-chivu-4314",
+      "name": "Cristian Chivu",
+      "club": "ROM",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matteo-ferrari-5860",
+      "name": "Matteo Ferrari",
+      "club": "ROM",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "samuel-kuffour-208",
+      "name": "Samuel Kuffour",
+      "club": "ROM",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gilberto-martinez-5969",
+      "name": "Gilberto Martínez",
+      "club": "ROM",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.35m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rodrigo-defendi-18981",
+      "name": "Rodrigo Defendi",
+      "club": "ROM",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gianluca-freddi-49323",
+      "name": "Gianluca Freddi",
+      "club": "ROM",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dario-polverini-55779",
+      "name": "Dario Polverini",
+      "club": "ROM",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "max-tonetto-6447",
+      "name": "Max Tonetto",
+      "club": "ROM",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.25m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leandro-cufre-5945",
+      "name": "Leandro Cufré",
+      "club": "ROM",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 25,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabrizio-grillo-102990",
+      "name": "Fabrizio Grillo",
+      "club": "ROM",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 31,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-cassetti-16975",
+      "name": "Marco Cassetti",
+      "club": "ROM",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 77,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€5.20m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-panucci-5940",
+      "name": "Christian Panucci",
+      "club": "ROM",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleandro-rosi-34239",
+      "name": "Aleandro Rosi",
+      "club": "ROM",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 28,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "valerio-virga-24062",
+      "name": "Valerio Virga",
+      "club": "ROM",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniele-de-rossi-5947",
+      "name": "Daniele De Rossi",
+      "club": "ROM",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€19.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ricardo-faty-33953",
+      "name": "Ricardo Faty",
+      "club": "ROM",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "massimiliano-marsili-55791",
+      "name": "Massimiliano Marsili",
+      "club": "ROM",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-pizarro-5896",
+      "name": "David Pizarro",
+      "club": "ROM",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€11.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alberto-aquilani-5957",
+      "name": "Alberto Aquilani",
+      "club": "ROM",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adewale-dauda-wahab-16864",
+      "name": "Adewale Dauda Wahab",
+      "club": "ROM",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "simone-palermo-55794",
+      "name": "Simone Palermo",
+      "club": "ROM",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 74,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "claudio-della-penna-55783",
+      "name": "Claudio Della Penna",
+      "club": "ROM",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrea-giacomini-55787",
+      "name": "Andrea Giacomini",
+      "club": "ROM",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 37,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "simone-perrotta-5922",
+      "name": "Simone Perrotta",
+      "club": "ROM",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mancini-15291",
+      "name": "Mancini",
+      "club": "ROM",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 30,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rodrigo-taddei-15342",
+      "name": "Rodrigo Taddei",
+      "club": "ROM",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€9.75m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-wilhelmsson-9611",
+      "name": "Christian Wilhelmsson",
+      "club": "ROM",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 4,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€5.25m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francesco-totti-5958",
+      "name": "Francesco Totti",
+      "club": "ROM",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€40.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mirko-vucinic-6448",
+      "name": "Mirko Vučinić",
+      "club": "ROM",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mido-4329",
+      "name": "Mido",
+      "club": "ROM",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€5.90m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francesco-tavano-6020",
+      "name": "Francesco Tavano",
+      "club": "ROM",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€5.75m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vincenzo-montella-5960",
+      "name": "Vincenzo Montella",
+      "club": "ROM",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "shabani-nonda-3499",
+      "name": "Shabani Nonda",
+      "club": "ROM",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 40,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefano-okaka-35249",
+      "name": "Stefano Okaka",
+      "club": "ROM",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    }
+  ]
+}

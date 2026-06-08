@@ -1,0 +1,453 @@
+{
+  "club": "NAP",
+  "season": 2020,
+  "name": "Napoli",
+  "squad": [
+    {
+      "playerId": "alex-meret-240414",
+      "name": "Alex Meret",
+      "club": "NAP",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-ospina-73396",
+      "name": "David Ospina",
+      "club": "NAP",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€2.80m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "orestis-karnezis-16408",
+      "name": "Orestis Karnezis",
+      "club": "NAP",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 27,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hubert-idasiak-555557",
+      "name": "Hubert Idasiak",
+      "club": "NAP",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-pio-daniele-618502",
+      "name": "Antonio Pio Daniele",
+      "club": "NAP",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "konstantinos-manolas-104752",
+      "name": "Konstantinos Manolas",
+      "club": "NAP",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 44,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nikola-maksimovic-124715",
+      "name": "Nikola Maksimović",
+      "club": "NAP",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€13.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastiano-luperto-278531",
+      "name": "Sebastiano Luperto",
+      "club": "NAP",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lorenzo-tonelli-111347",
+      "name": "Lorenzo Tonelli",
+      "club": "NAP",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.80m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-rui-87884",
+      "name": "Mário Rui",
+      "club": "NAP",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "faouzi-ghoulam-126656",
+      "name": "Faouzi Ghoulam",
+      "club": "NAP",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 31,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€9.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "elseid-hysaj-200056",
+      "name": "Elseid Hysaj",
+      "club": "NAP",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kevin-malcuit-126711",
+      "name": "Kévin Malcuit",
+      "club": "NAP",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-demme-82070",
+      "name": "Diego Demme",
+      "club": "NAP",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€13.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gianluca-gaetano-358008",
+      "name": "Gianluca Gaetano",
+      "club": "NAP",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€725k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabian-ruiz-350219",
+      "name": "Fabián Ruiz",
+      "club": "NAP",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€48.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "piotr-zielinski-181136",
+      "name": "Piotr Zielinski",
+      "club": "NAP",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eljif-elmas-400489",
+      "name": "Eljif Elmas",
+      "club": "NAP",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€15.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simone-verdi-130360",
+      "name": "Simone Verdi",
+      "club": "NAP",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lorenzo-insigne-133964",
+      "name": "Lorenzo Insigne",
+      "club": "NAP",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 24,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€48.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hirving-lozano-316889",
+      "name": "Hirving Lozano",
+      "club": "NAP",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 6.43,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "amin-younes-96167",
+      "name": "Amin Younes",
+      "club": "NAP",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 34,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leandrinho-351898",
+      "name": "Leandrinho",
+      "club": "NAP",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "matteo-politano-165895",
+      "name": "Matteo Politano",
+      "club": "NAP",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€22.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jose-callejon-61253",
+      "name": "José Callejón",
+      "club": "NAP",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€9.50m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dries-mertens-56416",
+      "name": "Dries Mertens",
+      "club": "NAP",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€20.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arkadiusz-milik-191891",
+      "name": "Arkadiusz Milik",
+      "club": "NAP",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 99,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fernando-llorente-35564",
+      "name": "Fernando Llorente",
+      "club": "NAP",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

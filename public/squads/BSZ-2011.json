@@ -1,0 +1,607 @@
+{
+  "club": "BSZ",
+  "season": 2011,
+  "name": "Beroe Stara Zagora",
+  "squad": [
+    {
+      "playerId": "plamen-petrov-134227",
+      "name": "Plamen Petrov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "teodor-skorchev-134231",
+      "name": "Teodor Skorchev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "karamfil-ilchev-54941",
+      "name": "Karamfil Ilchev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "martin-temenliev-186285",
+      "name": "Martin Temenliev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "todor-todorov-134240",
+      "name": "Todor Todorov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vanja-dzaferovic-45955",
+      "name": "Vanja Dzaferovic",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stanislav-bachev-134207",
+      "name": "Stanislav Bachev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "pavel-kovachev-134224",
+      "name": "Pavel Kovachev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 30,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "miroslav-enchev-146189",
+      "name": "Miroslav Enchev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "georgi-dinkov-186284",
+      "name": "Georgi Dinkov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "veselin-penev-87244",
+      "name": "Veselin Penev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 28,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vladislav-yamukov-86726",
+      "name": "Vladislav Yamukov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "zdravko-iliev-134222",
+      "name": "Zdravko Iliev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandar-tomash-24860",
+      "name": "Aleksandar Tomash",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dimitar-vakavliev-148739",
+      "name": "Dimitar Vakavliev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 34,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "petar-kostadinov-54944",
+      "name": "Petar Kostadinov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "simeon-mechev-87256",
+      "name": "Simeon Mechev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "viktor-sofroniev-113565",
+      "name": "Viktor Sofroniev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ivo-gyurov-187538",
+      "name": "Ivo Gyurov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "simeon-minchev-143390",
+      "name": "Simeon Minchev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ivan-kanev-143800",
+      "name": "Ivan Kanev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "stefan-velev-146179",
+      "name": "Stefan Velev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "denislav-simeonov-171046",
+      "name": "Denislav Simeonov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "tsvetan-filipov-95777",
+      "name": "Tsvetan Filipov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "slavi-zhekov-134241",
+      "name": "Slavi Zhekov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "todor-hristov-157292",
+      "name": "Todor Hristov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 26,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nikolay-stankov-86845",
+      "name": "Nikolay Stankov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "georgi-bozhanov-136593",
+      "name": "Georgi Bozhanov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 77,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dian-genchev-57469",
+      "name": "Dian Genchev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "stoycho-mladenov-15035",
+      "name": "Stoycho Mladenov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "romario-181733",
+      "name": "Romario",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 75,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "petar-dimitrov-35256",
+      "name": "Petar Dimitrov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 88,
+      "force": 78,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "anton-ognyanov-148738",
+      "name": "Anton Ognyanov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 31,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "atanas-apostolov-134204",
+      "name": "Atanas Apostolov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 27,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "milen-tanev-183894",
+      "name": "Milen Tanev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 35,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "evgeni-yordanov-15038",
+      "name": "Evgeni Yordanov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ivan-yanchev-162962",
+      "name": "Ivan Yanchev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "vladislav-zlatinov-34681",
+      "name": "Vladislav Zlatinov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "kostadin-arnaudov-147679",
+      "name": "Kostadin Arnaudov",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ivan-chergev-143799",
+      "name": "Ivan Chergev",
+      "club": "BSZ",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 42,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

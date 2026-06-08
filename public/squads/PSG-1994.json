@@ -1,0 +1,382 @@
+{
+  "club": "PSG",
+  "season": 1994,
+  "name": "Paris SG",
+  "squad": [
+    {
+      "playerId": "bernard-lama-3736",
+      "name": "Bernard Lama",
+      "club": "PSG",
+      "season": 1994,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vincent-fernandez-5606",
+      "name": "Vincent Fernandez",
+      "club": "PSG",
+      "season": 1994,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luc-borrelli-172017",
+      "name": "Luc Borrelli",
+      "club": "PSG",
+      "season": 1994,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ricardo-gomes-34014",
+      "name": "Ricardo Gomes",
+      "club": "PSG",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "didier-angan-3052",
+      "name": "Didier Angan",
+      "club": "PSG",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alain-roche-5372",
+      "name": "Alain Roche",
+      "club": "PSG",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antoine-kombouare-176024",
+      "name": "Antoine Kombouaré",
+      "club": "PSG",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-cobos-5529",
+      "name": "José Cobos",
+      "club": "PSG",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 8,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "francis-llacer-5556",
+      "name": "Francis Llacer",
+      "club": "PSG",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrick-colleter-107065",
+      "name": "Patrick Colleter",
+      "club": "PSG",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jean-luc-sassus-173715",
+      "name": "Jean-Luc Sassus",
+      "club": "PSG",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 11,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "romeo-calenda-149260",
+      "name": "Roméo Calenda",
+      "club": "PSG",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "laurent-fournier-171818",
+      "name": "Laurent Fournier",
+      "club": "PSG",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-le-guen-172440",
+      "name": "Paul Le Guen",
+      "club": "PSG",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pierre-reynaud-466608",
+      "name": "Pierre Reynaud",
+      "club": "PSG",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jean-claude-fernandes-481427",
+      "name": "Jean-Claude Fernandes",
+      "club": "PSG",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vincent-guerin-104064",
+      "name": "Vincent Guérin",
+      "club": "PSG",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-bravo-106846",
+      "name": "Daniel Bravo",
+      "club": "PSG",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jerome-leroy-5563",
+      "name": "Jérôme Leroy",
+      "club": "PSG",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rai-102583",
+      "name": "Raí",
+      "club": "PSG",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "valdo-117635",
+      "name": "Valdo",
+      "club": "PSG",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-ginola-104897",
+      "name": "David Ginola",
+      "club": "PSG",
+      "season": 1994,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "george-weah-8542",
+      "name": "George Weah",
+      "club": "PSG",
+      "season": 1994,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "xavier-gravelaine-20083",
+      "name": "Xavier Gravelaine",
+      "club": "PSG",
+      "season": 1994,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "francois-calderaro-257753",
+      "name": "Francois Calderaro",
+      "club": "PSG",
+      "season": 1994,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "club": "FCZ1",
+  "season": 2011,
+  "name": "FC Zestafoni",
+  "squad": [
+    {
+      "playerId": "roin-kvaskhvadze-89038",
+      "name": "Roin Kvaskhvadze",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "zurab-mamaladze-24781",
+      "name": "Zurab Mamaladze",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "kakhaber-meshveliani-184759",
+      "name": "Kakhaber Meshveliani",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "giorgi-khidesheli-106611",
+      "name": "Giorgi Khidesheli",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "giorgi-oniani-52384",
+      "name": "Giorgi Oniani",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mamuka-kobakhidze-114728",
+      "name": "Mamuka Kobakhidze",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "goran-gruica-47340",
+      "name": "Goran Gruica",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "giorgi-popkhadze-44457",
+      "name": "Giorgi Popkhadze",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "zaal-eliava-48935",
+      "name": "Zaal Eliava",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "karen-makariani-118796",
+      "name": "Karen Makariani",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "kakhaber-aladashvili-25739",
+      "name": "Kakhaber Aladashvili",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "teimuraz-ghonghadze-118579",
+      "name": "Teimuraz Ghonghadze",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "murtaz-daushvili-99490",
+      "name": "Murtaz Daushvili",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "irakli-dzaria-99491",
+      "name": "Irakli Dzaria",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "giorgi-tskhadaia-106612",
+      "name": "Giorgi Tskhadaia",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "zurab-menteshashvili-44115",
+      "name": "Zurab Menteshashvili",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "shota-babunashvili-118577",
+      "name": "Shota Babunashvili",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "giorgi-mikaberidze-155926",
+      "name": "Giorgi Mikaberidze",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksi-benashvili-118414",
+      "name": "Aleksi Benashvili",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "giorgi-tchankotadze-179473",
+      "name": "Giorgi Tchankotadze",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 49,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "shota-grigalashvili-25754",
+      "name": "Shota Grigalashvili",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "tornike-aptsiauri-118409",
+      "name": "Tornike Aptsiauri",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "tornike-gorgiashvili-118469",
+      "name": "Tornike Gorgiashvili",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jaba-dvali-25749",
+      "name": "Jaba Dvali",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "gogi-pipia-12360",
+      "name": "Gogi Pipia",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "rostom-getsadze-188183",
+      "name": "Rostom Getsadze",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nikoloz-gelashvili-66641",
+      "name": "Nikoloz Gelashvili",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "rati-tsinamdzghvrishvili-43039",
+      "name": "Rati Tsinamdzghvrishvili",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "saba-lomia-155925",
+      "name": "Saba Lomia",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nikoloz-chikhladze-179476",
+      "name": "Nikoloz Chikhladze",
+      "club": "FCZ1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

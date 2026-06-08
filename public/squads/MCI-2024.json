@@ -1,0 +1,551 @@
+{
+  "club": "MCI",
+  "season": 2024,
+  "name": "Man City",
+  "squad": [
+    {
+      "playerId": "ederson-238223",
+      "name": "Ederson",
+      "club": "MCI",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefan-ortega-85941",
+      "name": "Stefan Ortega",
+      "club": "MCI",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 18,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "true-grant-919438",
+      "name": "True Grant",
+      "club": "MCI",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "scott-carson-14555",
+      "name": "Scott Carson",
+      "club": "MCI",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruben-dias-258004",
+      "name": "Rúben Dias",
+      "club": "MCI",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 7.14,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "josko-gvardiol-475959",
+      "name": "Josko Gvardiol",
+      "club": "MCI",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€75.00m",
+      "rawRating": 7.53,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "manuel-akanji-284730",
+      "name": "Manuel Akanji",
+      "club": "MCI",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nathan-ake-177476",
+      "name": "Nathan Aké",
+      "club": "MCI",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "john-stones-186590",
+      "name": "John Stones",
+      "club": "MCI",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€38.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "taylor-harwood-bellis-503977",
+      "name": "Taylor Harwood-Bellis",
+      "club": "MCI",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aymeric-laporte-176553",
+      "name": "Aymeric Laporte",
+      "club": "MCI",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "max-alleyne-843595",
+      "name": "Max Alleyne",
+      "club": "MCI",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergio-gomez-366930",
+      "name": "Sergio Gómez",
+      "club": "MCI",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "josh-wilson-esbrand-576121",
+      "name": "Josh Wilson-Esbrand",
+      "club": "MCI",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 97,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matheus-nunes-601883",
+      "name": "Matheus Nunes",
+      "club": "MCI",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rico-lewis-701057",
+      "name": "Rico Lewis",
+      "club": "MCI",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 82,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€38.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kyle-walker-95424",
+      "name": "Kyle Walker",
+      "club": "MCI",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "issa-kabore-649452",
+      "name": "Issa Kaboré",
+      "club": "MCI",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rodri-357565",
+      "name": "Rodri",
+      "club": "MCI",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€120.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kalvin-phillips-351749",
+      "name": "Kalvin Phillips",
+      "club": "MCI",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maximo-perrone-668547",
+      "name": "Máximo Perrone",
+      "club": "MCI",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mahamadou-susoho-895074",
+      "name": "Mahamadou Susoho",
+      "club": "MCI",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jacob-wright-983702",
+      "name": "Jacob Wright",
+      "club": "MCI",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mateo-kovacic-51471",
+      "name": "Mateo Kovacic",
+      "club": "MCI",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 7.09,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "phil-foden-406635",
+      "name": "Phil Foden",
+      "club": "MCI",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 47,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€150.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cole-palmer-568177",
+      "name": "Cole Palmer",
+      "club": "MCI",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kevin-de-bruyne-88755",
+      "name": "Kevin De Bruyne",
+      "club": "MCI",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€50.00m",
+      "rawRating": 91,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "james-mcatee-583199",
+      "name": "James McAtee",
+      "club": "MCI",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jeremy-doku-486049",
+      "name": "Jérémy Doku",
+      "club": "MCI",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€65.00m",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jack-grealish-203460",
+      "name": "Jack Grealish",
+      "club": "MCI",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "micah-hamilton-652797",
+      "name": "Micah Hamilton",
+      "club": "MCI",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 31,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oscar-bobb-661207",
+      "name": "Oscar Bobb",
+      "club": "MCI",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 52,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "erling-haaland-418560",
+      "name": "Erling Haaland",
+      "club": "MCI",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 93,
+      "legend": true,
+      "marketValue": "€180.00m",
+      "rawRating": 91,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-alvarez-576024",
+      "name": "Julián Álvarez",
+      "club": "MCI",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€90.00m",
+      "rawRating": 7.47,
+      "ratingSource": "fotmob"
+    }
+  ]
+}

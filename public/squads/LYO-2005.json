@@ -1,0 +1,454 @@
+{
+  "club": "LYO",
+  "season": 2005,
+  "name": "Lyon",
+  "squad": [
+    {
+      "playerId": "gregory-coupet-3910",
+      "name": "Grégory Coupet",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicolas-puydebois-5337",
+      "name": "Nicolas Puydebois",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€900k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joan-hartock-18673",
+      "name": "Joan Hartock",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-jaccard-45236",
+      "name": "Daniel Jaccard",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cris-3165",
+      "name": "Cris",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claudio-cacapa-5340",
+      "name": "Cláudio Caçapa",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lamine-diatta-3907",
+      "name": "Lamine Diatta",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eric-abidal-5283",
+      "name": "Éric Abidal",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jeremy-berthod-12133",
+      "name": "Jérémy Berthod",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "anthony-reveillere-5668",
+      "name": "Anthony Réveillère",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "johann-truchet-18907",
+      "name": "Johann Truchet",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-essien-5588",
+      "name": "Michael Essien",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€23.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mahamadou-diarra-5352",
+      "name": "Mahamadou Diarra",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jeremy-clement-18901",
+      "name": "Jérémy Clément",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yohann-gomez-5344",
+      "name": "Yohann Gomez",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "florent-balmont-5348",
+      "name": "Florent Balmont",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yacine-hima-18903",
+      "name": "Yacine Hima",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juninho-pernambucano-5354",
+      "name": "Juninho Pernambucano",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bryan-bergougnoux-12132",
+      "name": "Bryan Bergougnoux",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hatem-ben-arfa-18900",
+      "name": "Hatem Ben Arfa",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "florent-malouda-5461",
+      "name": "Florent Malouda",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sylvain-idangar-18904",
+      "name": "Sylvain Idangar",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "PE"
+      ],
+      "number": 32,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sidney-govou-5357",
+      "name": "Sidney Govou",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sylvain-wiltord-3188",
+      "name": "Sylvain Wiltord",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pierre-alain-frau-3901",
+      "name": "Pierre-Alain Frau",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 13,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nilmar-22750",
+      "name": "Nilmar",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giovane-elber-198",
+      "name": "Giovane Élber",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "julien-viale-12135",
+      "name": "Julien Viale",
+      "club": "LYO",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

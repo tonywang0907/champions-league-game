@@ -1,0 +1,519 @@
+{
+  "club": "WOB",
+  "season": 2016,
+  "name": "Wolfsburg",
+  "squad": [
+    {
+      "playerId": "diego-benaglio-1667",
+      "name": "Diego Benaglio",
+      "club": "WOB",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "koen-casteels-108880",
+      "name": "Koen Casteels",
+      "club": "WOB",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 28,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "max-grun-32779",
+      "name": "Max Grün",
+      "club": "WOB",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 20,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "niklas-klinger-192268",
+      "name": "Niklas Klinger",
+      "club": "WOB",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€25k",
+      "rawRating": 50,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robin-knoche-94201",
+      "name": "Robin Knoche",
+      "club": "WOB",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 31,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "timm-klose-65255",
+      "name": "Timm Klose",
+      "club": "WOB",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "naldo-32213",
+      "name": "Naldo",
+      "club": "WOB",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dante-16136",
+      "name": "Dante",
+      "club": "WOB",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "felipe-lopes-45448",
+      "name": "Felipe Lopes",
+      "club": "WOB",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carlos-ascues-189283",
+      "name": "Carlos Ascues",
+      "club": "WOB",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "moritz-sprenger-158055",
+      "name": "Moritz Sprenger",
+      "club": "WOB",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 37,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ricardo-rodriguez-86784",
+      "name": "Ricardo Rodríguez",
+      "club": "WOB",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 34,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcel-schafer-8317",
+      "name": "Marcel Schäfer",
+      "club": "WOB",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 4,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vieirinha-35247",
+      "name": "Vieirinha",
+      "club": "WOB",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 8,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastian-jung-49730",
+      "name": "Sebastian Jung",
+      "club": "WOB",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastian-stolze-157927",
+      "name": "Sebastian Stolze",
+      "club": "WOB",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 33,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "josuha-guilavogui-93704",
+      "name": "Josuha Guilavogui",
+      "club": "WOB",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-trasch-38440",
+      "name": "Christian Träsch",
+      "club": "WOB",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francisco-rodriguez-227967",
+      "name": "Francisco Rodríguez",
+      "club": "WOB",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paul-seguin-183780",
+      "name": "Paul Seguin",
+      "club": "WOB",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kevin-de-bruyne-88755",
+      "name": "Kevin De Bruyne",
+      "club": "WOB",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aaron-hunt-4687",
+      "name": "Aaron Hunt",
+      "club": "WOB",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ismail-azzaoui-289507",
+      "name": "Ismail Azzaoui",
+      "club": "WOB",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-draxler-85148",
+      "name": "Julian Draxler",
+      "club": "WOB",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€24.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivan-perisic-42460",
+      "name": "Ivan Perišić",
+      "club": "WOB",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 9,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€21.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andre-schurrle-58205",
+      "name": "André Schürrle",
+      "club": "WOB",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniel-caligiuri-38410",
+      "name": "Daniel Caligiuri",
+      "club": "WOB",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "max-kruse-36182",
+      "name": "Max Kruse",
+      "club": "WOB",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bas-dost-56331",
+      "name": "Bas Dost",
+      "club": "WOB",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 12,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bruno-henrique-353108",
+      "name": "Bruno Henrique",
+      "club": "WOB",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 16,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicklas-bendtner-34557",
+      "name": "Nicklas Bendtner",
+      "club": "WOB",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 3,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leandro-putaro-237732",
+      "name": "Leandro Putaro",
+      "club": "WOB",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    }
+  ]
+}

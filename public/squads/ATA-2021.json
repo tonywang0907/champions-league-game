@@ -1,0 +1,582 @@
+{
+  "club": "ATA",
+  "season": 2021,
+  "name": "Atalanta",
+  "squad": [
+    {
+      "playerId": "pierluigi-gollini-244192",
+      "name": "Pierluigi Gollini",
+      "club": "ATA",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 95,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-carnesecchi-459763",
+      "name": "Marco Carnesecchi",
+      "club": "ATA",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-sportiello-199976",
+      "name": "Marco Sportiello",
+      "club": "ATA",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 57,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "boris-radunovic-258482",
+      "name": "Boris Radunović",
+      "club": "ATA",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ludovico-gelmi-421766",
+      "name": "Ludovico Gelmi",
+      "club": "ATA",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francesco-rossi-126634",
+      "name": "Francesco Rossi",
+      "club": "ATA",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "berat-djimsiti-165513",
+      "name": "Berat Djimsiti",
+      "club": "ATA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rafael-toloi-72441",
+      "name": "Rafael Tolói",
+      "club": "ATA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jose-luis-palomino-125020",
+      "name": "José Luis Palomino",
+      "club": "ATA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 6.83,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "mattia-caldara-197470",
+      "name": "Mattia Caldara",
+      "club": "ATA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bosko-sutalo-431698",
+      "name": "Bosko Sutalo",
+      "club": "ATA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristiano-piccini-163086",
+      "name": "Cristiano Piccini",
+      "club": "ATA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.20m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giorgio-scalvini-571604",
+      "name": "Giorgio Scalvini",
+      "club": "ATA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robin-gosens-273132",
+      "name": "Robin Gosens",
+      "club": "ATA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 8,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joakim-maehle-369674",
+      "name": "Joakim Maehle",
+      "club": "ATA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "johan-mojica-262939",
+      "name": "Johan Mojica",
+      "club": "ATA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matteo-ruggeri-616631",
+      "name": "Matteo Ruggeri",
+      "club": "ATA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 40,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hans-hateboer-275303",
+      "name": "Hans Hateboer",
+      "club": "ATA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 33,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabio-depaoli-324282",
+      "name": "Fabio Depaoli",
+      "club": "ATA",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "simone-panada-487836",
+      "name": "Simone Panada",
+      "club": "ATA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ruslan-malinovskyi-207877",
+      "name": "Ruslan Malinovskyi",
+      "club": "ATA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "remo-freuler-148252",
+      "name": "Remo Freuler",
+      "club": "ATA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-pasalic-205938",
+      "name": "Mario Pašalić",
+      "club": "ATA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 88,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€23.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matteo-pessina-332179",
+      "name": "Matteo Pessina",
+      "club": "ATA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "viktor-kovalenko-203842",
+      "name": "Viktor Kovalenko",
+      "club": "ATA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jacopo-da-riva-430503",
+      "name": "Jacopo Da Riva",
+      "club": "ATA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emmanuel-gyabuaa-432089",
+      "name": "Emmanuel Gyabuaa",
+      "club": "ATA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€650k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raoul-bellanova-357992",
+      "name": "Raoul Bellanova",
+      "club": "ATA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 28,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "davide-ghislandi-421769",
+      "name": "Davide Ghislandi",
+      "club": "ATA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 29,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€450k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aleksey-miranchuk-255450",
+      "name": "Aleksey Miranchuk",
+      "club": "ATA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 59,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "josip-ilicic-80351",
+      "name": "Josip Ilicic",
+      "club": "ATA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 72,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessandro-cortinovis-421768",
+      "name": "Alessandro Cortinovis",
+      "club": "ATA",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "amad-diallo-536835",
+      "name": "Amad Diallo",
+      "club": "ATA",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 33,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "duvan-zapata-73794",
+      "name": "Duván Zapata",
+      "club": "ATA",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 91,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€33.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luis-muriel-119228",
+      "name": "Luis Muriel",
+      "club": "ATA",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sam-lammers-386914",
+      "name": "Sam Lammers",
+      "club": "ATA",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    }
+  ]
+}

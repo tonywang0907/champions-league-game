@@ -1,0 +1,530 @@
+{
+  "club": "VAL",
+  "season": 2007,
+  "name": "Valencia",
+  "squad": [
+    {
+      "playerId": "santiago-canizares-7562",
+      "name": "Santiago Cañizares",
+      "club": "VAL",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ludovic-butelle-12029",
+      "name": "Ludovic Butelle",
+      "club": "VAL",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juan-luis-mora-23269",
+      "name": "Juan Luis Mora",
+      "club": "VAL",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlos-marchena-7572",
+      "name": "Carlos Marchena",
+      "club": "VAL",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raul-albiol-15452",
+      "name": "Raúl Albiol",
+      "club": "VAL",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roberto-ayala-7565",
+      "name": "Roberto Ayala",
+      "club": "VAL",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€8.75m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emiliano-moretti-5755",
+      "name": "Emiliano Moretti",
+      "club": "VAL",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-navarro-7568",
+      "name": "David Navarro",
+      "club": "VAL",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristian-castells-57789",
+      "name": "Cristian Castells",
+      "club": "VAL",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "asier-del-horno-7617",
+      "name": "Asier del Horno",
+      "club": "VAL",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "miguel-13225",
+      "name": "Miguel",
+      "club": "VAL",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "curro-torres-7567",
+      "name": "Curro Torres",
+      "club": "VAL",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-cerra-25041",
+      "name": "David Cerra",
+      "club": "VAL",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-corcoles-53237",
+      "name": "David Córcoles",
+      "club": "VAL",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 29,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-albelda-7575",
+      "name": "David Albelda",
+      "club": "VAL",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vicente-romero-58184",
+      "name": "Vicente Romero",
+      "club": "VAL",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 86,
+      "legend": false,
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruben-baraja-4191",
+      "name": "Rubén Baraja",
+      "club": "VAL",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hugo-viana-3480",
+      "name": "Hugo Viana",
+      "club": "VAL",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "edu-gaspar-3192",
+      "name": "Edú Gaspar",
+      "club": "VAL",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "miguel-pallardo-36756",
+      "name": "Miguel Pallardó",
+      "club": "VAL",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "natxo-insa-57808",
+      "name": "Natxo Insa",
+      "club": "VAL",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-silva-35518",
+      "name": "David Silva",
+      "club": "VAL",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vicente-7582",
+      "name": "Vicente",
+      "club": "VAL",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 14,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jaime-gavilan-15461",
+      "name": "Jaime Gavilán",
+      "club": "VAL",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-regueiro-7871",
+      "name": "Mario Regueiro",
+      "club": "VAL",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joaquin-7663",
+      "name": "Joaquín",
+      "club": "VAL",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jorge-lopez-7844",
+      "name": "Jorge López",
+      "club": "VAL",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 18,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aaron-niguez-57943",
+      "name": "Aarón Ñíguez",
+      "club": "VAL",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 30,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "miguel-angel-angulo-7579",
+      "name": "Miguel Ángel Angulo",
+      "club": "VAL",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-villa-7980",
+      "name": "David Villa",
+      "club": "VAL",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fernando-morientes-7531",
+      "name": "Fernando Morientes",
+      "club": "VAL",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francesco-tavano-6020",
+      "name": "Francesco Tavano",
+      "club": "VAL",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.75m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javi-guerra-46215",
+      "name": "Javi Guerra",
+      "club": "VAL",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

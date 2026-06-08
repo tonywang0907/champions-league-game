@@ -1,0 +1,423 @@
+{
+  "club": "RBL",
+  "season": 2023,
+  "name": "RB Leipzig",
+  "squad": [
+    {
+      "playerId": "peter-gulacsi-57071",
+      "name": "Péter Gulácsi",
+      "club": "RBL",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "janis-blaswich-81173",
+      "name": "Janis Blaswich",
+      "club": "RBL",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 21,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rjan-nyland-73517",
+      "name": "Ørjan Nyland",
+      "club": "RBL",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jonas-nickisch-665971",
+      "name": "Jonas Nickisch",
+      "club": "RBL",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 34,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "timo-schlieck-897425",
+      "name": "Timo Schlieck",
+      "club": "RBL",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 36,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oskar-preil-710045",
+      "name": "Oskar Preil",
+      "club": "RBL",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 29,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "josko-gvardiol-475959",
+      "name": "Josko Gvardiol",
+      "club": "RBL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 32,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€75.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mohamed-simakan-666234",
+      "name": "Mohamed Simakan",
+      "club": "RBL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lukas-klostermann-215599",
+      "name": "Lukas Klostermann",
+      "club": "RBL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "willi-orban-93740",
+      "name": "Willi Orbán",
+      "club": "RBL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "abdou-diallo-229005",
+      "name": "Abdou Diallo",
+      "club": "RBL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 37,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcel-halstenberg-70243",
+      "name": "Marcel Halstenberg",
+      "club": "RBL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "konrad-laimer-223967",
+      "name": "Konrad Laimer",
+      "club": "RBL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "benjamin-henrichs-202591",
+      "name": "Benjamin Henrichs",
+      "club": "RBL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 39,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hugo-novoa-668276",
+      "name": "Hugo Novoa",
+      "club": "RBL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€4.30m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sanoussy-ba-717346",
+      "name": "Sanoussy Ba",
+      "club": "RBL",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 25,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "xaver-schlager-223979",
+      "name": "Xaver Schlager",
+      "club": "RBL",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "amadou-haidara-402008",
+      "name": "Amadou Haidara",
+      "club": "RBL",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kevin-kampl-53418",
+      "name": "Kevin Kampl",
+      "club": "RBL",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 44,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dominik-szoboszlai-451276",
+      "name": "Dominik Szoboszlai",
+      "club": "RBL",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dani-olmo-293385",
+      "name": "Dani Olmo",
+      "club": "RBL",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "caden-clark-742297",
+      "name": "Caden Clark",
+      "club": "RBL",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christopher-nkunku-344381",
+      "name": "Christopher Nkunku",
+      "club": "RBL",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andre-silva-198008",
+      "name": "André Silva",
+      "club": "RBL",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alexander-s-rloth-238407",
+      "name": "Alexander Sørloth",
+      "club": "RBL",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yussuf-poulsen-157635",
+      "name": "Yussuf Poulsen",
+      "club": "RBL",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    }
+  ]
+}

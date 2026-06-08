@@ -1,0 +1,562 @@
+{
+  "club": "FCM2",
+  "season": 2021,
+  "name": "FC Midtjylland",
+  "squad": [
+    {
+      "playerId": "jonas-lossl-48870",
+      "name": "Jonas Lössl",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 49,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "jesper-hansen-22860",
+      "name": "Jesper Hansen",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "mikkel-andersen-42694",
+      "name": "Mikkel Andersen",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "oliver-ottesen-400708",
+      "name": "Oliver Ottesen",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "valdemar-birks-581660",
+      "name": "Valdemar Birksø",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "alexander-scholz-153582",
+      "name": "Alexander Scholz",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "erik-sviatchenko-48907",
+      "name": "Erik Sviatchenko",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "daniel-h-egh-99100",
+      "name": "Daniel Høegh",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "rasmus-nicolaisen-283227",
+      "name": "Rasmus Nicolaisen",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 67,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "kristian-dirks-riis-288436",
+      "name": "Kristian Dirks Riis",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "hosine-bility-710470",
+      "name": "Hosine Bility",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "paulinho-520492",
+      "name": "Paulinho",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 29,
+      "force": 85,
+      "legend": false,
+      "rawRating": 83,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nikolas-dyhr-462837",
+      "name": "Nikolas Dyhr",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ailton-283863",
+      "name": "Aílton",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 78,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "kristoffer-lund-623773",
+      "name": "Kristoffer Lund",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "joel-andersson-255469",
+      "name": "Joel Andersson",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 6,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dion-cools-316422",
+      "name": "Dion Cools",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "oliver-olsen-400542",
+      "name": "Oliver Olsen",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jens-cajuste-468066",
+      "name": "Jens Cajuste",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 40,
+      "force": 68,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "frank-onyeka-421637",
+      "name": "Frank Onyeka",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mikael-anderson-403673",
+      "name": "Mikael Anderson",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nicolas-madsen-464599",
+      "name": "Nicolas Madsen",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 43,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "oliver-s-rensen-514888",
+      "name": "Oliver Sørensen",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "evander-323874",
+      "name": "Evander",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "bozhidar-kraev-293607",
+      "name": "Bozhidar Kraev",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "pione-sisto-252641",
+      "name": "Pione Sisto",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 80,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "awer-mabil-255729",
+      "name": "Awer Mabil",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "aral-simsir-514887",
+      "name": "Aral Şimşir",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 58,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "anders-dreyer-342389",
+      "name": "Anders Dreyer",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "PD"
+      ],
+      "number": 36,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "gustav-isaksen-462823",
+      "name": "Gustav Isaksen",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "PD"
+      ],
+      "number": 45,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mads-hansen-569632",
+      "name": "Mads Hansen",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "PD"
+      ],
+      "number": 31,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "sory-kaba-355689",
+      "name": "Sory Kaba",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 66,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "junior-brumado-524590",
+      "name": "Júnior Brumado",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 74,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "luca-pfeiffer-232463",
+      "name": "Luca Pfeiffer",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ronnie-schwartz-46007",
+      "name": "Ronnie Schwartz",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 69,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "chuma-anene-136167",
+      "name": "Chuma Anene",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "lasse-vibe-62680",
+      "name": "Lasse Vibe",
+      "club": "FCM2",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 65,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

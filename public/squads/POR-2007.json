@@ -1,0 +1,501 @@
+{
+  "club": "POR",
+  "season": 2007,
+  "name": "Porto",
+  "squad": [
+    {
+      "playerId": "helton-14098",
+      "name": "Helton",
+      "club": "POR",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paulo-ribeiro-24205",
+      "name": "Paulo Ribeiro",
+      "club": "POR",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vitor-baia-8016",
+      "name": "Vítor Baía",
+      "club": "POR",
+      "season": 2007,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 99,
+      "force": 82,
+      "legend": false,
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pepe-14132",
+      "name": "Pepe",
+      "club": "POR",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ricardo-costa-9819",
+      "name": "Ricardo Costa",
+      "club": "POR",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€3.40m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-paulo-14110",
+      "name": "João Paulo",
+      "club": "POR",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.75m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pedro-emanuel-9812",
+      "name": "Pedro Emanuel",
+      "club": "POR",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.60m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bruno-alves-13121",
+      "name": "Bruno Alves",
+      "club": "POR",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marek-cech-21354",
+      "name": "Marek Cech",
+      "club": "POR",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€4.30m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ezequias-melo-14140",
+      "name": "Ezequias Melo",
+      "club": "POR",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-mareque-39114",
+      "name": "Lucas Mareque",
+      "club": "POR",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 25,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bosingwa-9813",
+      "name": "Bosingwa",
+      "club": "POR",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€4.60m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vieirinha-35247",
+      "name": "Vieirinha",
+      "club": "POR",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jorge-fucile-44057",
+      "name": "Jorge Fucile",
+      "club": "POR",
+      "season": 2007,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paulo-assuncao-14244",
+      "name": "Paulo Assunção",
+      "club": "POR",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€4.30m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "anderson-31645",
+      "name": "Anderson",
+      "club": "POR",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucho-gonzalez-26244",
+      "name": "Lucho González",
+      "club": "POR",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ibson-29377",
+      "name": "Ibson",
+      "club": "POR",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raul-meireles-13168",
+      "name": "Raúl Meireles",
+      "club": "POR",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "castro-58267",
+      "name": "Castro",
+      "club": "POR",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jorginho-17373",
+      "name": "Jorginho",
+      "club": "POR",
+      "season": 2007,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€2.20m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diogo-valente-23270",
+      "name": "Diogo Valente",
+      "club": "POR",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 31,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.30m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ricardo-quaresma-4188",
+      "name": "Ricardo Quaresma",
+      "club": "POR",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alan-14127",
+      "name": "Alan",
+      "club": "POR",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tarik-sektioui-4579",
+      "name": "Tarik Sektioui",
+      "club": "POR",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lisandro-lopez-27661",
+      "name": "Lisandro López",
+      "club": "POR",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€5.30m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "helder-postiga-5169",
+      "name": "Hélder Postiga",
+      "club": "POR",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adriano-14225",
+      "name": "Adriano",
+      "club": "POR",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wason-renteria-45592",
+      "name": "Wason Rentería",
+      "club": "POR",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tomislav-sokota-13231",
+      "name": "Tomislav Sokota",
+      "club": "POR",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.30m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bruno-moraes-9814",
+      "name": "Bruno Moraes",
+      "club": "POR",
+      "season": 2007,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    }
+  ]
+}

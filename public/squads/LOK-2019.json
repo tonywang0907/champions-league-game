@@ -1,0 +1,622 @@
+{
+  "club": "LOK",
+  "season": 2019,
+  "name": "Lokomotiv Moscow",
+  "squad": [
+    {
+      "playerId": "guilherme-55369",
+      "name": "Guilherme",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 72,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "anton-kochenkov-70220",
+      "name": "Anton Kochenkov",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "GOL"
+      ],
+      "number": 77,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "nikita-medvedev-296513",
+      "name": "Nikita Medvedev",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "vitaliy-sychev-513257",
+      "name": "Vitaliy Sychev",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "solomon-kvirkvelia-157391",
+      "name": "Solomon Kvirkvelia",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "benedikt-howedes-39020",
+      "name": "Benedikt Höwedes",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 82,
+      "legend": false,
+      "rawRating": 81,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vedran-corluka-34393",
+      "name": "Vedran Corluka",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 84,
+      "legend": false,
+      "rawRating": 82,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "murilo-458710",
+      "name": "Murilo",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ivan-lapshov-318435",
+      "name": "Ivan Lapshov",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 64,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "innokentiy-samokhvalov-284846",
+      "name": "Innokentiy Samokhvalov",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "taras-mykhalyk-45196",
+      "name": "Taras Mykhalyk",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 67,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "maciej-rybus-59597",
+      "name": "Maciej Rybus",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "LE"
+      ],
+      "number": 31,
+      "force": 67,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vitaliy-denisov-25823",
+      "name": "Vitaliy Denisov",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": 80,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "bryan-idowu-178957",
+      "name": "Bryan Idowu",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mikhail-lysov-289590",
+      "name": "Mikhail Lysov",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "LE"
+      ],
+      "number": 84,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dmitriy-zhivoglyadov-178335",
+      "name": "Dmitriy Zhivoglyadov",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vladislav-ignatjev-51897",
+      "name": "Vladislav Ignatjev",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "timofey-margasov-148485",
+      "name": "Timofey Margasov",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "boris-rotenberg-54310",
+      "name": "Boris Rotenberg",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "LD"
+      ],
+      "number": 28,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "grzegorz-krychowiak-45184",
+      "name": "Grzegorz Krychowiak",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmitriy-barinov-263905",
+      "name": "Dmitriy Barinov",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 64,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmitriy-tarasov-48560",
+      "name": "Dmitriy Tarasov",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 69,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "igor-denisov-15650",
+      "name": "Igor Denisov",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 74,
+      "legend": false,
+      "rawRating": 80,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "daniil-kulikov-425756",
+      "name": "Daniil Kulikov",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 69,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandr-kolomeytsev-65966",
+      "name": "Aleksandr Kolomeytsev",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksey-mironov-402625",
+      "name": "Aleksey Mironov",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmitriy-rybchinskiy-362572",
+      "name": "Dmitriy Rybchinskiy",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "MD"
+      ],
+      "number": 27,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "joao-mario-149729",
+      "name": "João Mário",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 80,
+      "legend": false,
+      "rawRating": 81,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "anton-miranchuk-255451",
+      "name": "Anton Miranchuk",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 67,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksey-miranchuk-255450",
+      "name": "Aleksey Miranchuk",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 59,
+      "force": 70,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "manuel-fernandes-16791",
+      "name": "Manuel Fernandes",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 78,
+      "legend": false,
+      "rawRating": 81,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "rifat-zhemaletdinov-267383",
+      "name": "Rifat Zhemaletdinov",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 64,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "khvicha-kvaratskhelia-502670",
+      "name": "Khvicha Kvaratskhelia",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "PE"
+      ],
+      "number": 33,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "roman-tugarev-289643",
+      "name": "Roman Tugarev",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "PE"
+      ],
+      "number": 67,
+      "force": 62,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "alan-kasaev-36212",
+      "name": "Alan Kasaev",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "PE"
+      ],
+      "number": 35,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jefferson-farfan-16649",
+      "name": "Jefferson Farfán",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "PD"
+      ],
+      "number": 8,
+      "force": 73,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "arshak-koryan-214252",
+      "name": "Arshak Koryan",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "PD"
+      ],
+      "number": 13,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "fedor-smolov-50355",
+      "name": "Fedor Smolov",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": 81,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "luka-djordjevic-188338",
+      "name": "Luka Djordjevic",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "eder-84481",
+      "name": "Éder",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 68,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "igor-portnyagin-104705",
+      "name": "Igor Portnyagin",
+      "club": "LOK",
+      "season": 2019,
+      "positions": [
+        "CA"
+      ],
+      "number": 41,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

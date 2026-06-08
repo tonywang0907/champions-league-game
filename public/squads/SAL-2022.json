@@ -1,0 +1,487 @@
+{
+  "club": "SAL",
+  "season": 2022,
+  "name": "Red Bull Salzburg",
+  "squad": [
+    {
+      "playerId": "philipp-kohn-251322",
+      "name": "Philipp Köhn",
+      "club": "SAL",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 18,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nico-mantl-349536",
+      "name": "Nico Mantl",
+      "club": "SAL",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alexander-walke-1271",
+      "name": "Alexander Walke",
+      "club": "SAL",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oumar-solet-463665",
+      "name": "Oumar Solet",
+      "club": "SAL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maximilian-wober-263361",
+      "name": "Maximilian Wöber",
+      "club": "SAL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 39,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolas-capaldo-649672",
+      "name": "Nicolás Capaldo",
+      "club": "SAL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kamil-piatkowski-345449",
+      "name": "Kamil Piątkowski",
+      "club": "SAL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jerome-onguene-272638",
+      "name": "Jérôme Onguéné",
+      "club": "SAL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "albert-vallci-261935",
+      "name": "Albert Vallci",
+      "club": "SAL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bernardo-364258",
+      "name": "Bernardo",
+      "club": "SAL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 95,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daouda-guindo-671590",
+      "name": "Daouda Guindo",
+      "club": "SAL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 37,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andreas-ulmer-31196",
+      "name": "Andreas Ulmer",
+      "club": "SAL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rasmus-kristensen-369684",
+      "name": "Rasmus Kristensen",
+      "club": "SAL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 43,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ignace-van-der-brempt-490423",
+      "name": "Ignace Van der Brempt",
+      "club": "SAL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kilian-ludewig-361516",
+      "name": "Kilian Ludewig",
+      "club": "SAL",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mohamed-camara-543382",
+      "name": "Mohamed Camara",
+      "club": "SAL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€27.00m",
+      "rawRating": 7.72,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "nicolas-seiwald-404950",
+      "name": "Nicolas Seiwald",
+      "club": "SAL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mamady-diambou-671593",
+      "name": "Mamady Diambou",
+      "club": "SAL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ousmane-diakite-402007",
+      "name": "Ousmane Diakité",
+      "club": "SAL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "samson-tijani-666613",
+      "name": "Samson Tijani",
+      "club": "SAL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 44,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luka-sucic-502722",
+      "name": "Luka Sucic",
+      "club": "SAL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antoine-bernede-395512",
+      "name": "Antoine Bernede",
+      "club": "SAL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "zlatko-junuzovic-31007",
+      "name": "Zlatko Junuzovic",
+      "club": "SAL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "brenden-aaronson-393323",
+      "name": "Brenden Aaronson",
+      "club": "SAL",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "noah-okafor-346890",
+      "name": "Noah Okafor",
+      "club": "SAL",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 77,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "karim-adeyemi-496094",
+      "name": "Karim Adeyemi",
+      "club": "SAL",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 27,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sekou-koita-402010",
+      "name": "Sékou Koïta",
+      "club": "SAL",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mergim-berisha-307924",
+      "name": "Mergim Berisha",
+      "club": "SAL",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "junior-adamu-452477",
+      "name": "Junior Adamu",
+      "club": "SAL",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roko-simic-658693",
+      "name": "Roko Simic",
+      "club": "SAL",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

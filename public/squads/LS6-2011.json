@@ -1,0 +1,547 @@
+{
+  "club": "LS6",
+  "season": 2011,
+  "name": "FC Lausanne-Sport",
+  "squad": [
+    {
+      "playerId": "anthony-favre-10059",
+      "name": "Anthony Favre",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "mickael-castejon-51326",
+      "name": "Mickael Castejon",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 18,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "signori-antonio-147029",
+      "name": "Signori Antonio",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 74,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "zivko-kostadinovic-178277",
+      "name": "Zivko Kostadinovic",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "guillaume-katz-61383",
+      "name": "Guillaume Katz",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sebastien-meoli-20096",
+      "name": "Sébastien Méoli",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dadie-mayila-64720",
+      "name": "Dadie Mayila",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alexandre-veuthey-149494",
+      "name": "Alexandre Veuthey",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "martin-steuble-79434",
+      "name": "Martin Steuble",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "baptiste-buntschu-92705",
+      "name": "Baptiste Buntschu",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jerome-sonnerat-20664",
+      "name": "Jérôme Sonnerat",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 24,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nicolas-getaz-129642",
+      "name": "Nicolas Gétaz",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "michel-avanzini-65958",
+      "name": "Michel Avanzini",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "bigambo-rochat-71036",
+      "name": "Bigambo Rochat",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 4,
+      "force": 70,
+      "legend": false,
+      "rawRating": 50,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dylan-stadelmann-62676",
+      "name": "Dylan Stadelmann",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "numa-lavanchy-147501",
+      "name": "Numa Lavanchy",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "thierno-bah-4816",
+      "name": "Thierno Bah",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 78,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "vullnet-basha-56324",
+      "name": "Vullnet Basha",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "rawRating": 52,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "fabio-celestini-6134",
+      "name": "Fabio Celestini",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ljiridon-morina-178281",
+      "name": "Ljiridon Morina",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nicolas-marazzi-20094",
+      "name": "Nicolas Marazzi",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "alexandre-pasche-61487",
+      "name": "Alexandre Pasche",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 68,
+      "legend": false,
+      "rawRating": 51,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "youssouf-traore-99386",
+      "name": "Youssouf Traoré",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "david-kilinc-149464",
+      "name": "David Kilinc",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "benoit-bryand-168746",
+      "name": "Benoît Bryand",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nelson-borges-145814",
+      "name": "Nélson Borges",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "fabrizzyo-175800",
+      "name": "Fabrizzyo",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "gael-n-lundulu-177913",
+      "name": "Gaël N'Lundulu",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "carlos-silvio-38192",
+      "name": "Carlos Silvio",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "matt-moussilou-5654",
+      "name": "Matt Moussilou",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "rodrigo-tosi-57089",
+      "name": "Rodrigo Tosi",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jocelyn-roux-40809",
+      "name": "Jocelyn Roux",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 80,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ridge-munsy-51497",
+      "name": "Ridge Munsy",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "abdul-carrupt-24987",
+      "name": "Abdul Carrupt",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "bashkim-sukaj-146430",
+      "name": "Bashkim Sukaj",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nicolas-helin-70780",
+      "name": "Nicolas Hélin",
+      "club": "LS6",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

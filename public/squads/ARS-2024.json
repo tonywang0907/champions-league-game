@@ -1,0 +1,535 @@
+{
+  "club": "ARS",
+  "season": 2024,
+  "name": "Arsenal",
+  "squad": [
+    {
+      "playerId": "david-raya-262749",
+      "name": "David Raya",
+      "club": "ARS",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aaron-ramsdale-427568",
+      "name": "Aaron Ramsdale",
+      "club": "ARS",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matt-turner-425306",
+      "name": "Matt Turner",
+      "club": "ARS",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arthur-okonkwo-503769",
+      "name": "Arthur Okonkwo",
+      "club": "ARS",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "william-saliba-495666",
+      "name": "William Saliba",
+      "club": "ARS",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gabriel-435338",
+      "name": "Gabriel",
+      "club": "ARS",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jakub-kiwior-425918",
+      "name": "Jakub Kiwior",
+      "club": "ARS",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rob-holding-253341",
+      "name": "Rob Holding",
+      "club": "ARS",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ayden-heaven-1078163",
+      "name": "Ayden Heaven",
+      "club": "ARS",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kieran-tierney-300716",
+      "name": "Kieran Tierney",
+      "club": "ARS",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lino-sousa-743414",
+      "name": "Lino Sousa",
+      "club": "ARS",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "myles-lewis-skelly-890721",
+      "name": "Myles Lewis-Skelly",
+      "club": "ARS",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "takehiro-tomiyasu-331560",
+      "name": "Takehiro Tomiyasu",
+      "club": "ARS",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "reuell-walters-878160",
+      "name": "Reuell Walters",
+      "club": "ARS",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cedric-soares-112988",
+      "name": "Cédric Soares",
+      "club": "ARS",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "james-sweet-583952",
+      "name": "James Sweet",
+      "club": "ARS",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-partey-230784",
+      "name": "Thomas Partey",
+      "club": "ARS",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mohamed-elneny-160438",
+      "name": "Mohamed Elneny",
+      "club": "ARS",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bradley-ibrahim-871837",
+      "name": "Bradley Ibrahim",
+      "club": "ARS",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "declan-rice-357662",
+      "name": "Declan Rice",
+      "club": "ARS",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 41,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€120.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "albert-sambi-lokonga-381967",
+      "name": "Albert Sambi Lokonga",
+      "club": "ARS",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mauro-bandeira-745846",
+      "name": "Mauro Bandeira",
+      "club": "ARS",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emile-smith-rowe-392765",
+      "name": "Emile Smith Rowe",
+      "club": "ARS",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabio-vieira-537598",
+      "name": "Fábio Vieira",
+      "club": "ARS",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ethan-nwaneri-890719",
+      "name": "Ethan Nwaneri",
+      "club": "ARS",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gabriel-martinelli-655488",
+      "name": "Gabriel Martinelli",
+      "club": "ARS",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leandro-trossard-144028",
+      "name": "Leandro Trossard",
+      "club": "ARS",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 19,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "reiss-nelson-340325",
+      "name": "Reiss Nelson",
+      "club": "ARS",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "charles-sagoe-jr-796037",
+      "name": "Charles Sagoe Jr",
+      "club": "ARS",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bukayo-saka-433177",
+      "name": "Bukayo Saka",
+      "club": "ARS",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€140.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "amario-cozier-duberry-878150",
+      "name": "Amario Cozier-Duberry",
+      "club": "ARS",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 31,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kai-havertz-309400",
+      "name": "Kai Havertz",
+      "club": "ARS",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gabriel-jesus-363205",
+      "name": "Gabriel Jesus",
+      "club": "ARS",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€65.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    }
+  ]
+}

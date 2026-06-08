@@ -1,0 +1,487 @@
+{
+  "club": "CHE",
+  "season": 2004,
+  "name": "Chelsea",
+  "squad": [
+    {
+      "playerId": "carlo-cudicini-3151",
+      "name": "Carlo Cudicini",
+      "club": "CHE",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-ambrosio-4294",
+      "name": "Marco Ambrosio",
+      "club": "CHE",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "neil-sullivan-4045",
+      "name": "Neil Sullivan",
+      "club": "CHE",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 34,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yves-makabu-makalambay-6168",
+      "name": "Yves Makabu-Makalambay",
+      "club": "CHE",
+      "season": 2004,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 50,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcel-desailly-3154",
+      "name": "Marcel Desailly",
+      "club": "CHE",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "william-gallas-3156",
+      "name": "William Gallas",
+      "club": "CHE",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-terry-3160",
+      "name": "John Terry",
+      "club": "CHE",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-huth-2998",
+      "name": "Robert Huth",
+      "club": "CHE",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joel-kitamirike-3161",
+      "name": "Joel Kitamirike",
+      "club": "CHE",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "celestine-babayaro-3153",
+      "name": "Celestine Babayaro",
+      "club": "CHE",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "wayne-bridge-3682",
+      "name": "Wayne Bridge",
+      "club": "CHE",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "glen-johnson-3881",
+      "name": "Glen Johnson",
+      "club": "CHE",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mario-melchiot-3158",
+      "name": "Mario Melchiot",
+      "club": "CHE",
+      "season": 2004,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claude-makelele-4182",
+      "name": "Claude Makélélé",
+      "club": "CHE",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emmanuel-petit-3166",
+      "name": "Emmanuel Petit",
+      "club": "CHE",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexis-nicolas-33073",
+      "name": "Alexis Nicolas",
+      "club": "CHE",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "frank-lampard-3163",
+      "name": "Frank Lampard",
+      "club": "CHE",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "scott-parker-3785",
+      "name": "Scott Parker",
+      "club": "CHE",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-sebastian-veron-3143",
+      "name": "Juan Sebastián Verón",
+      "club": "CHE",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "damien-duff-3259",
+      "name": "Damien Duff",
+      "club": "CHE",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "njitap-geremi-3374",
+      "name": "Njitap Geremi",
+      "club": "CHE",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 14,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "craig-rocastle-22228",
+      "name": "Craig Rocastle",
+      "club": "CHE",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 41,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joe-cole-3876",
+      "name": "Joe Cole",
+      "club": "CHE",
+      "season": 2004,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "adrian-mutu-5879",
+      "name": "Adrian Mutu",
+      "club": "CHE",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jesper-gr-nkj-r-3137",
+      "name": "Jesper Grønkjær",
+      "club": "CHE",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 30,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mario-stanic-3164",
+      "name": "Mario Stanic",
+      "club": "CHE",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 12,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "filipe-oliveira-3178",
+      "name": "Filipe Oliveira",
+      "club": "CHE",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 28,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jimmy-floyd-hasselbaink-3175",
+      "name": "Jimmy Floyd Hasselbaink",
+      "club": "CHE",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hernan-crespo-3410",
+      "name": "Hernán Crespo",
+      "club": "CHE",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eidur-gudjohnsen-3176",
+      "name": "Eidur Gudjohnsen",
+      "club": "CHE",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mikael-forssell-3127",
+      "name": "Mikael Forssell",
+      "club": "CHE",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlton-cole-3179",
+      "name": "Carlton Cole",
+      "club": "CHE",
+      "season": 2004,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

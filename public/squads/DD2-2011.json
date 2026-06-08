@@ -1,0 +1,607 @@
+{
+  "club": "DD2",
+  "season": 2011,
+  "name": "Dnipro Dnipropetrovsk",
+  "squad": [
+    {
+      "playerId": "jan-lastuvka-28186",
+      "name": "Jan Lastuvka",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 27,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "yevgen-borovyk-59024",
+      "name": "Yevgen Borovyk",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "anton-kanibolotskyi-58945",
+      "name": "Anton Kanibolotskyi",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "denys-shelikhov-58972",
+      "name": "Denys Shelikhov",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 89,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "andriy-rusol-24050",
+      "name": "Andriy Rusol",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nelson-rivas-52580",
+      "name": "Nelson Rivas",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 79,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "yevgen-cheberyachko-57987",
+      "name": "Yevgen Cheberyachko",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mario-holek-36410",
+      "name": "Mario Holek",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alcides-3835",
+      "name": "Alcides",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "yevgen-baryshnikov-58926",
+      "name": "Yevgen Baryshnikov",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 41,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "anton-kravchenko-64341",
+      "name": "Anton Kravchenko",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ivan-strinic-39799",
+      "name": "Ivan Strinic",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vitaliy-denisov-25823",
+      "name": "Vitaliy Denisov",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 82,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "samuel-inkoom-106306",
+      "name": "Samuel Inkoom",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 76,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vitaliy-mandzyuk-49008",
+      "name": "Vitaliy Mandzyuk",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ucha-lobjanidze-55975",
+      "name": "Ucha Lobjanidze",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "pavlo-pashayev-58961",
+      "name": "Pavlo Pashayev",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "oleksandr-nasonov-96498",
+      "name": "Oleksandr Nasonov",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ruslan-rotan-24049",
+      "name": "Ruslan Rotan",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sergiy-kravchenko-59076",
+      "name": "Sergiy Kravchenko",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "oleksandr-maksymov-58956",
+      "name": "Oleksandr Maksymov",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "yevgen-shakhov-58970",
+      "name": "Yevgen Shakhov",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "valeriy-fedorchuk-82599",
+      "name": "Valeriy Fedorchuk",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ruslan-babenko-94928",
+      "name": "Ruslan Babenko",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "maksym-kalynychenko-15067",
+      "name": "Maksym Kalynychenko",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 25,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "denys-maznyi-141168",
+      "name": "Denys Maznyi",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 26,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "giuliano-54375",
+      "name": "Giuliano",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sergiy-nazarenko-24043",
+      "name": "Sergiy Nazarenko",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "osmar-ferreyra-16682",
+      "name": "Osmar Ferreyra",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmytro-lyopa-54816",
+      "name": "Dmytro Lyopa",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 88,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "artur-karnoza-58946",
+      "name": "Artur Karnoza",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "yevgen-konoplyanka-58949",
+      "name": "Yevgen Konoplyanka",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vitaliy-kaverin-58947",
+      "name": "Vitaliy Kaverin",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 33,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "matheus-35245",
+      "name": "Matheus",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 99,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "yevgen-seleznyov-59908",
+      "name": "Yevgen Seleznyov",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "oleksandr-gladkyi-53270",
+      "name": "Oleksandr Gladkyi",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "volodymyr-gomenyuk-43309",
+      "name": "Volodymyr Gomenyuk",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ionut-mazilu-43934",
+      "name": "Ionuț Mazilu",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "oleksiy-belik-14927",
+      "name": "Oleksiy Belik",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "yevgen-bokhashvili-58933",
+      "name": "Yevgen Bokhashvili",
+      "club": "DD2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 40,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

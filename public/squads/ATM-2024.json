@@ -1,0 +1,646 @@
+{
+  "club": "ATM",
+  "season": 2024,
+  "name": "Atlético Madrid",
+  "squad": [
+    {
+      "playerId": "jan-oblak-121483",
+      "name": "Jan Oblak",
+      "club": "ATM",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€28.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ivo-grbic-226073",
+      "name": "Ivo Grbic",
+      "club": "ATM",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "horatiu-moldovan-525438",
+      "name": "Horațiu Moldovan",
+      "club": "ATM",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-gomis-930415",
+      "name": "Antonio Gomis",
+      "club": "ATM",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-mestre-973314",
+      "name": "Sergio Mestre",
+      "club": "ATM",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-hermoso-281769",
+      "name": "Mario Hermoso",
+      "club": "ATM",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jose-maria-gimenez-250845",
+      "name": "José María Giménez",
+      "club": "ATM",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 6.72,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "caglar-soyuncu-320141",
+      "name": "Çağlar Söyüncü",
+      "club": "ATM",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefan-savic-107010",
+      "name": "Stefan Savic",
+      "club": "ATM",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 6.8,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "cesar-azpilicueta-57500",
+      "name": "César Azpilicueta",
+      "club": "ATM",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gabriel-paulista-149498",
+      "name": "Gabriel Paulista",
+      "club": "ATM",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-moreno-534376",
+      "name": "Marco Moreno",
+      "club": "ATM",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "reinildo-mandava-240692",
+      "name": "Reinildo Mandava",
+      "club": "ATM",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javi-galan-448628",
+      "name": "Javi Galán",
+      "club": "ATM",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcos-llorente-282411",
+      "name": "Marcos Llorente",
+      "club": "ATM",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nahuel-molina-424042",
+      "name": "Nahuel Molina",
+      "club": "ATM",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javier-bonar-741253",
+      "name": "Javier Boñar",
+      "club": "ATM",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 29,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "arthur-vermeeren-926694",
+      "name": "Arthur Vermeeren",
+      "club": "ATM",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "axel-witsel-35047",
+      "name": "Axel Witsel",
+      "club": "ATM",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rodrigo-de-paul-255901",
+      "name": "Rodrigo De Paul",
+      "club": "ATM",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pablo-barrios-775605",
+      "name": "Pablo Barrios",
+      "club": "ATM",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "saul-niguez-148928",
+      "name": "Saúl Ñíguez",
+      "club": "ATM",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 6.8,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "aitor-gismera-646735",
+      "name": "Aitor Gismera",
+      "club": "ATM",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-lemar-205562",
+      "name": "Thomas Lemar",
+      "club": "ATM",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-guerrero-606570",
+      "name": "Sergio Guerrero",
+      "club": "ATM",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alex-calatrava-633111",
+      "name": "Álex Calatrava",
+      "club": "ATM",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rayane-belaid-945500",
+      "name": "Rayane Belaid",
+      "club": "ATM",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 45,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "samuel-lino-694928",
+      "name": "Samuel Lino",
+      "club": "ATM",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rodrigo-riquelme-461617",
+      "name": "Rodrigo Riquelme",
+      "club": "ATM",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yannick-carrasco-140776",
+      "name": "Yannick Carrasco",
+      "club": "ATM",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 21,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcos-paulo-612496",
+      "name": "Marcos Paulo",
+      "club": "ATM",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 31,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "salim-el-jebari-935457",
+      "name": "Salim El Jebari",
+      "club": "ATM",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 30,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vitolo-67082",
+      "name": "Vitolo",
+      "club": "ATM",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 33,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-felix-462250",
+      "name": "João Félix",
+      "club": "ATM",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antoine-griezmann-125781",
+      "name": "Antoine Griezmann",
+      "club": "ATM",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€25.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "angel-correa-266807",
+      "name": "Ángel Correa",
+      "club": "ATM",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-morata-128223",
+      "name": "Álvaro Morata",
+      "club": "ATM",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "memphis-depay-167850",
+      "name": "Memphis Depay",
+      "club": "ATM",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrian-nino-926849",
+      "name": "Adrián Niño",
+      "club": "ATM",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "abde-raihani-860062",
+      "name": "Abde Raihani",
+      "club": "ATM",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

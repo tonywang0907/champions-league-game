@@ -1,0 +1,519 @@
+{
+  "club": "VIL",
+  "season": 2006,
+  "name": "Villarreal",
+  "squad": [
+    {
+      "playerId": "sebastian-viera-33531",
+      "name": "Sebastián Viera",
+      "club": "VIL",
+      "season": 2006,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.25m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mariano-barbosa-30749",
+      "name": "Mariano Barbosa",
+      "club": "VIL",
+      "season": 2006,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.25m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javier-lopez-vallejo-7824",
+      "name": "Javier López Vallejo",
+      "club": "VIL",
+      "season": 2006,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-carlos-39004",
+      "name": "Juan Carlos",
+      "club": "VIL",
+      "season": 2006,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gonzalo-rodriguez-19998",
+      "name": "Gonzalo Rodríguez",
+      "club": "VIL",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "josemi-7776",
+      "name": "Josemi",
+      "club": "VIL",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.75m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-manuel-pena-7806",
+      "name": "Juan Manuel Peña",
+      "club": "VIL",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "quique-alvarez-7832",
+      "name": "Quique Álvarez",
+      "club": "VIL",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cesar-arzo-15798",
+      "name": "César Arzo",
+      "club": "VIL",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oscar-lopez-39681",
+      "name": "Oscar López",
+      "club": "VIL",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-pablo-sorin-7925",
+      "name": "Juan Pablo Sorín",
+      "club": "VIL",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rodolfo-arruabarrena-7827",
+      "name": "Rodolfo Arruabarrena",
+      "club": "VIL",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlos-alcantara-35551",
+      "name": "Carlos Alcántara",
+      "club": "VIL",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jan-kromkamp-4549",
+      "name": "Jan Kromkamp",
+      "club": "VIL",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javi-venta-7831",
+      "name": "Javi Venta",
+      "club": "VIL",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.25m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-valencia-33544",
+      "name": "Antonio Valencia",
+      "club": "VIL",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.25m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessio-tacchinardi-5748",
+      "name": "Alessio Tacchinardi",
+      "club": "VIL",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcos-senna-7840",
+      "name": "Marcos Senna",
+      "club": "VIL",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "josico-7838",
+      "name": "Josico",
+      "club": "VIL",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hector-font-26198",
+      "name": "Héctor Font",
+      "club": "VIL",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "santi-cazorla-15799",
+      "name": "Santi Cazorla",
+      "club": "VIL",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marquitos-38998",
+      "name": "Marquitos",
+      "club": "VIL",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roger-garcia-7891",
+      "name": "Roger García",
+      "club": "VIL",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javier-calleja-7842",
+      "name": "Javier Calleja",
+      "club": "VIL",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-roman-riquelme-3854",
+      "name": "Juan Román Riquelme",
+      "club": "VIL",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javi-rubio-39684",
+      "name": "Javi Rubio",
+      "club": "VIL",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "xisco-nadal-15800",
+      "name": "Xisco Nadal",
+      "club": "VIL",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 26,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-guayre-7843",
+      "name": "Antonio Guayre",
+      "club": "VIL",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-forlan-3408",
+      "name": "Diego Forlán",
+      "club": "VIL",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 5,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luciano-figueroa-7133",
+      "name": "Luciano Figueroa",
+      "club": "VIL",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.75m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-mari-6194",
+      "name": "José Mari",
+      "club": "VIL",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "guillermo-franco-37558",
+      "name": "Guillermo Franco",
+      "club": "VIL",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

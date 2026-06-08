@@ -1,0 +1,647 @@
+{
+  "club": "JUV",
+  "season": 2022,
+  "name": "Juventus",
+  "squad": [
+    {
+      "playerId": "wojciech-szczesny-44058",
+      "name": "Wojciech Szczesny",
+      "club": "JUV",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€15.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mattia-perin-110923",
+      "name": "Mattia Perin",
+      "club": "JUV",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 36,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "franco-israel-492319",
+      "name": "Franco Israel",
+      "club": "JUV",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlo-pinsoglio-75411",
+      "name": "Carlo Pinsoglio",
+      "club": "JUV",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 23,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "zsombor-senko-663519",
+      "name": "Zsombor Senkó",
+      "club": "JUV",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-raina-494301",
+      "name": "Marco Raina",
+      "club": "JUV",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "danilo-145707",
+      "name": "Danilo",
+      "club": "JUV",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leonardo-bonucci-39983",
+      "name": "Leonardo Bonucci",
+      "club": "JUV",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniele-rugani-162959",
+      "name": "Daniele Rugani",
+      "club": "JUV",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "koni-de-winter-490384",
+      "name": "Koni De Winter",
+      "club": "JUV",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.20m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giorgio-chiellini-29260",
+      "name": "Giorgio Chiellini",
+      "club": "JUV",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-stramaccioni-536341",
+      "name": "Diego Stramaccioni",
+      "club": "JUV",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luca-pellegrini-346567",
+      "name": "Luca Pellegrini",
+      "club": "JUV",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alex-sandro-79960",
+      "name": "Alex Sandro",
+      "club": "JUV",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mattia-de-sciglio-88682",
+      "name": "Mattia De Sciglio",
+      "club": "JUV",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rodrigo-bentancur-354362",
+      "name": "Rodrigo Bentancur",
+      "club": "JUV",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "denis-zakaria-334526",
+      "name": "Denis Zakaria",
+      "club": "JUV",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€27.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hans-nicolussi-caviglia-430280",
+      "name": "Hans Nicolussi Caviglia",
+      "club": "JUV",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "weston-mckennie-332697",
+      "name": "Weston McKennie",
+      "club": "JUV",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arthur-melo-362842",
+      "name": "Arthur Melo",
+      "club": "JUV",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrien-rabiot-182913",
+      "name": "Adrien Rabiot",
+      "club": "JUV",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolo-fagioli-432090",
+      "name": "Nicolò Fagioli",
+      "club": "JUV",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabio-miretti-571607",
+      "name": "Fabio Miretti",
+      "club": "JUV",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aaron-ramsey-50057",
+      "name": "Aaron Ramsey",
+      "club": "JUV",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "filippo-ranocchia-489611",
+      "name": "Filippo Ranocchia",
+      "club": "JUV",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emanuele-zuelli-477556",
+      "name": "Emanuele Zuelli",
+      "club": "JUV",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-cuadrado-91970",
+      "name": "Juan Cuadrado",
+      "club": "JUV",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 11,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "samuel-iling-junior-581672",
+      "name": "Samuel Iling-Junior",
+      "club": "JUV",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 28,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martin-palumbo-617170",
+      "name": "Martin Palumbo",
+      "club": "JUV",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marley-ake-682032",
+      "name": "Marley Aké",
+      "club": "JUV",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 38,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "federico-chiesa-341092",
+      "name": "Federico Chiesa",
+      "club": "JUV",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€65.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "federico-bernardeschi-197300",
+      "name": "Federico Bernardeschi",
+      "club": "JUV",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matias-soule-668951",
+      "name": "Matías Soulé",
+      "club": "JUV",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 33,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulo-dybala-206050",
+      "name": "Paulo Dybala",
+      "club": "JUV",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dusan-vlahovic-357498",
+      "name": "Dušan Vlahović",
+      "club": "JUV",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€85.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristiano-ronaldo-8198",
+      "name": "Cristiano Ronaldo",
+      "club": "JUV",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€30.00m",
+      "rawRating": 91,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-morata-128223",
+      "name": "Álvaro Morata",
+      "club": "JUV",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "moise-kean-364135",
+      "name": "Moise Kean",
+      "club": "JUV",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€24.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kaio-jorge-620477",
+      "name": "Kaio Jorge",
+      "club": "JUV",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cosimo-da-graca-564795",
+      "name": "Cosimo da Graça",
+      "club": "JUV",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 40,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

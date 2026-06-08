@@ -1,0 +1,532 @@
+{
+  "club": "VAL",
+  "season": 2003,
+  "name": "Valencia",
+  "squad": [
+    {
+      "playerId": "david-rangel-7564",
+      "name": "David Rangel",
+      "club": "VAL",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "santiago-canizares-7562",
+      "name": "Santiago Cañizares",
+      "club": "VAL",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andres-palop-7563",
+      "name": "Andrés Palop",
+      "club": "VAL",
+      "season": 2003,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-sanchez-149648",
+      "name": "David Sánchez",
+      "club": "VAL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mauricio-pellegrino-7573",
+      "name": "Mauricio Pellegrino",
+      "club": "VAL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-ayala-7565",
+      "name": "Roberto Ayala",
+      "club": "VAL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "miroslav-djukic-7569",
+      "name": "Miroslav Djukic",
+      "club": "VAL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlos-marchena-7572",
+      "name": "Carlos Marchena",
+      "club": "VAL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-navarro-7568",
+      "name": "David Navarro",
+      "club": "VAL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cesar-soriano-73166",
+      "name": "César Soriano",
+      "club": "VAL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabio-aurelio-7570",
+      "name": "Fábio Aurélio",
+      "club": "VAL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "amedeo-carboni-7566",
+      "name": "Amedeo Carboni",
+      "club": "VAL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "anthony-reveillere-5668",
+      "name": "Anthony Réveillère",
+      "club": "VAL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "curro-torres-7567",
+      "name": "Curro Torres",
+      "club": "VAL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javier-garrido-7571",
+      "name": "Javier Garrido",
+      "club": "VAL",
+      "season": 2003,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 34,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-albelda-7575",
+      "name": "David Albelda",
+      "club": "VAL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gonzalo-de-los-santos-7577",
+      "name": "Gonzalo de los Santos",
+      "club": "VAL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ruben-baraja-4191",
+      "name": "Rubén Baraja",
+      "club": "VAL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "borja-criado-15456",
+      "name": "Borja Criado",
+      "club": "VAL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 19,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jean-felix-dorothee-15459",
+      "name": "Jean Félix Dorothée",
+      "club": "VAL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juanlu-hens-61036",
+      "name": "Juanlu Hens",
+      "club": "VAL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "miguel-albiol-72184",
+      "name": "Miguel Albiol",
+      "club": "VAL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joaquin-enguix-72198",
+      "name": "Joaquín Enguix",
+      "club": "VAL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kily-gonzalez-7438",
+      "name": "Kily González",
+      "club": "VAL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 18,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pablo-redondo-16620",
+      "name": "Pablo Redondo",
+      "club": "VAL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pablo-aimar-3411",
+      "name": "Pablo Aimar",
+      "club": "VAL",
+      "season": 2003,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jaime-gavilan-15461",
+      "name": "Jaime Gavilán",
+      "club": "VAL",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 27,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vicente-7582",
+      "name": "Vicente",
+      "club": "VAL",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 14,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "francisco-rufete-7580",
+      "name": "Francisco Rufete",
+      "club": "VAL",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 19,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlos-perez-80682",
+      "name": "Carlos Pérez",
+      "club": "VAL",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "miguel-angel-angulo-7579",
+      "name": "Miguel Ángel Angulo",
+      "club": "VAL",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-sanchez-7585",
+      "name": "Juan Sánchez",
+      "club": "VAL",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-carew-3570",
+      "name": "John Carew",
+      "club": "VAL",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "salva-ballesta-3693",
+      "name": "Salva Ballesta",
+      "club": "VAL",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mista-15460",
+      "name": "Mista",
+      "club": "VAL",
+      "season": 2003,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

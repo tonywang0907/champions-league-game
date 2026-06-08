@@ -1,0 +1,688 @@
+{
+  "club": "MON",
+  "season": 2017,
+  "name": "Monaco",
+  "squad": [
+    {
+      "playerId": "danijel-subasic-27941",
+      "name": "Danijel Subasic",
+      "club": "MON",
+      "season": 2017,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "morgan-de-sanctis-5880",
+      "name": "Morgan De Sanctis",
+      "club": "MON",
+      "season": 2017,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "seydou-sy-333694",
+      "name": "Seydou Sy",
+      "club": "MON",
+      "season": 2017,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "loic-badiashile-342202",
+      "name": "Loïc Badiashile",
+      "club": "MON",
+      "season": 2017,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kamil-glik-46552",
+      "name": "Kamil Glik",
+      "club": "MON",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jemerson-258254",
+      "name": "Jemerson",
+      "club": "MON",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "almamy-toure-216181",
+      "name": "Almamy Touré",
+      "club": "MON",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 38,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrea-raggi-28845",
+      "name": "Andrea Raggi",
+      "club": "MON",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "abdou-diallo-229005",
+      "name": "Abdou Diallo",
+      "club": "MON",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dinis-almeida-329519",
+      "name": "Dinis Almeida",
+      "club": "MON",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "raphael-diarra-290940",
+      "name": "Raphaël Diarra",
+      "club": "MON",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "safwan-mbae-342215",
+      "name": "Safwan Mbaé",
+      "club": "MON",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kouadio-yves-dabila-503740",
+      "name": "Kouadio-Yves Dabila",
+      "club": "MON",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "benjamin-mendy-157495",
+      "name": "Benjamin Mendy",
+      "club": "MON",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jorge-345084",
+      "name": "Jorge",
+      "club": "MON",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 6,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "elderson-59938",
+      "name": "Elderson",
+      "club": "MON",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "djibril-sidibe-161869",
+      "name": "Djibril Sidibé",
+      "club": "MON",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nabil-dirar-42267",
+      "name": "Nabil Dirar",
+      "club": "MON",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 7,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yhoan-andzouana-342218",
+      "name": "Yhoan Andzouana",
+      "club": "MON",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pierre-daniel-nguinda-342204",
+      "name": "Pierre-Daniel Nguinda",
+      "club": "MON",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tiemoue-bakayoko-182618",
+      "name": "Tiemoué Bakayoko",
+      "club": "MON",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "youssef-ait-bennasser-265569",
+      "name": "Youssef Aït Bennasser",
+      "club": "MON",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kevin-n-doram-342209",
+      "name": "Kévin N'Doram",
+      "club": "MON",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tristan-muyumba-318521",
+      "name": "Tristan Muyumba",
+      "club": "MON",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-moutinho-29364",
+      "name": "João Moutinho",
+      "club": "MON",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adama-traore-262608",
+      "name": "Adama Traoré",
+      "club": "MON",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jonathan-mexique-182823",
+      "name": "Jonathan Mexique",
+      "club": "MON",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bernardo-silva-241641",
+      "name": "Bernardo Silva",
+      "club": "MON",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-lemar-205562",
+      "name": "Thomas Lemar",
+      "club": "MON",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€24.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gabriel-boschilia-288496",
+      "name": "Gabriel Boschilia",
+      "club": "MON",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dylan-beaulieu-342221",
+      "name": "Dylan Beaulieu",
+      "club": "MON",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "allan-saint-maximin-272642",
+      "name": "Allan Saint-Maximin",
+      "club": "MON",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 32,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "corentin-tirard-365462",
+      "name": "Corentin Tirard",
+      "club": "MON",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrien-bongiovanni-338628",
+      "name": "Adrien Bongiovanni",
+      "club": "MON",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 34,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rony-lopes-174694",
+      "name": "Rony Lopes",
+      "club": "MON",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 35,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gil-dias-329723",
+      "name": "Gil Dias",
+      "club": "MON",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 36,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "irvin-cardona-342226",
+      "name": "Irvin Cardona",
+      "club": "MON",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 37,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kylian-mbappe-342229",
+      "name": "Kylian Mbappé",
+      "club": "MON",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "radamel-falcao-39152",
+      "name": "Radamel Falcao",
+      "club": "MON",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "guido-carrillo-184672",
+      "name": "Guido Carrillo",
+      "club": "MON",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "corentin-jean-20463",
+      "name": "Corentin Jean",
+      "club": "MON",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 41,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lacina-traore-69006",
+      "name": "Lacina Traoré",
+      "club": "MON",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 42,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ilyes-chaibi-342230",
+      "name": "Ilyes Chaïbi",
+      "club": "MON",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 43,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    }
+  ]
+}

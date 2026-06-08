@@ -1,0 +1,439 @@
+{
+  "club": "NAP",
+  "season": 2023,
+  "name": "Napoli",
+  "squad": [
+    {
+      "playerId": "alex-meret-240414",
+      "name": "Alex Meret",
+      "club": "NAP",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pierluigi-gollini-244192",
+      "name": "Pierluigi Gollini",
+      "club": "NAP",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 95,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "salvatore-sirigu-25508",
+      "name": "Salvatore Sirigu",
+      "club": "NAP",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hubert-idasiak-555557",
+      "name": "Hubert Idasiak",
+      "club": "NAP",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "valerio-boffelli-809986",
+      "name": "Valerio Boffelli",
+      "club": "NAP",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "davide-marfella-417414",
+      "name": "Davide Marfella",
+      "club": "NAP",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "min-jae-kim-503482",
+      "name": "Min-jae Kim",
+      "club": "NAP",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "amir-rrahmani-257732",
+      "name": "Amir Rrahmani",
+      "club": "NAP",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leo-stigard-367284",
+      "name": "Leo Østigård",
+      "club": "NAP",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 55,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juan-jesus-121985",
+      "name": "Juan Jesus",
+      "club": "NAP",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mathias-olivera-376514",
+      "name": "Mathías Olivera",
+      "club": "NAP",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mario-rui-87884",
+      "name": "Mário Rui",
+      "club": "NAP",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bartosz-bereszynski-144143",
+      "name": "Bartosz Bereszyński",
+      "club": "NAP",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.60m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gianluca-gaetano-358008",
+      "name": "Gianluca Gaetano",
+      "club": "NAP",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 70,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-demme-82070",
+      "name": "Diego Demme",
+      "club": "NAP",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "frank-anguissa-354361",
+      "name": "Frank Anguissa",
+      "club": "NAP",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 99,
+      "force": 93,
+      "legend": true,
+      "marketValue": "€40.00m",
+      "rawRating": 7.47,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "piotr-zielinski-181136",
+      "name": "Piotr Zielinski",
+      "club": "NAP",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€35.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tanguy-ndombele-450936",
+      "name": "Tanguy Ndombélé",
+      "club": "NAP",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 91,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessio-zerbin-433584",
+      "name": "Alessio Zerbin",
+      "club": "NAP",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 23,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "karim-zedadka-612065",
+      "name": "Karim Zedadka",
+      "club": "NAP",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 31,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eljif-elmas-400489",
+      "name": "Eljif Elmas",
+      "club": "NAP",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€26.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "khvicha-kvaratskhelia-502670",
+      "name": "Khvicha Kvaratskhelia",
+      "club": "NAP",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 77,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€85.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hirving-lozano-316889",
+      "name": "Hirving Lozano",
+      "club": "NAP",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matteo-politano-165895",
+      "name": "Matteo Politano",
+      "club": "NAP",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giacomo-raspadori-405885",
+      "name": "Giacomo Raspadori",
+      "club": "NAP",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 81,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "victor-osimhen-401923",
+      "name": "Victor Osimhen",
+      "club": "NAP",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€120.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giovanni-simeone-282388",
+      "name": "Giovanni Simeone",
+      "club": "NAP",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    }
+  ]
+}

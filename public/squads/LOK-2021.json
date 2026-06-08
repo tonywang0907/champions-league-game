@@ -1,0 +1,607 @@
+{
+  "club": "LOK",
+  "season": 2021,
+  "name": "Lokomotiv Moscow",
+  "squad": [
+    {
+      "playerId": "guilherme-55369",
+      "name": "Guilherme",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 75,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "anton-kochenkov-70220",
+      "name": "Anton Kochenkov",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 77,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "andrey-savin-449351",
+      "name": "Andrey Savin",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "aleksandr-kasyanenko-573366",
+      "name": "Aleksandr Kasyanenko",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "daniil-khudyakov-718756",
+      "name": "Daniil Khudyakov",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "ilya-sukhoruchenko-279343",
+      "name": "Ilya Sukhoruchenko",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "pablo-149577",
+      "name": "Pablo",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "solomon-kvirkvelia-157391",
+      "name": "Solomon Kvirkvelia",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "murilo-458710",
+      "name": "Murilo",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 69,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vedran-corluka-34393",
+      "name": "Vedran Corluka",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 81,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vitaliy-lystsov-207519",
+      "name": "Vitaliy Lystsov",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 64,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "slobodan-rajkovic-35934",
+      "name": "Slobodan Rajković",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "artur-chernyi-515249",
+      "name": "Artur Chernyi",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "maciej-rybus-59597",
+      "name": "Maciej Rybus",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 31,
+      "force": 68,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mikhail-lysov-289590",
+      "name": "Mikhail Lysov",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 84,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dmitriy-zhivoglyadov-178335",
+      "name": "Dmitriy Zhivoglyadov",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vladislav-ignatjev-51897",
+      "name": "Vladislav Ignatjev",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandr-silyanov-515051",
+      "name": "Aleksandr Silyanov",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 45,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "boris-rotenberg-54310",
+      "name": "Boris Rotenberg",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 28,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "grzegorz-krychowiak-45184",
+      "name": "Grzegorz Krychowiak",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 84,
+      "legend": false,
+      "rawRating": 80,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmitriy-barinov-263905",
+      "name": "Dmitriy Barinov",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 70,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "daniil-kulikov-425756",
+      "name": "Daniil Kulikov",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 69,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "maksim-mukhin-623274",
+      "name": "Maksim Mukhin",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 76,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ilya-petukhov-515054",
+      "name": "Ilya Petukhov",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nikolay-titkov-606526",
+      "name": "Nikolay Titkov",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ivan-galanin-292832",
+      "name": "Ivan Galanin",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmitriy-rybchinskiy-362572",
+      "name": "Dmitriy Rybchinskiy",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "MD"
+      ],
+      "number": 94,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksey-miranchuk-255450",
+      "name": "Aleksey Miranchuk",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 79,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "anton-miranchuk-255451",
+      "name": "Anton Miranchuk",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "rifat-zhemaletdinov-267383",
+      "name": "Rifat Zhemaletdinov",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jasurbek-jaloliddinov-603416",
+      "name": "Jasurbek Jaloliddinov",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "francois-kamano-333802",
+      "name": "François Kamano",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "roman-tugarev-289643",
+      "name": "Roman Tugarev",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nikita-iosifov-614464",
+      "name": "Nikita Iosifov",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 34,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "fedor-smolov-50355",
+      "name": "Fedor Smolov",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ze-luis-134602",
+      "name": "Zé Luís",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 72,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vitaliy-lisakovich-344565",
+      "name": "Vitaliy Lisakovich",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 88,
+      "force": 64,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "luka-djordjevic-188338",
+      "name": "Luka Djordjevic",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "eder-84481",
+      "name": "Éder",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mikhail-ageev-381067",
+      "name": "Mikhail Ageev",
+      "club": "LOK",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 40,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

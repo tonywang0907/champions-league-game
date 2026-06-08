@@ -1,0 +1,486 @@
+{
+  "club": "BAY",
+  "season": 2023,
+  "name": "Bayern Munich",
+  "squad": [
+    {
+      "playerId": "yann-sommer-42205",
+      "name": "Yann Sommer",
+      "club": "BAY",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 27,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 6.76,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "sven-ulreich-40680",
+      "name": "Sven Ulreich",
+      "club": "BAY",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "johannes-schenk-604326",
+      "name": "Johannes Schenk",
+      "club": "BAY",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 35,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dayot-upamecano-344695",
+      "name": "Dayot Upamecano",
+      "club": "BAY",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "benjamin-pavard-353366",
+      "name": "Benjamin Pavard",
+      "club": "BAY",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tanguy-nianzou-538996",
+      "name": "Tanguy Nianzou",
+      "club": "BAY",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daley-blind-12282",
+      "name": "Daley Blind",
+      "club": "BAY",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "justin-janitzek-639580",
+      "name": "Justin Janitzek",
+      "club": "BAY",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 36,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "liam-morrison-567114",
+      "name": "Liam Morrison",
+      "club": "BAY",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 41,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gabriel-marusic-604322",
+      "name": "Gabriel Marusic",
+      "club": "BAY",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 37,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lucas-hernandez-281963",
+      "name": "Lucas Hernández",
+      "club": "BAY",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-cancelo-182712",
+      "name": "João Cancelo",
+      "club": "BAY",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "noussair-mazraoui-340456",
+      "name": "Noussair Mazraoui",
+      "club": "BAY",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 40,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "josip-stanisic-483046",
+      "name": "Josip Stanisic",
+      "club": "BAY",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 44,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bouna-sarr-190685",
+      "name": "Bouna Sarr",
+      "club": "BAY",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joshua-kimmich-161056",
+      "name": "Joshua Kimmich",
+      "club": "BAY",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€75.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ryan-gravenberch-478573",
+      "name": "Ryan Gravenberch",
+      "club": "BAY",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandar-pavlovic-792380",
+      "name": "Aleksandar Pavlovic",
+      "club": "BAY",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 45,
+      "force": 68,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leon-goretzka-153084",
+      "name": "Leon Goretzka",
+      "club": "BAY",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcel-sabitzer-106987",
+      "name": "Marcel Sabitzer",
+      "club": "BAY",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paul-wanner-900909",
+      "name": "Paul Wanner",
+      "club": "BAY",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jamal-musiala-580195",
+      "name": "Jamal Musiala",
+      "club": "BAY",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 42,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€110.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arijon-ibrahimovic-744728",
+      "name": "Arijon Ibrahimovic",
+      "club": "BAY",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 46,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kingsley-coman-243714",
+      "name": "Kingsley Coman",
+      "club": "BAY",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€65.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sadio-mane-200512",
+      "name": "Sadio Mané",
+      "club": "BAY",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 17,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€25.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gabriel-vidovic-604327",
+      "name": "Gabriel Vidovic",
+      "club": "BAY",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 28,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "leroy-sane-192565",
+      "name": "Leroy Sané",
+      "club": "BAY",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€65.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-muller-58358",
+      "name": "Thomas Müller",
+      "club": "BAY",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mathys-tel-801734",
+      "name": "Mathys Tel",
+      "club": "BAY",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joshua-zirkzee-435648",
+      "name": "Joshua Zirkzee",
+      "club": "BAY",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    }
+  ]
+}

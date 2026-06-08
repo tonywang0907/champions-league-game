@@ -1,0 +1,412 @@
+{
+  "club": "LEI",
+  "season": 2017,
+  "name": "Leicester City",
+  "squad": [
+    {
+      "playerId": "ron-robert-zieler-21327",
+      "name": "Ron-Robert Zieler",
+      "club": "LEI",
+      "season": 2017,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m"
+    },
+    {
+      "playerId": "ben-hamer-67283",
+      "name": "Ben Hamer",
+      "club": "LEI",
+      "season": 2017,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k"
+    },
+    {
+      "playerId": "robert-huth-2998",
+      "name": "Robert Huth",
+      "club": "LEI",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m"
+    },
+    {
+      "playerId": "daniel-amartey-214056",
+      "name": "Daniel Amartey",
+      "club": "LEI",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m"
+    },
+    {
+      "playerId": "luis-hernandez-62945",
+      "name": "Luis Hernández",
+      "club": "LEI",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m"
+    },
+    {
+      "playerId": "wes-morgan-10003",
+      "name": "Wes Morgan",
+      "club": "LEI",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m"
+    },
+    {
+      "playerId": "molla-wague-129893",
+      "name": "Molla Wagué",
+      "club": "LEI",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m"
+    },
+    {
+      "playerId": "yohan-benalouane-50477",
+      "name": "Yohan Benalouane",
+      "club": "LEI",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m"
+    },
+    {
+      "playerId": "marcin-wasilewski-16947",
+      "name": "Marcin Wasilewski",
+      "club": "LEI",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k"
+    },
+    {
+      "playerId": "elliott-moore-341993",
+      "name": "Elliott Moore",
+      "club": "LEI",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false
+    },
+    {
+      "playerId": "christian-fuchs-6636",
+      "name": "Christian Fuchs",
+      "club": "LEI",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 28,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m"
+    },
+    {
+      "playerId": "ben-chilwell-316125",
+      "name": "Ben Chilwell",
+      "club": "LEI",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m"
+    },
+    {
+      "playerId": "danny-simpson-37442",
+      "name": "Danny Simpson",
+      "club": "LEI",
+      "season": 2017,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m"
+    },
+    {
+      "playerId": "wilfred-ndidi-274839",
+      "name": "Wilfred Ndidi",
+      "club": "LEI",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m"
+    },
+    {
+      "playerId": "nampalys-mendy-111051",
+      "name": "Nampalys Mendy",
+      "club": "LEI",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m"
+    },
+    {
+      "playerId": "danny-drinkwater-73491",
+      "name": "Danny Drinkwater",
+      "club": "LEI",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m"
+    },
+    {
+      "playerId": "andy-king-56872",
+      "name": "Andy King",
+      "club": "LEI",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m"
+    },
+    {
+      "playerId": "matty-james-73522",
+      "name": "Matty James",
+      "club": "LEI",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m"
+    },
+    {
+      "playerId": "marc-albrighton-61560",
+      "name": "Marc Albrighton",
+      "club": "LEI",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m"
+    },
+    {
+      "playerId": "jeffrey-schlupp-157506",
+      "name": "Jeffrey Schlupp",
+      "club": "LEI",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 20,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m"
+    },
+    {
+      "playerId": "bartosz-kapustka-246579",
+      "name": "Bartosz Kapustka",
+      "club": "LEI",
+      "season": 2017,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m"
+    },
+    {
+      "playerId": "ahmed-musa-168337",
+      "name": "Ahmed Musa",
+      "club": "LEI",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€17.00m"
+    },
+    {
+      "playerId": "demarai-gray-292417",
+      "name": "Demarai Gray",
+      "club": "LEI",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 22,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m"
+    },
+    {
+      "playerId": "harvey-barnes-398065",
+      "name": "Harvey Barnes",
+      "club": "LEI",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 24,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k"
+    },
+    {
+      "playerId": "riyad-mahrez-171424",
+      "name": "Riyad Mahrez",
+      "club": "LEI",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 26,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m"
+    },
+    {
+      "playerId": "islam-slimani-174915",
+      "name": "Islam Slimani",
+      "club": "LEI",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m"
+    },
+    {
+      "playerId": "jamie-vardy-197838",
+      "name": "Jamie Vardy",
+      "club": "LEI",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m"
+    },
+    {
+      "playerId": "shinji-okazaki-79642",
+      "name": "Shinji Okazaki",
+      "club": "LEI",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m"
+    },
+    {
+      "playerId": "leonardo-ulloa-54890",
+      "name": "Leonardo Ulloa",
+      "club": "LEI",
+      "season": 2017,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m"
+    }
+  ]
+}

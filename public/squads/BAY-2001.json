@@ -1,0 +1,517 @@
+{
+  "club": "BAY",
+  "season": 2001,
+  "name": "Bayern Munich",
+  "squad": [
+    {
+      "playerId": "oliver-kahn-206",
+      "name": "Oliver Kahn",
+      "club": "BAY",
+      "season": 2001,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bernd-dreher-196",
+      "name": "Bernd Dreher",
+      "club": "BAY",
+      "season": 2001,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefan-wessels-223",
+      "name": "Stefan Wessels",
+      "club": "BAY",
+      "season": 2001,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrik-andersson-191",
+      "name": "Patrik Andersson",
+      "club": "BAY",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-kovac-75",
+      "name": "Robert Kovac",
+      "club": "BAY",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "samuel-kuffour-208",
+      "name": "Samuel Kuffour",
+      "club": "BAY",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-linke-209",
+      "name": "Thomas Linke",
+      "club": "BAY",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sebastian-backer-193",
+      "name": "Sebastian Backer",
+      "club": "BAY",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bixente-lizarazu-210",
+      "name": "Bixente Lizarazu",
+      "club": "BAY",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-tarnat-222",
+      "name": "Michael Tarnat",
+      "club": "BAY",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stephan-kling-207",
+      "name": "Stephan Kling",
+      "club": "BAY",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 31,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "willy-sagnol-213",
+      "name": "Willy Sagnol",
+      "club": "BAY",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "niko-kovac-315",
+      "name": "Niko Kovac",
+      "club": "BAY",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pablo-thiam-612",
+      "name": "Pablo Thiam",
+      "club": "BAY",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-strunz-221",
+      "name": "Thomas Strunz",
+      "club": "BAY",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jens-jeremies-204",
+      "name": "Jens Jeremies",
+      "club": "BAY",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thorsten-fink-199",
+      "name": "Thorsten Fink",
+      "club": "BAY",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "owen-hargreaves-201",
+      "name": "Owen Hargreaves",
+      "club": "BAY",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alou-diarra-1327",
+      "name": "Alou Diarra",
+      "club": "BAY",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ciriaco-sforza-219",
+      "name": "Ciriaco Sforza",
+      "club": "BAY",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-wiesinger-225",
+      "name": "Michael Wiesinger",
+      "club": "BAY",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hasan-salihamidzic-214",
+      "name": "Hasan Salihamidzic",
+      "club": "BAY",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "slawomir-wojciechowski-226",
+      "name": "Slawomir Wojciechowski",
+      "club": "BAY",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrick-molzl-211",
+      "name": "Patrick Mölzl",
+      "club": "BAY",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 28,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mehmet-scholl-217",
+      "name": "Mehmet Scholl",
+      "club": "BAY",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefan-effenberg-197",
+      "name": "Stefan Effenberg",
+      "club": "BAY",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulo-sergio-218",
+      "name": "Paulo Sérgio",
+      "club": "BAY",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 13,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claudio-pizarro-532",
+      "name": "Claudio Pizarro",
+      "club": "BAY",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giovane-elber-198",
+      "name": "Giovane Élber",
+      "club": "BAY",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carsten-jancker-202",
+      "name": "Carsten Jancker",
+      "club": "BAY",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexander-zickler-227",
+      "name": "Alexander Zickler",
+      "club": "BAY",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roque-santa-cruz-215",
+      "name": "Roque Santa Cruz",
+      "club": "BAY",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-di-salvo-195",
+      "name": "Antonio Di Salvo",
+      "club": "BAY",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "berkant-goktan-200",
+      "name": "Berkant Göktan",
+      "club": "BAY",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "club": "LEV",
+  "season": 2015,
+  "name": "Bayer Leverkusen",
+  "squad": [
+    {
+      "playerId": "bernd-leno-72476",
+      "name": "Bernd Leno",
+      "club": "LEV",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dario-kresic-14219",
+      "name": "Dario Kresic",
+      "club": "LEV",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-yelldell-4746",
+      "name": "David Yelldell",
+      "club": "LEV",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "omer-toprak-43512",
+      "name": "Ömer Toprak",
+      "club": "LEV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kyriakos-papadopoulos-58489",
+      "name": "Kyriakos Papadopoulos",
+      "club": "LEV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emir-spahic-25812",
+      "name": "Emir Spahic",
+      "club": "LEV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lukas-boeder-227078",
+      "name": "Lukas Boeder",
+      "club": "LEV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 62,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wendell-228433",
+      "name": "Wendell",
+      "club": "LEV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastian-boenisch-36914",
+      "name": "Sebastian Boenisch",
+      "club": "LEV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giulio-donati-88684",
+      "name": "Giulio Donati",
+      "club": "LEV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roberto-hilbert-3256",
+      "name": "Roberto Hilbert",
+      "club": "LEV",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lars-bender-30059",
+      "name": "Lars Bender",
+      "club": "LEV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hakan-calhanoglu-126414",
+      "name": "Hakan Çalhanoğlu",
+      "club": "LEV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefan-reinartz-43274",
+      "name": "Stefan Reinartz",
+      "club": "LEV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simon-rolfes-691",
+      "name": "Simon Rolfes",
+      "club": "LEV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marlon-frey-182752",
+      "name": "Marlon Frey",
+      "club": "LEV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gonzalo-castro-28947",
+      "name": "Gonzalo Castro",
+      "club": "LEV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-brandt-187492",
+      "name": "Julian Brandt",
+      "club": "LEV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vladlen-yurchenko-157373",
+      "name": "Vladlen Yurchenko",
+      "club": "LEV",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "heung-min-son-91845",
+      "name": "Heung-min Son",
+      "club": "LEV",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "levin-oztunali-168543",
+      "name": "Levin Öztunali",
+      "club": "LEV",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 21,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robbie-kruse-51972",
+      "name": "Robbie Kruse",
+      "club": "LEV",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "karim-bellarabi-61087",
+      "name": "Karim Bellarabi",
+      "club": "LEV",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 38,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefan-kie-ling-6237",
+      "name": "Stefan Kießling",
+      "club": "LEV",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "josip-drmic-140579",
+      "name": "Josip Drmic",
+      "club": "LEV",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    }
+  ]
+}

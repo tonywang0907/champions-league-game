@@ -1,0 +1,532 @@
+{
+  "club": "MAR2",
+  "season": 2011,
+  "name": "Maribor",
+  "squad": [
+    {
+      "playerId": "marko-pridigar-24263",
+      "name": "Marko Pridigar",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "matej-radan-100161",
+      "name": "Matej Radan",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "dragan-topic-159241",
+      "name": "Dragan Topic",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 34,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "sinisa-andjelkovic-84622",
+      "name": "Sinisa Andjelkovic",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 66,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksander-rajcevic-50337",
+      "name": "Aleksander Rajcevic",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "elvedin-dzinic-24260",
+      "name": "Elvedin Dzinic",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nejc-potokar-131489",
+      "name": "Nejc Potokar",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jovan-vidovic-77249",
+      "name": "Jovan Vidovic",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "matjaz-kek-127443",
+      "name": "Matjaz Kek",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "luka-krajnc-138584",
+      "name": "Luka Krajnc",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mitja-viler-50387",
+      "name": "Mitja Viler",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 28,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mitja-resek-94524",
+      "name": "Mitja Resek",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ales-mejac-50307",
+      "name": "Ales Mejac",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "martin-milec-94523",
+      "name": "Martin Milec",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ales-majer-69185",
+      "name": "Ales Majer",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 36,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "armin-bacinovic-60074",
+      "name": "Armin Bacinovic",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ales-mertelj-79977",
+      "name": "Ales Mertelj",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 70,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "zeljko-filipovic-96267",
+      "name": "Zeljko Filipovic",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "semir-spahic-127760",
+      "name": "Semir Spahic",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "goran-cvijanovic-50247",
+      "name": "Goran Cvijanovic",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "gabriel-44217",
+      "name": "Gabriel",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 90,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "timotej-dodlek-60083",
+      "name": "Timotej Dodlek",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 29,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "josip-ilicic-80351",
+      "name": "Josip Ilicic",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "rajko-rep-80525",
+      "name": "Rajko Rep",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 55,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dejan-mezga-44324",
+      "name": "Dejan Mezga",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "tomislav-pavlicic-36840",
+      "name": "Tomislav Pavlicic",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "matic-crnic-112455",
+      "name": "Matic Crnic",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 2,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marcos-tavares-69184",
+      "name": "Marcos Tavares",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "etien-velikonja-50384",
+      "name": "Etien Velikonja",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dalibor-volas-60273",
+      "name": "Dalibor Volas",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vito-plut-60258",
+      "name": "Vito Plut",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dragan-jelic-24268",
+      "name": "Dragan Jelic",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 51,
+      "force": 78,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "david-bunderla-50238",
+      "name": "David Bunderla",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "alen-ploj-110851",
+      "name": "Alen Ploj",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "liridon-osmanaj-100012",
+      "name": "Liridon Osmanaj",
+      "club": "MAR2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

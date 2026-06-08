@@ -1,0 +1,612 @@
+{
+  "club": "SCP",
+  "season": 2022,
+  "name": "Sporting CP",
+  "squad": [
+    {
+      "playerId": "luis-maximiano-367464",
+      "name": "Luís Maximiano",
+      "club": "SCP",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 81,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-adan-44062",
+      "name": "Antonio Adán",
+      "club": "SCP",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-virginia-329813",
+      "name": "João Virgínia",
+      "club": "SCP",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "renan-ribeiro-95142",
+      "name": "Renan Ribeiro",
+      "club": "SCP",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andre-paulo-647098",
+      "name": "André Paulo",
+      "club": "SCP",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-callai-848875",
+      "name": "Diego Callai",
+      "club": "SCP",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 41,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "goncalo-inacio-549006",
+      "name": "Gonçalo Inácio",
+      "club": "SCP",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€23.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sebastian-coates-102427",
+      "name": "Sebastián Coates",
+      "club": "SCP",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "zouhair-feddal-129386",
+      "name": "Zouhair Feddal",
+      "club": "SCP",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luis-neto-56036",
+      "name": "Luís Neto",
+      "club": "SCP",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jose-marsa-563139",
+      "name": "José Marsà",
+      "club": "SCP",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 63,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joao-goulart-537477",
+      "name": "João Goulart",
+      "club": "SCP",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€125k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "renato-veiga-805714",
+      "name": "Renato Veiga",
+      "club": "SCP",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 95,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nuno-mendes-616341",
+      "name": "Nuno Mendes",
+      "club": "SCP",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matheus-reis-379249",
+      "name": "Matheus Reis",
+      "club": "SCP",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nuno-santos-290391",
+      "name": "Nuno Santos",
+      "club": "SCP",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nazinho-668587",
+      "name": "Nazinho",
+      "club": "SCP",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 71,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matheus-nunes-601883",
+      "name": "Matheus Nunes",
+      "club": "SCP",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pedro-porro-553875",
+      "name": "Pedro Porro",
+      "club": "SCP",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ricardo-esgaio-139395",
+      "name": "Ricardo Esgaio",
+      "club": "SCP",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 47,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "goncalo-esteves-726721",
+      "name": "Gonçalo Esteves",
+      "club": "SCP",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 87,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-palhinha-257455",
+      "name": "João Palhinha",
+      "club": "SCP",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manuel-ugarte-476701",
+      "name": "Manuel Ugarte",
+      "club": "SCP",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dario-essugo-670717",
+      "name": "Dário Essugo",
+      "club": "SCP",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 84,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-braganca-461943",
+      "name": "Daniel Bragança",
+      "club": "SCP",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 68,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruben-vinagre-357158",
+      "name": "Rúben Vinagre",
+      "club": "SCP",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 16,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pablo-sarabia-74230",
+      "name": "Pablo Sarabia",
+      "club": "SCP",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pedro-goncalves-426620",
+      "name": "Pedro Gonçalves",
+      "club": "SCP",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 28,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jovane-cabral-448466",
+      "name": "Jovane Cabral",
+      "club": "SCP",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcus-edwards-314367",
+      "name": "Marcus Edwards",
+      "club": "SCP",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 23,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tiago-tomas-616344",
+      "name": "Tiago Tomás",
+      "club": "SCP",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 19,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gonzalo-plata-592735",
+      "name": "Gonzalo Plata",
+      "club": "SCP",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bruno-tabata-438202",
+      "name": "Bruno Tabata",
+      "club": "SCP",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "geny-catamo-701979",
+      "name": "Geny Catamo",
+      "club": "SCP",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 57,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mamede-506150",
+      "name": "Mamede",
+      "club": "SCP",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 59,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulinho-211072",
+      "name": "Paulinho",
+      "club": "SCP",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "islam-slimani-174915",
+      "name": "Islam Slimani",
+      "club": "SCP",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rodrigo-ribeiro-726701",
+      "name": "Rodrigo Ribeiro",
+      "club": "SCP",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 91,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    }
+  ]
+}

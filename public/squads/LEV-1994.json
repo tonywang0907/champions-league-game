@@ -1,0 +1,382 @@
+{
+  "club": "LEV",
+  "season": 1994,
+  "name": "Bayer Leverkusen",
+  "squad": [
+    {
+      "playerId": "dirk-heinen-440",
+      "name": "Dirk Heinen",
+      "club": "LEV",
+      "season": 1994,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "walter-junghans-25258",
+      "name": "Walter Junghans",
+      "club": "LEV",
+      "season": 1994,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rudiger-vollborn-81665",
+      "name": "Rüdiger Vollborn",
+      "club": "LEV",
+      "season": 1994,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "franco-foda-40461",
+      "name": "Franco Foda",
+      "club": "LEV",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-worns-137",
+      "name": "Christian Wörns",
+      "club": "LEV",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "markus-happe-265",
+      "name": "Markus Happe",
+      "club": "LEV",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bernard-schuiteman-1061",
+      "name": "Bernard Schuiteman",
+      "club": "LEV",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martin-kree-84184",
+      "name": "Martin Kree",
+      "club": "LEV",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jens-melzig-84683",
+      "name": "Jens Melzig",
+      "club": "LEV",
+      "season": 1994,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andreas-fischer-300",
+      "name": "Andreas Fischer",
+      "club": "LEV",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "markus-von-ahlen-934",
+      "name": "Markus von Ahlen",
+      "club": "LEV",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stephan-hanke-2059",
+      "name": "Stephan Hanke",
+      "club": "LEV",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ioan-lupescu-1537",
+      "name": "Ioan Lupescu",
+      "club": "LEV",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "heiko-scholz-38890",
+      "name": "Heiko Scholz",
+      "club": "LEV",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rene-rydlewicz-154",
+      "name": "René Rydlewicz",
+      "club": "LEV",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mathias-stammann-84568",
+      "name": "Mathias Stammann",
+      "club": "LEV",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mario-tolkmitt-96622",
+      "name": "Mario Tolkmitt",
+      "club": "LEV",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 17,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ralf-becker-1026",
+      "name": "Ralf Becker",
+      "club": "LEV",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bernd-schuster-8025",
+      "name": "Bernd Schuster",
+      "club": "LEV",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "josef-nehl-72106",
+      "name": "Josef Nehl",
+      "club": "LEV",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pavel-hapal-96639",
+      "name": "Pavel Hapal",
+      "club": "LEV",
+      "season": 1994,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulo-sergio-218",
+      "name": "Paulo Sérgio",
+      "club": "LEV",
+      "season": 1994,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ulf-kirsten-74",
+      "name": "Ulf Kirsten",
+      "club": "LEV",
+      "season": 1994,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andreas-thom-356",
+      "name": "Andreas Thom",
+      "club": "LEV",
+      "season": 1994,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jorg-nowotny-10080",
+      "name": "Jörg Nowotny",
+      "club": "LEV",
+      "season": 1994,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

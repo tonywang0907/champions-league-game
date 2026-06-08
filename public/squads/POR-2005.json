@@ -1,0 +1,566 @@
+{
+  "club": "POR",
+  "season": 2005,
+  "name": "Porto",
+  "squad": [
+    {
+      "playerId": "nuno-espirito-santo-9827",
+      "name": "Nuno Espírito Santo",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vitor-baia-8016",
+      "name": "Vítor Baía",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 99,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bruno-vale-9817",
+      "name": "Bruno Vale",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rui-sacramento-88717",
+      "name": "Rui Sacramento",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "GOL"
+      ],
+      "number": 37,
+      "force": 70,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pepe-14132",
+      "name": "Pepe",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ricardo-costa-9819",
+      "name": "Ricardo Costa",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pedro-emanuel-9812",
+      "name": "Pedro Emanuel",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jorge-costa-9810",
+      "name": "Jorge Costa",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€900k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nuno-valente-9831",
+      "name": "Nuno Valente",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "leandro-20401",
+      "name": "Leandro",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "areias-13395",
+      "name": "Areias",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "georgios-seitaridis-9841",
+      "name": "Georgios Seitaridis",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bosingwa-9813",
+      "name": "Bosingwa",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "costinha-9826",
+      "name": "Costinha",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "maniche-9822",
+      "name": "Maniche",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hugo-leal-5562",
+      "name": "Hugo Leal",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ibson-29377",
+      "name": "Ibson",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raul-meireles-13168",
+      "name": "Raúl Meireles",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulo-machado-29039",
+      "name": "Paulo Machado",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 55,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-4248",
+      "name": "Diego",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlos-alberto-15783",
+      "name": "Carlos Alberto",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "leandro-bonfim-4348",
+      "name": "Leandro Bonfim",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "leo-lima-15026",
+      "name": "Léo Lima",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€900k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "cesar-peixoto-9830",
+      "name": "César Peixoto",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "PE"
+      ],
+      "number": 12,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ricardo-quaresma-4188",
+      "name": "Ricardo Quaresma",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "maciel-14107",
+      "name": "Maciel",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bruno-gama-15568",
+      "name": "Bruno Gama",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "PD"
+      ],
+      "number": 38,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivanildo-30306",
+      "name": "Ivanildo",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "PD"
+      ],
+      "number": 61,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "benni-mccarthy-3091",
+      "name": "Benni McCarthy",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 77,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luis-fabiano-19082",
+      "name": "Luís Fabiano",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "derlei-9809",
+      "name": "Derlei",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "helder-postiga-5169",
+      "name": "Hélder Postiga",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 41,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hugo-almeida-9824",
+      "name": "Hugo Almeida",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "claudio-pitbull-14149",
+      "name": "Cláudio Pitbull",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edgaras-jankauskas-9816",
+      "name": "Edgaras Jankauskas",
+      "club": "POR",
+      "season": 2005,
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

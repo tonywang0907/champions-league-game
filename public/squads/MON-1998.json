@@ -1,0 +1,487 @@
+{
+  "club": "MON",
+  "season": 1998,
+  "name": "Monaco",
+  "squad": [
+    {
+      "playerId": "fabien-barthez-3289",
+      "name": "Fabien Barthez",
+      "club": "MON",
+      "season": 1998,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrice-luzi-3595",
+      "name": "Patrice Luzi",
+      "club": "MON",
+      "season": 1998,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stephane-porato-5280",
+      "name": "Stéphane Porato",
+      "club": "MON",
+      "season": 1998,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tony-sylva-5282",
+      "name": "Tony Sylva",
+      "club": "MON",
+      "season": 1998,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bruno-irles-5287",
+      "name": "Bruno Irles",
+      "club": "MON",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "muhamed-konjic-10022",
+      "name": "Muhamed Konjic",
+      "club": "MON",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "franck-dumas-149391",
+      "name": "Franck Dumas",
+      "club": "MON",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "djibril-diawara-171813",
+      "name": "Djibril Diawara",
+      "club": "MON",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "philippe-christanval-6741",
+      "name": "Philippe Christanval",
+      "club": "MON",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martin-djetou-3725",
+      "name": "Martin Djetou",
+      "club": "MON",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eric-di-meco-104060",
+      "name": "Éric Di Meco",
+      "club": "MON",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christophe-pignol-155749",
+      "name": "Christophe Pignol",
+      "club": "MON",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "philippe-leonard-5289",
+      "name": "Philippe Léonard",
+      "club": "MON",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lilian-martin-156976",
+      "name": "Lilian Martin",
+      "club": "MON",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "willy-sagnol-213",
+      "name": "Willy Sagnol",
+      "club": "MON",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "salif-diao-3600",
+      "name": "Salif Diao",
+      "club": "MON",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "uliano-courville-4387",
+      "name": "Uliano Courville",
+      "club": "MON",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "costinha-9826",
+      "name": "Costinha",
+      "club": "MON",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sylvain-legwinski-3815",
+      "name": "Sylvain Legwinski",
+      "club": "MON",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sabri-lamouchi-5872",
+      "name": "Sabri Lamouchi",
+      "club": "MON",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-collins-3663",
+      "name": "John Collins",
+      "club": "MON",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabien-lefevre-5701",
+      "name": "Fabien Lefèvre",
+      "club": "MON",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ali-benarbia-3300",
+      "name": "Ali Benarbia",
+      "club": "MON",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stephane-carnot-5455",
+      "name": "Stéphane Carnot",
+      "club": "MON",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "moussa-n-diaye-17690",
+      "name": "Moussa N'Diaye",
+      "club": "MON",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ludovic-giuly-5299",
+      "name": "Ludovic Giuly",
+      "club": "MON",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ali-lukunku-6881",
+      "name": "Ali Lukunku",
+      "club": "MON",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-spehar-15634",
+      "name": "Robert Spehar",
+      "club": "MON",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "japhet-n-doram-172539",
+      "name": "Japhet N'Doram",
+      "club": "MON",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-trezeguet-4146",
+      "name": "David Trezeguet",
+      "club": "MON",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thierry-henry-3207",
+      "name": "Thierry Henry",
+      "club": "MON",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "victor-ikpeba-115",
+      "name": "Victor Ikpeba",
+      "club": "MON",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

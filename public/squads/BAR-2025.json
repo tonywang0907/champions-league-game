@@ -1,0 +1,583 @@
+{
+  "club": "BAR",
+  "season": 2025,
+  "name": "Barcelona",
+  "squad": [
+    {
+      "playerId": "marc-andre-ter-stegen-74857",
+      "name": "Marc-André ter Stegen",
+      "club": "BAR",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "inaki-pena-283170",
+      "name": "Iñaki Peña",
+      "club": "BAR",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "wojciech-szczesny-44058",
+      "name": "Wojciech Szczesny",
+      "club": "BAR",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ander-astralaga-709955",
+      "name": "Ander Astralaga",
+      "club": "BAR",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-kochen-938144",
+      "name": "Diego Kochen",
+      "club": "BAR",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aron-yaakobishvili-938145",
+      "name": "Áron Yaakobishvili",
+      "club": "BAR",
+      "season": 2025,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pau-cubarsi-962110",
+      "name": "Pau Cubarsí",
+      "club": "BAR",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 7.04,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "eric-garcia-466794",
+      "name": "Eric García",
+      "club": "BAR",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 7.08,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "andreas-christensen-196948",
+      "name": "Andreas Christensen",
+      "club": "BAR",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gerard-martin-705395",
+      "name": "Gerard Martín",
+      "club": "BAR",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 35,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "inigo-martinez-158863",
+      "name": "Iñigo Martínez",
+      "club": "BAR",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 7.37,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "sergi-dominguez-741258",
+      "name": "Sergi Domínguez",
+      "club": "BAR",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexis-olmedo-938150",
+      "name": "Alexis Olmedo",
+      "club": "BAR",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andres-cuenca-962111",
+      "name": "Andrés Cuenca",
+      "club": "BAR",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alvaro-cortes-924610",
+      "name": "Álvaro Cortés",
+      "club": "BAR",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alejandro-balde-636688",
+      "name": "Alejandro Balde",
+      "club": "BAR",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 7.11,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "alex-valle-709957",
+      "name": "Álex Valle",
+      "club": "BAR",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jules-kounde-411975",
+      "name": "Jules Koundé",
+      "club": "BAR",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€65.00m",
+      "rawRating": 7.28,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "hector-fort-937955",
+      "name": "Héctor Fort",
+      "club": "BAR",
+      "season": 2025,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 32,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marc-casado-636695",
+      "name": "Marc Casadó",
+      "club": "BAR",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 7.15,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "marc-bernal-1018920",
+      "name": "Marc Bernal",
+      "club": "BAR",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pedri-683840",
+      "name": "Pedri",
+      "club": "BAR",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€140.00m",
+      "rawRating": 7.78,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "gavi-646740",
+      "name": "Gavi",
+      "club": "BAR",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 6.85,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "frenkie-de-jong-326330",
+      "name": "Frenkie de Jong",
+      "club": "BAR",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 7.01,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "guille-fernandez-1050120",
+      "name": "Guille Fernández",
+      "club": "BAR",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dani-olmo-293385",
+      "name": "Dani Olmo",
+      "club": "BAR",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 7.3,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "pablo-torre-720038",
+      "name": "Pablo Torre",
+      "club": "BAR",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "toni-fernandez-1066206",
+      "name": "Toni Fernández",
+      "club": "BAR",
+      "season": 2025,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raphinha-411295",
+      "name": "Raphinha",
+      "club": "BAR",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€90.00m",
+      "rawRating": 7.9,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "ansu-fati-466810",
+      "name": "Ansu Fati",
+      "club": "BAR",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lamine-yamal-937958",
+      "name": "Lamine Yamal",
+      "club": "BAR",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 19,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€200.00m",
+      "rawRating": 8.04,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "noah-darvich-897480",
+      "name": "Noah Darvich",
+      "club": "BAR",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 32,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dani-rodriguez-834470",
+      "name": "Dani Rodríguez",
+      "club": "BAR",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ferran-torres-398184",
+      "name": "Ferran Torres",
+      "club": "BAR",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 7.19,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "robert-lewandowski-38253",
+      "name": "Robert Lewandowski",
+      "club": "BAR",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 7.49,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "pau-victor-707572",
+      "name": "Pau Víctor",
+      "club": "BAR",
+      "season": 2025,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

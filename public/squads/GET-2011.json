@@ -1,0 +1,427 @@
+{
+  "club": "GET",
+  "season": 2011,
+  "name": "Getafe CF",
+  "squad": [
+    {
+      "playerId": "oscar-ustari-3755",
+      "name": "Óscar Ustari",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 78,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "jordi-codina-35462",
+      "name": "Jordi Codina",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "gonzalo-62944",
+      "name": "Gonzalo",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "cata-diaz-39087",
+      "name": "Cata Díaz",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ivan-marcano-57723",
+      "name": "Iván Marcano",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "rafa-lopez-16315",
+      "name": "Rafa López",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mario-abrante-7803",
+      "name": "Mario Abrante",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 74,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ibrahim-kas-35029",
+      "name": "İbrahim Kaş",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "pedro-alcala-51663",
+      "name": "Pedro Alcalá",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 35,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alberto-escassi-147232",
+      "name": "Alberto Escassi",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alex-perez-167830",
+      "name": "Álex Pérez",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mane-51547",
+      "name": "Mané",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 67,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "adrian-canas-169458",
+      "name": "Adrián Cañas",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 37,
+      "force": 66,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "miguel-torres-45305",
+      "name": "Miguel Torres",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "pablo-pintos-76728",
+      "name": "Pablo Pintos",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "derek-boateng-18091",
+      "name": "Derek Boateng",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 83,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "borja-fernandez-7512",
+      "name": "Borja Fernández",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "javi-casquero-7705",
+      "name": "Javi Casquero",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dani-parejo-59561",
+      "name": "Dani Parejo",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "victor-sanchez-63290",
+      "name": "Víctor Sánchez",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "juan-albin-44139",
+      "name": "Juan Albín",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 81,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jaime-gavilan-15461",
+      "name": "Jaime Gavilán",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "adrian-sardinero-125870",
+      "name": "Adrián Sardinero",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 27,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "pedro-rios-29187",
+      "name": "Pedro Ríos",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 16,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "manu-del-moral-37399",
+      "name": "Manu del Moral",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "adrian-colunga-57866",
+      "name": "Adrián Colunga",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "miku-58001",
+      "name": "Miku",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "javier-arizmendi-25411",
+      "name": "Javier Arizmendi",
+      "club": "GET",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

@@ -1,0 +1,727 @@
+{
+  "club": "GAL",
+  "season": 2014,
+  "name": "Galatasaray",
+  "squad": [
+    {
+      "playerId": "fernando-muslera-58088",
+      "name": "Fernando Muslera",
+      "club": "GAL",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eray-iscan-88371",
+      "name": "Eray İşcan",
+      "club": "GAL",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 67,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ufuk-ceylan-29631",
+      "name": "Ufuk Ceylan",
+      "club": "GAL",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 86,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aykut-ercetin-10118",
+      "name": "Aykut Erçetin",
+      "club": "GAL",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 82,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aurelien-chedjou-45624",
+      "name": "Aurélien Chedjou",
+      "club": "GAL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€9.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "semih-kaya-60709",
+      "name": "Semih Kaya",
+      "club": "GAL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "veysel-sar-88374",
+      "name": "Veysel Sarı",
+      "club": "GAL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 88,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€5.75m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dany-nounkeu-113938",
+      "name": "Dany Nounkeu",
+      "club": "GAL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "salih-dursun-176961",
+      "name": "Salih Dursun",
+      "club": "GAL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 66,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€3.20m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "guillermo-burdisso-104233",
+      "name": "Guillermo Burdisso",
+      "club": "GAL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "koray-gunter-115763",
+      "name": "Koray Günter",
+      "club": "GAL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gokhan-zan-6911",
+      "name": "Gökhan Zan",
+      "club": "GAL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emre-can-coskun-207842",
+      "name": "Emre Can Coşkun",
+      "club": "GAL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 40,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alex-telles-255755",
+      "name": "Alex Telles",
+      "club": "GAL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hakan-balta-29494",
+      "name": "Hakan Balta",
+      "club": "GAL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emmanuel-eboue-13058",
+      "name": "Emmanuel Eboué",
+      "club": "GAL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€4.75m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sabri-sar-oglu-7237",
+      "name": "Sabri Sarıoğlu",
+      "club": "GAL",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 55,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.20m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "felipe-melo-35537",
+      "name": "Felipe Melo",
+      "club": "GAL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 53,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ceyhun-gulselam-37216",
+      "name": "Ceyhun Gülselam",
+      "club": "GAL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.30m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "selcuk-inan-35026",
+      "name": "Selçuk İnan",
+      "club": "GAL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yekta-kurtulus-63204",
+      "name": "Yekta Kurtuluş",
+      "club": "GAL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.60m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "furkan-ozcal-57854",
+      "name": "Furkan Özçal",
+      "club": "GAL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "umut-gundogan-45427",
+      "name": "Umut Gündoğan",
+      "club": "GAL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 90,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.30m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ibrahim-coskun-273949",
+      "name": "İbrahim Coşkun",
+      "club": "GAL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hamit-alt-ntop-1792",
+      "name": "Hamit Altıntop",
+      "club": "GAL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "albert-riera-7373",
+      "name": "Albert Riera",
+      "club": "GAL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 77,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.75m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wesley-sneijder-4673",
+      "name": "Wesley Sneijder",
+      "club": "GAL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emre-colak-77707",
+      "name": "Emre Çolak",
+      "club": "GAL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 52,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.25m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "erman-k-l-c-53556",
+      "name": "Erman Kılıç",
+      "club": "GAL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.70m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "engin-baytar-8399",
+      "name": "Engin Baytar",
+      "club": "GAL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 50,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oguzhan-kayar-286406",
+      "name": "Oğuzhan Kayar",
+      "club": "GAL",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 45,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€550k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bruma-139396",
+      "name": "Bruma",
+      "club": "GAL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "serdar-eylik-85667",
+      "name": "Serdar Eylik",
+      "club": "GAL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "izet-hajrovic-74996",
+      "name": "Izet Hajrovic",
+      "club": "GAL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nordin-amrabat-55619",
+      "name": "Nordin Amrabat",
+      "club": "GAL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 53,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ayd-n-y-lmaz-37736",
+      "name": "Aydın Yılmaz",
+      "club": "GAL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-ontivero-265916",
+      "name": "Lucas Ontivero",
+      "club": "GAL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 94,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sercan-y-ld-r-m-47604",
+      "name": "Sercan Yıldırım",
+      "club": "GAL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 38,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.40m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yigit-gokoglan-56587",
+      "name": "Yiğit Gökoğlan",
+      "club": "GAL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 39,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "burak-y-lmaz-34987",
+      "name": "Burak Yılmaz",
+      "club": "GAL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "umut-bulut-10143",
+      "name": "Umut Bulut",
+      "club": "GAL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "didier-drogba-3924",
+      "name": "Didier Drogba",
+      "club": "GAL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "johan-elmander-4383",
+      "name": "Johan Elmander",
+      "club": "GAL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 43,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "colin-kaz-m-richards-36802",
+      "name": "Colin Kazım-Richards",
+      "club": "GAL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 44,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "berk-unsal-176265",
+      "name": "Berk Ünsal",
+      "club": "GAL",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 41,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

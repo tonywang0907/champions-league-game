@@ -1,0 +1,407 @@
+{
+  "club": "PSV",
+  "season": 2016,
+  "name": "PSV",
+  "squad": [
+    {
+      "playerId": "jeroen-zoet-79045",
+      "name": "Jeroen Zoet",
+      "club": "PSV",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "remko-pasveer-25520",
+      "name": "Remko Pasveer",
+      "club": "PSV",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luuk-koopmans-235108",
+      "name": "Luuk Koopmans",
+      "club": "PSV",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 21,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jetro-willems-146258",
+      "name": "Jetro Willems",
+      "club": "PSV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jeffrey-bruma-88721",
+      "name": "Jeffrey Bruma",
+      "club": "PSV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€7.75m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hector-moreno-51046",
+      "name": "Héctor Moreno",
+      "club": "PSV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolas-isimat-mirin-147846",
+      "name": "Nicolas Isimat-Mirin",
+      "club": "PSV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "menno-koch-182578",
+      "name": "Menno Koch",
+      "club": "PSV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jordy-de-wijs-215096",
+      "name": "Jordy de Wijs",
+      "club": "PSV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 30,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "suently-alberto-229219",
+      "name": "Suently Alberto",
+      "club": "PSV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 48,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "simon-poulsen-23097",
+      "name": "Simon Poulsen",
+      "club": "PSV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kenneth-paal-247596",
+      "name": "Kenneth Paal",
+      "club": "PSV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 32,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "santiago-arias-120443",
+      "name": "Santiago Arias",
+      "club": "PSV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joshua-brenet-207006",
+      "name": "Joshua Brenet",
+      "club": "PSV",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stijn-schaars-4698",
+      "name": "Stijn Schaars",
+      "club": "PSV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "davy-propper-79027",
+      "name": "Davy Pröpper",
+      "club": "PSV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andres-guardado-20506",
+      "name": "Andrés Guardado",
+      "club": "PSV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-van-ginkel-147034",
+      "name": "Marco van Ginkel",
+      "club": "PSV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adam-maher-122421",
+      "name": "Adam Maher",
+      "club": "PSV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gaston-pereiro-264116",
+      "name": "Gastón Pereiro",
+      "club": "PSV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rai-vloet-205023",
+      "name": "Rai Vloet",
+      "club": "PSV",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maxime-lestienne-96454",
+      "name": "Maxime Lestienne",
+      "club": "PSV",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 16,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luciano-narsingh-72462",
+      "name": "Luciano Narsingh",
+      "club": "PSV",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "florian-jozefzoon-124873",
+      "name": "Florian Jozefzoon",
+      "club": "PSV",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jurgen-locadia-166240",
+      "name": "Jürgen Locadia",
+      "club": "PSV",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    }
+  ]
+}

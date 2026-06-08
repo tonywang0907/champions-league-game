@@ -1,0 +1,611 @@
+{
+  "club": "CHE",
+  "season": 2022,
+  "name": "Chelsea",
+  "squad": [
+    {
+      "playerId": "edouard-mendy-442531",
+      "name": "Edouard Mendy",
+      "club": "CHE",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kepa-arrizabalaga-192279",
+      "name": "Kepa Arrizabalaga",
+      "club": "CHE",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcus-bettinelli-116648",
+      "name": "Marcus Bettinelli",
+      "club": "CHE",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-bergstrom-490606",
+      "name": "Lucas Bergström",
+      "club": "CHE",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 64,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "teddy-sharman-lowe-731466",
+      "name": "Teddy Sharman-Lowe",
+      "club": "CHE",
+      "season": 2022,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-rudiger-86202",
+      "name": "Antonio Rüdiger",
+      "club": "CHE",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andreas-christensen-196948",
+      "name": "Andreas Christensen",
+      "club": "CHE",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kurt-zouma-157509",
+      "name": "Kurt Zouma",
+      "club": "CHE",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "trevoh-chalobah-346314",
+      "name": "Trevoh Chalobah",
+      "club": "CHE",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcos-alonso-112515",
+      "name": "Marcos Alonso",
+      "club": "CHE",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cesar-azpilicueta-57500",
+      "name": "César Azpilicueta",
+      "club": "CHE",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "malang-sarr-344596",
+      "name": "Malang Sarr",
+      "club": "CHE",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 31,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thiago-silva-29241",
+      "name": "Thiago Silva",
+      "club": "CHE",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "xavier-mbuyamba-640432",
+      "name": "Xavier Mbuyamba",
+      "club": "CHE",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ben-chilwell-316125",
+      "name": "Ben Chilwell",
+      "club": "CHE",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€38.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emerson-181778",
+      "name": "Emerson",
+      "club": "CHE",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "abdul-rahman-baba-224884",
+      "name": "Abdul Rahman Baba",
+      "club": "CHE",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.20m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dylan-williams-732117",
+      "name": "Dylan Williams",
+      "club": "CHE",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lewis-hall-670858",
+      "name": "Lewis Hall",
+      "club": "CHE",
+      "season": 2022,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "n-golo-kante-225083",
+      "name": "N'Golo Kanté",
+      "club": "CHE",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€40.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "xavier-simons-599739",
+      "name": "Xavier Simons",
+      "club": "CHE",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mateo-kovacic-51471",
+      "name": "Mateo Kovacic",
+      "club": "CHE",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€42.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "saul-niguez-148928",
+      "name": "Saúl Ñíguez",
+      "club": "CHE",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruben-loftus-cheek-202886",
+      "name": "Ruben Loftus-Cheek",
+      "club": "CHE",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ross-barkley-131978",
+      "name": "Ross Barkley",
+      "club": "CHE",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lewis-baker-198589",
+      "name": "Lewis Baker",
+      "club": "CHE",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "danny-drinkwater-73491",
+      "name": "Danny Drinkwater",
+      "club": "CHE",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "charlie-webster-697278",
+      "name": "Charlie Webster",
+      "club": "CHE",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "harvey-vale-581675",
+      "name": "Harvey Vale",
+      "club": "CHE",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 29,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mason-mount-346483",
+      "name": "Mason Mount",
+      "club": "CHE",
+      "season": 2022,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€75.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kenedy-281404",
+      "name": "Kenedy",
+      "club": "CHE",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "charly-musonda-jr-177862",
+      "name": "Charly Musonda Jr.",
+      "club": "CHE",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 32,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-pulisic-315779",
+      "name": "Christian Pulisic",
+      "club": "CHE",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€42.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hakim-ziyech-217111",
+      "name": "Hakim Ziyech",
+      "club": "CHE",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "romelu-lukaku-96341",
+      "name": "Romelu Lukaku",
+      "club": "CHE",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€70.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kai-havertz-309400",
+      "name": "Kai Havertz",
+      "club": "CHE",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€70.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tammy-abraham-331726",
+      "name": "Tammy Abraham",
+      "club": "CHE",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jude-soonsup-bell-670857",
+      "name": "Jude Soonsup-Bell",
+      "club": "CHE",
+      "season": 2022,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "club": "MCI",
+  "season": 2023,
+  "name": "Man City",
+  "squad": [
+    {
+      "playerId": "ederson-238223",
+      "name": "Ederson",
+      "club": "MCI",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€40.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefan-ortega-85941",
+      "name": "Stefan Ortega",
+      "club": "MCI",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 18,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "scott-carson-14555",
+      "name": "Scott Carson",
+      "club": "MCI",
+      "season": 2023,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruben-dias-258004",
+      "name": "Rúben Dias",
+      "club": "MCI",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€80.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nathan-ake-177476",
+      "name": "Nathan Aké",
+      "club": "MCI",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€42.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "john-stones-186590",
+      "name": "John Stones",
+      "club": "MCI",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "manuel-akanji-284730",
+      "name": "Manuel Akanji",
+      "club": "MCI",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€38.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aymeric-laporte-176553",
+      "name": "Aymeric Laporte",
+      "club": "MCI",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luke-mbete-609883",
+      "name": "Luke Mbete",
+      "club": "MCI",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergio-gomez-366930",
+      "name": "Sergio Gómez",
+      "club": "MCI",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "josh-wilson-esbrand-576121",
+      "name": "Josh Wilson-Esbrand",
+      "club": "MCI",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "benjamin-mendy-157495",
+      "name": "Benjamin Mendy",
+      "club": "MCI",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nico-o-reilly-743413",
+      "name": "Nico O'Reilly",
+      "club": "MCI",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 64,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-cancelo-182712",
+      "name": "João Cancelo",
+      "club": "MCI",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rico-lewis-701057",
+      "name": "Rico Lewis",
+      "club": "MCI",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 82,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kyle-walker-95424",
+      "name": "Kyle Walker",
+      "club": "MCI",
+      "season": 2023,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rodri-357565",
+      "name": "Rodri",
+      "club": "MCI",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€90.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kalvin-phillips-351749",
+      "name": "Kalvin Phillips",
+      "club": "MCI",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maximo-perrone-668547",
+      "name": "Máximo Perrone",
+      "club": "MCI",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "claudio-gomes-395239",
+      "name": "Claudio Gomes",
+      "club": "MCI",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.40m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "shea-charles-747951",
+      "name": "Shea Charles",
+      "club": "MCI",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ilkay-gundogan-53622",
+      "name": "İlkay Gündoğan",
+      "club": "MCI",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alex-robertson-609887",
+      "name": "Alex Robertson",
+      "club": "MCI",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "phil-foden-406635",
+      "name": "Phil Foden",
+      "club": "MCI",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 47,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€110.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kevin-de-bruyne-88755",
+      "name": "Kevin De Bruyne",
+      "club": "MCI",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€70.00m",
+      "rawRating": 91,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cole-palmer-568177",
+      "name": "Cole Palmer",
+      "club": "MCI",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 80,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ben-knight-568007",
+      "name": "Ben Knight",
+      "club": "MCI",
+      "season": 2023,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jack-grealish-203460",
+      "name": "Jack Grealish",
+      "club": "MCI",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€75.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "riyad-mahrez-171424",
+      "name": "Riyad Mahrez",
+      "club": "MCI",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 26,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "erling-haaland-418560",
+      "name": "Erling Haaland",
+      "club": "MCI",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€180.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julian-alvarez-576024",
+      "name": "Julián Álvarez",
+      "club": "MCI",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "liam-delap-610849",
+      "name": "Liam Delap",
+      "club": "MCI",
+      "season": 2023,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    }
+  ]
+}

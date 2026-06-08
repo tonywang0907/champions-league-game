@@ -1,0 +1,382 @@
+{
+  "club": "FCK",
+  "season": 1999,
+  "name": "Kaiserslautern",
+  "squad": [
+    {
+      "playerId": "andreas-reinke-361",
+      "name": "Andreas Reinke",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 68,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "uwe-gospodarek-6",
+      "name": "Uwe Gospodarek",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lajos-szucs-25",
+      "name": "Lajos Szűcs",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 68,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "samir-kamouna-21",
+      "name": "Samir Kamouna",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 71,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hany-ramzy-17",
+      "name": "Hany Ramzy",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 70,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "janos-hrutka-8201",
+      "name": "János Hrutka",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-schj-nberg-22",
+      "name": "Michael Schjønberg",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oliver-schafer-901",
+      "name": "Oliver Schäfer",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "harry-koch-12",
+      "name": "Harry Koch",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roger-lutz-8209",
+      "name": "Roger Lutz",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 70,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "axel-roos-20",
+      "name": "Axel Roos",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 71,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pascal-ojigwe-83",
+      "name": "Pascal Ojigwe",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 71,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-riedl-565",
+      "name": "Thomas Riedl",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 71,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-ballack-63",
+      "name": "Michael Ballack",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ciriaco-sforza-219",
+      "name": "Ciriaco Sforza",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 71,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ratinho-18",
+      "name": "Ratinho",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 71,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andreas-buck-3",
+      "name": "Andreas Buck",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "MD"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "junior-770",
+      "name": "Júnior",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "MD"
+      ],
+      "number": 28,
+      "force": 71,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martin-wagner-678",
+      "name": "Martin Wagner",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "ME"
+      ],
+      "number": 8,
+      "force": 71,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-reich-19",
+      "name": "Marco Reich",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "ME"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marian-hristov-8",
+      "name": "Marian Hristov",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-graf-1314",
+      "name": "Daniel Graf",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "olaf-marschall-15",
+      "name": "Olaf Marschall",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jurgen-rische-672",
+      "name": "Jürgen Rische",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 72,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "uwe-rosler-1440",
+      "name": "Uwe Rösler",
+      "club": "FCK",
+      "season": 1999,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

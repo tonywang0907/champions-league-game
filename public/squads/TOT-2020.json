@@ -1,0 +1,483 @@
+{
+  "club": "TOT",
+  "season": 2020,
+  "name": "Tottenham",
+  "squad": [
+    {
+      "playerId": "hugo-lloris-17965",
+      "name": "Hugo Lloris",
+      "club": "TOT",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€14.50m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paulo-gazzaniga-195488",
+      "name": "Paulo Gazzaniga",
+      "club": "TOT",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.80m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michel-vorm-26276",
+      "name": "Michel Vorm",
+      "club": "TOT",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "brandon-austin-428016",
+      "name": "Brandon Austin",
+      "club": "TOT",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alfie-whiteman-282823",
+      "name": "Alfie Whiteman",
+      "club": "TOT",
+      "season": 2020,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 41,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "davinson-sanchez-341429",
+      "name": "Davinson Sánchez",
+      "club": "TOT",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€48.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "toby-alderweireld-42710",
+      "name": "Toby Alderweireld",
+      "club": "TOT",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€24.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eric-dier-175722",
+      "name": "Eric Dier",
+      "club": "TOT",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ben-davies-192765",
+      "name": "Ben Davies",
+      "club": "TOT",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€17.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jan-vertonghen-43250",
+      "name": "Jan Vertonghen",
+      "club": "TOT",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€14.50m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "japhet-tanganga-346478",
+      "name": "Japhet Tanganga",
+      "club": "TOT",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 39,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€7.20m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "malachi-fagan-walcott-554173",
+      "name": "Malachi Fagan-Walcott",
+      "club": "TOT",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ryan-sessegnon-392775",
+      "name": "Ryan Sessegnon",
+      "club": "TOT",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€31.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "danny-rose-50174",
+      "name": "Danny Rose",
+      "club": "TOT",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dennis-cirkin-568006",
+      "name": "Dennis Cirkin",
+      "club": "TOT",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kyle-walker-peters-341051",
+      "name": "Kyle Walker-Peters",
+      "club": "TOT",
+      "season": 2020,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "harry-winks-249126",
+      "name": "Harry Winks",
+      "club": "TOT",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oliver-skipp-406638",
+      "name": "Oliver Skipp",
+      "club": "TOT",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€7.20m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "victor-wanyama-77760",
+      "name": "Victor Wanyama",
+      "club": "TOT",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "harvey-white-581598",
+      "name": "Harvey White",
+      "club": "TOT",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tanguy-ndombele-450936",
+      "name": "Tanguy Ndombélé",
+      "club": "TOT",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€52.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gedson-fernandes-337800",
+      "name": "Gedson Fernandes",
+      "club": "TOT",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€13.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-eriksen-69633",
+      "name": "Christian Eriksen",
+      "club": "TOT",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€68.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dele-alli-207929",
+      "name": "Dele Alli",
+      "club": "TOT",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€64.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giovani-lo-celso-348795",
+      "name": "Giovani Lo Celso",
+      "club": "TOT",
+      "season": 2020,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "heung-min-son-91845",
+      "name": "Heung-min Son",
+      "club": "TOT",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€64.00m",
+      "rawRating": 7.1,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "georges-kevin-n-koudou-215679",
+      "name": "Georges-Kevin N'Koudou",
+      "club": "TOT",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 27,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "erik-lamela-111630",
+      "name": "Erik Lamela",
+      "club": "TOT",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "harry-kane-132098",
+      "name": "Harry Kane",
+      "club": "TOT",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€120.00m",
+      "rawRating": 89,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "troy-parrott-552655",
+      "name": "Troy Parrott",
+      "club": "TOT",
+      "season": 2020,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€3.60m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    }
+  ]
+}

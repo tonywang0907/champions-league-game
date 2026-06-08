@@ -1,0 +1,502 @@
+{
+  "club": "FCV1",
+  "season": 2011,
+  "name": "FC Vaslui",
+  "squad": [
+    {
+      "playerId": "dusan-kuciak-31886",
+      "name": "Dusan Kuciak",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "vytautas-cerniauskas-97830",
+      "name": "Vytautas Černiauskas",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "claudiu-puia-46632",
+      "name": "Claudiu Puia",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "paul-papp-112552",
+      "name": "Paul Papp",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gladstone-20386",
+      "name": "Gladstone",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 85,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "pavol-farkas-59529",
+      "name": "Pavol Farkas",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 72,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gabriel-canu-25927",
+      "name": "Gabriel Cânu",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "david-rivas-7650",
+      "name": "David Rivas",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ionut-balaur-64103",
+      "name": "Ionuț Balaur",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "hugo-luz-14301",
+      "name": "Hugo Luz",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "silviu-balace-47867",
+      "name": "Silviu Bălace",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "richard-annang-112605",
+      "name": "Richard Annang",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "zhivko-milanov-15260",
+      "name": "Zhivko Milanov",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "petar-jovanovic-46576",
+      "name": "Petar Jovanovic",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stanislav-genchev-24470",
+      "name": "Stanislav Genchev",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "milos-pavlovic-36044",
+      "name": "Milos Pavlovic",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "lucian-sanmartean-9733",
+      "name": "Lucian Sânmărtean",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "raul-costin-46523",
+      "name": "Raul Costin",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "denis-zmeu-48799",
+      "name": "Denis Zmeu",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "alejandro-campano-7680",
+      "name": "Alejandro Campano",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 2,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "adrian-gheorghiu-46551",
+      "name": "Adrian Gheorghiu",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 31,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "marius-stefoi-64242",
+      "name": "Marius Stefoi",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "willian-48772",
+      "name": "Willian",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nemanja-milisavljevic-36839",
+      "name": "Nemanja Milisavljevic",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "wesley-22560",
+      "name": "Wesley",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 80,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "adailton-21853",
+      "name": "Adaílton",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "christian-pouga-41208",
+      "name": "Christian Pouga",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "lucian-burdujan-35435",
+      "name": "Lucian Burdujan",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mike-temwanjera-36176",
+      "name": "Mike Temwanjera",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "rodolfo-bodipo-7867",
+      "name": "Rodolfo Bodipo",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "yero-bello-121417",
+      "name": "Yero Bello",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 75,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "daniel-pancu-6888",
+      "name": "Daniel Pancu",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "razvan-neagu-46607",
+      "name": "Răzvan Neagu",
+      "club": "FCV1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

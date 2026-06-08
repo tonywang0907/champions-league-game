@@ -1,0 +1,637 @@
+{
+  "club": "FR1",
+  "season": 2021,
+  "name": "Ferencvárosi TC",
+  "squad": [
+    {
+      "playerId": "adam-bogdan-55247",
+      "name": "Ádám Bogdán",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "gergo-szecsi-162875",
+      "name": "Gergő Szécsi",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "marton-banki-710863",
+      "name": "Márton Bánki",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "marcell-kovacs-720938",
+      "name": "Marcell Kovács",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 65,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "levente-ori-831781",
+      "name": "Levente Őri",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "miha-blazic-179806",
+      "name": "Miha Blazic",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "samy-mmaee-331840",
+      "name": "Samy Mmaee",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 68,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "lasha-dvali-222332",
+      "name": "Lasha Dvali",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "adnan-kovacevic-187669",
+      "name": "Adnan Kovacevic",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "abraham-frimpong-189402",
+      "name": "Abraham Frimpong",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 78,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "leandro-18322",
+      "name": "Leandro",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tamas-molnar-717789",
+      "name": "Tamás Molnár",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "eldar-civic-317764",
+      "name": "Eldar Civic",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marcel-heister-109830",
+      "name": "Marcel Heister",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 26,
+      "force": 64,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dominik-csontos-710865",
+      "name": "Dominik Csontos",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "endre-botka-148810",
+      "name": "Endre Botka",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gergo-lovrencsics-110746",
+      "name": "Gergő Lovrencsics",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 8,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "daniel-gera-229766",
+      "name": "Dániel Gera",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "oliver-nagy-854030",
+      "name": "Olivér Nagy",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 81,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "igor-kharatin-213976",
+      "name": "Igor Kharatin",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 67,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "andras-csonka-451279",
+      "name": "András Csonka",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aissa-laidouni-233782",
+      "name": "Aïssa Laïdouni",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 93,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "somalia-148754",
+      "name": "Somália",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "david-siger-75164",
+      "name": "Dávid Sigér",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "giorgi-kharaishvili-250897",
+      "name": "Giorgi Kharaishvili",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 74,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "balint-vecsei-151658",
+      "name": "Bálint Vécsei",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mate-katona-225930",
+      "name": "Máté Katona",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "richard-szabo-726633",
+      "name": "Richárd Szabó",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "alessio-mazzonetto-517963",
+      "name": "Alessio Mazzonetto",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "isael-99510",
+      "name": "Isael",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 88,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "michal-skvarka-104977",
+      "name": "Michal Skvarka",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 92,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "balint-katona-796518",
+      "name": "Bálint Katona",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "myrto-uzuni-315289",
+      "name": "Myrto Uzuni",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 77,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "robert-mak-92180",
+      "name": "Robert Mak",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ammar-ramadan-490811",
+      "name": "Ammar Ramadan",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 35,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "oleksandr-zubkov-289075",
+      "name": "Oleksandr Zubkov",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "roland-varga-113018",
+      "name": "Roland Varga",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "PD"
+      ],
+      "number": 37,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "damir-redzic-715956",
+      "name": "Damir Redzic",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "PD"
+      ],
+      "number": 38,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "tokmac-chol-nguen-205586",
+      "name": "Tokmac Chol Nguen",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "franck-boli-212630",
+      "name": "Franck Boli",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 70,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "roko-baturina-371008",
+      "name": "Roko Baturina",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "levente-szabo-690680",
+      "name": "Levente Szabó",
+      "club": "FR1",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 42,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "club": "CSK",
+  "season": 2012,
+  "name": "CSKA Moscow",
+  "squad": [
+    {
+      "playerId": "vladimir-gabulov-24131",
+      "name": "Vladimir Gabulov",
+      "club": "CSK",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergey-chepchugov-79209",
+      "name": "Sergey Chepchugov",
+      "club": "CSK",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergey-revyakin-170607",
+      "name": "Sergey Revyakin",
+      "club": "CSK",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 95,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vyacheslav-isupov-126340",
+      "name": "Vyacheslav Isupov",
+      "club": "CSK",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 38,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergey-ignashevich-9644",
+      "name": "Sergey Ignashevich",
+      "club": "CSK",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vasiliy-berezutskiy-15362",
+      "name": "Vasiliy Berezutskiy",
+      "club": "CSK",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€5.20m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksey-berezutskiy-15363",
+      "name": "Aleksey Berezutskiy",
+      "club": "CSK",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kirill-nababkin-38805",
+      "name": "Kirill Nababkin",
+      "club": "CSK",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "viktor-vasin-60134",
+      "name": "Viktor Vasin",
+      "club": "CSK",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "georgiy-shchennikov-70097",
+      "name": "Georgiy Shchennikov",
+      "club": "CSK",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 42,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "artem-popov-144542",
+      "name": "Artem Popov",
+      "club": "CSK",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 48,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "petr-ten-144547",
+      "name": "Petr Ten",
+      "club": "CSK",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 92,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 54,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "chidi-odiah-15906",
+      "name": "Chidi Odiah",
+      "club": "CSK",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "evgeniy-aldonin-15730",
+      "name": "Evgeniy Aldonin",
+      "club": "CSK",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "deividas-semberas-15595",
+      "name": "Deividas Semberas",
+      "club": "CSK",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 2,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandrs-cauna-51164",
+      "name": "Aleksandrs Cauna",
+      "club": "CSK",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "elvir-rahimic-15591",
+      "name": "Elvir Rahimic",
+      "club": "CSK",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "semen-fedotov-106532",
+      "name": "Semen Fedotov",
+      "club": "CSK",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 59,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 54,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alan-dzagoev-69683",
+      "name": "Alan Dzagoev",
+      "club": "CSK",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pavel-mamaev-38802",
+      "name": "Pavel Mamaev",
+      "club": "CSK",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pontus-wernbloom-36688",
+      "name": "Pontus Wernbloom",
+      "club": "CSK",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "egor-ivanov-144536",
+      "name": "Egor Ivanov",
+      "club": "CSK",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "keisuke-honda-66521",
+      "name": "Keisuke Honda",
+      "club": "CSK",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ahmed-musa-168337",
+      "name": "Ahmed Musa",
+      "club": "CSK",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 18,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mark-gonzalez-21750",
+      "name": "Mark González",
+      "club": "CSK",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "in-sung-kim-214534",
+      "name": "In-sung Kim",
+      "club": "CSK",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "evgeniy-kobzar-126434",
+      "name": "Evgeniy Kobzar",
+      "club": "CSK",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 99,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zoran-tosic-46180",
+      "name": "Zoran Tosic",
+      "club": "CSK",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sekou-oliseh-76075",
+      "name": "Sekou Oliseh",
+      "club": "CSK",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 26,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandr-vasiljev-106539",
+      "name": "Aleksandr Vasiljev",
+      "club": "CSK",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 49,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "seydou-doumbia-75287",
+      "name": "Seydou Doumbia",
+      "club": "CSK",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€23.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vagner-love-18829",
+      "name": "Vágner Love",
+      "club": "CSK",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tomas-necid-39665",
+      "name": "Tomas Necid",
+      "club": "CSK",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 89,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "serder-serderov-129103",
+      "name": "Serder Serderov",
+      "club": "CSK",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 61,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    }
+  ]
+}

@@ -1,0 +1,562 @@
+{
+  "club": "CB2",
+  "season": 2011,
+  "name": "Cercle Brugge",
+  "squad": [
+    {
+      "playerId": "bram-verbist-13099",
+      "name": "Bram Verbist",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 67,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "jo-coppens-42717",
+      "name": "Jo Coppens",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 39,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "rubin-dantschotter-22291",
+      "name": "Rubin Dantschotter",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "nicaise-kudimbana-43478",
+      "name": "Nicaise Kudimbana",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "cedric-carron-182422",
+      "name": "Cédric Carron",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "gianni-van-landschoot-168887",
+      "name": "Gianni Van Landschoot",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nuno-reis-83485",
+      "name": "Nuno Reis",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dejan-kelhar-40118",
+      "name": "Dejan Kelhar",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "anthony-portier-18418",
+      "name": "Anthony Portier",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 66,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "denis-viane-13101",
+      "name": "Denis Viane",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 64,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gregory-mertens-132407",
+      "name": "Grégory Mertens",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "igor-gjuzelov-24013",
+      "name": "Igor Gjuzelov",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jasper-ameye-157385",
+      "name": "Jasper Ameye",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "bernt-evens-10244",
+      "name": "Bernt Evens",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 4,
+      "force": 66,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "kristof-d-haene-156496",
+      "name": "Kristof D'Haene",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 30,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "niels-mestdagh-182431",
+      "name": "Niels Mestdagh",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "hans-cornelis-9638",
+      "name": "Hans Cornelis",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "renato-neto-112990",
+      "name": "Renato Neto",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "arnar-vidarsson-13001",
+      "name": "Arnar Vidarsson",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 65,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "karel-van-roose-132398",
+      "name": "Karel Van Roose",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 62,
+      "legend": false,
+      "rawRating": 48,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "lukas-van-eenoo-90478",
+      "name": "Lukas Van Eenoo",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "sergiy-serebrennikov-9631",
+      "name": "Sergiy Serebrennikov",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "tony-sergeant-13909",
+      "name": "Tony Sergeant",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 71,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jonas-buyse-91275",
+      "name": "Jonas Buyse",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "brecht-van-der-beke-182437",
+      "name": "Brecht Van Der Beke",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 62,
+      "legend": false,
+      "rawRating": 48,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "frederik-boi-13037",
+      "name": "Frederik Boi",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 12,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "vusumuzi-nyoni-44060",
+      "name": "Vusumuzi Nyoni",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 27,
+      "force": 70,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "oleg-iachtchouk-9596",
+      "name": "Oleg Iachtchouk",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 9,
+      "force": 80,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "honour-gombami-47546",
+      "name": "Honour Gombami",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "yang-wang-119940",
+      "name": "Yang Wang",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "reynaldo-92904",
+      "name": "Reynaldo",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "william-owusu-45347",
+      "name": "William Owusu",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 68,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "papa-ibrahima-sene-168338",
+      "name": "Papa Ibrahima Sène",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dominic-foley-13966",
+      "name": "Dominic Foley",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 73,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "milan-purovic-34405",
+      "name": "Milan Purovic",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "bojan-bozovic-74308",
+      "name": "Bojan Bozovic",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "arne-naudts-169029",
+      "name": "Arne Naudts",
+      "club": "CB2",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

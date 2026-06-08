@@ -1,0 +1,422 @@
+{
+  "club": "MCI",
+  "season": 2014,
+  "name": "Man City",
+  "squad": [
+    {
+      "playerId": "joe-hart-40204",
+      "name": "Joe Hart",
+      "club": "MCI",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "costel-pantilimon-47659",
+      "name": "Costel Pantilimon",
+      "club": "MCI",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "richard-wright-3120",
+      "name": "Richard Wright",
+      "club": "MCI",
+      "season": 2014,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 29,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 44,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vincent-kompany-9594",
+      "name": "Vincent Kompany",
+      "club": "MCI",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jack-rodwell-57079",
+      "name": "Jack Rodwell",
+      "club": "MCI",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joleon-lescott-4241",
+      "name": "Joleon Lescott",
+      "club": "MCI",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "martin-demichelis-2963",
+      "name": "Martín Demichelis",
+      "club": "MCI",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dedryck-boyata-88262",
+      "name": "Dedryck Boyata",
+      "club": "MCI",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 38,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gael-clichy-7449",
+      "name": "Gaël Clichy",
+      "club": "MCI",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandar-kolarov-46156",
+      "name": "Aleksandar Kolarov",
+      "club": "MCI",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pablo-zabaleta-20007",
+      "name": "Pablo Zabaleta",
+      "club": "MCI",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 5,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€19.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "micah-richards-32617",
+      "name": "Micah Richards",
+      "club": "MCI",
+      "season": 2014,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fernandinho-26267",
+      "name": "Fernandinho",
+      "club": "MCI",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€32.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javi-garcia-36350",
+      "name": "Javi García",
+      "club": "MCI",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emyr-huws-121474",
+      "name": "Emyr Huws",
+      "club": "MCI",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 52,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yaya-toure-13091",
+      "name": "Yaya Touré",
+      "club": "MCI",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 42,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "james-milner-3333",
+      "name": "James Milner",
+      "club": "MCI",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jesus-navas-15956",
+      "name": "Jesús Navas",
+      "club": "MCI",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 15,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-silva-35518",
+      "name": "David Silva",
+      "club": "MCI",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€40.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "samir-nasri-18935",
+      "name": "Samir Nasri",
+      "club": "MCI",
+      "season": 2014,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rony-lopes-174694",
+      "name": "Rony Lopes",
+      "club": "MCI",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 64,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stevan-jovetic-46104",
+      "name": "Stevan Jovetić",
+      "club": "MCI",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€26.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergio-aguero-26399",
+      "name": "Sergio Agüero",
+      "club": "MCI",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 16,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€45.00m",
+      "rawRating": 87,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-negredo-18644",
+      "name": "Álvaro Negredo",
+      "club": "MCI",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€27.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "edin-dzeko-28396",
+      "name": "Edin Dzeko",
+      "club": "MCI",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€24.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-guidetti-98596",
+      "name": "John Guidetti",
+      "club": "MCI",
+      "season": 2014,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    }
+  ]
+}

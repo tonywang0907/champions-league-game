@@ -1,14 +1,24 @@
 {
-  "name": "0-82",
+  "name": "ucl-draft",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "squads:build": "node scripts/build-r16-index.mjs",
+    "squads:clean": "node scripts/clean-index.mjs",
+    "squads:players": "node scripts/fetch-players-tm.mjs",
+    "squads:recalc": "node scripts/recalc-force.mjs",
+    "squads:ratings": "node scripts/fetch-ratings.mjs",
+    "squads:backfill": "node scripts/backfill-market-value.mjs",
+    "squads:flag-unrated": "node scripts/flag-unrated.mjs",
+    "squads:fifa26": "node scripts/import-fifa26-squads.mjs",
+    "squads:recap-estimates": "node scripts/recap-estimates.mjs"
   },
   "dependencies": {
+    "html-to-image": "^1.11.13",
     "next": "16.2.7",
     "react": "19.2.4",
     "react-dom": "19.2.4"

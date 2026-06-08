@@ -1,0 +1,470 @@
+{
+  "club": "MON",
+  "season": 2015,
+  "name": "Monaco",
+  "squad": [
+    {
+      "playerId": "danijel-subasic-27941",
+      "name": "Danijel Subasic",
+      "club": "MON",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "maarten-stekelenburg-4311",
+      "name": "Maarten Stekelenburg",
+      "club": "MON",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "seydou-sy-333694",
+      "name": "Seydou Sy",
+      "club": "MON",
+      "season": 2015,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aymen-abdennour-108830",
+      "name": "Aymen Abdennour",
+      "club": "MON",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wallace-225335",
+      "name": "Wallace",
+      "club": "MON",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrea-raggi-28845",
+      "name": "Andrea Raggi",
+      "club": "MON",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ricardo-carvalho-9828",
+      "name": "Ricardo Carvalho",
+      "club": "MON",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "abdou-diallo-229005",
+      "name": "Abdou Diallo",
+      "club": "MON",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "almamy-toure-216181",
+      "name": "Almamy Touré",
+      "club": "MON",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 38,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "layvin-kurzawa-126710",
+      "name": "Layvin Kurzawa",
+      "club": "MON",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "elderson-59938",
+      "name": "Elderson",
+      "club": "MON",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "anthony-de-freitas-259275",
+      "name": "Anthony de Freitas",
+      "club": "MON",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nabil-dirar-42267",
+      "name": "Nabil Dirar",
+      "club": "MON",
+      "season": 2015,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 7,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tiemoue-bakayoko-182618",
+      "name": "Tiemoué Bakayoko",
+      "club": "MON",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jeremy-toulalan-5513",
+      "name": "Jérémy Toulalan",
+      "club": "MON",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "abdou-aziz-thiam-339089",
+      "name": "Abdou Aziz Thiam",
+      "club": "MON",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-moutinho-29364",
+      "name": "João Moutinho",
+      "club": "MON",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bernardo-silva-241641",
+      "name": "Bernardo Silva",
+      "club": "MON",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alain-traore-43242",
+      "name": "Alain Traoré",
+      "club": "MON",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dylan-bahamboula-290928",
+      "name": "Dylan Bahamboula",
+      "club": "MON",
+      "season": 2015,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yannick-carrasco-140776",
+      "name": "Yannick Carrasco",
+      "club": "MON",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 17,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-ocampos-189441",
+      "name": "Lucas Ocampos",
+      "club": "MON",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matheus-carvalho-180704",
+      "name": "Matheus Carvalho",
+      "club": "MON",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "radamel-falcao-39152",
+      "name": "Radamel Falcao",
+      "club": "MON",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€45.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "anthony-martial-182877",
+      "name": "Anthony Martial",
+      "club": "MON",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lacina-traore-69006",
+      "name": "Lacina Traoré",
+      "club": "MON",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "guido-carrillo-184672",
+      "name": "Guido Carrillo",
+      "club": "MON",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€3.20m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dimitar-berbatov-65",
+      "name": "Dimitar Berbatov",
+      "club": "MON",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aboubakar-kamara-290951",
+      "name": "Aboubakar Kamara",
+      "club": "MON",
+      "season": 2015,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    }
+  ]
+}

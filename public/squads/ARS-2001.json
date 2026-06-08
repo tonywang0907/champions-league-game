@@ -1,0 +1,577 @@
+{
+  "club": "ARS",
+  "season": 2001,
+  "name": "Arsenal",
+  "squad": [
+    {
+      "playerId": "john-lukic-28241",
+      "name": "John Lukic",
+      "club": "ARS",
+      "season": 2001,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-seaman-3141",
+      "name": "David Seaman",
+      "club": "ARS",
+      "season": 2001,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexander-manninger-5278",
+      "name": "Alexander Manninger",
+      "club": "ARS",
+      "season": 2001,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stuart-taylor-3190",
+      "name": "Stuart Taylor",
+      "club": "ARS",
+      "season": 2001,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tony-adams-28238",
+      "name": "Tony Adams",
+      "club": "ARS",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "igors-stepanovs-3200",
+      "name": "Igors Stepanovs",
+      "club": "ARS",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martin-keown-3184",
+      "name": "Martin Keown",
+      "club": "ARS",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "matthew-upson-3273",
+      "name": "Matthew Upson",
+      "club": "ARS",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sylvinho-3359",
+      "name": "Sylvinho",
+      "club": "ARS",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefan-malz-914",
+      "name": "Stefan Malz",
+      "club": "ARS",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ashley-cole-3182",
+      "name": "Ashley Cole",
+      "club": "ARS",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 29,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lee-canoville-34604",
+      "name": "Lee Canoville",
+      "club": "ARS",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lee-dixon-28240",
+      "name": "Lee Dixon",
+      "club": "ARS",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nelson-vivas-30936",
+      "name": "Nelson Vivas",
+      "club": "ARS",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "guy-demel-1368",
+      "name": "Guy Demel",
+      "club": "ARS",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rhys-weston-12725",
+      "name": "Rhys Weston",
+      "club": "ARS",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lauren-3189",
+      "name": "Laurén",
+      "club": "ARS",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "oleg-luzhnyi-3196",
+      "name": "Oleg Luzhnyi",
+      "club": "ARS",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "moritz-volz-4048",
+      "name": "Moritz Volz",
+      "club": "ARS",
+      "season": 2001,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 35,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-halls-3556",
+      "name": "John Halls",
+      "club": "ARS",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrick-vieira-3183",
+      "name": "Patrick Vieira",
+      "club": "ARS",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gilles-grimandi-15297",
+      "name": "Gilles Grimandi",
+      "club": "ARS",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sebastian-svard-3204",
+      "name": "Sebastian Svärd",
+      "club": "ARS",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ray-parlour-3208",
+      "name": "Ray Parlour",
+      "club": "ARS",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edu-gaspar-3192",
+      "name": "Edú Gaspar",
+      "club": "ARS",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paolo-vernazza-14080",
+      "name": "Paolo Vernazza",
+      "club": "ARS",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "freddie-ljungberg-3134",
+      "name": "Freddie Ljungberg",
+      "club": "ARS",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-pires-3185",
+      "name": "Robert Pirès",
+      "club": "ARS",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 7,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alberto-mendez-477",
+      "name": "Alberto Méndez",
+      "club": "ARS",
+      "season": 2001,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jermaine-pennant-3195",
+      "name": "Jermaine Pennant",
+      "club": "ARS",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 36,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dennis-bergkamp-3187",
+      "name": "Dennis Bergkamp",
+      "club": "ARS",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sylvain-wiltord-3188",
+      "name": "Sylvain Wiltord",
+      "club": "ARS",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "graham-barrett-3290",
+      "name": "Graham Barrett",
+      "club": "ARS",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jo-kuffour-48361",
+      "name": "Jo Kuffour",
+      "club": "ARS",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thierry-henry-3207",
+      "name": "Thierry Henry",
+      "club": "ARS",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tomas-danilevicius-4049",
+      "name": "Tomas Danilevičius",
+      "club": "ARS",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nwankwo-kanu-3133",
+      "name": "Nwankwo Kanu",
+      "club": "ARS",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christopher-wreh-15712",
+      "name": "Christopher Wreh",
+      "club": "ARS",
+      "season": 2001,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

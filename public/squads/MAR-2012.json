@@ -1,0 +1,560 @@
+{
+  "club": "MAR",
+  "season": 2012,
+  "name": "Marseille",
+  "squad": [
+    {
+      "playerId": "steve-mandanda-23951",
+      "name": "Steve Mandanda",
+      "club": "MAR",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€17.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gennaro-bracigliano-28306",
+      "name": "Gennaro Bracigliano",
+      "club": "MAR",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrade-54703",
+      "name": "Andrade",
+      "club": "MAR",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolas-n-koulou-60577",
+      "name": "Nicolas N'Koulou",
+      "club": "MAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cesar-azpilicueta-57500",
+      "name": "César Azpilicueta",
+      "club": "MAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "souleymane-diawara-12503",
+      "name": "Souleymane Diawara",
+      "club": "MAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "djimi-traore-3598",
+      "name": "Djimi Traoré",
+      "club": "MAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pape-m-bow-56796",
+      "name": "Pape M'Bow",
+      "club": "MAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "senah-mango-77845",
+      "name": "Senah Mango",
+      "club": "MAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gerard-roland-110149",
+      "name": "Gérard Roland",
+      "club": "MAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "baptiste-aloe-215653",
+      "name": "Baptiste Aloé",
+      "club": "MAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jeremy-morel-23960",
+      "name": "Jérémy Morel",
+      "club": "MAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jean-philippe-sabo-66947",
+      "name": "Jean-Philippe Sabo",
+      "club": "MAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 26,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rod-fanni-5477",
+      "name": "Rod Fanni",
+      "club": "MAR",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stephane-mbia-27470",
+      "name": "Stéphane Mbia",
+      "club": "MAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alou-diarra-1327",
+      "name": "Alou Diarra",
+      "club": "MAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "benoit-cheyrou-5645",
+      "name": "Benoît Cheyrou",
+      "club": "MAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "charles-kabore-57402",
+      "name": "Charles Kaboré",
+      "club": "MAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "edouard-cisse-3800",
+      "name": "Édouard Cissé",
+      "club": "MAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "momar-bangoura-206904",
+      "name": "Momar Bangoura",
+      "club": "MAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rafidine-abdullah-215652",
+      "name": "Rafidine Abdullah",
+      "club": "MAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lucho-gonzalez-26244",
+      "name": "Lucho González",
+      "club": "MAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "larry-azouni-204347",
+      "name": "Larry Azouni",
+      "club": "MAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "morgan-amalfitano-39883",
+      "name": "Morgan Amalfitano",
+      "club": "MAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 18,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mathieu-valbuena-40687",
+      "name": "Mathieu Valbuena",
+      "club": "MAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "najib-ammari-131908",
+      "name": "Najib Ammari",
+      "club": "MAR",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "wesley-jobello-181376",
+      "name": "Wesley Jobello",
+      "club": "MAR",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "chris-gadi-111046",
+      "name": "Chris Gadi",
+      "club": "MAR",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 29,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kevin-osei-123957",
+      "name": "Kevin Osei",
+      "club": "MAR",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 19,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "loic-remy-45121",
+      "name": "Loïc Rémy",
+      "club": "MAR",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€19.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andre-ayew-45403",
+      "name": "André Ayew",
+      "club": "MAR",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andre-pierre-gignac-43907",
+      "name": "André-Pierre Gignac",
+      "club": "MAR",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jordan-ayew-108354",
+      "name": "Jordan Ayew",
+      "club": "MAR",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "brandao-14948",
+      "name": "Brandão",
+      "club": "MAR",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "billel-omrani-131589",
+      "name": "Billel Omrani",
+      "club": "MAR",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    }
+  ]
+}

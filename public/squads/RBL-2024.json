@@ -1,0 +1,387 @@
+{
+  "club": "RBL",
+  "season": 2024,
+  "name": "RB Leipzig",
+  "squad": [
+    {
+      "playerId": "peter-gulacsi-57071",
+      "name": "Péter Gulácsi",
+      "club": "RBL",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "janis-blaswich-81173",
+      "name": "Janis Blaswich",
+      "club": "RBL",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "timo-schlieck-897425",
+      "name": "Timo Schlieck",
+      "club": "RBL",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 36,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "castello-lukeba-618472",
+      "name": "Castello Lukeba",
+      "club": "RBL",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mohamed-simakan-666234",
+      "name": "Mohamed Simakan",
+      "club": "RBL",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "el-chadaille-bitshiabu-787912",
+      "name": "El Chadaille Bitshiabu",
+      "club": "RBL",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "willi-orban-93740",
+      "name": "Willi Orbán",
+      "club": "RBL",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lukas-klostermann-215599",
+      "name": "Lukas Klostermann",
+      "club": "RBL",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jonathan-norbye-1006916",
+      "name": "Jonathan Norbye",
+      "club": "RBL",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tim-kohler-913429",
+      "name": "Tim Köhler",
+      "club": "RBL",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 31,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "benjamin-henrichs-202591",
+      "name": "Benjamin Henrichs",
+      "club": "RBL",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 39,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hugo-novoa-668276",
+      "name": "Hugo Novoa",
+      "club": "RBL",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nicolas-seiwald-404950",
+      "name": "Nicolas Seiwald",
+      "club": "RBL",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "xaver-schlager-223979",
+      "name": "Xaver Schlager",
+      "club": "RBL",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "amadou-haidara-402008",
+      "name": "Amadou Haidara",
+      "club": "RBL",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kevin-kampl-53418",
+      "name": "Kevin Kampl",
+      "club": "RBL",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 44,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ilaix-moriba-617074",
+      "name": "Ilaix Moriba",
+      "club": "RBL",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christopher-lenz-159844",
+      "name": "Christopher Lenz",
+      "club": "RBL",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dani-olmo-293385",
+      "name": "Dani Olmo",
+      "club": "RBL",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€50.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eljif-elmas-400489",
+      "name": "Eljif Elmas",
+      "club": "RBL",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nuha-jatta-974561",
+      "name": "Nuha Jatta",
+      "club": "RBL",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lois-openda-368887",
+      "name": "Loïs Openda",
+      "club": "RBL",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€60.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yussuf-poulsen-157635",
+      "name": "Yussuf Poulsen",
+      "club": "RBL",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yannick-eduardo-930998",
+      "name": "Yannick Eduardo",
+      "club": "RBL",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    }
+  ]
+}

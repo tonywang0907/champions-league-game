@@ -1,0 +1,612 @@
+{
+  "club": "RAN",
+  "season": 2006,
+  "name": "Rangers",
+  "squad": [
+    {
+      "playerId": "stefan-klos-3442",
+      "name": "Stefan Klos",
+      "club": "RAN",
+      "season": 2006,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ronald-waterreus-4335",
+      "name": "Ronald Waterreus",
+      "club": "RAN",
+      "season": 2006,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lee-robinson-41578",
+      "name": "Lee Robinson",
+      "club": "RAN",
+      "season": 2006,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 41,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sotiris-kyrgiakos-9706",
+      "name": "Sotiris Kyrgiakos",
+      "club": "RAN",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "julien-rodriguez-5292",
+      "name": "Julien Rodriguez",
+      "club": "RAN",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-karl-pierre-fanfan-3440",
+      "name": "José-Karl Pierre-Fanfan",
+      "club": "RAN",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.75m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marvin-andrews-13262",
+      "name": "Marvin Andrews",
+      "club": "RAN",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bob-malcolm-9622",
+      "name": "Bob Malcolm",
+      "club": "RAN",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gary-mackenzie-29004",
+      "name": "Gary MacKenzie",
+      "club": "RAN",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alan-lowing-36308",
+      "name": "Alan Lowing",
+      "club": "RAN",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 51,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steven-campbell-25080",
+      "name": "Steven Campbell",
+      "club": "RAN",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "olivier-bernard-3301",
+      "name": "Olivier Bernard",
+      "club": "RAN",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-ball-9423",
+      "name": "Michael Ball",
+      "club": "RAN",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ian-murray-12698",
+      "name": "Ian Murray",
+      "club": "RAN",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 24,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steven-smith-29023",
+      "name": "Steven Smith",
+      "club": "RAN",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 34,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-ricksen-9425",
+      "name": "Fernando Ricksen",
+      "club": "RAN",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€6.25m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alan-hutton-9619",
+      "name": "Alan Hutton",
+      "club": "RAN",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mo-ross-9486",
+      "name": "Mo Ross",
+      "club": "RAN",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "barry-ferguson-10251",
+      "name": "Barry Ferguson",
+      "club": "RAN",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "brahim-hemdani-5324",
+      "name": "Brahim Hemdani",
+      "club": "RAN",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.43m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gavin-rae-12812",
+      "name": "Gavin Rae",
+      "club": "RAN",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.15m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alex-rae-4239",
+      "name": "Alex Rae",
+      "club": "RAN",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "charlie-adam-28990",
+      "name": "Charlie Adam",
+      "club": "RAN",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "chris-burke-9618",
+      "name": "Chris Burke",
+      "club": "RAN",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 17,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€650k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hamed-namouchi-11492",
+      "name": "Hamed Namouchi",
+      "club": "RAN",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-buffel-4377",
+      "name": "Thomas Buffel",
+      "club": "RAN",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nacho-novo-12844",
+      "name": "Nacho Novo",
+      "club": "RAN",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "derek-carcary-22294",
+      "name": "Derek Carcary",
+      "club": "RAN",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 28,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ross-mccormack-29006",
+      "name": "Ross McCormack",
+      "club": "RAN",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dado-prso-4178",
+      "name": "Dado Prso",
+      "club": "RAN",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "peter-l-venkrands-9620",
+      "name": "Peter Løvenkrands",
+      "club": "RAN",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.40m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "francis-jeffers-3186",
+      "name": "Francis Jeffers",
+      "club": "RAN",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.60m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kris-boyd-12729",
+      "name": "Kris Boyd",
+      "club": "RAN",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.60m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steven-thompson-9616",
+      "name": "Steven Thompson",
+      "club": "RAN",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "federico-nieto-30858",
+      "name": "Federico Nieto",
+      "club": "RAN",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "moses-ashikodi-3997",
+      "name": "Moses Ashikodi",
+      "club": "RAN",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 66,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dany-n-guessan-32620",
+      "name": "Dany N'Guessan",
+      "club": "RAN",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steven-lennon-46112",
+      "name": "Steven Lennon",
+      "club": "RAN",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

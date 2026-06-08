@@ -1,0 +1,502 @@
+{
+  "club": "RMA",
+  "season": 2024,
+  "name": "Real Madrid",
+  "squad": [
+    {
+      "playerId": "thibaut-courtois-108390",
+      "name": "Thibaut Courtois",
+      "club": "RMA",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 95,
+      "legend": true,
+      "marketValue": "€28.00m",
+      "rawRating": 90,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andriy-lunin-404839",
+      "name": "Andriy Lunin",
+      "club": "RMA",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kepa-arrizabalaga-192279",
+      "name": "Kepa Arrizabalaga",
+      "club": "RMA",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-canizares-568154",
+      "name": "Lucas Cañizares",
+      "club": "RMA",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mario-de-luis-717952",
+      "name": "Mario de Luis",
+      "club": "RMA",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 39,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-pineiro-926850",
+      "name": "Diego Piñeiro",
+      "club": "RMA",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fran-gonzalez-1055220",
+      "name": "Fran González",
+      "club": "RMA",
+      "season": 2024,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-rudiger-86202",
+      "name": "Antonio Rüdiger",
+      "club": "RMA",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 6.88,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "david-alaba-59016",
+      "name": "David Alaba",
+      "club": "RMA",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€20.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nacho-fernandez-58884",
+      "name": "Nacho Fernández",
+      "club": "RMA",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 6.83,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "alvaro-carrillo-652330",
+      "name": "Álvaro Carrillo",
+      "club": "RMA",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edgar-pujol-646745",
+      "name": "Edgar Pujol",
+      "club": "RMA",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 37,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jacobo-ramon-948278",
+      "name": "Jacobo Ramón",
+      "club": "RMA",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 41,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fran-garcia-341264",
+      "name": "Fran García",
+      "club": "RMA",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 7.05,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "lucas-vazquez-221316",
+      "name": "Lucas Vázquez",
+      "club": "RMA",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 7.36,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "vinicius-tobias-743587",
+      "name": "Vinícius Tobias",
+      "club": "RMA",
+      "season": 2024,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 36,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aurelien-tchouameni-413112",
+      "name": "Aurélien Tchouaméni",
+      "club": "RMA",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€100.00m",
+      "rawRating": 7.29,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "mario-martin-948273",
+      "name": "Mario Martín",
+      "club": "RMA",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "federico-valverde-369081",
+      "name": "Federico Valverde",
+      "club": "RMA",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€120.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eduardo-camavinga-640428",
+      "name": "Eduardo Camavinga",
+      "club": "RMA",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€100.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "toni-kroos-31909",
+      "name": "Toni Kroos",
+      "club": "RMA",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luka-modric-27992",
+      "name": "Luka Modrić",
+      "club": "RMA",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 7.21,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "dani-ceballos-319745",
+      "name": "Dani Ceballos",
+      "club": "RMA",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "theo-zidane-337917",
+      "name": "Théo Zidane",
+      "club": "RMA",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jude-bellingham-581678",
+      "name": "Jude Bellingham",
+      "club": "RMA",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€180.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "arda-guler-861410",
+      "name": "Arda Güler",
+      "club": "RMA",
+      "season": 2024,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vinicius-junior-371998",
+      "name": "Vinicius Junior",
+      "club": "RMA",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€180.00m",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "brahim-diaz-314678",
+      "name": "Brahim Díaz",
+      "club": "RMA",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joselu-81999",
+      "name": "Joselu",
+      "club": "RMA",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-rodriguez-948275",
+      "name": "Álvaro Rodríguez",
+      "club": "RMA",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gonzalo-garcia-935230",
+      "name": "Gonzalo García",
+      "club": "RMA",
+      "season": 2024,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 7.05,
+      "ratingSource": "fotmob"
+    }
+  ]
+}

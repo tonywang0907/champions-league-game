@@ -1,0 +1,682 @@
+{
+  "club": "SAM",
+  "season": 2011,
+  "name": "Sampdoria",
+  "squad": [
+    {
+      "playerId": "gianluca-curci-24001",
+      "name": "Gianluca Curci",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 85,
+      "force": 81,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "angelo-da-costa-82693",
+      "name": "Angelo da Costa",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "vincenzo-fiorillo-55000",
+      "name": "Vincenzo Fiorillo",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "andrea-tozzo-57657",
+      "name": "Andrea Tozzo",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 92,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "davide-negretti-133875",
+      "name": "Davide Negretti",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 51,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "reto-ziegler-9915",
+      "name": "Reto Ziegler",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 74,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "daniele-gastaldello-7096",
+      "name": "Daniele Gastaldello",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 79,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stefano-lucchini-6012",
+      "name": "Stefano Lucchini",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marius-stankevicius-5966",
+      "name": "Marius Stankevicius",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 69,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "romano-perticone-44294",
+      "name": "Romano Perticone",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "massimo-volta-54921",
+      "name": "Massimo Volta",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 68,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "pietro-accardi-17155",
+      "name": "Pietro Accardi",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jonathan-rossini-54916",
+      "name": "Jonathan Rossini",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gilberto-martinez-5969",
+      "name": "Gilberto Martínez",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "daniele-messina-146811",
+      "name": "Daniele Messina",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 54,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "fabio-lamorte-167887",
+      "name": "Fabio Lamorte",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 53,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "edoardo-blondett-167877",
+      "name": "Edoardo Blondett",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 60,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "zsolt-laczko-43333",
+      "name": "Zsolt Laczkó",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marco-padalino-22088",
+      "name": "Marco Padalino",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 67,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "luciano-zauri-6832",
+      "name": "Luciano Zauri",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 78,
+      "force": 67,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "fabrizio-cacciatore-85605",
+      "name": "Fabrizio Cacciatore",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vedran-celjak-86640",
+      "name": "Vedran Celjak",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andrea-grieco-96772",
+      "name": "Andrea Grieco",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 52,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "angelo-palombo-6793",
+      "name": "Angelo Palombo",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 84,
+      "legend": false,
+      "rawRating": 81,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "fernando-tissone-35871",
+      "name": "Fernando Tissone",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "andrea-poli-44834",
+      "name": "Andrea Poli",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "daniele-dessena-29962",
+      "name": "Daniele Dessena",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 67,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "paolo-sammarco-7101",
+      "name": "Paolo Sammarco",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 67,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "pedro-obiang-101213",
+      "name": "Pedro Obiang",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nenad-krsticic-56790",
+      "name": "Nenad Krsticic",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 55,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "daniele-mannini-21690",
+      "name": "Daniele Mannini",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 7,
+      "force": 78,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "vladimir-koman-49719",
+      "name": "Vladimir Koman",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 67,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "stefano-guberti-41310",
+      "name": "Stefano Guberti",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 8,
+      "force": 73,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "fabio-oliviero-167892",
+      "name": "Fabio Oliviero",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 56,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jonathan-biabiany-45567",
+      "name": "Jonathan Biabiany",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 27,
+      "force": 77,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "franco-semioli-6154",
+      "name": "Franco Semioli",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 77,
+      "force": 73,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "antonio-cassano-5962",
+      "name": "Antonio Cassano",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 99,
+      "force": 89,
+      "legend": false,
+      "rawRating": 84,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "giampaolo-pazzini-19447",
+      "name": "Giampaolo Pazzini",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 86,
+      "legend": false,
+      "rawRating": 82,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nicola-pozzi-16117",
+      "name": "Nicola Pozzi",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 67,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "federico-macheda-61887",
+      "name": "Federico Macheda",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 41,
+      "force": 67,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "massimo-maccarone-3713",
+      "name": "Massimo Maccarone",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 75,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "bruno-fornaroli-72651",
+      "name": "Bruno Fornaroli",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "salvatore-foti-38559",
+      "name": "Salvatore Foti",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 88,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "simone-zaza-96828",
+      "name": "Simone Zaza",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 91,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "emanuele-testardi-102563",
+      "name": "Emanuele Testardi",
+      "club": "SAM",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 90,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

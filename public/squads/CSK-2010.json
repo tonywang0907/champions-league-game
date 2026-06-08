@@ -1,0 +1,607 @@
+{
+  "club": "CSK",
+  "season": 2010,
+  "name": "CSKA Moscow",
+  "squad": [
+    {
+      "playerId": "evgeniy-pomazan-55396",
+      "name": "Evgeniy Pomazan",
+      "club": "CSK",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€450k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergey-chepchugov-79209",
+      "name": "Sergey Chepchugov",
+      "club": "CSK",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 51,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "artur-nigmatullin-70074",
+      "name": "Artur Nigmatullin",
+      "club": "CSK",
+      "season": 2010,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 47,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sergey-ignashevich-9644",
+      "name": "Sergey Ignashevich",
+      "club": "CSK",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€4.70m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksey-berezutskiy-15363",
+      "name": "Aleksey Berezutskiy",
+      "club": "CSK",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "vasiliy-berezutskiy-15362",
+      "name": "Vasiliy Berezutskiy",
+      "club": "CSK",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "anton-grigorjev-36180",
+      "name": "Anton Grigorjev",
+      "club": "CSK",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kirill-nababkin-38805",
+      "name": "Kirill Nababkin",
+      "club": "CSK",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "anton-vlasov-63720",
+      "name": "Anton Vlasov",
+      "club": "CSK",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandr-stolyarenko-98492",
+      "name": "Aleksandr Stolyarenko",
+      "club": "CSK",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 62,
+      "legend": false,
+      "rawRating": 46,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrey-vasyanovich-78735",
+      "name": "Andrey Vasyanovich",
+      "club": "CSK",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 31,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "uros-cosic-94305",
+      "name": "Uros Cosic",
+      "club": "CSK",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 54,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "georgiy-shchennikov-70097",
+      "name": "Georgiy Shchennikov",
+      "club": "CSK",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 42,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "chidi-odiah-15906",
+      "name": "Chidi Odiah",
+      "club": "CSK",
+      "season": 2010,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.25m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "deividas-semberas-15595",
+      "name": "Deividas Semberas",
+      "club": "CSK",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 2,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€2.30m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "evgeniy-aldonin-15730",
+      "name": "Evgeniy Aldonin",
+      "club": "CSK",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "elvir-rahimic-15591",
+      "name": "Elvir Rahimic",
+      "club": "CSK",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "semen-fedotov-106532",
+      "name": "Semen Fedotov",
+      "club": "CSK",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 62,
+      "legend": false,
+      "rawRating": 44,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alan-dzagoev-69683",
+      "name": "Alan Dzagoev",
+      "club": "CSK",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pavel-mamaev-38802",
+      "name": "Pavel Mamaev",
+      "club": "CSK",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "egor-ivanov-144536",
+      "name": "Egor Ivanov",
+      "club": "CSK",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nika-piliev-98538",
+      "name": "Nika Piliev",
+      "club": "CSK",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 23,
+      "force": 62,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "guilherme-54160",
+      "name": "Guilherme",
+      "club": "CSK",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lubos-kalouda-62844",
+      "name": "Lubos Kalouda",
+      "club": "CSK",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€2.40m",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniel-carvalho-16223",
+      "name": "Daniel Carvalho",
+      "club": "CSK",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€2.30m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "keisuke-honda-66521",
+      "name": "Keisuke Honda",
+      "club": "CSK",
+      "season": 2010,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mark-gonzalez-21750",
+      "name": "Mark González",
+      "club": "CSK",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 13,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "milos-krasic-18828",
+      "name": "Milos Krasic",
+      "club": "CSK",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zoran-tosic-46180",
+      "name": "Zoran Tosic",
+      "club": "CSK",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 29,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.25m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sekou-oliseh-76075",
+      "name": "Sekou Oliseh",
+      "club": "CSK",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 26,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 48,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandr-vasiljev-106539",
+      "name": "Aleksandr Vasiljev",
+      "club": "CSK",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 31,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vagner-love-18829",
+      "name": "Vágner Love",
+      "club": "CSK",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tomas-necid-39665",
+      "name": "Tomas Necid",
+      "club": "CSK",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 89,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "moussa-maazou-68203",
+      "name": "Moussa Maazou",
+      "club": "CSK",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "seydou-doumbia-75287",
+      "name": "Seydou Doumbia",
+      "club": "CSK",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dmitriy-ryzhov-63719",
+      "name": "Dmitriy Ryzhov",
+      "club": "CSK",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "anton-zabolotnyi-70114",
+      "name": "Anton Zabolotnyi",
+      "club": "CSK",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 52,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "serder-serderov-129103",
+      "name": "Serder Serderov",
+      "club": "CSK",
+      "season": 2010,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

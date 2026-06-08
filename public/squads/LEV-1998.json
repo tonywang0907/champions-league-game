@@ -1,0 +1,472 @@
+{
+  "club": "LEV",
+  "season": 1998,
+  "name": "Bayer Leverkusen",
+  "squad": [
+    {
+      "playerId": "jorg-schmadtke-39832",
+      "name": "Jörg Schmadtke",
+      "club": "LEV",
+      "season": 1998,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rudiger-vollborn-81665",
+      "name": "Rüdiger Vollborn",
+      "club": "LEV",
+      "season": 1998,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dirk-heinen-440",
+      "name": "Dirk Heinen",
+      "club": "LEV",
+      "season": 1998,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 23,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jens-nowotny-82",
+      "name": "Jens Nowotny",
+      "club": "LEV",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-kovac-75",
+      "name": "Robert Kovac",
+      "club": "LEV",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "markus-happe-265",
+      "name": "Markus Happe",
+      "club": "LEV",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-worns-137",
+      "name": "Christian Wörns",
+      "club": "LEV",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jan-heintze-1539",
+      "name": "Jan Heintze",
+      "club": "LEV",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "boris-zivkovic-94",
+      "name": "Boris Zivkovic",
+      "club": "LEV",
+      "season": 1998,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 6,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "markus-zuraski-40375",
+      "name": "Markus Zuraski",
+      "club": "LEV",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-addo-3254",
+      "name": "Daniel Addo",
+      "club": "LEV",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "niko-kovac-315",
+      "name": "Niko Kovac",
+      "club": "LEV",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bent-skammelsrud-96618",
+      "name": "Bent Skammelsrud",
+      "club": "LEV",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emerson-70",
+      "name": "Emerson",
+      "club": "LEV",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "adam-ledwon-2848",
+      "name": "Adam Ledwon",
+      "club": "LEV",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thorsten-nehrbauer-872",
+      "name": "Thorsten Nehrbauer",
+      "club": "LEV",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carsten-ramelow-86",
+      "name": "Carsten Ramelow",
+      "club": "LEV",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andreas-voss-677",
+      "name": "Andreas Voss",
+      "club": "LEV",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martin-frydek-6845",
+      "name": "Martin Frydek",
+      "club": "LEV",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andreas-neuendorf-347",
+      "name": "Andreas Neuendorf",
+      "club": "LEV",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rene-rydlewicz-154",
+      "name": "René Rydlewicz",
+      "club": "LEV",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 8,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hans-peter-lehnhoff-84553",
+      "name": "Hans-Peter Lehnhoff",
+      "club": "LEV",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 17,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dirk-lottner-44",
+      "name": "Dirk Lottner",
+      "club": "LEV",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefan-beinlich-64",
+      "name": "Stefan Beinlich",
+      "club": "LEV",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "manuel-cardoni-8208",
+      "name": "Manuel Cardoni",
+      "club": "LEV",
+      "season": 1998,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ulf-kirsten-74",
+      "name": "Ulf Kirsten",
+      "club": "LEV",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "erik-meijer-710",
+      "name": "Erik Meijer",
+      "club": "LEV",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "markus-feldhoff-654",
+      "name": "Markus Feldhoff",
+      "club": "LEV",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulo-rink-88",
+      "name": "Paulo Rink",
+      "club": "LEV",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sebastian-helbig-170",
+      "name": "Sebastian Helbig",
+      "club": "LEV",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-reichenberger-450",
+      "name": "Thomas Reichenberger",
+      "club": "LEV",
+      "season": 1998,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

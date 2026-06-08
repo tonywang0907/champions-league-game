@@ -1,0 +1,487 @@
+{
+  "club": "BBL",
+  "season": 2011,
+  "name": "Borac Banja Luka",
+  "squad": [
+    {
+      "playerId": "asmir-avdukic-28294",
+      "name": "Asmir Avdukic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "sinisa-marcetic-46318",
+      "name": "Sinisa Marcetic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "nikola-luburic-131631",
+      "name": "Nikola Luburic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "vule-trivunovic-21276",
+      "name": "Vule Trivunovic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "leonid-coric-123144",
+      "name": "Leonid Coric",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "bojan-petric-123159",
+      "name": "Bojan Petric",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dusko-sakan-58795",
+      "name": "Dusko Sakan",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "boris-raspudic-28637",
+      "name": "Boris Raspudic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dragoslav-stakic-121974",
+      "name": "Dragoslav Stakic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "bojan-puzigaca-47179",
+      "name": "Bojan Puzigaca",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vukasin-benovic-52414",
+      "name": "Vukasin Benovic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "drasko-zaric-28664",
+      "name": "Drasko Zaric",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "milan-stupar-36079",
+      "name": "Milan Stupar",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nemanja-damjanovic-123460",
+      "name": "Nemanja Damjanovic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sinisa-dujakovic-163648",
+      "name": "Sinisa Dujakovic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "milan-muminovic-46381",
+      "name": "Milan Muminovic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "perica-stanceski-37554",
+      "name": "Perica Stanceski",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandar-petrovic-57687",
+      "name": "Aleksandar Petrovic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 78,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "oliver-jandric-28590",
+      "name": "Oliver Jandric",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "branislav-krunic-38686",
+      "name": "Branislav Krunic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 79,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "marko-maksimovic-28613",
+      "name": "Marko Maksimovic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nemanja-prodanovic-163682",
+      "name": "Nemanja Prodanovic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "darko-maletic-17110",
+      "name": "Darko Maletic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 33,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "borislav-mikic-37948",
+      "name": "Borislav Mikic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "milan-sreco-28647",
+      "name": "Milan Sreco",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "drazen-medjedovic-61295",
+      "name": "Drazen Medjedovic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "rade-veljovic-47000",
+      "name": "Rade Veljovic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ljubisa-vukelja-28706",
+      "name": "Ljubisa Vukelja",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dusko-stajic-21121",
+      "name": "Dusko Stajic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "stevo-nikolic-46321",
+      "name": "Stevo Nikolic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nemanja-vidakovic-47897",
+      "name": "Nemanja Vidakovic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "petar-kunic-131735",
+      "name": "Petar Kunic",
+      "club": "BBL",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 2,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

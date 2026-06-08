@@ -1,0 +1,726 @@
+{
+  "club": "ROM",
+  "season": 2021,
+  "name": "Roma",
+  "squad": [
+    {
+      "playerId": "pau-lopez-286415",
+      "name": "Pau López",
+      "club": "ROM",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 6.4,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "robin-olsen-75458",
+      "name": "Robin Olsen",
+      "club": "ROM",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-mirante-22141",
+      "name": "Antonio Mirante",
+      "club": "ROM",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 83,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-fuzato-438682",
+      "name": "Daniel Fuzato",
+      "club": "ROM",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 87,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pietro-boer-581604",
+      "name": "Pietro Boer",
+      "club": "ROM",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 63,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "simone-farelli-6807",
+      "name": "Simone Farelli",
+      "club": "ROM",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "filippo-berti-673193",
+      "name": "Filippo Berti",
+      "club": "ROM",
+      "season": 2021,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gianluca-mancini-256448",
+      "name": "Gianluca Mancini",
+      "club": "ROM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 6.95,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "roger-ibanez-524481",
+      "name": "Roger Ibañez",
+      "club": "ROM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 6.81,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "marash-kumbulla-371371",
+      "name": "Marash Kumbulla",
+      "club": "ROM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": 6.59,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "chris-smalling-103427",
+      "name": "Chris Smalling",
+      "club": "ROM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juan-jesus-121985",
+      "name": "Juan Jesus",
+      "club": "ROM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "federico-fazio-45314",
+      "name": "Federico Fazio",
+      "club": "ROM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "amir-feratovic-627439",
+      "name": "Amir Feratovic",
+      "club": "ROM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raul-morichelli-628560",
+      "name": "Raul Morichelli",
+      "club": "ROM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leonardo-spinazzola-118689",
+      "name": "Leonardo Spinazzola",
+      "club": "ROM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 37,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€26.00m",
+      "rawRating": 7.07,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "riccardo-calafiori-502821",
+      "name": "Riccardo Calafiori",
+      "club": "ROM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 61,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "davide-santon-84344",
+      "name": "Davide Santon",
+      "club": "ROM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rick-karsdorp-205006",
+      "name": "Rick Karsdorp",
+      "club": "ROM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 6.75,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "bryan-reynolds-475208",
+      "name": "Bryan Reynolds",
+      "club": "ROM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bruno-peres-148751",
+      "name": "Bruno Peres",
+      "club": "ROM",
+      "season": 2021,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 33,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "amadou-diawara-355501",
+      "name": "Amadou Diawara",
+      "club": "ROM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 42,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ebrima-darboe-647484",
+      "name": "Ebrima Darboe",
+      "club": "ROM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 55,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "filippo-tripi-628645",
+      "name": "Filippo Tripi",
+      "club": "ROM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jordan-veretout-164771",
+      "name": "Jordan Veretout",
+      "club": "ROM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€33.00m",
+      "rawRating": 6.99,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "gonzalo-villar-398163",
+      "name": "Gonzalo Villar",
+      "club": "ROM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 6.76,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "henrikh-mkhitaryan-55735",
+      "name": "Henrikh Mkhitaryan",
+      "club": "ROM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 77,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 7.49,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "tommaso-milanese-538569",
+      "name": "Tommaso Milanese",
+      "club": "ROM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€950k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edoardo-bove-562049",
+      "name": "Edoardo Bove",
+      "club": "ROM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 52,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicola-zalewski-550108",
+      "name": "Nicola Zalewski",
+      "club": "ROM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 59,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lorenzo-pellegrini-286297",
+      "name": "Lorenzo Pellegrini",
+      "club": "ROM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": 7.36,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "justin-kluivert-330659",
+      "name": "Justin Kluivert",
+      "club": "ROM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 99,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "javier-pastore-55215",
+      "name": "Javier Pastore",
+      "club": "ROM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mirko-antonucci-315852",
+      "name": "Mirko Antonucci",
+      "club": "ROM",
+      "season": 2021,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 48,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stephan-el-shaarawy-94529",
+      "name": "Stephan El Shaarawy",
+      "club": "ROM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 92,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruben-providence-536520",
+      "name": "Ruben Providence",
+      "club": "ROM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 36,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€350k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "riccardo-ciervo-628558",
+      "name": "Riccardo Ciervo",
+      "club": "ROM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 37,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "suf-podgoreanu-540827",
+      "name": "Suf Podgoreanu",
+      "club": "ROM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 38,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carles-perez-282810",
+      "name": "Carles Pérez",
+      "club": "ROM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 31,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pedro-65278",
+      "name": "Pedro",
+      "club": "ROM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 6.89,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "mory-bamba-536455",
+      "name": "Mory Bamba",
+      "club": "ROM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 41,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicolo-zaniolo-392085",
+      "name": "Nicolò Zaniolo",
+      "club": "ROM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€40.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "borja-mayoral-298976",
+      "name": "Borja Mayoral",
+      "club": "ROM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€14.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "edin-dzeko-28396",
+      "name": "Edin Dzeko",
+      "club": "ROM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 7.04,
+      "ratingSource": "fotmob"
+    },
+    {
+      "playerId": "lamine-tall-720868",
+      "name": "Lamine Tall",
+      "club": "ROM",
+      "season": 2021,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 45,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

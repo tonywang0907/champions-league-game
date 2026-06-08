@@ -1,0 +1,534 @@
+{
+  "club": "LIV",
+  "season": 2009,
+  "name": "Liverpool",
+  "squad": [
+    {
+      "playerId": "pepe-reina-7825",
+      "name": "Pepe Reina",
+      "club": "LIV",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€19.00m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "diego-cavalieri-53231",
+      "name": "Diego Cavalieri",
+      "club": "LIV",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "charles-itandje-5470",
+      "name": "Charles Itandje",
+      "club": "LIV",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "martin-hansen-45601",
+      "name": "Martin Hansen",
+      "club": "LIV",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 41,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 59,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "peter-gulacsi-57071",
+      "name": "Péter Gulácsi",
+      "club": "LIV",
+      "season": 2009,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 64,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jamie-carragher-3597",
+      "name": "Jamie Carragher",
+      "club": "LIV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 89,
+      "legend": false,
+      "marketValue": "€19.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "martin-skrtel-24180",
+      "name": "Martin Skrtel",
+      "club": "LIV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 37,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-agger-22832",
+      "name": "Daniel Agger",
+      "club": "LIV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€12.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sami-hyypia-3470",
+      "name": "Sami Hyypiä",
+      "club": "LIV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€2.70m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fabio-aurelio-7570",
+      "name": "Fábio Aurélio",
+      "club": "LIV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "emiliano-insua-45599",
+      "name": "Emiliano Insúa",
+      "club": "LIV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alvaro-arbeloa-28260",
+      "name": "Álvaro Arbeloa",
+      "club": "LIV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "philipp-degen-2895",
+      "name": "Philipp Degen",
+      "club": "LIV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stephen-darby-29933",
+      "name": "Stephen Darby",
+      "club": "LIV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 32,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 55,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "martin-kelly-78959",
+      "name": "Martin Kelly",
+      "club": "LIV",
+      "season": 2009,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 51,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "xabi-alonso-7476",
+      "name": "Xabi Alonso",
+      "club": "LIV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€27.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "javier-mascherano-19981",
+      "name": "Javier Mascherano",
+      "club": "LIV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€26.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lucas-leiva-41414",
+      "name": "Lucas Leiva",
+      "club": "LIV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "damien-plessis-58364",
+      "name": "Damien Plessis",
+      "club": "LIV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jay-spearing-52111",
+      "name": "Jay Spearing",
+      "club": "LIV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 52,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "steven-gerrard-3109",
+      "name": "Steven Gerrard",
+      "club": "LIV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 94,
+      "legend": true,
+      "marketValue": "€50.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "albert-riera-7373",
+      "name": "Albert Riera",
+      "club": "LIV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrea-dossena-21863",
+      "name": "Andrea Dossena",
+      "club": "LIV",
+      "season": 2009,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 2,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ryan-babel-16135",
+      "name": "Ryan Babel",
+      "club": "LIV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 19,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "dirk-kuyt-4010",
+      "name": "Dirk Kuyt",
+      "club": "LIV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 18,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€18.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yossi-benayoun-7858",
+      "name": "Yossi Benayoun",
+      "club": "LIV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 15,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.50m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jermaine-pennant-3195",
+      "name": "Jermaine Pennant",
+      "club": "LIV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 27,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€5.70m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nabil-el-zhar-37917",
+      "name": "Nabil El Zhar",
+      "club": "LIV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 31,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andriy-voronin-1075",
+      "name": "Andriy Voronin",
+      "club": "LIV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "fernando-torres-7767",
+      "name": "Fernando Torres",
+      "club": "LIV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 92,
+      "legend": true,
+      "marketValue": "€45.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "robbie-keane-3144",
+      "name": "Robbie Keane",
+      "club": "LIV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€19.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-n-gog-41242",
+      "name": "David N'Gog",
+      "club": "LIV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "krisztian-nemeth-48262",
+      "name": "Krisztián Németh",
+      "club": "LIV",
+      "season": 2009,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    }
+  ]
+}

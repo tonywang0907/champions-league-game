@@ -1,0 +1,337 @@
+{
+  "club": "RUS",
+  "season": 2026,
+  "name": "Royale Union Saint-Gilloise",
+  "squad": [
+    {
+      "playerId": "kjell-scherpen-463527",
+      "name": "Kjell Scherpen",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "GOL"
+      ],
+      "number": 37,
+      "force": 77,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "vic-chambaere-565429",
+      "name": "Vic Chambaere",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 65,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "giorgi-kavlashvili-1193791",
+      "name": "Giorgi Kavlashvili",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "GOL"
+      ],
+      "number": 18,
+      "force": 63,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "jens-teunckens-289640",
+      "name": "Jens Teunckens",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "GOL"
+      ],
+      "number": 21,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "kevin-mac-allister-428920",
+      "name": "Kevin Mac Allister",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 86,
+      "legend": false,
+      "rawRating": 87,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ross-sykes-450958",
+      "name": "Ross Sykes",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "fedde-leysen-660746",
+      "name": "Fedde Leysen",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 48,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mamadou-thierno-barry-1250976",
+      "name": "Mamadou Thierno Barry",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "massire-sylla-1256870",
+      "name": "Massiré Sylla",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "louis-patris-502247",
+      "name": "Louis Patris",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 69,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "guillaume-francois-72736",
+      "name": "Guillaume François",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "adem-zorgane-592403",
+      "name": "Adem Zorgane",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 81,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "kamiel-van-de-perre-655021",
+      "name": "Kamiel Van De Perre",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 67,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ivan-pavlic-719383",
+      "name": "Ivan Pavlic",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 66,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "anan-khalaili-945021",
+      "name": "Anan Khalaili",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "MD"
+      ],
+      "number": 25,
+      "force": 75,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ousseynou-niang-509463",
+      "name": "Ousseynou Niang",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "ME"
+      ],
+      "number": 22,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "anouar-ait-el-hadj-486039",
+      "name": "Anouar Ait El Hadj",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "guilherme-smith-949337",
+      "name": "Guilherme Smith",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 64,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "raul-florucz-449444",
+      "name": "Raul Florucz",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 70,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mohammed-fuseini-979410",
+      "name": "Mohammed Fuseini",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 72,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mateo-biondic-810285",
+      "name": "Mateo Biondic",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 82,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marc-giger-659317",
+      "name": "Marc Giger",
+      "club": "RUS",
+      "season": 2026,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

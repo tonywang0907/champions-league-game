@@ -1,0 +1,562 @@
+{
+  "club": "GOR",
+  "season": 2011,
+  "name": "Gorica",
+  "squad": [
+    {
+      "playerId": "josip-skoric-27934",
+      "name": "Josip Skoric",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "igor-lovric-38058",
+      "name": "Igor Lovric",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "dean-perkovic-91785",
+      "name": "Dean Perkovic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "andrej-prskalo-38204",
+      "name": "Andrej Prskalo",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "miralem-residovic-181387",
+      "name": "Miralem Residovic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "dalibor-pauletic-27555",
+      "name": "Dalibor Pauletic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "robert-deak-60117",
+      "name": "Robert Deak",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 2,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "julio-barrabes-60513",
+      "name": "Julio Barrabes",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ninoslav-milenkovic-6623",
+      "name": "Ninoslav Milenkovic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mirko-plantic-27911",
+      "name": "Mirko Plantic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "goran-barisic-48816",
+      "name": "Goran Barisic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "slobodan-stranatic-34552",
+      "name": "Slobodan Stranatic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "igor-zurzinov-38512",
+      "name": "Igor Zurzinov",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "hasan-kacic-13065",
+      "name": "Hasan Kacic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mateo-susic-83287",
+      "name": "Mateo Susic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sinisa-linic-27888",
+      "name": "Sinisa Linic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mislav-andjelkovic-38051",
+      "name": "Mislav Andjelkovic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "gjergj-bushaj-138592",
+      "name": "Gjergj Bushaj",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "liridon-lekaj-159271",
+      "name": "Liridon Lekaj",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "armend-alimi-65001",
+      "name": "Armend Alimi",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "hrvoje-kovacevic-36834",
+      "name": "Hrvoje Kovacevic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "kristian-batelic-159089",
+      "name": "Kristian Batelic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "marjan-markovic-14539",
+      "name": "Marjan Markovic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dragan-zupan-38369",
+      "name": "Dragan Zupan",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "eliomar-51633",
+      "name": "Eliomar",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 50,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ivor-weitzer-50695",
+      "name": "Ivor Weitzer",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dean-stojanovic-156776",
+      "name": "Dean Stojanovic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "paolo-grbac-70305",
+      "name": "Paolo Grbac",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ivan-rodic-47375",
+      "name": "Ivan Rodic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "goran-roce-32929",
+      "name": "Goran Roce",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mario-juric-19066",
+      "name": "Mario Juric",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 16,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "henri-belle-156363",
+      "name": "Henri Bellé",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 74,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "asim-sehic-27564",
+      "name": "Asim Sehic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "franjo-tepuric-41081",
+      "name": "Franjo Tepuric",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "bosko-stupic-28649",
+      "name": "Bosko Stupic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "emir-hadzic-28403",
+      "name": "Emir Hadzic",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 72,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nikola-prelcec-91789",
+      "name": "Nikola Prelcec",
+      "club": "GOR",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

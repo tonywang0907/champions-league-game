@@ -1,0 +1,697 @@
+{
+  "club": "DUN1",
+  "season": 2011,
+  "name": "Dundalk",
+  "squad": [
+    {
+      "playerId": "paul-murphy-8055",
+      "name": "Paul Murphy",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 67,
+      "legend": false,
+      "rawRating": 51,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "peter-cherrie-18197",
+      "name": "Peter Cherrie",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "matt-gregg-85692",
+      "name": "Matt Gregg",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 65,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "craig-hanlon-199107",
+      "name": "Craig Hanlon",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 78,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "colin-hawkins-46745",
+      "name": "Colin Hawkins",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "wayne-hatswell-92516",
+      "name": "Wayne Hatswell",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 65,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "shane-guthrie-68171",
+      "name": "Shane Guthrie",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 64,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "garry-breen-61620",
+      "name": "Garry Breen",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 63,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ciaran-mcguigan-132731",
+      "name": "Ciarán McGuigan",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 63,
+      "legend": false,
+      "rawRating": 53,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "michael-hector-157490",
+      "name": "Michael Hector",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 62,
+      "legend": false,
+      "rawRating": 51,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "matt-foley-195761",
+      "name": "Matt Foley",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "cian-byrne-199104",
+      "name": "Cian Byrne",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stephen-hutchinson-182047",
+      "name": "Stephen Hutchinson",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "eoghan-osborne-108603",
+      "name": "Eoghan Osborne",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 62,
+      "legend": false,
+      "rawRating": 53,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nathan-murphy-112044",
+      "name": "Nathan Murphy",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 62,
+      "legend": false,
+      "rawRating": 53,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "michael-synnott-42297",
+      "name": "Michael Synnott",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "simon-madden-66214",
+      "name": "Simon Madden",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 62,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "shaun-kelly-59274",
+      "name": "Shaun Kelly",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 62,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "tom-miller-136544",
+      "name": "Tom Miller",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "glen-trainor-182062",
+      "name": "Glen Trainor",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ben-mclaughlin-203828",
+      "name": "Ben McLaughlin",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "philip-duffy-124758",
+      "name": "Philip Duffy",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "john-smyth-100991",
+      "name": "John Smyth",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 62,
+      "legend": false,
+      "rawRating": 51,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "carl-mchugh-148957",
+      "name": "Carl McHugh",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "greg-bolger-85713",
+      "name": "Greg Bolger",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "alan-cawley-24582",
+      "name": "Alan Cawley",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "christopher-kerr-151181",
+      "name": "Christopher Kerr",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "conor-mcdonald-202717",
+      "name": "Conor McDonald",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "dean-bennett-50003",
+      "name": "Dean Bennett",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 62,
+      "legend": false,
+      "rawRating": 53,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "danny-kearns-87657",
+      "name": "Danny Kearns",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "stephen-maher-49609",
+      "name": "Stephen Maher",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "stephen-mcdonnell-107546",
+      "name": "Stephen McDonnell",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 62,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "michael-mcgowan-36543",
+      "name": "Michael McGowan",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 33,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "fahrudin-kuduzovic-68538",
+      "name": "Fahrudin Kuduzovic",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 34,
+      "force": 68,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "keith-ward-96521",
+      "name": "Keith Ward",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 62,
+      "legend": false,
+      "rawRating": 52,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ross-gaynor-39512",
+      "name": "Ross Gaynor",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 62,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mark-quigley-10257",
+      "name": "Mark Quigley",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 76,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "steven-lennon-46112",
+      "name": "Steven Lennon",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jason-byrne-24579",
+      "name": "Jason Byrne",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 74,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "neale-fenn-34620",
+      "name": "Neale Fenn",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 40,
+      "force": 71,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mark-griffin-105438",
+      "name": "Mark Griffin",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 62,
+      "legend": false,
+      "rawRating": 52,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "tiarnan-mulvenna-103853",
+      "name": "Tiarnán Mulvenna",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 42,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "gerard-mcsorley-182054",
+      "name": "Gerard McSorley",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 43,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "chris-reilly-199111",
+      "name": "Chris Reilly",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 44,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "bob-mckenna-203827",
+      "name": "Bob McKenna",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 45,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "johnny-breen-136258",
+      "name": "Johnny Breen",
+      "club": "DUN1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 62,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

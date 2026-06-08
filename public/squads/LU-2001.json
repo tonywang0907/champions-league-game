@@ -1,0 +1,502 @@
+{
+  "club": "LU",
+  "season": 2001,
+  "name": "Leeds United",
+  "squad": [
+    {
+      "playerId": "nigel-martyn-3629",
+      "name": "Nigel Martyn",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-robinson-3630",
+      "name": "Paul Robinson",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dejan-milosevic-3770",
+      "name": "Dejan Milosevic",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 69,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lucas-radebe-3088",
+      "name": "Lucas Radebe",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jonathan-woodgate-3224",
+      "name": "Jonathan Woodgate",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-duberry-3633",
+      "name": "Michael Duberry",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "danny-hay-14020",
+      "name": "Danny Hay",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rio-ferdinand-3235",
+      "name": "Rio Ferdinand",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-molenaar-6249",
+      "name": "Robert Molenaar",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 30,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ian-harte-3634",
+      "name": "Ian Harte",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dominic-matteo-3765",
+      "name": "Dominic Matteo",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gareth-evans-214709",
+      "name": "Gareth Evans",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "LE"
+      ],
+      "number": 31,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gary-kelly-3631",
+      "name": "Gary Kelly",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "danny-mills-3743",
+      "name": "Danny Mills",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alan-maybury-12597",
+      "name": "Alan Maybury",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "olivier-dacourt-3572",
+      "name": "Olivier Dacourt",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-batty-3295",
+      "name": "David Batty",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jacob-burns-4096",
+      "name": "Jacob Burns",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "wesley-boyle-107186",
+      "name": "Wesley Boyle",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lee-bowyer-3877",
+      "name": "Lee Bowyer",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alan-smith-3768",
+      "name": "Alan Smith",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eirik-bakke-3284",
+      "name": "Eirik Bakke",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "matt-jones-4252",
+      "name": "Matt Jones",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jamie-mcmaster-3766",
+      "name": "Jamie McMaster",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kevin-aherne-evans-544227",
+      "name": "Kevin Aherne-Evans",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stephen-mcphail-3764",
+      "name": "Stephen McPhail",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "ME"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jason-wilcox-3320",
+      "name": "Jason Wilcox",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "ME"
+      ],
+      "number": 16,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tony-hackworth-13701",
+      "name": "Tony Hackworth",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "harry-kewell-3241",
+      "name": "Harry Kewell",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "PE"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robbie-keane-3144",
+      "name": "Robbie Keane",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-bridges-3767",
+      "name": "Michael Bridges",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mark-viduka-3242",
+      "name": "Mark Viduka",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "darren-huckerby-3136",
+      "name": "Darren Huckerby",
+      "club": "LU",
+      "season": 2001,
+      "positions": [
+        "CA"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

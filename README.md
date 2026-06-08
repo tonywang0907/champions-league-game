@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# UCL Draft
 
-## Getting Started
+A [7a0](https://7a0.com.br/)-style Champions League draft game. Roll a club and UCL season, draft 11 players from that squad, and simulate a full Champions League run — league phase, knockouts, and the final. Win every round to lift the trophy.
 
-First, run the development server:
+## Develop
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Next.js 16 (App Router)
+- TypeScript
+- Tailwind CSS v4
+- Static squad JSON in `public/squads/`
 
-## Learn More
+## Data
 
-To learn more about Next.js, take a look at the following resources:
+- `public/squads/index.json` — valid club + season pairs
+- `public/squads/{CLUB-SEASON}.json` — player pools with `force` ratings
+- `node scripts/generate-squads.mjs` — scaffold missing squads from templates
+- `npm run squads:ratings` — FotMob (2010+) / SoFIFA (2007–09) / TM fallback, with cross-source calibration
+- `npm run squads:recalc` — re-apply calibration from cached `rawRating` (no API calls)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Rename folder
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The repo package is `ucl-7-0`. To rename the folder on disk (when the IDE is closed):
 
-## Deploy on Vercel
+```powershell
+Rename-Item "Desktop\0-82" "ucl-7-0"
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Unofficial fan project — not affiliated with UEFA.

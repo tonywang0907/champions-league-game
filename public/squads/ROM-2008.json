@@ -1,0 +1,594 @@
+{
+  "club": "ROM",
+  "season": 2008,
+  "name": "Roma",
+  "squad": [
+    {
+      "playerId": "doni-20392",
+      "name": "Doni",
+      "club": "ROM",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gianluca-curci-24001",
+      "name": "Gianluca Curci",
+      "club": "ROM",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julio-sergio-20052",
+      "name": "Júlio Sérgio",
+      "club": "ROM",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 27,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "carlo-zotti-16865",
+      "name": "Carlo Zotti",
+      "club": "ROM",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "riccardo-delfino-342812",
+      "name": "Riccardo Delfino",
+      "club": "ROM",
+      "season": 2008,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 37,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "philippe-mexes-5422",
+      "name": "Philippe Mexès",
+      "club": "ROM",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 87,
+      "legend": false,
+      "marketValue": "€17.50m",
+      "rawRating": 84,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "juan-1599",
+      "name": "Juan",
+      "club": "ROM",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€15.50m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matteo-ferrari-5860",
+      "name": "Matteo Ferrari",
+      "club": "ROM",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "samuel-kuffour-208",
+      "name": "Samuel Kuffour",
+      "club": "ROM",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 31,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-andreolli-36356",
+      "name": "Marco Andreolli",
+      "club": "ROM",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€950k",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "riccardo-brosco-89034",
+      "name": "Riccardo Brosco",
+      "club": "ROM",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 40,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "max-tonetto-6447",
+      "name": "Max Tonetto",
+      "club": "ROM",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.80m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antunes-44699",
+      "name": "Antunes",
+      "club": "ROM",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cicinho-26101",
+      "name": "Cicinho",
+      "club": "ROM",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-cassetti-16975",
+      "name": "Marco Cassetti",
+      "club": "ROM",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 77,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-panucci-5940",
+      "name": "Christian Panucci",
+      "club": "ROM",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleandro-rosi-34239",
+      "name": "Aleandro Rosi",
+      "club": "ROM",
+      "season": 2008,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 28,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniele-de-rossi-5947",
+      "name": "Daniele De Rossi",
+      "club": "ROM",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ahmed-barusso-40979",
+      "name": "Ahmed Barusso",
+      "club": "ROM",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "massimiliano-marsili-55791",
+      "name": "Massimiliano Marsili",
+      "club": "ROM",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 35,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alberto-aquilani-5957",
+      "name": "Alberto Aquilani",
+      "club": "ROM",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 76,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "david-pizarro-5896",
+      "name": "David Pizarro",
+      "club": "ROM",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€13.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matteo-brighi-5868",
+      "name": "Matteo Brighi",
+      "club": "ROM",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "claudio-della-penna-55783",
+      "name": "Claudio Della Penna",
+      "club": "ROM",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 36,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "daniel-unal-52559",
+      "name": "Daniel Unal",
+      "club": "ROM",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edgar-alvarez-28006",
+      "name": "Édgar Álvarez",
+      "club": "ROM",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joao-paulo-99926",
+      "name": "João Paulo",
+      "club": "ROM",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 39,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "adrian-pit-19924",
+      "name": "Adrian Piț",
+      "club": "ROM",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 26,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "simone-perrotta-5922",
+      "name": "Simone Perrotta",
+      "club": "ROM",
+      "season": 2008,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 85,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mancini-15291",
+      "name": "Mancini",
+      "club": "ROM",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 30,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€19.00m",
+      "rawRating": 81,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rodrigo-taddei-15342",
+      "name": "Rodrigo Taddei",
+      "club": "ROM",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€12.50m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ludovic-giuly-5299",
+      "name": "Ludovic Giuly",
+      "club": "ROM",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mauro-esposito-20735",
+      "name": "Mauro Esposito",
+      "club": "ROM",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 18,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "francesco-totti-5958",
+      "name": "Francesco Totti",
+      "club": "ROM",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 90,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "rawRating": 88,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mirko-vucinic-6448",
+      "name": "Mirko Vučinić",
+      "club": "ROM",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "shabani-nonda-3499",
+      "name": "Shabani Nonda",
+      "club": "ROM",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "keivan-zarineh-55802",
+      "name": "Keivan Zarineh",
+      "club": "ROM",
+      "season": 2008,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "club": "MUN",
+  "season": 1997,
+  "name": "Man United",
+  "squad": [
+    {
+      "playerId": "paul-gibson-176014",
+      "name": "Paul Gibson",
+      "club": "MUN",
+      "season": 1997,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "peter-schmeichel-3465",
+      "name": "Peter Schmeichel",
+      "club": "MUN",
+      "season": 1997,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raimond-van-der-gouw-3644",
+      "name": "Raimond van der Gouw",
+      "club": "MUN",
+      "season": 1997,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 17,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kevin-pilkington-77354",
+      "name": "Kevin Pilkington",
+      "club": "MUN",
+      "season": 1997,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-may-3538",
+      "name": "David May",
+      "club": "MUN",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gary-pallister-106917",
+      "name": "Gary Pallister",
+      "club": "MUN",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ronny-johnsen-3578",
+      "name": "Ronny Johnsen",
+      "club": "MUN",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "chris-casper-150434",
+      "name": "Chris Casper",
+      "club": "MUN",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "denis-irwin-4280",
+      "name": "Denis Irwin",
+      "club": "MUN",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gary-neville-3403",
+      "name": "Gary Neville",
+      "club": "MUN",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "phil-neville-3404",
+      "name": "Phil Neville",
+      "club": "MUN",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-o-kane-150458",
+      "name": "John O'Kane",
+      "club": "MUN",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-curtis-7913",
+      "name": "John Curtis",
+      "club": "MUN",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 31,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-clegg-106894",
+      "name": "Michael Clegg",
+      "club": "MUN",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 32,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicky-butt-3543",
+      "name": "Nicky Butt",
+      "club": "MUN",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ronnie-wallwork-3305",
+      "name": "Ronnie Wallwork",
+      "club": "MUN",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "grant-brebner-12687",
+      "name": "Grant Brebner",
+      "club": "MUN",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "simon-davies-176012",
+      "name": "Simon Davies",
+      "club": "MUN",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roy-keane-3396",
+      "name": "Roy Keane",
+      "club": "MUN",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paul-scholes-3397",
+      "name": "Paul Scholes",
+      "club": "MUN",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "phil-mulryne-11720",
+      "name": "Phil Mulryne",
+      "club": "MUN",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-appleton-3279",
+      "name": "Michael Appleton",
+      "club": "MUN",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "david-beckham-3139",
+      "name": "David Beckham",
+      "club": "MUN",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 10,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ryan-giggs-3406",
+      "name": "Ryan Giggs",
+      "club": "MUN",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 11,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jordi-cruijff-7436",
+      "name": "Jordi Cruijff",
+      "club": "MUN",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ben-thornley-16727",
+      "name": "Ben Thornley",
+      "club": "MUN",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "karel-poborsky-3420",
+      "name": "Karel Poborský",
+      "club": "MUN",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 15,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "terry-cooke-13404",
+      "name": "Terry Cooke",
+      "club": "MUN",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eric-cantona-12000",
+      "name": "Éric Cantona",
+      "club": "MUN",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "brian-mcclair-101130",
+      "name": "Brian McClair",
+      "club": "MUN",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 13,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jon-macken-4080",
+      "name": "Jon Macken",
+      "club": "MUN",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andy-cole-3238",
+      "name": "Andy Cole",
+      "club": "MUN",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ole-gunnar-solskjaer-3394",
+      "name": "Ole Gunnar Solskjaer",
+      "club": "MUN",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

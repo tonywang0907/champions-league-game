@@ -1,0 +1,367 @@
+{
+  "club": "IFK",
+  "season": 1993,
+  "name": "IFK Göteborg",
+  "squad": [
+    {
+      "playerId": "dick-last-32913",
+      "name": "Dick Last",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-ravelli-101104",
+      "name": "Thomas Ravelli",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 66,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ola-svensson-182723",
+      "name": "Ola Svensson",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-andersson-597309",
+      "name": "Thomas Andersson",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joachim-bjorklund-3642",
+      "name": "Joachim Björklund",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tore-pedersen-99931",
+      "name": "Tore Pedersen",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pontus-kamark-102617",
+      "name": "Pontus Kåmark",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jonas-olsson-172472",
+      "name": "Jonas Olsson",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mikael-nilsson-101100",
+      "name": "Mikael Nilsson",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "LE"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "magnus-johansson-4632",
+      "name": "Magnus Johansson",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "LD"
+      ],
+      "number": 10,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "magnus-erlingmark-19215",
+      "name": "Magnus Erlingmark",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-hvenfelt-176016",
+      "name": "Thomas Hvenfelt",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "MEI"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hakan-mild-19252",
+      "name": "Håkan Mild",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefan-rehn-101105",
+      "name": "Stefan Rehn",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefan-lindqvist-172494",
+      "name": "Stefan Lindqvist",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "martin-ulander-3751",
+      "name": "Martin Ulander",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "MD"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "peter-eriksson-172480",
+      "name": "Peter Eriksson",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "MD"
+      ],
+      "number": 17,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fredrik-leksell-182717",
+      "name": "Fredrik Leksell",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "patrik-bengtsson-182709",
+      "name": "Patrik Bengtsson",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "PE"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "johnny-ekstrom-84557",
+      "name": "Johnny Ekström",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kaj-eskelinen-118358",
+      "name": "Kaj Eskelinen",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mikael-martinsson-172489",
+      "name": "Mikael Martinsson",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "magnus-gustafsson-176015",
+      "name": "Magnus Gustafsson",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vlatko-stojcevski-369976",
+      "name": "Vlatko Stojcevski",
+      "club": "IFK",
+      "season": 1993,
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

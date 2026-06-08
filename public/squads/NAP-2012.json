@@ -1,0 +1,455 @@
+{
+  "club": "NAP",
+  "season": 2012,
+  "name": "Napoli",
+  "squad": [
+    {
+      "playerId": "morgan-de-sanctis-5880",
+      "name": "Morgan De Sanctis",
+      "club": "NAP",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 91,
+      "legend": true,
+      "marketValue": "€4.20m",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "antonio-rosati-6442",
+      "name": "Antonio Rosati",
+      "club": "NAP",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 83,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€2.30m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "roberto-colombo-43411",
+      "name": "Roberto Colombo",
+      "club": "NAP",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 15,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paolo-cannavaro-5858",
+      "name": "Paolo Cannavaro",
+      "club": "NAP",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "miguel-britos-76799",
+      "name": "Miguel Britos",
+      "club": "NAP",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 85,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hugo-campagnaro-21782",
+      "name": "Hugo Campagnaro",
+      "club": "NAP",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 84,
+      "legend": false,
+      "marketValue": "€4.80m",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "federico-fernandez-85475",
+      "name": "Federico Fernández",
+      "club": "NAP",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ignacio-fideleff-66960",
+      "name": "Ignacio Fideleff",
+      "club": "NAP",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "salvatore-aronica-19182",
+      "name": "Salvatore Aronica",
+      "club": "NAP",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leandro-rinaudo-21988",
+      "name": "Leandro Rinaudo",
+      "club": "NAP",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christian-maggio-21151",
+      "name": "Christian Maggio",
+      "club": "NAP",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 11,
+      "force": 88,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gianluca-grava-8207",
+      "name": "Gianluca Grava",
+      "club": "NAP",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gokhan-inler-19041",
+      "name": "Gökhan Inler",
+      "club": "NAP",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 88,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "walter-gargano-52266",
+      "name": "Walter Gargano",
+      "club": "NAP",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-donadel-6427",
+      "name": "Marco Donadel",
+      "club": "NAP",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marek-hamsik-38593",
+      "name": "Marek Hamsik",
+      "club": "NAP",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€25.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "blerim-dzemaili-9967",
+      "name": "Blerim Dzemaili",
+      "club": "NAP",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jacopo-dezi-165531",
+      "name": "Jacopo Dezi",
+      "club": "NAP",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€300k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "camilo-zuniga-37941",
+      "name": "Camilo Zúñiga",
+      "club": "NAP",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 18,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andrea-dossena-21863",
+      "name": "Andrea Dossena",
+      "club": "NAP",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 8,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€3.20m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "massimiliano-ammendola-218227",
+      "name": "Massimiliano Ammendola",
+      "club": "NAP",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 90,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mario-santana-6721",
+      "name": "Mario Santana",
+      "club": "NAP",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 19,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ezequiel-lavezzi-50570",
+      "name": "Ezequiel Lavezzi",
+      "club": "NAP",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 93,
+      "legend": true,
+      "marketValue": "€30.00m",
+      "rawRating": 85,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "goran-pandev-12563",
+      "name": "Goran Pandev",
+      "club": "NAP",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€11.00m",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "giuseppe-mascara-22085",
+      "name": "Giuseppe Mascara",
+      "club": "NAP",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "eduardo-vargas-89718",
+      "name": "Eduardo Vargas",
+      "club": "NAP",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 16,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristian-chavez-70132",
+      "name": "Cristian Chávez",
+      "club": "NAP",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "cristiano-lucarelli-21408",
+      "name": "Cristiano Lucarelli",
+      "club": "NAP",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 99,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    }
+  ]
+}

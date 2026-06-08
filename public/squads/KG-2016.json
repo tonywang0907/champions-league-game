@@ -1,0 +1,582 @@
+{
+  "club": "KG",
+  "season": 2016,
+  "name": "KAA Gent",
+  "squad": [
+    {
+      "playerId": "laszlo-koteles-57188",
+      "name": "László Köteles",
+      "club": "KG",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marco-bizot-124884",
+      "name": "Marco Bizot",
+      "club": "KG",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nordin-jackers-250543",
+      "name": "Nordin Jackers",
+      "club": "KG",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 56,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "gaetan-coucke-338651",
+      "name": "Gaëtan Coucke",
+      "club": "KG",
+      "season": 2016,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "christian-kabasele-81512",
+      "name": "Christian Kabasele",
+      "club": "KG",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kara-mbodj-141828",
+      "name": "Kara Mbodj",
+      "club": "KG",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sebastien-dewaest-125754",
+      "name": "Sébastien Dewaest",
+      "club": "KG",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "derrick-tshimanga-78507",
+      "name": "Derrick Tshimanga",
+      "club": "KG",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dries-wouters-249570",
+      "name": "Dries Wouters",
+      "club": "KG",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€250k",
+      "rawRating": 58,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jere-uronen-131827",
+      "name": "Jere Uronen",
+      "club": "KG",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€900k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "brian-hamalainen-61336",
+      "name": "Brian Hämäläinen",
+      "club": "KG",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 4,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "anele-ngcongca-63846",
+      "name": "Anele Ngcongca",
+      "club": "KG",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "timothy-castagne-262226",
+      "name": "Timothy Castagne",
+      "club": "KG",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 41,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sandy-walsh-187329",
+      "name": "Sandy Walsh",
+      "club": "KG",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 5,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 64,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alessandro-ciranni-338680",
+      "name": "Alessandro Ciranni",
+      "club": "KG",
+      "season": 2016,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "rawRating": 53,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "wilfred-ndidi-274839",
+      "name": "Wilfred Ndidi",
+      "club": "KG",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "rawRating": 61,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "yoni-buyens-42189",
+      "name": "Yoni Buyens",
+      "club": "KG",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 71,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "bennard-kumordzi-36586",
+      "name": "Bennard Kumordzi",
+      "club": "KG",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ruslan-malinovskyi-207877",
+      "name": "Ruslan Malinovskyi",
+      "club": "KG",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.80m",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "siebe-schrijvers-208552",
+      "name": "Siebe Schrijvers",
+      "club": "KG",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julien-gorius-26797",
+      "name": "Julien Gorius",
+      "club": "KG",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€650k",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tornike-okriashvili-137939",
+      "name": "Tornike Okriashvili",
+      "club": "KG",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "alejandro-pozuelo-188853",
+      "name": "Alejandro Pozuelo",
+      "club": "KG",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "pieter-gerkens-183383",
+      "name": "Pieter Gerkens",
+      "club": "KG",
+      "season": 2016,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "neeskens-kebano-111422",
+      "name": "Neeskens Kebano",
+      "club": "KG",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 92,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "leon-bailey-387626",
+      "name": "Leon Bailey",
+      "club": "KG",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 31,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": 66,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "aleksandar-cavric-189839",
+      "name": "Aleksandar Cavric",
+      "club": "KG",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 27,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€600k",
+      "rawRating": 68,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "thomas-buffel-4377",
+      "name": "Thomas Buffel",
+      "club": "KG",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 19,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€500k",
+      "rawRating": 71,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "paolino-bertaccini-249526",
+      "name": "Paolino Bertaccini",
+      "club": "KG",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€200k",
+      "rawRating": 55,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "luka-zarandia-250073",
+      "name": "Luka Zarandia",
+      "club": "KG",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€150k",
+      "rawRating": 55,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nikolaos-karelis-63487",
+      "name": "Nikolaos Karelis",
+      "club": "KG",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "enes-unal-251106",
+      "name": "Enes Ünal",
+      "club": "KG",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "sekou-cisse-22339",
+      "name": "Sekou Cissé",
+      "club": "KG",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": 70,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ally-samatta-182201",
+      "name": "Ally Samatta",
+      "club": "KG",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 77,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "igor-de-camargo-13023",
+      "name": "Igor de Camargo",
+      "club": "KG",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kim-ojo-91225",
+      "name": "Kim Ojo",
+      "club": "KG",
+      "season": 2016,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": 69,
+      "ratingSource": "fifa"
+    }
+  ]
+}

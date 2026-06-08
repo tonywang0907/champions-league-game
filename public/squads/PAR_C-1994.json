@@ -1,0 +1,247 @@
+{
+  "club": "PAR_C",
+  "season": 1994,
+  "name": "Parma",
+  "squad": [
+    {
+      "playerId": "ugur-kurt-1108867",
+      "name": "Uğur Kurt",
+      "club": "PAR_C",
+      "season": 1994,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "omay-y-lmazer-1426520",
+      "name": "Omay Yılmazer",
+      "club": "PAR_C",
+      "season": 1994,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 66,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tuncay-korkmaz-827480",
+      "name": "Tuncay Korkmaz",
+      "club": "PAR_C",
+      "season": 1994,
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mehmet-bulduk-1308224",
+      "name": "Mehmet Bulduk",
+      "club": "PAR_C",
+      "season": 1994,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sabahattin-gunes-1360977",
+      "name": "Sabahattin Güneş",
+      "club": "PAR_C",
+      "season": 1994,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "muammer-surmeli-38183",
+      "name": "Muammer Sürmeli",
+      "club": "PAR_C",
+      "season": 1994,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ismail-yalc-nkaya-598641",
+      "name": "İsmail Yalçınkaya",
+      "club": "PAR_C",
+      "season": 1994,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "omer-dogan-960517",
+      "name": "Ömer Doğan",
+      "club": "PAR_C",
+      "season": 1994,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 68,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "serdar-hoshan-649346",
+      "name": "Serdar Hoşhan",
+      "club": "PAR_C",
+      "season": 1994,
+      "positions": [
+        "MEI"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "murat-akkaya-867773",
+      "name": "Murat Akkaya",
+      "club": "PAR_C",
+      "season": 1994,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sedat-erkan-949405",
+      "name": "Sedat Erkan",
+      "club": "PAR_C",
+      "season": 1994,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "serdar-samatyal-7216",
+      "name": "Serdar Samatyalı",
+      "club": "PAR_C",
+      "season": 1994,
+      "positions": [
+        "MD"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ozkan-akpolat-872506",
+      "name": "Özkan Akpolat",
+      "club": "PAR_C",
+      "season": 1994,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zeki-demirk-ran-811165",
+      "name": "Zeki Demirkıran",
+      "club": "PAR_C",
+      "season": 1994,
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "abdullah-kocaaga-949421",
+      "name": "Abdullah Kocaağa",
+      "club": "PAR_C",
+      "season": 1994,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ertan-guney-961630",
+      "name": "Ertan Güney",
+      "club": "PAR_C",
+      "season": 1994,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

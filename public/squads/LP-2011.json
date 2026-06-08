@@ -1,0 +1,517 @@
+{
+  "club": "LP",
+  "season": 2011,
+  "name": "Lech Poznan",
+  "squad": [
+    {
+      "playerId": "jasmin-buric-28308",
+      "name": "Jasmin Buric",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "krzysztof-kotorowski-29845",
+      "name": "Krzysztof Kotorowski",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "grzegorz-kasprzik-44053",
+      "name": "Grzegorz Kasprzik",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "gerard-bieszczad-125653",
+      "name": "Gerard Bieszczad",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 62,
+      "legend": false,
+      "rawRating": 51,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "manuel-arboleda-38519",
+      "name": "Manuel Arboleda",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 82,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "hubert-wolakiewicz-24525",
+      "name": "Hubert Wolakiewicz",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "bartosz-bosacki-18527",
+      "name": "Bartosz Bosacki",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marcin-kaminski-129358",
+      "name": "Marcin Kamiński",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 35,
+      "force": 64,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "wojciech-golla-161314",
+      "name": "Wojciech Golla",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 34,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "seweryn-gancarczyk-33176",
+      "name": "Seweryn Gancarczyk",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 2,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "luis-henriquez-58189",
+      "name": "Luis Henríquez",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 25,
+      "force": 62,
+      "legend": false,
+      "rawRating": 55,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "grzegorz-wojtkowiak-24524",
+      "name": "Grzegorz Wojtkowiak",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 68,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "marcin-kikut-24508",
+      "name": "Marcin Kikut",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "bartosz-bereszynski-144143",
+      "name": "Bartosz Bereszyński",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dimitrije-injac-46365",
+      "name": "Dimitrije Injac",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 68,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ivan-djurdjevic-13134",
+      "name": "Ivan Djurdjevic",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "kamil-drygas-146067",
+      "name": "Kamil Drygas",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mateusz-mozdzen-131137",
+      "name": "Mateusz Mozdzen",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "szymon-drewniak-109930",
+      "name": "Szymon Drewniak",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "rafal-murawski-32301",
+      "name": "Rafal Murawski",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "tomasz-bandrowski-9284",
+      "name": "Tomasz Bandrowski",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 65,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jan-zapotoka-74836",
+      "name": "Jan Zapotoka",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "semir-stilic-46340",
+      "name": "Semir Stilic",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "sergey-krivets-53238",
+      "name": "Sergey Krivets",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 70,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jakub-wilk-32607",
+      "name": "Jakub Wilk",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 67,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "tomasz-mikolajczak-115380",
+      "name": "Tomasz Mikolajczak",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "slawomir-peszko-16956",
+      "name": "Slawomir Peszko",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 17,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jacek-kielb-37110",
+      "name": "Jacek Kielb",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 8,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "artjoms-rudnevs-103547",
+      "name": "Artjoms Rudnevs",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 16,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vojo-ubiparip-46128",
+      "name": "Vojo Ubiparip",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 78,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "joel-tshibamba-72798",
+      "name": "Joel Tshibamba",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 66,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "artur-wichniarek-161",
+      "name": "Artur Wichniarek",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 73,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "bartosz-slusarski-24572",
+      "name": "Bartosz Slusarski",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "krzysztof-chrapek-37913",
+      "name": "Krzysztof Chrapek",
+      "club": "LP",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

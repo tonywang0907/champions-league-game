@@ -1,0 +1,577 @@
+{
+  "club": "MS3",
+  "season": 2011,
+  "name": "Metalurg Skopje",
+  "squad": [
+    {
+      "playerId": "jordan-georgievski-54525",
+      "name": "Jordan Georgievski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "trajce-nikov-66254",
+      "name": "Trajce Nikov",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "andreja-efremov-133648",
+      "name": "Andreja Efremov",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "rawRating": 45,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "petar-basnarkov-25562",
+      "name": "Petar Basnarkov",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "stefan-eftimov-140116",
+      "name": "Stefan Eftimov",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "kenan-vatic-255043",
+      "name": "Kenan Vatic",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "milan-ilievski-43832",
+      "name": "Milan Ilievski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "igor-kralevski-31988",
+      "name": "Igor Kralevski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandar-krsteski-54561",
+      "name": "Aleksandar Krsteski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "goran-bogdanovic-80193",
+      "name": "Goran Bogdanovic",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 78,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "miroslav-vajs-29245",
+      "name": "Miroslav Vajs",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "gjoko-cvetanovski-25570",
+      "name": "Gjoko Cvetanovski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ninoslav-dodevski-140123",
+      "name": "Ninoslav Dodevski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "agron-memedi-54129",
+      "name": "Agron Memedi",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "blagojce-damevski-54556",
+      "name": "Blagojce Damevski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 15,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "branislav-medic-26992",
+      "name": "Branislav Medic",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mile-petkovski-66256",
+      "name": "Mile Petkovski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "miodrag-jovanovic-47052",
+      "name": "Miodrag Jovanović",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandar-popovski-86256",
+      "name": "Aleksandar Popovski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vasko-mitrev-25608",
+      "name": "Vasko Mitrev",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "blagoja-ljamcevski-66615",
+      "name": "Blagoja Ljamcevski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jovica-trajcev-26985",
+      "name": "Jovica Trajcev",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "kliment-nastoski-66679",
+      "name": "Kliment Nastoski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "martin-blazevski-105288",
+      "name": "Martin Blazevski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "bojan-mihajlovic-43839",
+      "name": "Bojan Mihajlovic",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "rawRating": 51,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "marko-kostencovski-86245",
+      "name": "Marko Kostencovski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mile-krstev-4644",
+      "name": "Mile Krstev",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ertan-demiri-54521",
+      "name": "Ertan Demiri",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 69,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandar-tenekedziev-86237",
+      "name": "Aleksandar Tenekedziev",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "redzep-redzep-220312",
+      "name": "Redzep Redzep",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 30,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "milan-djuric-100392",
+      "name": "Milan Djuric",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "dragan-nacevski-26993",
+      "name": "Dragan Nacevski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 32,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "lazar-ilijev-66610",
+      "name": "Lazar Ilijev",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 33,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jovan-kostovski-26980",
+      "name": "Jovan Kostovski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "blazhe-ilijoski-57398",
+      "name": "Blazhe Ilijoski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "muzafer-ejupi-70920",
+      "name": "Muzafer Ejupi",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 16,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nikolce-kleckaroski-86226",
+      "name": "Nikolce Kleckaroski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marko-simonovski-153735",
+      "name": "Marko Simonovski",
+      "club": "MS3",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

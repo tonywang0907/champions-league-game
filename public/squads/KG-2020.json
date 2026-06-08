@@ -1,0 +1,532 @@
+{
+  "club": "KG",
+  "season": 2020,
+  "name": "KRC Genk",
+  "squad": [
+    {
+      "playerId": "thomas-didillon-hodl-182891",
+      "name": "Thomas Didillon-Hödl",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "maarten-vandevoordt-486046",
+      "name": "Maarten Vandevoordt",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "danny-vukovic-43113",
+      "name": "Danny Vukovic",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "gaetan-coucke-338651",
+      "name": "Gaëtan Coucke",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "GOL"
+      ],
+      "number": 28,
+      "force": 64,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "tobe-leysen-580434",
+      "name": "Tobe Leysen",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "seppe-bastiaens-547314",
+      "name": "Seppe Bastiaens",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "jhon-lucumi-413565",
+      "name": "Jhon Lucumí",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 76,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "carlos-cuesta-474589",
+      "name": "Carlos Cuesta",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 46,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sebastien-dewaest-125754",
+      "name": "Sébastien Dewaest",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 75,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dries-wouters-249570",
+      "name": "Dries Wouters",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 66,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vladimir-screciu-418219",
+      "name": "Vladimir Screciu",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "shawn-adewoye-358021",
+      "name": "Shawn Adewoye",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 35,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "joakim-maehle-369674",
+      "name": "Joakim Maehle",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "LE"
+      ],
+      "number": 31,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jere-uronen-131827",
+      "name": "Jere Uronen",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "LE"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "neto-borges-557939",
+      "name": "Neto Borges",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 64,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sander-berge-333014",
+      "name": "Sander Berge",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "casper-de-norre-292806",
+      "name": "Casper De Norre",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "MEI"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "eboue-kouassi-314137",
+      "name": "Eboue Kouassi",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "MEI"
+      ],
+      "number": 38,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "patrik-hrosovsky-217879",
+      "name": "Patrik Hrosovsky",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 81,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mats-m-ller-d-hli-190831",
+      "name": "Mats Møller Dæhli",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 69,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "kristian-thorstvedt-564785",
+      "name": "Kristian Thorstvedt",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "MEI"
+      ],
+      "number": 42,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jakub-piotrowski-377243",
+      "name": "Jakub Piotrowski",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "elias-sierra-409514",
+      "name": "Elias Sierra",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ianis-hagi-282076",
+      "name": "Ianis Hagi",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 73,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "benjamin-nygren-475949",
+      "name": "Benjamin Nygren",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "joseph-paintsil-534435",
+      "name": "Joseph Paintsil",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "luca-oyen-551085",
+      "name": "Luca Oyen",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "PE"
+      ],
+      "number": 27,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "junya-ito-348791",
+      "name": "Junya Ito",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "theo-bongonda-280701",
+      "name": "Théo Bongonda",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "PD"
+      ],
+      "number": 27,
+      "force": 78,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dieumerci-ndongala-103284",
+      "name": "Dieumerci Ndongala",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "PD"
+      ],
+      "number": 30,
+      "force": 71,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "bryan-limbombe-502288",
+      "name": "Bryan Limbombe",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "PD"
+      ],
+      "number": 31,
+      "force": 70,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ally-samatta-182201",
+      "name": "Ally Samatta",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 83,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "paul-onuachu-272855",
+      "name": "Paul Onuachu",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 67,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "stephen-odey-491890",
+      "name": "Stephen Odey",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dante-vanzeir-289648",
+      "name": "Dante Vanzeir",
+      "club": "KG",
+      "season": 2020,
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

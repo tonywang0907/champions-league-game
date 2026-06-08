@@ -1,0 +1,566 @@
+{
+  "club": "PSV",
+  "season": 2006,
+  "name": "PSV",
+  "squad": [
+    {
+      "playerId": "heurelho-gomes-19059",
+      "name": "Heurelho Gomes",
+      "club": "PSV",
+      "season": 2006,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edwin-zoetebier-4365",
+      "name": "Edwin Zoetebier",
+      "club": "PSV",
+      "season": 2006,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 21,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nathan-coe-17996",
+      "name": "Nathan Coe",
+      "club": "PSV",
+      "season": 2006,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 23,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alex-15420",
+      "name": "Alex",
+      "club": "PSV",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andre-ooijer-4345",
+      "name": "André Ooijer",
+      "club": "PSV",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eric-addo-4336",
+      "name": "Eric Addo",
+      "club": "PSV",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "wilfred-bouma-4338",
+      "name": "Wilfred Bouma",
+      "club": "PSV",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.80m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "young-pyo-lee-6156",
+      "name": "Young-pyo Lee",
+      "club": "PSV",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.30m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "damarcus-beasley-20584",
+      "name": "DaMarcus Beasley",
+      "club": "PSV",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-ball-9423",
+      "name": "Michael Ball",
+      "club": "PSV",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pepe-pla-40414",
+      "name": "Pepe Plá",
+      "club": "PSV",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 30,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-reiziger-4375",
+      "name": "Michael Reiziger",
+      "club": "PSV",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-lamey-4344",
+      "name": "Michael Lamey",
+      "club": "PSV",
+      "season": 2006,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 19,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "timmy-simons-3441",
+      "name": "Timmy Simons",
+      "club": "PSV",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "phillip-cocu-5198",
+      "name": "Phillip Cocu",
+      "club": "PSV",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "csaba-feher-4442",
+      "name": "Csaba Fehér",
+      "club": "PSV",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "theo-lucius-4349",
+      "name": "Theo Lucius",
+      "club": "PSV",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mika-vayrynen-4405",
+      "name": "Mika Väyrynen",
+      "club": "PSV",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.25m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jason-culina-19051",
+      "name": "Jason Culina",
+      "club": "PSV",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "guy-dufour-40407",
+      "name": "Guy Dufour",
+      "club": "PSV",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "johan-vonlanthen-4692",
+      "name": "Johan Vonlanthen",
+      "club": "PSV",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lindsay-wilson-4353",
+      "name": "Lindsay Wilson",
+      "club": "PSV",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 36,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€400k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-de-jong-4347",
+      "name": "John de Jong",
+      "club": "PSV",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.75m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "osmar-ferreyra-16682",
+      "name": "Osmar Ferreyra",
+      "club": "PSV",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ibrahim-afellay-15760",
+      "name": "Ibrahim Afellay",
+      "club": "PSV",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ismail-aissati-30710",
+      "name": "Ismail Aissati",
+      "club": "PSV",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lee-nguyen-37604",
+      "name": "Lee Nguyen",
+      "club": "PSV",
+      "season": 2006,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jefferson-farfan-16649",
+      "name": "Jefferson Farfán",
+      "club": "PSV",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roy-beerens-25427",
+      "name": "Roy Beerens",
+      "club": "PSV",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€125k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jan-vennegoor-of-hesselink-4362",
+      "name": "Jan Vennegoor of Hesselink",
+      "club": "PSV",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "arouna-kone-8552",
+      "name": "Arouna Koné",
+      "club": "PSV",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-15094",
+      "name": "Robert",
+      "club": "PSV",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gerald-sibon-4559",
+      "name": "Gerald Sibon",
+      "club": "PSV",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "archie-thompson-13148",
+      "name": "Archie Thompson",
+      "club": "PSV",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tim-janssen-15765",
+      "name": "Tim Janssen",
+      "club": "PSV",
+      "season": 2006,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

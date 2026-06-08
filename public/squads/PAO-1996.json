@@ -1,0 +1,397 @@
+{
+  "club": "PAO",
+  "season": 1996,
+  "name": "Panathinaikos",
+  "squad": [
+    {
+      "playerId": "antonis-nikopolidis-9843",
+      "name": "Antonis Nikopolidis",
+      "club": "PAO",
+      "season": 1996,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "konstantinos-chalkias-15423",
+      "name": "Konstantinos Chalkias",
+      "club": "PAO",
+      "season": 1996,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jozef-wandzik-117236",
+      "name": "Jozef Wandzik",
+      "club": "PAO",
+      "season": 1996,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giannis-goumas-9838",
+      "name": "Giannis Goumas",
+      "club": "PAO",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "theofylaktos-nikolaidis-12968",
+      "name": "Theofylaktos Nikolaidis",
+      "club": "PAO",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "georgios-alexopoulos-13850",
+      "name": "Georgios Alexopoulos",
+      "club": "PAO",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "athanasios-kolitsidakis-16412",
+      "name": "Athanasios Kolitsidakis",
+      "club": "PAO",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "georgios-savvas-georgiadis-24341",
+      "name": "Georgios Savvas Georgiadis",
+      "club": "PAO",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giannis-kalitzakis-102294",
+      "name": "Giannis Kalitzakis",
+      "club": "PAO",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marinos-ouzounidis-106661",
+      "name": "Marinos Ouzounidis",
+      "club": "PAO",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "georgios-kapouranis-173873",
+      "name": "Georgios Kapouranis",
+      "club": "PAO",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stratos-apostolakis-102292",
+      "name": "Stratos Apostolakis",
+      "club": "PAO",
+      "season": 1996,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "angelos-basinas-9821",
+      "name": "Angelos Basinas",
+      "club": "PAO",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dimitrios-markos-16601",
+      "name": "Dimitrios Markos",
+      "club": "PAO",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "spyros-marangos-102298",
+      "name": "Spyros Marangos",
+      "club": "PAO",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "louis-christodoulou-173868",
+      "name": "Louis Christodoulou",
+      "club": "PAO",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "georgios-kafes-1092729",
+      "name": "Georgios Kafes",
+      "club": "PAO",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andreas-lagonikakis-25720",
+      "name": "Andreas Lagonikakis",
+      "club": "PAO",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nikolaos-nioplias-16378",
+      "name": "Nikolaos Nioplias",
+      "club": "PAO",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-jose-borrelli-173863",
+      "name": "Juan José Borrelli",
+      "club": "PAO",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "georgios-georgiadis-9678",
+      "name": "Georgios Georgiadis",
+      "club": "PAO",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "georgios-donis-107188",
+      "name": "Georgios Donis",
+      "club": "PAO",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "krzysztof-warzycha-9844",
+      "name": "Krzysztof Warzycha",
+      "club": "PAO",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giannis-thomaidis-16455",
+      "name": "Giannis Thomaidis",
+      "club": "PAO",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alexis-alexoudis-102291",
+      "name": "Alexis Alexoudis",
+      "club": "PAO",
+      "season": 1996,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "eliomar-carvalho-454983",
+      "name": "Eliomar Carvalho",
+      "club": "PAO",
+      "season": 1996,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

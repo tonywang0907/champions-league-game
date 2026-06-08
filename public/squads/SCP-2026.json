@@ -1,0 +1,430 @@
+{
+  "club": "SCP",
+  "season": 2026,
+  "name": "Sporting CP",
+  "squad": [
+    {
+      "playerId": "pedro-goncalves-240950",
+      "name": "Pedro Gonçalves",
+      "club": "SCP",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI",
+        "ME"
+      ],
+      "number": 8,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-hjulmand-244669",
+      "name": "M. Hjulmand",
+      "club": "SCP",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 42,
+      "force": 83,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "trincao-244778",
+      "name": "Trincão",
+      "club": "SCP",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "MEI",
+        "MD",
+        "PD",
+        "CA"
+      ],
+      "number": 17,
+      "force": 82,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "goncalo-inacio-257179",
+      "name": "Gonçalo Inácio",
+      "club": "SCP",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 81,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "rui-silva-210385",
+      "name": "Rui Silva",
+      "club": "SCP",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 81,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "o-diomande-270531",
+      "name": "O. Diomande",
+      "club": "SCP",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 80,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "nuno-santos-227890",
+      "name": "Nuno Santos",
+      "club": "SCP",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "ME",
+        "LE",
+        "PE"
+      ],
+      "number": 11,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "h-morita-242087",
+      "name": "H. Morita",
+      "club": "SCP",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "daniel-braganca-252143",
+      "name": "Daniel Bragança",
+      "club": "SCP",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "geny-catamo-266097",
+      "name": "Geny Catamo",
+      "club": "SCP",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "MD",
+        "ME",
+        "MEI",
+        "PD"
+      ],
+      "number": 10,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "z-debast-254262",
+      "name": "Z. Debast",
+      "club": "SCP",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI",
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "matheus-reis-230625",
+      "name": "Matheus Reis",
+      "club": "SCP",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG",
+        "LE",
+        "ME"
+      ],
+      "number": 2,
+      "force": 77,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-araujo-254817",
+      "name": "M. Araújo",
+      "club": "SCP",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "ME",
+        "LE",
+        "PE"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "eduardo-quaresma-252144",
+      "name": "Eduardo Quaresma",
+      "club": "SCP",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG",
+        "LD",
+        "MD"
+      ],
+      "number": 72,
+      "force": 77,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "l-suarez-245158",
+      "name": "L. Suárez",
+      "club": "SCP",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 97,
+      "force": 77,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "f-ioannidis-258015",
+      "name": "F. Ioannidis",
+      "club": "SCP",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 89,
+      "force": 77,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "j-st-juste-226853",
+      "name": "J. St. Juste",
+      "club": "SCP",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG",
+        "LD"
+      ],
+      "number": 3,
+      "force": 76,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "geovany-quenda-279044",
+      "name": "Geovany Quenda",
+      "club": "SCP",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "MD",
+        "ME",
+        "PE",
+        "PD"
+      ],
+      "number": 7,
+      "force": 76,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "g-vagiannidis-255634",
+      "name": "G. Vagiannidis",
+      "club": "SCP",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LD",
+        "MD"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "g-kochorashvili-260813",
+      "name": "G. Kochorashvili",
+      "club": "SCP",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI",
+        "ME"
+      ],
+      "number": 14,
+      "force": 74,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "ricardo-mangas-240020",
+      "name": "Ricardo Mangas",
+      "club": "SCP",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "ME",
+        "LE",
+        "MD",
+        "PE"
+      ],
+      "number": 91,
+      "force": 74,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "fresneda-266253",
+      "name": "Fresneda",
+      "club": "SCP",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LD",
+        "MD",
+        "LE"
+      ],
+      "number": 22,
+      "force": 74,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "joao-virginia-237704",
+      "name": "João Virgínia",
+      "club": "SCP",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "joao-simoes-75150",
+      "name": "João Simões",
+      "club": "SCP",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 52,
+      "force": 69,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "rodrigo-ribeiro-268837",
+      "name": "Rodrigo Ribeiro",
+      "club": "SCP",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA",
+        "MEI",
+        "PE"
+      ],
+      "number": 28,
+      "force": 68,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "diego-calai-270865",
+      "name": "Diego Calai",
+      "club": "SCP",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 41,
+      "force": 68,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "alisson-79270",
+      "name": "Alisson",
+      "club": "SCP",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "PE",
+        "PD",
+        "ME"
+      ],
+      "number": 27,
+      "force": 66,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "francisco-silva-279703",
+      "name": "Francisco Silva",
+      "club": "SCP",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 99,
+      "force": 64,
+      "legend": false,
+      "ratingSource": "fifa26"
+    }
+  ]
+}

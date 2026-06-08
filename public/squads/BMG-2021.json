@@ -1,0 +1,503 @@
+{
+  "club": "BMG",
+  "season": 2021,
+  "name": "Mönchengladbach",
+  "squad": [
+    {
+      "playerId": "yann-sommer-42205",
+      "name": "Yann Sommer",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 86,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "GOL",
+      "rawRating": 86,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tobias-sippel-31653",
+      "name": "Tobias Sippel",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 21,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€400k",
+      "category": "GOL",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jan-olschowsky-455922",
+      "name": "Jan Olschowsky",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 41,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "category": "GOL",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "max-grun-32779",
+      "name": "Max Grün",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€150k",
+      "category": "GOL",
+      "rawRating": 67,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "matthias-ginter-124502",
+      "name": "Matthias Ginter",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "category": "DEF",
+      "rawRating": 82,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "nico-elvedi-192635",
+      "name": "Nico Elvedi",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 30,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€28.00m",
+      "category": "DEF",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ramy-bensebaini-284732",
+      "name": "Ramy Bensebaini",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€22.00m",
+      "category": "DEF",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "mamadou-doucoure-340480",
+      "name": "Mamadou Doucouré",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€100k",
+      "category": "DEF",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "andreas-poulsen-345746",
+      "name": "Andreas Poulsen",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 9,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€800k",
+      "category": "DEF",
+      "rawRating": 65,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "oscar-wendt-19305",
+      "name": "Oscar Wendt",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€600k",
+      "category": "DEF",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "stefan-lainer-85791",
+      "name": "Stefan Lainer",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 18,
+      "force": 78,
+      "legend": false,
+      "marketValue": "€12.50m",
+      "category": "DEF",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "joe-scally-504153",
+      "name": "Joe Scally",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 29,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "DEF",
+      "rawRating": 51,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "tony-jantschke-47587",
+      "name": "Tony Jantschke",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€1.40m",
+      "category": "DEF",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "michael-lang-51346",
+      "name": "Michael Lang",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€800k",
+      "category": "DEF",
+      "rawRating": 74,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "denis-zakaria-334526",
+      "name": "Denis Zakaria",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 83,
+      "legend": false,
+      "marketValue": "€30.00m",
+      "category": "MID",
+      "rawRating": 83,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "christoph-kramer-82097",
+      "name": "Christoph Kramer",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "category": "MID",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "kaan-kurt-392154",
+      "name": "Kaan Kurt",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 33,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€250k",
+      "category": "MID",
+      "rawRating": 63,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "florian-neuhaus-278332",
+      "name": "Florian Neuhaus",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "category": "MID",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "laszlo-benes-243188",
+      "name": "László Bénes",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "MID",
+      "rawRating": 73,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "rocco-reitz-467434",
+      "name": "Rocco Reitz",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 43,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "torben-musel-368860",
+      "name": "Torben Müsel",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "category": "MID",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "valentino-lazaro-186368",
+      "name": "Valentino Lazaro",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "MD"
+      ],
+      "number": 19,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "category": "MID",
+      "rawRating": 79,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "jonas-hofmann-7161",
+      "name": "Jonas Hofmann",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "category": "MID",
+      "rawRating": 77,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "lars-stindl-48298",
+      "name": "Lars Stindl",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "MID",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "famana-quizera-504089",
+      "name": "Famana Quizera",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k",
+      "category": "MID",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "ibrahima-traore-47285",
+      "name": "Ibrahima Traoré",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 16,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€600k",
+      "category": "ATT",
+      "rawRating": 75,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "hannes-wolf-321070",
+      "name": "Hannes Wolf",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€8.00m",
+      "category": "ATT",
+      "rawRating": 72,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "patrick-herrmann-32711",
+      "name": "Patrick Herrmann",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "category": "ATT",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "marcus-thuram-318528",
+      "name": "Marcus Thuram",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€35.00m",
+      "category": "ATT",
+      "rawRating": 80,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "breel-embolo-237662",
+      "name": "Breel Embolo",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€16.00m",
+      "category": "ATT",
+      "rawRating": 78,
+      "ratingSource": "fifa"
+    },
+    {
+      "playerId": "julio-villalba-401717",
+      "name": "Julio Villalba",
+      "club": "BMG",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€350k",
+      "category": "ATT",
+      "rawRating": 62,
+      "ratingSource": "fifa"
+    }
+  ]
+}

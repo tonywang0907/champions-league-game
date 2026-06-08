@@ -1,0 +1,488 @@
+{
+  "club": "GAL",
+  "season": 2001,
+  "name": "Galatasaray",
+  "squad": [
+    {
+      "playerId": "claudio-taffarel-5855",
+      "name": "Claudio Taffarel",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kerem-inan-7343",
+      "name": "Kerem İnan",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mehmet-bolukbas-6938",
+      "name": "Mehmet Bölükbaşı",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 69,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "recep-ata-68272",
+      "name": "Recep Ata",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vedat-inceefe-6868",
+      "name": "Vedat İnceefe",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bulent-korkmaz-3380",
+      "name": "Bülent Korkmaz",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gheorghe-popescu-3129",
+      "name": "Gheorghe Popescu",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emre-as-k-3379",
+      "name": "Emre Aşık",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hakan-unsal-8050",
+      "name": "Hakan Ünsal",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "LE"
+      ],
+      "number": 57,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ergun-penbe-8052",
+      "name": "Ergün Penbe",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "LE"
+      ],
+      "number": 67,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sabri-sar-oglu-7237",
+      "name": "Sabri Sarıoğlu",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "LD"
+      ],
+      "number": 11,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emrah-eren-28283",
+      "name": "Emrah Eren",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fatih-akyel-6857",
+      "name": "Fatih Akyel",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "capone-99854",
+      "name": "Capone",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "LD"
+      ],
+      "number": 35,
+      "force": 71,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "umit-ayd-n-6916",
+      "name": "Ümit Aydın",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ahmet-y-ld-r-m-6905",
+      "name": "Ahmet Yıldırım",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "suat-kaya-92208",
+      "name": "Suat Kaya",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bulent-ak-n-3691",
+      "name": "Bülent Akın",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emre-belozoglu-5782",
+      "name": "Emre Belözoğlu",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ufuk-talay-9802",
+      "name": "Ufuk Talay",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sedat-yesilkaya-8046",
+      "name": "Sedat Yeşilkaya",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 40,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "okan-buruk-5791",
+      "name": "Okan Buruk",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "MD"
+      ],
+      "number": 7,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "umit-davala-3381",
+      "name": "Ümit Davala",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "MD"
+      ],
+      "number": 22,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gheorghe-hagi-7939",
+      "name": "Gheorghe Hagi",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "faruk-atalay-4962",
+      "name": "Faruk Atalay",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 72,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hasan-sas-6102",
+      "name": "Hasan Şaş",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sedat-debreli-10199",
+      "name": "Sedat Debreli",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jardel-3625",
+      "name": "Jardel",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "serkan-aykut-7142",
+      "name": "Serkan Aykut",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "burak-akdis-17447",
+      "name": "Burak Akdiş",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "arif-erdem-3377",
+      "name": "Arif Erdem",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcio-mixirica-13176",
+      "name": "Márcio Mixirica",
+      "club": "GAL",
+      "season": 2001,
+      "positions": [
+        "CA"
+      ],
+      "number": 36,
+      "force": 73,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

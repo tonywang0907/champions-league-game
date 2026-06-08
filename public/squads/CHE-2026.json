@@ -1,0 +1,455 @@
+{
+  "club": "CHE",
+  "season": 2026,
+  "name": "Chelsea",
+  "squad": [
+    {
+      "playerId": "m-caicedo-256079",
+      "name": "M. Caicedo",
+      "club": "CHE",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 87,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "c-palmer-257534",
+      "name": "C. Palmer",
+      "club": "CHE",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI",
+        "MD",
+        "CA"
+      ],
+      "number": 10,
+      "force": 87,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "e-fernandez-247090",
+      "name": "E. Fernández",
+      "club": "CHE",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 84,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "marc-cucurella-239231",
+      "name": "Marc Cucurella",
+      "club": "CHE",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 84,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "r-james-238074",
+      "name": "R. James",
+      "club": "CHE",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 81,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "andrey-santos-273018",
+      "name": "Andrey Santos",
+      "club": "CHE",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 80,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "pedro-neto-238616",
+      "name": "Pedro Neto",
+      "club": "CHE",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "MD",
+        "ME",
+        "CA",
+        "PD"
+      ],
+      "number": 7,
+      "force": 80,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "l-colwill-262859",
+      "name": "L. Colwill",
+      "club": "CHE",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 80,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-gusto-259307",
+      "name": "M. Gusto",
+      "club": "CHE",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LD",
+        "MD"
+      ],
+      "number": 27,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "joao-pedro-252042",
+      "name": "João Pedro",
+      "club": "CHE",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA",
+        "MEI"
+      ],
+      "number": 20,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "t-chalobah-230918",
+      "name": "T. Chalobah",
+      "club": "CHE",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG",
+        "LD",
+        "MD"
+      ],
+      "number": 23,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "w-fofana-248695",
+      "name": "W. Fofana",
+      "club": "CHE",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 29,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "r-lavia-263620",
+      "name": "R. Lavia",
+      "club": "CHE",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 45,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "r-sterling-202652",
+      "name": "R. Sterling",
+      "club": "CHE",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "PE",
+        "ME",
+        "MD"
+      ],
+      "number": 15,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "estevao-76687",
+      "name": "Estêvão",
+      "club": "CHE",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "MD",
+        "MEI",
+        "PD"
+      ],
+      "number": 41,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "j-hato-272978",
+      "name": "J. Hato",
+      "club": "CHE",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LE",
+        "ZAG"
+      ],
+      "number": 21,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "l-delap-259031",
+      "name": "L. Delap",
+      "club": "CHE",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "j-gittens-266032",
+      "name": "J. Gittens",
+      "club": "CHE",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "ME",
+        "PE"
+      ],
+      "number": 11,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "t-adarabioyo-222104",
+      "name": "T. Adarabioyo",
+      "club": "CHE",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "robert-sanchez-228789",
+      "name": "Robert Sánchez",
+      "club": "CHE",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "a-garnacho-268438",
+      "name": "A. Garnacho",
+      "club": "CHE",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "MEI",
+        "PE",
+        "ME"
+      ],
+      "number": 49,
+      "force": 77,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "a-disasi-229942",
+      "name": "A. Disasi",
+      "club": "CHE",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG",
+        "LD",
+        "MD"
+      ],
+      "number": 2,
+      "force": 77,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "f-jorgensen-258485",
+      "name": "F. Jörgensen",
+      "club": "CHE",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 77,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "b-badiashile-242578",
+      "name": "B. Badiashile",
+      "club": "CHE",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "dario-essugo-261530",
+      "name": "Dário Essugo",
+      "club": "CHE",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI",
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "f-buonanotte-269495",
+      "name": "F. Buonanotte",
+      "club": "CHE",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "MD",
+        "MEI",
+        "PD"
+      ],
+      "number": 40,
+      "force": 75,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "t-george-71998",
+      "name": "T. George",
+      "club": "CHE",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "ME",
+        "MD",
+        "CA",
+        "PE"
+      ],
+      "number": 32,
+      "force": 71,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "marc-guiu-278813",
+      "name": "Marc Guiu",
+      "club": "CHE",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 71,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "j-acheampong-71651",
+      "name": "J. Acheampong",
+      "club": "CHE",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LD",
+        "ZAG",
+        "MEI",
+        "MD"
+      ],
+      "number": 34,
+      "force": 70,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "g-slonina-248158",
+      "name": "G. Slonina",
+      "club": "CHE",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 44,
+      "force": 68,
+      "legend": false,
+      "ratingSource": "fifa26"
+    }
+  ]
+}

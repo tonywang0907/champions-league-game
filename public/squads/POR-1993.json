@@ -1,0 +1,397 @@
+{
+  "club": "POR",
+  "season": 1993,
+  "name": "Porto",
+  "squad": [
+    {
+      "playerId": "jorge-silva-86146",
+      "name": "Jorge Silva",
+      "club": "POR",
+      "season": 1993,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "valente-183287",
+      "name": "Valente",
+      "club": "POR",
+      "season": 1993,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vitor-baia-8016",
+      "name": "Vítor Baía",
+      "club": "POR",
+      "season": 1993,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jorge-costa-9810",
+      "name": "Jorge Costa",
+      "club": "POR",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ze-carlos-173741",
+      "name": "Zé Carlos",
+      "club": "POR",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aloisio-62619",
+      "name": "Aloísio",
+      "club": "POR",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-couto-5831",
+      "name": "Fernando Couto",
+      "club": "POR",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "lubomir-vlk-183290",
+      "name": "Lubomir Vlk",
+      "club": "POR",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 8,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rui-jorge-13820",
+      "name": "Rui Jorge",
+      "club": "POR",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "neves-25154",
+      "name": "Neves",
+      "club": "POR",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 10,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bandeirinha-117240",
+      "name": "Bandeirinha",
+      "club": "POR",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 11,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joao-pinto-106937",
+      "name": "João Pinto",
+      "club": "POR",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulinho-santos-33318",
+      "name": "Paulinho Santos",
+      "club": "POR",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andre-229549",
+      "name": "André",
+      "club": "POR",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rui-filipe-106930",
+      "name": "Rui Filipe",
+      "club": "POR",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bino-14122",
+      "name": "Bino",
+      "club": "POR",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "semedo-106935",
+      "name": "Semedo",
+      "club": "POR",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "antonio-carlos-183280",
+      "name": "Antônio Carlos",
+      "club": "POR",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ion-timofte-106932",
+      "name": "Ion Timofte",
+      "club": "POR",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emil-kostadinov-17167",
+      "name": "Emil Kostadinov",
+      "club": "POR",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jorge-couto-104981",
+      "name": "Jorge Couto",
+      "club": "POR",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jaime-magalhaes-106908",
+      "name": "Jaime Magalhães",
+      "club": "POR",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "toze-183279",
+      "name": "Tozé",
+      "club": "POR",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "domingos-paciencia-92085",
+      "name": "Domingos Paciência",
+      "club": "POR",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paulinho-mclaren-183289",
+      "name": "Paulinho McLaren",
+      "club": "POR",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "toni-256918",
+      "name": "Toni",
+      "club": "POR",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "club": "FKK2",
+  "season": 2026,
+  "name": "FK Kairat",
+  "squad": [
+    {
+      "playerId": "temirlan-anarbekov-724942",
+      "name": "Temirlan Anarbekov",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "sherkhan-kalmurza-1179141",
+      "name": "Sherkhan Kalmurza",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "GOL"
+      ],
+      "number": 82,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "danila-buch-1327495",
+      "name": "Danila Buch",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 73,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "lucas-africo-597087",
+      "name": "Lucas Áfrico",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 44,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandr-shirobokov-661114",
+      "name": "Aleksandr Shirobokov",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 25,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "luis-mata-258002",
+      "name": "Luís Mata",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "lev-kurgin-661116",
+      "name": "Lev Kurgin",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "daniyar-tashpulatov-1179142",
+      "name": "Daniyar Tashpulatov",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "LE"
+      ],
+      "number": 59,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandr-mrynskiy-858389",
+      "name": "Aleksandr Mrynskiy",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "LD"
+      ],
+      "number": 24,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "erkin-tapalov-276816",
+      "name": "Erkin Tapalov",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dan-glazer-247589",
+      "name": "Dan Glazer",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "damir-kasabulat-764944",
+      "name": "Damir Kasabulat",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "adilet-sadybekov-881434",
+      "name": "Adilet Sadybekov",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "olzhas-baybek-939183",
+      "name": "Olzhas Baybek",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jaakko-oksanen-433893",
+      "name": "Jaakko Oksanen",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "azamat-tuyakbaev-1271721",
+      "name": "Azamat Tuyakbaev",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "mukhamedali-abish-1292415",
+      "name": "Mukhamedali Abish",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 81,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "oiva-jukkola-674212",
+      "name": "Oiva Jukkola",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "PE"
+      ],
+      "number": 19,
+      "force": 82,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "sebastian-zeballos-1229026",
+      "name": "Sebastián Zeballos",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 82,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ismail-bekbolat-1235708",
+      "name": "Ismail Bekbolat",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "PD"
+      ],
+      "number": 81,
+      "force": 82,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "dastan-satpaev-1179146",
+      "name": "Dastan Satpaev",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 82,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "jorginho-590291",
+      "name": "Jorginho",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 82,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ricardinho-868887",
+      "name": "Ricardinho",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "CA"
+      ],
+      "number": 99,
+      "force": 77,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "edmilson-902747",
+      "name": "Edmilson",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 82,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ramazan-bagdat-1180296",
+      "name": "Ramazan Bagdat",
+      "club": "FKK2",
+      "season": 2026,
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 82,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    }
+  ]
+}

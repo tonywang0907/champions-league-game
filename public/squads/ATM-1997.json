@@ -1,0 +1,427 @@
+{
+  "club": "ATM",
+  "season": 1997,
+  "name": "Atlético Madrid",
+  "squad": [
+    {
+      "playerId": "jose-francisco-molina-7485",
+      "name": "José Francisco Molina",
+      "club": "ATM",
+      "season": 1997,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ricardo-3535",
+      "name": "Ricardo",
+      "club": "ATM",
+      "season": 1997,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 67,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pablo-alfaro-7700",
+      "name": "Pablo Alfaro",
+      "club": "ATM",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-solozabal-173139",
+      "name": "Roberto Solozábal",
+      "club": "ATM",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juanma-lopez-104047",
+      "name": "Juanma López",
+      "club": "ATM",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "santi-denia-10010",
+      "name": "Santi Denia",
+      "club": "ATM",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniel-prodan-102025",
+      "name": "Daniel Prodan",
+      "club": "ATM",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivo-rodriguez-187843",
+      "name": "Ivo Rodríguez",
+      "club": "ATM",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "toni-munoz-173136",
+      "name": "Toni Muñoz",
+      "club": "ATM",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivan-rocha-253985",
+      "name": "Iván Rocha",
+      "club": "ATM",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 25,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "quinton-fortune-3541",
+      "name": "Quinton Fortune",
+      "club": "ATM",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 26,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-carlos-aguilera-7370",
+      "name": "Juan Carlos Aguilera",
+      "club": "ATM",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "delfi-geli-172357",
+      "name": "Delfí Geli",
+      "club": "ATM",
+      "season": 1997,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-vizcaino-173141",
+      "name": "Juan Vizcaíno",
+      "club": "ATM",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "radek-bejbl-3421",
+      "name": "Radek Bejbl",
+      "club": "ATM",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-simeone-5841",
+      "name": "Diego Simeone",
+      "club": "ATM",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-fresnedoso-8004",
+      "name": "Roberto Fresnedoso",
+      "club": "ATM",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jose-luis-caminero-7800",
+      "name": "José Luis Caminero",
+      "club": "ATM",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "djordje-tomic-158077",
+      "name": "Djordje Tomic",
+      "club": "ATM",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "milinko-pantic-171756",
+      "name": "Milinko Pantic",
+      "club": "ATM",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "futre-27705",
+      "name": "Futre",
+      "club": "ATM",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "leo-biagini-7688",
+      "name": "Leo Biagini",
+      "club": "ATM",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-esnaider-3856",
+      "name": "Juan Esnáider",
+      "club": "ATM",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-carlos-173135",
+      "name": "Juan Carlos",
+      "club": "ATM",
+      "season": 1997,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kiko-narvaez-104048",
+      "name": "Kiko Narváez",
+      "club": "ATM",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "veljko-paunovic-7364",
+      "name": "Veljko Paunovic",
+      "club": "ATM",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "santiago-ezquerro-7639",
+      "name": "Santiago Ezquerro",
+      "club": "ATM",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "yordi-7979",
+      "name": "Yordi",
+      "club": "ATM",
+      "season": 1997,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 31,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

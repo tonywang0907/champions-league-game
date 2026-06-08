@@ -1,0 +1,607 @@
+{
+  "club": "SM2",
+  "season": 2013,
+  "name": "Spartak Moskva",
+  "squad": [
+    {
+      "playerId": "sergey-pesjakov-61397",
+      "name": "Sergey Pesjakov",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "andriy-dykan-25850",
+      "name": "Andriy Dykan",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "artem-rebrov-15680",
+      "name": "Artem Rebrov",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "anton-mitryushkin-260677",
+      "name": "Anton Mitryushkin",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "sergey-chernyshuk-144619",
+      "name": "Sergey Chernyshuk",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "GOL"
+      ],
+      "number": 5,
+      "force": 62,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "salvatore-bocchetti-42678",
+      "name": "Salvatore Bocchetti",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 77,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nicolas-pareja-41281",
+      "name": "Nicolás Pareja",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sergey-bryzgalov-137179",
+      "name": "Sergey Bryzgalov",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 64,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "juan-manuel-insaurralde-65072",
+      "name": "Juan Manuel Insaurralde",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ilya-kutepov-129096",
+      "name": "Ilya Kutepov",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandr-putsko-126337",
+      "name": "Aleksandr Putsko",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 63,
+      "legend": false,
+      "rawRating": 62,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dmitriy-kombarov-38782",
+      "name": "Dmitriy Kombarov",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 69,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "soslan-gatagov-146467",
+      "name": "Soslan Gatagov",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "LE"
+      ],
+      "number": 44,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "nikolay-fadeev-146210",
+      "name": "Nikolay Fadeev",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "kirill-kombarov-26591",
+      "name": "Kirill Kombarov",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "LD"
+      ],
+      "number": 7,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "evgeniy-makeev-63149",
+      "name": "Evgeniy Makeev",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "LD"
+      ],
+      "number": 34,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "sergey-parshivlyuk-52477",
+      "name": "Sergey Parshivlyuk",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 68,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "romulo-140682",
+      "name": "Rômulo",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ognjen-vukojevic-27954",
+      "name": "Ognjen Vukojevic",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 90,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "rafael-carioca-67917",
+      "name": "Rafael Carioca",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "kim-kallstrom-3730",
+      "name": "Kim Källström",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 74,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "demy-de-zeeuw-19087",
+      "name": "Demy de Zeeuw",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksandr-zotov-93177",
+      "name": "Aleksandr Zotov",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 62,
+      "legend": false,
+      "rawRating": 53,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "emin-mahmudov-137203",
+      "name": "Emin Mahmudov",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jose-manuel-jurado-28261",
+      "name": "José Manuel Jurado",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "diniyar-bilyaletdinov-16690",
+      "name": "Diniyar Bilyaletdinov",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 73,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "jano-ananidze-105496",
+      "name": "Jano Ananidze",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 49,
+      "force": 70,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "dmitriy-kayumov-105502",
+      "name": "Dmitriy Kayumov",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "igor-gorbatenko-62834",
+      "name": "Igor Gorbatenko",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "aiden-mcgeady-21333",
+      "name": "Aiden McGeady",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "PE"
+      ],
+      "number": 8,
+      "force": 84,
+      "legend": false,
+      "rawRating": 82,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "aleksandr-kozlov-104606",
+      "name": "Aleksandr Kozlov",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "PE"
+      ],
+      "number": 22,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "pavel-yakovlev-63170",
+      "name": "Pavel Yakovlev",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "emmanuel-emenike-120630",
+      "name": "Emmanuel Emenike",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "CA"
+      ],
+      "number": 29,
+      "force": 82,
+      "legend": false,
+      "rawRating": 81,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "yura-movsisyan-39280",
+      "name": "Yura Movsisyan",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "CA"
+      ],
+      "number": 12,
+      "force": 72,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ari-38539",
+      "name": "Ari",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "artem-dzyuba-48067",
+      "name": "Artem Dzyuba",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 70,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "welliton-45593",
+      "name": "Welliton",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 80,
+      "legend": false,
+      "rawRating": 81,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "majeed-waris-146805",
+      "name": "Majeed Waris",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vladimir-obukhov-105506",
+      "name": "Vladimir Obukhov",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "CA"
+      ],
+      "number": 39,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vyacheslav-krotov-187460",
+      "name": "Vyacheslav Krotov",
+      "club": "SM2",
+      "season": 2013,
+      "positions": [
+        "CA"
+      ],
+      "number": 40,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

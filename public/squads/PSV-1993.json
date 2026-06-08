@@ -1,0 +1,412 @@
+{
+  "club": "PSV",
+  "season": 1993,
+  "name": "PSV",
+  "squad": [
+    {
+      "playerId": "wim-de-ron-4654",
+      "name": "Wim de Ron",
+      "club": "PSV",
+      "season": 1993,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hans-van-breukelen-101051",
+      "name": "Hans van Breukelen",
+      "club": "PSV",
+      "season": 1993,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 66,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-verhagen-150156",
+      "name": "Roberto Verhagen",
+      "club": "PSV",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sjoerd-sanders-230418",
+      "name": "Sjoerd Sanders",
+      "club": "PSV",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-de-jong-230690",
+      "name": "Marco de Jong",
+      "club": "PSV",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gheorghe-popescu-3129",
+      "name": "Gheorghe Popescu",
+      "club": "PSV",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ernest-faber-4340",
+      "name": "Ernest Faber",
+      "club": "PSV",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mitchell-van-der-gaag-4988",
+      "name": "Mitchell van der Gaag",
+      "club": "PSV",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jan-heintze-1539",
+      "name": "Jan Heintze",
+      "club": "PSV",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "arthur-numan-4743",
+      "name": "Arthur Numan",
+      "club": "PSV",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 10,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "adri-van-tiggelen-101052",
+      "name": "Adri van Tiggelen",
+      "club": "PSV",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "raymond-beerens-1001",
+      "name": "Raymond Beerens",
+      "club": "PSV",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "berry-van-aerle-101050",
+      "name": "Berry van Aerle",
+      "club": "PSV",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jerry-de-jong-150187",
+      "name": "Jerry de Jong",
+      "club": "PSV",
+      "season": 1993,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 14,
+      "force": 68,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edward-linskens-107281",
+      "name": "Edward Linskens",
+      "club": "PSV",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rene-klomp-132490",
+      "name": "René Klomp",
+      "club": "PSV",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gregory-playfair-150099",
+      "name": "Gregory Playfair",
+      "club": "PSV",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dick-schreuder-150543",
+      "name": "Dick Schreuder",
+      "club": "PSV",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "erwin-koeman-101999",
+      "name": "Erwin Koeman",
+      "club": "PSV",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "peter-hoekstra-13584",
+      "name": "Peter Hoekstra",
+      "club": "PSV",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gerald-vanenburg-6668",
+      "name": "Gerald Vanenburg",
+      "club": "PSV",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-thorninger-22933",
+      "name": "Thomas Thorninger",
+      "club": "PSV",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "romario-7942",
+      "name": "Romário",
+      "club": "PSV",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "wim-kieft-101047",
+      "name": "Wim Kieft",
+      "club": "PSV",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kalusha-bwalya-134594",
+      "name": "Kalusha Bwalya",
+      "club": "PSV",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juul-ellerman-149984",
+      "name": "Juul Ellerman",
+      "club": "PSV",
+      "season": 1993,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 70,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-de-laat-364109",
+      "name": "Marco de Laat",
+      "club": "PSV",
+      "season": 1993,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

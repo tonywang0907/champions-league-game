@@ -1,0 +1,548 @@
+{
+  "club": "BEN",
+  "season": 2006,
+  "name": "Benfica",
+  "squad": [
+    {
+      "playerId": "jose-moreira-13216",
+      "name": "José Moreira",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€6.50m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "moretto-30545",
+      "name": "Moretto",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "quim-13957",
+      "name": "Quim",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "rui-nereu-35364",
+      "name": "Rui Nereu",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 43,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bruno-costa-35576",
+      "name": "Bruno Costa",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ricardo-janota-154919",
+      "name": "Ricardo Janota",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 49,
+      "force": 71,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luisao-13230",
+      "name": "Luisão",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ricardo-rocha-13211",
+      "name": "Ricardo Rocha",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "anderson-30083",
+      "name": "Anderson",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alcides-3835",
+      "name": "Alcides",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "leo-20051",
+      "name": "Léo",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "manuel-dos-santos-5311",
+      "name": "Manuel dos Santos",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 18,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nelson-17555",
+      "name": "Nélson",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alex-13213",
+      "name": "Alex",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joao-pereira-13217",
+      "name": "João Pereira",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 27,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "petit-13917",
+      "name": "Petit",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "georgios-karagounis-6106",
+      "name": "Georgios Karagounis",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€7.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bruno-aguiar-14272",
+      "name": "Bruno Aguiar",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.20m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "beto-14269",
+      "name": "Beto",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "manuel-fernandes-16791",
+      "name": "Manuel Fernandes",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€6.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "geovanni-7609",
+      "name": "Geovanni",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 11,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.25m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nuno-assis-13120",
+      "name": "Nuno Assis",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "joao-coimbra-39689",
+      "name": "João Coimbra",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 74,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "simao-8019",
+      "name": "Simão",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "PE"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "laurent-robert-3316",
+      "name": "Laurent Robert",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "PE"
+      ],
+      "number": 34,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€6.60m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "andrey-karyaka-15907",
+      "name": "Andrey Karyaka",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "PE"
+      ],
+      "number": 17,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gustavo-manduca-14329",
+      "name": "Gustavo Manduca",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "PE"
+      ],
+      "number": 23,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "carlitos-17352",
+      "name": "Carlitos",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€900k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-ferreira-9806",
+      "name": "Marco Ferreira",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "PD"
+      ],
+      "number": 32,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "helio-roque-33782",
+      "name": "Hélio Roque",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "PD"
+      ],
+      "number": 28,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€300k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nuno-gomes-3626",
+      "name": "Nuno Gomes",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€8.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabrizio-miccoli-6097",
+      "name": "Fabrizio Miccoli",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 30,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€7.75m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mantorras-13233",
+      "name": "Mantorras",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.25m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcel-29444",
+      "name": "Marcel",
+      "club": "BEN",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

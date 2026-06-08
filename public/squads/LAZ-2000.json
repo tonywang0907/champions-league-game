@@ -1,0 +1,532 @@
+{
+  "club": "LAZ",
+  "season": 2000,
+  "name": "Lazio",
+  "squad": [
+    {
+      "playerId": "luca-marchegiani-5827",
+      "name": "Luca Marchegiani",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emanuele-concetti-5828",
+      "name": "Emanuele Concetti",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-ballotta-6034",
+      "name": "Marco Ballotta",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "luca-mondini-30646",
+      "name": "Luca Mondini",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 28,
+      "force": 69,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emiliano-conti-482983",
+      "name": "Emiliano Conti",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sinisa-mihajlovic-5834",
+      "name": "Sinisa Mihajlovic",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefano-lombardi-15462",
+      "name": "Stefano Lombardi",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stefano-di-fiordo-30630",
+      "name": "Stefano Di Fiordo",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-sensini-5882",
+      "name": "Roberto Sensini",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alessandro-nesta-4171",
+      "name": "Alessandro Nesta",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fernando-couto-5831",
+      "name": "Fernando Couto",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marco-pisano-16901",
+      "name": "Marco Pisano",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pietro-varriale-254682",
+      "name": "Pietro Varriale",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giuseppe-favalli-5832",
+      "name": "Giuseppe Favalli",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 5,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "paolo-negro-5835",
+      "name": "Paolo Negro",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giuseppe-pancaro-5833",
+      "name": "Giuseppe Pancaro",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 71,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dario-marcolin-3510",
+      "name": "Dario Marcolin",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "matias-almeyda-5792",
+      "name": "Matías Almeyda",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "diego-simeone-5841",
+      "name": "Diego Simeone",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dejan-stankovic-3428",
+      "name": "Dejan Stanković",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juan-sebastian-veron-3143",
+      "name": "Juan Sebastián Verón",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giampiero-pinzi-5893",
+      "name": "Giampiero Pinzi",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 27,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "guerino-gottardi-5838",
+      "name": "Guerino Gottardi",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MD"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "pavel-nedved-3603",
+      "name": "Pavel Nedved",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "ME"
+      ],
+      "number": 18,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sergio-conceicao-7912",
+      "name": "Sérgio Conceição",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "attilio-lombardo-154311",
+      "name": "Attilio Lombardo",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 16,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emanuele-berrettoni-6094",
+      "name": "Emanuele Berrettoni",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "roberto-mancini-68204",
+      "name": "Roberto Mancini",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kennet-andersson-3429",
+      "name": "Kennet Andersson",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 19,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "daniele-ruggiu-151730",
+      "name": "Daniele Ruggiu",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 72,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "alen-boksic-3571",
+      "name": "Alen Bokšić",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 8,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "marcelo-salas-3415",
+      "name": "Marcelo Salas",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "simone-inzaghi-5849",
+      "name": "Simone Inzaghi",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "gasperino-cinelli-482984",
+      "name": "Gasperino Cinelli",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "fabrizio-ravanelli-4226",
+      "name": "Fabrizio Ravanelli",
+      "club": "LAZ",
+      "season": 2000,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

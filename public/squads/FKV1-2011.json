@@ -1,0 +1,727 @@
+{
+  "club": "FKV1",
+  "season": 2011,
+  "name": "FK Ventspils",
+  "squad": [
+    {
+      "playerId": "aleksandrs-kolinko-15318",
+      "name": "Aleksandrs Kolinko",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 72,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "aleksandrs-vlasovs-38546",
+      "name": "Aleksandrs Vlasovs",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "valentins-ralkevics-151887",
+      "name": "Valentins Ralkevics",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "arbi-mezhiev-140702",
+      "name": "Arbi Mezhiev",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "GOL"
+      ],
+      "number": 54,
+      "force": 73,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "olegs-baikovs-151738",
+      "name": "Olegs Baikovs",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "igors-savcenkovs-64368",
+      "name": "Igors Savcenkovs",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mikhail-mishchenko-104348",
+      "name": "Mikhail Mishchenko",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "pavel-mochalin-54298",
+      "name": "Pavel Mochalin",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 69,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mikhail-badyautdinov-63126",
+      "name": "Mikhail Badyautdinov",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "arturs-silagailis-101779",
+      "name": "Arturs Silagailis",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ritus-krjauklis-66042",
+      "name": "Ritus Krjauklis",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vladimirs-bespalovs-64362",
+      "name": "Vladimirs Bespalovs",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vitalis-stols-80324",
+      "name": "Vitalis Stols",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vladislav-kryuchkov-126138",
+      "name": "Vladislav Kryuchkov",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 14,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "evgeniy-postnikov-150501",
+      "name": "Evgeniy Postnikov",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandrs-baturinskis-127409",
+      "name": "Aleksandrs Baturinskis",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 16,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "aleksandrs-solovjovs-127430",
+      "name": "Aleksandrs Solovjovs",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ritvars-rugins-81170",
+      "name": "Ritvars Rugins",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 25,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "antons-kurakins-101954",
+      "name": "Antons Kurakins",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "LE"
+      ],
+      "number": 82,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "olegs-timofejevs-146117",
+      "name": "Olegs Timofejevs",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vladislavs-gabovs-120463",
+      "name": "Vladislavs Gabovs",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "LD"
+      ],
+      "number": 26,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "grigoriy-chirkin-51885",
+      "name": "Grigoriy Chirkin",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 22,
+      "force": 67,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "serge-tatiefang-61973",
+      "name": "Serge Tatiefang",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "eduard-sukhanov-182214",
+      "name": "Eduard Sukhanov",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "naoya-shibamura-149085",
+      "name": "Naoya Shibamura",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "romans-bespalovs-135534",
+      "name": "Romans Bespalovs",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "olegs-laizans-60938",
+      "name": "Olegs Laizans",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jevgenijs-kosmacovs-55710",
+      "name": "Jevgenijs Kosmacovs",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "edgars-verdins-149835",
+      "name": "Edgars Verdins",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "michael-tukura-118518",
+      "name": "Michael Tukura",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "visvaldis-ignatans-152072",
+      "name": "Visvaldis Ignatans",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "aleksejs-visnakovs-44126",
+      "name": "Aleksejs Visnakovs",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 32,
+      "force": 76,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "deniss-tarasovs-151537",
+      "name": "Deniss Tarasovs",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 33,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "ahmed-abdultaofik-159087",
+      "name": "Ahmed Abdultaofik",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "MD"
+      ],
+      "number": 22,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "jurijs-zigajevs-53918",
+      "name": "Jurijs Zigajevs",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 35,
+      "force": 66,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "olegs-zatkins-63516",
+      "name": "Olegs Zatkins",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "ME"
+      ],
+      "number": 10,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "arturs-zjuzins-151474",
+      "name": "Arturs Zjuzins",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 37,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "minori-sato-155454",
+      "name": "Minori Sato",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "alexandru-dedov-81162",
+      "name": "Alexandru Dedov",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 39,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "yasuhiro-kato-183393",
+      "name": "Yasuhiro Kato",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "nikolajs-kozacuks-146120",
+      "name": "Nikolajs Kozacuks",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "eduards-visnakovs-127437",
+      "name": "Eduards Visnakovs",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "PD"
+      ],
+      "number": 9,
+      "force": 75,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ivan-shpakov-25039",
+      "name": "Ivan Shpakov",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 43,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vadim-yanchuk-51939",
+      "name": "Vadim Yanchuk",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "federico-martinez-55202",
+      "name": "Federico Martínez",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 15,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "sergey-shumilin-60730",
+      "name": "Sergey Shumilin",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 46,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "vladimirs-mukins-150311",
+      "name": "Vladimirs Mukins",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "michel-maki-159121",
+      "name": "Michel Maki",
+      "club": "FKV1",
+      "season": 2011,
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 79,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

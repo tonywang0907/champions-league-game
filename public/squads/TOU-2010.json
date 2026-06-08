@@ -1,0 +1,517 @@
+{
+  "club": "TOU",
+  "season": 2010,
+  "name": "Toulouse FC",
+  "squad": [
+    {
+      "playerId": "yohann-pele-6270",
+      "name": "Yohann Pelé",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "GOL"
+      ],
+      "number": 30,
+      "force": 81,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "olivier-blondel-23897",
+      "name": "Olivier Blondel",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "mathieu-valverde-8540",
+      "name": "Mathieu Valverde",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "marc-vidal-123160",
+      "name": "Marc Vidal",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "GOL"
+      ],
+      "number": 33,
+      "force": 62,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "anthony-loustallot-132859",
+      "name": "Anthony Loustallot",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "ali-ahamada-126767",
+      "name": "Ali Ahamada",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "mauro-cetto-5501",
+      "name": "Mauro Cetto",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "daniel-congre-22386",
+      "name": "Daniel Congré",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 75,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mohamed-fofana-33905",
+      "name": "Mohamed Fofana",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 71,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dany-nounkeu-113938",
+      "name": "Dany Nounkeu",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "florian-aigouy-126768",
+      "name": "Florian Aigouy",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 74,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mickael-firmin-127247",
+      "name": "Mickaël Firmin",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 62,
+      "legend": false,
+      "rawRating": 57,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "cheikh-m-bengue-56795",
+      "name": "Cheikh M'Bengue",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "LE"
+      ],
+      "number": 12,
+      "force": 68,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "franck-tabanou-66413",
+      "name": "Franck Tabanou",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "LE"
+      ],
+      "number": 27,
+      "force": 62,
+      "legend": false,
+      "rawRating": 61,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "albin-ebondo-6978",
+      "name": "Albin Ebondo",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "LD"
+      ],
+      "number": 23,
+      "force": 68,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jean-joel-perrier-doumbe-5423",
+      "name": "Jean-Joël Perrier-Doumbé",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "LD"
+      ],
+      "number": 17,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "etienne-capoue-63494",
+      "name": "Étienne Capoue",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 73,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mathieu-berson-5508",
+      "name": "Mathieu Berson",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "oumar-n-diaye-77736",
+      "name": "Oumar N'Diaye",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "alexandre-n-gadi-126793",
+      "name": "Alexandre N'Gadi",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "etienne-didot-5672",
+      "name": "Étienne Didot",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 79,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "paulo-machado-29039",
+      "name": "Paulo Machado",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 72,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "pantxi-sirieix-5431",
+      "name": "Pantxi Sirieix",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "antoine-devaux-57376",
+      "name": "Antoine Devaux",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "paulo-cesar-5557",
+      "name": "Paulo César",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "MD"
+      ],
+      "number": 25,
+      "force": 65,
+      "legend": false,
+      "rawRating": 68,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "adrien-regattin-126796",
+      "name": "Adrien Regattin",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 62,
+      "legend": false,
+      "rawRating": 49,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "luan-75380",
+      "name": "Luan",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 64,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "fode-mansare-5710",
+      "name": "Fodé Mansaré",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 67,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "daniel-braaten-26407",
+      "name": "Daniel Braaten",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "PD"
+      ],
+      "number": 25,
+      "force": 72,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "andre-pierre-gignac-43907",
+      "name": "André-Pierre Gignac",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 84,
+      "legend": false,
+      "rawRating": 82,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "colin-kaz-m-richards-36802",
+      "name": "Colin Kazım-Richards",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "xavier-pentecote-33907",
+      "name": "Xavier Pentecôte",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "CA"
+      ],
+      "number": 32,
+      "force": 64,
+      "legend": false,
+      "rawRating": 66,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "kevin-dupuis-56780",
+      "name": "Kévin Dupuis",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "CA"
+      ],
+      "number": 18,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ahmed-soukouna-83502",
+      "name": "Ahmed Soukouna",
+      "club": "TOU",
+      "season": 2010,
+      "positions": [
+        "CA"
+      ],
+      "number": 28,
+      "force": 62,
+      "legend": false,
+      "rawRating": 53,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

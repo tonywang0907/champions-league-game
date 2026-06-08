@@ -1,0 +1,315 @@
+{
+  "club": "BAY",
+  "season": 2012,
+  "name": "Bayern Munich",
+  "squad": [
+    {
+      "playerId": "hans-jorg-butt-294",
+      "name": "Hans Jörg Butt",
+      "club": "BAY",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m"
+    },
+    {
+      "playerId": "maximilian-riedmuller-52093",
+      "name": "Maximilian Riedmüller",
+      "club": "BAY",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 24,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k"
+    },
+    {
+      "playerId": "rouven-sattelmaier-40109",
+      "name": "Rouven Sattelmaier",
+      "club": "BAY",
+      "season": 2012,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 32,
+      "force": 63,
+      "legend": false,
+      "marketValue": "€200k"
+    },
+    {
+      "playerId": "holger-badstuber-54659",
+      "name": "Holger Badstuber",
+      "club": "BAY",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 28,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€22.00m"
+    },
+    {
+      "playerId": "david-alaba-59016",
+      "name": "David Alaba",
+      "club": "BAY",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 27,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€16.00m"
+    },
+    {
+      "playerId": "jerome-boateng-26485",
+      "name": "Jérôme Boateng",
+      "club": "BAY",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 17,
+      "force": 77,
+      "legend": false,
+      "marketValue": "€15.00m"
+    },
+    {
+      "playerId": "daniel-van-buyten-4740",
+      "name": "Daniel Van Buyten",
+      "club": "BAY",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m"
+    },
+    {
+      "playerId": "breno-52947",
+      "name": "Breno",
+      "club": "BAY",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.00m"
+    },
+    {
+      "playerId": "danijel-pranjic-25617",
+      "name": "Danijel Pranjic",
+      "club": "BAY",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m"
+    },
+    {
+      "playerId": "diego-contento-39717",
+      "name": "Diego Contento",
+      "club": "BAY",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LE"
+      ],
+      "number": 26,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m"
+    },
+    {
+      "playerId": "philipp-lahm-2219",
+      "name": "Philipp Lahm",
+      "club": "BAY",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 21,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€28.00m"
+    },
+    {
+      "playerId": "rafinha-33947",
+      "name": "Rafinha",
+      "club": "BAY",
+      "season": 2012,
+      "category": "DEF",
+      "positions": [
+        "LD"
+      ],
+      "number": 13,
+      "force": 73,
+      "legend": false,
+      "marketValue": "€6.50m"
+    },
+    {
+      "playerId": "anatoliy-tymoshchuk-14944",
+      "name": "Anatoliy Tymoshchuk",
+      "club": "BAY",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 44,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m"
+    },
+    {
+      "playerId": "bastian-schweinsteiger-2514",
+      "name": "Bastian Schweinsteiger",
+      "club": "BAY",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 31,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€35.00m"
+    },
+    {
+      "playerId": "toni-kroos-31909",
+      "name": "Toni Kroos",
+      "club": "BAY",
+      "season": 2012,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 39,
+      "force": 79,
+      "legend": false,
+      "marketValue": "€23.00m"
+    },
+    {
+      "playerId": "franck-ribery-22068",
+      "name": "Franck Ribéry",
+      "club": "BAY",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€42.00m"
+    },
+    {
+      "playerId": "arjen-robben-4360",
+      "name": "Arjen Robben",
+      "club": "BAY",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "PD"
+      ],
+      "number": 10,
+      "force": 80,
+      "legend": false,
+      "marketValue": "€28.00m"
+    },
+    {
+      "playerId": "thomas-muller-58358",
+      "name": "Thomas Müller",
+      "club": "BAY",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 81,
+      "legend": false,
+      "marketValue": "€32.00m"
+    },
+    {
+      "playerId": "takashi-usami-111881",
+      "name": "Takashi Usami",
+      "club": "BAY",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 14,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m"
+    },
+    {
+      "playerId": "mario-gomez-6288",
+      "name": "Mario Gómez",
+      "club": "BAY",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 33,
+      "force": 82,
+      "legend": false,
+      "marketValue": "€42.00m"
+    },
+    {
+      "playerId": "ivica-olic-7427",
+      "name": "Ivica Olic",
+      "club": "BAY",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 11,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m"
+    },
+    {
+      "playerId": "nils-petersen-42936",
+      "name": "Nils Petersen",
+      "club": "BAY",
+      "season": 2012,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m"
+    }
+  ]
+}

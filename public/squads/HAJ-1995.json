@@ -1,0 +1,457 @@
+{
+  "club": "HAJ",
+  "season": 1995,
+  "name": "Hajduk Split",
+  "squad": [
+    {
+      "playerId": "tonci-gabric-103808",
+      "name": "Tonci Gabric",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 67,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zoran-slavica-175969",
+      "name": "Zoran Slavica",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 67,
+      "legend": false,
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "darko-jozinovic-49047",
+      "name": "Darko Jozinovic",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "josip-spanjic-266590",
+      "name": "Josip Spanjic",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 4,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robert-vladislavic-266595",
+      "name": "Robert Vladislavić",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mirsad-hibic-7752",
+      "name": "Mirsad Hibic",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "damir-vuica-27952",
+      "name": "Damir Vuica",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 7,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zoran-vulic-102707",
+      "name": "Zoran Vulic",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "igor-stimac-103812",
+      "name": "Igor Stimac",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 9,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sasa-person-175967",
+      "name": "Sasa Person",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 10,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "josko-bilic-14187",
+      "name": "Josko Bilic",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "LE"
+      ],
+      "number": 11,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "darko-butorovic-172061",
+      "name": "Darko Butorovic",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 69,
+      "legend": false,
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tonci-martic-13332",
+      "name": "Tonci Martic",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nenad-pralija-25769",
+      "name": "Nenad Pralija",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "damir-matulovic-47441",
+      "name": "Damir Matulovic",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "karol-prazenica-92252",
+      "name": "Karol Prazenica",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 16,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mario-mestrovic-175966",
+      "name": "Mario Mestrovic",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kazimir-vulic-175971",
+      "name": "Kazimir Vulic",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivan-juric-22150",
+      "name": "Ivan Juric",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "aljosa-asanovic-103806",
+      "name": "Aljosa Asanovic",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "goran-vucevic-130411",
+      "name": "Goran Vucevic",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "stjepan-andrijasevic-175963",
+      "name": "Stjepan Andrijasevic",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "MD"
+      ],
+      "number": 22,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "milan-rapaic-12567",
+      "name": "Milan Rapaic",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "ME"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "dean-racunica-94907",
+      "name": "Dean Racunica",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mario-bazina-4998",
+      "name": "Mario Bazina",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tomislav-erceg-7381",
+      "name": "Tomislav Erceg",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "CA"
+      ],
+      "number": 26,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ivica-mornar-9615",
+      "name": "Ivica Mornar",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 71,
+      "legend": false,
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "renato-jurcec-175964",
+      "name": "Renato Jurcec",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "sead-seferovic-175968",
+      "name": "Sead Seferovic",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hari-vukas-175970",
+      "name": "Hari Vukas",
+      "club": "HAJ",
+      "season": 1995,
+      "positions": [
+        "MEI"
+      ],
+      "number": 30,
+      "force": 70,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

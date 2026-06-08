@@ -1,0 +1,577 @@
+{
+  "club": "AA5",
+  "season": 2019,
+  "name": "AEK Athen",
+  "squad": [
+    {
+      "playerId": "vasilios-barkas-248658",
+      "name": "Vasilios Barkas",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 74,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "panagiotis-tsintotas-164729",
+      "name": "Panagiotis Tsintotas",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "GOL"
+      ],
+      "number": 16,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "makis-giannikoglou-266203",
+      "name": "Makis Giannikoglou",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "GOL"
+      ],
+      "number": 40,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "panagiotis-ginis-584493",
+      "name": "Panagiotis Ginis",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "GOL"
+      ],
+      "number": 99,
+      "force": 75,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "marios-ikonomou-174488",
+      "name": "Marios Ikonomou",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "dmytro-chygrynskyi-25732",
+      "name": "Dmytro Chygrynskyi",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 82,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "vasilios-lampropoulos-63489",
+      "name": "Vasilios Lampropoulos",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "uros-cosic-94305",
+      "name": "Uros Cosic",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stratos-svarnas-318257",
+      "name": "Stratos Svarnas",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "georgios-giannoutsos-342172",
+      "name": "Georgios Giannoutsos",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "niklas-hult-113039",
+      "name": "Niklas Hult",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "LE"
+      ],
+      "number": 23,
+      "force": 76,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "helder-lopes-171068",
+      "name": "Hélder Lopes",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 73,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "michalis-bousis-425031",
+      "name": "Michalis Bousis",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "LE"
+      ],
+      "number": 13,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "michalis-bakakis-130142",
+      "name": "Michalis Bakakis",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 70,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "rodrigo-galo-75118",
+      "name": "Rodrigo Galo",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "LD"
+      ],
+      "number": 12,
+      "force": 71,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "stavros-vasilantonopoulos-233264",
+      "name": "Stavros Vasilantonopoulos",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "LD"
+      ],
+      "number": 16,
+      "force": 77,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andre-simoes-131574",
+      "name": "André Simões",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 80,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "alef-261459",
+      "name": "Alef",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "anel-sabanadzovic-376106",
+      "name": "Anel Sabanadzovic",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 44,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "paris-bampis-517469",
+      "name": "Paris Bampis",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "konstantinos-malaj-613498",
+      "name": "Konstantinos Malaj",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "konstantinos-galanopoulos-370885",
+      "name": "Konstantinos Galanopoulos",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 67,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "nenad-krsticic-56790",
+      "name": "Nenad Krsticic",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "astrit-ajdarevic-37795",
+      "name": "Astrit Ajdarevic",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 24,
+      "force": 69,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "erik-moran-67542",
+      "name": "Erik Morán",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 25,
+      "force": 67,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "ilias-tselios-287662",
+      "name": "Ilias Tselios",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 26,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "giannis-fivos-botos-486057",
+      "name": "Giannis-Fivos Botos",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "MEI"
+      ],
+      "number": 70,
+      "force": 62,
+      "legend": false,
+      "rawRating": 54,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "christos-almpanis-184885",
+      "name": "Christos Almpanis",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "PE"
+      ],
+      "number": 7,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "christos-giousis-512993",
+      "name": "Christos Giousis",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "PE"
+      ],
+      "number": 77,
+      "force": 64,
+      "legend": false,
+      "rawRating": 65,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "viktor-klonaridis-173589",
+      "name": "Viktor Klonaridis",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "PD"
+      ],
+      "number": 17,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "giannis-gianniotas-136643",
+      "name": "Giannis Gianniotas",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "PD"
+      ],
+      "number": 11,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "christos-antoniou-402646",
+      "name": "Christos Antoniou",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "PD"
+      ],
+      "number": 32,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "giannis-sardelis-569488",
+      "name": "Giannis Sardelis",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "PD"
+      ],
+      "number": 33,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "andreas-vlachomitros-326195",
+      "name": "Andreas Vlachomitros",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "CA"
+      ],
+      "number": 34,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ezequiel-ponce-296783",
+      "name": "Ezequiel Ponce",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "CA"
+      ],
+      "number": 35,
+      "force": 69,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "marko-livaja-95438",
+      "name": "Marko Livaja",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "CA"
+      ],
+      "number": 10,
+      "force": 78,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "lucas-boye-334222",
+      "name": "Lucas Boyé",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "CA"
+      ],
+      "number": 37,
+      "force": 68,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "georgios-giakoumakis-234850",
+      "name": "Georgios Giakoumakis",
+      "club": "AA5",
+      "season": 2019,
+      "positions": [
+        "CA"
+      ],
+      "number": 38,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

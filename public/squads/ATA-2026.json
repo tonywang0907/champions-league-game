@@ -1,0 +1,386 @@
+{
+  "club": "ATA",
+  "season": 2026,
+  "name": "Atalanta",
+  "squad": [
+    {
+      "playerId": "a-lookman-230899",
+      "name": "A. Lookman",
+      "club": "ATA",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA",
+        "MEI"
+      ],
+      "number": 11,
+      "force": 84,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-carnesecchi-252154",
+      "name": "M. Carnesecchi",
+      "club": "ATA",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 29,
+      "force": 84,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "ederson-266866",
+      "name": "Éderson",
+      "club": "ATA",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 13,
+      "force": 82,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "c-de-ketelaere-251470",
+      "name": "C. De Ketelaere",
+      "club": "ATA",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI",
+        "CA"
+      ],
+      "number": 17,
+      "force": 82,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-de-roon-208461",
+      "name": "M. de Roon",
+      "club": "ATA",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 81,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-pasalic-223273",
+      "name": "M. Pašalić",
+      "club": "ATA",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 80,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "o-kossounou-246875",
+      "name": "O. Kossounou",
+      "club": "ATA",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 80,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "d-zappacosta-216150",
+      "name": "D. Zappacosta",
+      "club": "ATA",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "ME",
+        "MD",
+        "LE"
+      ],
+      "number": 77,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "s-kolasinac-207993",
+      "name": "S. Kolašinac",
+      "club": "ATA",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 23,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "g-scamacca-226710",
+      "name": "G. Scamacca",
+      "club": "ATA",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "b-djimsiti-208165",
+      "name": "B. Djimsiti",
+      "club": "ATA",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 19,
+      "force": 79,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "r-bellanova-247229",
+      "name": "R. Bellanova",
+      "club": "ATA",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MD",
+        "LD"
+      ],
+      "number": 16,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "i-hien-260697",
+      "name": "I. Hien",
+      "club": "ATA",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 78,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "g-scalvini-265188",
+      "name": "G. Scalvini",
+      "club": "ATA",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "ZAG"
+      ],
+      "number": 42,
+      "force": 77,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "n-zalewski-262113",
+      "name": "N. Zalewski",
+      "club": "ATA",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "ME",
+        "MD",
+        "LD",
+        "LE"
+      ],
+      "number": 59,
+      "force": 76,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-sportiello-216065",
+      "name": "M. Sportiello",
+      "club": "ATA",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 57,
+      "force": 76,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-bakker-239368",
+      "name": "M. Bakker",
+      "club": "ATA",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LE",
+        "ME",
+        "MD"
+      ],
+      "number": 5,
+      "force": 75,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "l-samardzic-256115",
+      "name": "L. Samardžić",
+      "club": "ATA",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 75,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "n-krstovic-277839",
+      "name": "N. Krstović",
+      "club": "ATA",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "CA"
+      ],
+      "number": 90,
+      "force": 75,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "y-musah-253177",
+      "name": "Y. Musah",
+      "club": "ATA",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI",
+        "MD"
+      ],
+      "number": 6,
+      "force": 74,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "d-maldini-255611",
+      "name": "D. Maldini",
+      "club": "ATA",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 70,
+      "force": 74,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "m-brescianini-257785",
+      "name": "M. Brescianini",
+      "club": "ATA",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "MEI"
+      ],
+      "number": 44,
+      "force": 71,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "k-sulemana-256035",
+      "name": "K. Sulemana",
+      "club": "ATA",
+      "season": 2026,
+      "category": "ATT",
+      "positions": [
+        "ME",
+        "PE",
+        "CA"
+      ],
+      "number": 7,
+      "force": 71,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "h-ahanor-74483",
+      "name": "H. Ahanor",
+      "club": "ATA",
+      "season": 2026,
+      "category": "DEF",
+      "positions": [
+        "LE",
+        "ME"
+      ],
+      "number": 69,
+      "force": 66,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "l-bernasconi-74574",
+      "name": "L. Bernasconi",
+      "club": "ATA",
+      "season": 2026,
+      "category": "MID",
+      "positions": [
+        "ME",
+        "LE"
+      ],
+      "number": 47,
+      "force": 65,
+      "legend": false,
+      "ratingSource": "fifa26"
+    },
+    {
+      "playerId": "f-rossi-194894",
+      "name": "F. Rossi",
+      "club": "ATA",
+      "season": 2026,
+      "category": "GOL",
+      "positions": [
+        "GOL"
+      ],
+      "number": 31,
+      "force": 62,
+      "legend": false,
+      "ratingSource": "fifa26"
+    }
+  ]
+}

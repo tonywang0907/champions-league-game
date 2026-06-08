@@ -1,0 +1,518 @@
+{
+  "club": "AJA",
+  "season": 2006,
+  "name": "Ajax",
+  "squad": [
+    {
+      "playerId": "maarten-stekelenburg-4311",
+      "name": "Maarten Stekelenburg",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "bogdan-lobont-4310",
+      "name": "Bogdan Lobonț",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 2,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hans-vonk-4389",
+      "name": "Hans Vonk",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 12,
+      "force": 66,
+      "legend": false,
+      "marketValue": "€1.25m",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "kenneth-vermeer-30290",
+      "name": "Kenneth Vermeer",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "category": "GOL",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "john-heitinga-4315",
+      "name": "John Heitinga",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "julien-escude-3573",
+      "name": "Julien Escudé",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 5,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "thomas-vermaelen-15904",
+      "name": "Thomas Vermaelen",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 15,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€800k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "robbert-schilder-30667",
+      "name": "Robbert Schilder",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 33,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€75k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "maxwell-4317",
+      "name": "Maxwell",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 14,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "juanfran-7542",
+      "name": "Juanfran",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "LE"
+      ],
+      "number": 22,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hatem-trabelsi-4318",
+      "name": "Hatem Trabelsi",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 2,
+      "force": 72,
+      "legend": false,
+      "marketValue": "€5.00m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "zdenek-grygera-6833",
+      "name": "Zdenek Grygera",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 3,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "emmanuel-boakye-31110",
+      "name": "Emmanuel Boakye",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 31,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "michael-timisela-30532",
+      "name": "Michael Timisela",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "LD"
+      ],
+      "number": 45,
+      "force": 62,
+      "legend": false,
+      "marketValue": "€50k",
+      "category": "DEF",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nigel-de-jong-4672",
+      "name": "Nigel de Jong",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 15,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "hedwiges-maduro-19057",
+      "name": "Hedwiges Maduro",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "tomas-galasek-4319",
+      "name": "Tomas Galasek",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€2.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "olaf-lindenbergh-4542",
+      "name": "Olaf Lindenbergh",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "vurnon-anita-30670",
+      "name": "Vurnon Anita",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 32,
+      "force": 74,
+      "legend": false,
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "urby-emanuelson-20586",
+      "name": "Urby Emanuelson",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 19,
+      "force": 69,
+      "legend": false,
+      "marketValue": "€3.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "mauro-rosales-22813",
+      "name": "Mauro Rosales",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "MD"
+      ],
+      "number": 7,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "jeffrey-sarpong-35529",
+      "name": "Jeffrey Sarpong",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "MD"
+      ],
+      "number": 38,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€750k",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "steven-pienaar-4321",
+      "name": "Steven Pienaar",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "ME"
+      ],
+      "number": 10,
+      "force": 70,
+      "legend": false,
+      "marketValue": "€3.50m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "wesley-sneijder-4673",
+      "name": "Wesley Sneijder",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 18,
+      "force": 75,
+      "legend": false,
+      "marketValue": "€10.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nourdin-boukhari-4327",
+      "name": "Nourdin Boukhari",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 68,
+      "legend": false,
+      "marketValue": "€2.00m",
+      "category": "MID",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "ryan-babel-16135",
+      "name": "Ryan Babel",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "nicolae-mitea-7433",
+      "name": "Nicolae Mitea",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "PE"
+      ],
+      "number": 29,
+      "force": 67,
+      "legend": false,
+      "marketValue": "€1.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "klaas-jan-huntelaar-4357",
+      "name": "Klaas-Jan Huntelaar",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 25,
+      "force": 74,
+      "legend": false,
+      "marketValue": "€9.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "markus-rosenberg-27505",
+      "name": "Markus Rosenberg",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.50m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "angelos-charisteas-1519",
+      "name": "Angelos Charisteas",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 71,
+      "legend": false,
+      "marketValue": "€4.00m",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "giannis-anastasiou-4619",
+      "name": "Giannis Anastasiou",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 17,
+      "force": 65,
+      "legend": false,
+      "marketValue": "€700k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    },
+    {
+      "playerId": "edgar-manucharyan-29258",
+      "name": "Edgar Manucharyan",
+      "club": "AJA",
+      "season": 2006,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 64,
+      "legend": false,
+      "marketValue": "€500k",
+      "category": "ATT",
+      "rawRating": null,
+      "ratingSource": "unrated"
+    }
+  ]
+}

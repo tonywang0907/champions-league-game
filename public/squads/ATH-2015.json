@@ -1,0 +1,397 @@
+{
+  "club": "ATH",
+  "season": 2015,
+  "name": "Athletic Bilbao",
+  "squad": [
+    {
+      "playerId": "gorka-iraizoz-7874",
+      "name": "Gorka Iraizoz",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 74,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "iago-herrerin-71570",
+      "name": "Iago Herrerín",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "alex-remiro-212862",
+      "name": "Álex Remiro",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "GOL"
+      ],
+      "number": 26,
+      "force": 88,
+      "legend": false,
+      "rawRating": 82,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "aymeric-laporte-176553",
+      "name": "Aymeric Laporte",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 4,
+      "force": 86,
+      "legend": false,
+      "rawRating": 81,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "xabi-etxeita-71559",
+      "name": "Xabi Etxeita",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 16,
+      "force": 67,
+      "legend": false,
+      "rawRating": 73,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "jon-aurtenetxe-89726",
+      "name": "Jon Aurtenetxe",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 3,
+      "force": 69,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "carlos-gurpegui-7631",
+      "name": "Carlos Gurpegui",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 18,
+      "force": 62,
+      "legend": false,
+      "rawRating": 60,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "unai-bustinza-156808",
+      "name": "Unai Bustinza",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 12,
+      "force": 62,
+      "legend": false,
+      "rawRating": 56,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "mikel-balenziaga-85258",
+      "name": "Mikel Balenziaga",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "LE"
+      ],
+      "number": 24,
+      "force": 71,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "oscar-de-marcos-96718",
+      "name": "Óscar de Marcos",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "LD"
+      ],
+      "number": 10,
+      "force": 73,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "andoni-iraola-15804",
+      "name": "Andoni Iraola",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "LD"
+      ],
+      "number": 15,
+      "force": 82,
+      "legend": false,
+      "rawRating": 80,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ander-iturraspe-71571",
+      "name": "Ander Iturraspe",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 84,
+      "legend": false,
+      "rawRating": 81,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mikel-san-jose-52469",
+      "name": "Mikel San José",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "MEI"
+      ],
+      "number": 6,
+      "force": 73,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mikel-rico-51474",
+      "name": "Mikel Rico",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "MEI"
+      ],
+      "number": 17,
+      "force": 72,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "benat-etxebarria-40888",
+      "name": "Beñat Etxebarria",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "MEI"
+      ],
+      "number": 7,
+      "force": 80,
+      "legend": false,
+      "rawRating": 80,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "unai-lopez-192009",
+      "name": "Unai López",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "MEI"
+      ],
+      "number": 29,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "erik-moran-67542",
+      "name": "Erik Morán",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "iker-muniain-54235",
+      "name": "Iker Muniain",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "PE"
+      ],
+      "number": 19,
+      "force": 79,
+      "legend": false,
+      "rawRating": 80,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ibai-gomez-127837",
+      "name": "Ibai Gómez",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 75,
+      "legend": false,
+      "rawRating": 79,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "markel-susaeta-54245",
+      "name": "Markel Susaeta",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "PD"
+      ],
+      "number": 14,
+      "force": 78,
+      "legend": false,
+      "rawRating": 80,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "ager-aketxe-158057",
+      "name": "Ager Aketxe",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "PD"
+      ],
+      "number": 23,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "gaizka-toquero-71840",
+      "name": "Gaizka Toquero",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "CA"
+      ],
+      "number": 2,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "aritz-aduriz-29124",
+      "name": "Aritz Aduriz",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "CA"
+      ],
+      "number": 20,
+      "force": 77,
+      "legend": false,
+      "rawRating": 80,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "borja-viguera-61344",
+      "name": "Borja Viguera",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "CA"
+      ],
+      "number": 21,
+      "force": 69,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "kike-sola-51532",
+      "name": "Kike Sola",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 68,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "guillermo-fernandez-142023",
+      "name": "Guillermo Fernández",
+      "club": "ATH",
+      "season": 2015,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 64,
+      "legend": false,
+      "rawRating": 67,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}

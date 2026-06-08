@@ -1,0 +1,637 @@
+{
+  "club": "SE1",
+  "season": 2021,
+  "name": "İstanbul Başakşehir",
+  "squad": [
+    {
+      "playerId": "mert-gunok-51894",
+      "name": "Mert Günok",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 34,
+      "force": 77,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "volkan-babacan-52261",
+      "name": "Volkan Babacan",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 1,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "muhammed-sengezer-330871",
+      "name": "Muhammed Şengezer",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 3,
+      "force": 63,
+      "legend": false,
+      "rawRating": 64,
+      "ratingSource": "fifa",
+      "category": "GOL"
+    },
+    {
+      "playerId": "melik-ejder-yucel-700067",
+      "name": "Melik Ejder Yücel",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 4,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "ahmet-k-vanc-340880",
+      "name": "Ahmet Kıvanç",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 13,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "deniz-dilmen-842465",
+      "name": "Deniz Dilmen",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "GOL"
+      ],
+      "number": 6,
+      "force": 76,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "GOL"
+    },
+    {
+      "playerId": "ravil-tagir-655893",
+      "name": "Ravil Tagir",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 24,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "leo-duarte-312678",
+      "name": "Léo Duarte",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 2,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "youssouf-ndayishimiye-674612",
+      "name": "Youssouf Ndayishimiye",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 55,
+      "force": 62,
+      "legend": false,
+      "rawRating": 59,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ponck-341516",
+      "name": "Ponck",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 26,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "martin-skrtel-24180",
+      "name": "Martin Skrtel",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 11,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "alexandru-epureanu-45340",
+      "name": "Alexandru Epureanu",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 6,
+      "force": 72,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "can-yaz-c-700065",
+      "name": "Can Yazıcı",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "ZAG"
+      ],
+      "number": 13,
+      "force": 73,
+      "legend": false,
+      "rawRating": 76,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "boli-bolingoli-168156",
+      "name": "Boli Bolingoli",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 63,
+      "force": 66,
+      "legend": false,
+      "rawRating": 70,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "hasan-ali-kald-r-m-55605",
+      "name": "Hasan Ali Kaldırım",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 3,
+      "force": 71,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "cemali-sertel-573981",
+      "name": "Cemali Sertel",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 88,
+      "force": 63,
+      "legend": false,
+      "rawRating": 63,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "emre-kaplan-645932",
+      "name": "Emre Kaplan",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "LE"
+      ],
+      "number": 17,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "rafael-61892",
+      "name": "Rafael",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 4,
+      "force": 75,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "junior-caicara-112062",
+      "name": "Júnior Caiçara",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 80,
+      "force": 74,
+      "legend": false,
+      "rawRating": 77,
+      "ratingSource": "fifa",
+      "category": "DEF"
+    },
+    {
+      "playerId": "muhammed-sar-kaya-572132",
+      "name": "Muhammed Sarıkaya",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 25,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "ugur-ucar-21370",
+      "name": "Uğur Uçar",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "LD"
+      ],
+      "number": 33,
+      "force": 78,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "DEF"
+    },
+    {
+      "playerId": "okechukwu-azubuike-386126",
+      "name": "Okechukwu Azubuike",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 14,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mahmut-tekdemir-54177",
+      "name": "Mahmut Tekdemir",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 21,
+      "force": 70,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "tolga-cigerci-94199",
+      "name": "Tolga Ciğerci",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 65,
+      "legend": false,
+      "rawRating": 69,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "mehmet-topal-44402",
+      "name": "Mehmet Topal",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 5,
+      "force": 68,
+      "legend": false,
+      "rawRating": 74,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "berkay-ozcan-249952",
+      "name": "Berkay Özcan",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 10,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "alican-ozfesli-317114",
+      "name": "Alican Özfesli",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 97,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "emre-karaal-735861",
+      "name": "Emre Karaal",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 28,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "giuliano-54375",
+      "name": "Giuliano",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 20,
+      "force": 82,
+      "legend": false,
+      "rawRating": 80,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "danijel-aleksic-48119",
+      "name": "Danijel Aleksic",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 8,
+      "force": 66,
+      "legend": false,
+      "rawRating": 72,
+      "ratingSource": "fifa",
+      "category": "MID"
+    },
+    {
+      "playerId": "emir-senocak-702424",
+      "name": "Emir Şenocak",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "MEI"
+      ],
+      "number": 78,
+      "force": 79,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "MID"
+    },
+    {
+      "playerId": "nacer-chadli-59631",
+      "name": "Nacer Chadli",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 11,
+      "force": 79,
+      "legend": false,
+      "rawRating": 78,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "kerim-frei-146844",
+      "name": "Kerim Frei",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "PE"
+      ],
+      "number": 33,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "irfan-can-kahveci-216603",
+      "name": "İrfan Can Kahveci",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "PD"
+      ],
+      "number": 34,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "edin-visca-109217",
+      "name": "Edin Visca",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "PD"
+      ],
+      "number": 7,
+      "force": 85,
+      "legend": false,
+      "rawRating": 83,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "deniz-turuc-216662",
+      "name": "Deniz Türüç",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "PD"
+      ],
+      "number": 23,
+      "force": 70,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "mete-demir-282615",
+      "name": "Mete Demir",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "PD"
+      ],
+      "number": 70,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "fredrik-gulbrandsen-110708",
+      "name": "Fredrik Gulbrandsen",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 22,
+      "force": 66,
+      "legend": false,
+      "rawRating": 71,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "enzo-crivelli-291110",
+      "name": "Enzo Crivelli",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 27,
+      "force": 69,
+      "legend": false,
+      "rawRating": 75,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    },
+    {
+      "playerId": "junior-fernandes-89708",
+      "name": "Junior Fernandes",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 9,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "demba-ba-40205",
+      "name": "Demba Ba",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 41,
+      "force": 80,
+      "legend": false,
+      "rawRating": null,
+      "ratingSource": "unrated",
+      "category": "ATT"
+    },
+    {
+      "playerId": "enes-karakus-622067",
+      "name": "Enes Karakuş",
+      "club": "SE1",
+      "season": 2021,
+      "positions": [
+        "CA"
+      ],
+      "number": 42,
+      "force": 62,
+      "legend": false,
+      "rawRating": 58,
+      "ratingSource": "fifa",
+      "category": "ATT"
+    }
+  ]
+}
